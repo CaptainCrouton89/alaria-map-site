@@ -10,30 +10,30 @@ sources: ["all_sections_formatted/Aboyinzu.md#L8006"]
 relations:
   - { rel: spatial, kind: within, target: "2201" }
 ---
-A mineral-rich stretch of the central Dragon's Spine where silver veins run so thick that exposed rock faces gleam in sunlight. The Silver Slopes have attracted miners for as long as anyone can remember, and the city-state of Sweivyon has grown wealthy controlling access to the richest deposits.
+The Silver Slopes are a mineral-rich stretch of the central Dragon's Spine, where silver veins run so thick that exposed rock faces gleam in sunlight. They have attracted miners for as long as anyone can remember, and the city-state of Sweivyon has grown wealthy by controlling access to the richest deposits.
 
-#### The Silver Seams
+### The silver seams
 
-The geology here differs from the surrounding Dragon's Spine. Whatever forces created the Shrapnel Strait—the Fengruk blame the titan Vorukar's death—also heaved deep mineral deposits to the surface. Silver is the most abundant, but the slopes also yield lead, zinc, and occasional pockets of raw gemstones. The Sunbeam River carries so much mineral runoff that its bed glitters.
+The rock here is different from the rest of the Dragon's Spine. The blast that opened the Shrapnel Strait also heaved deep mineral deposits up to the surface. The Fengruk dwarves say it came from the death of the titan Vorukar. Silver is the most abundant metal, but the slopes also yield lead, zinc, and occasional pockets of raw gemstones. So much mineral runoff washes into the Sunbeam River that its bed glitters.
 
-Mining operations dot the slopes at various elevations, from small family claims worked with picks and baskets to industrial excavations employing hundreds. Sweivyon regulates the larger operations through a licensing system, collecting fees and mandating safety standards that are routinely ignored. Smaller claims operate in a legal gray zone—technically requiring permits, practically too numerous and remote to police.
+There are mines at every elevation. The smallest are family claims worked with picks and baskets, and the largest employ hundreds of people. Sweivyon licenses the larger operations. It collects fees from them and sets safety standards, which the operators routinely ignore. The small claims are supposed to have permits too, but there are too many of them, in places too remote, for the city to police.
 
-The highest-quality silver comes from the deep mines near Sweivyon itself, where the veins run pure enough to require minimal refining. This "slope silver" commands premium prices in markets across Alaria, prized by jewelers and alchemists for its purity. The city-state guards its reputation jealously, assaying all exports and branding approved ingots with the Sweivyon stamp.
+The best silver comes from the deep mines near Sweivyon itself, where the veins are pure enough to need very little refining. Jewelers and alchemists prize this "slope silver" for its purity, and it sells at premium prices in markets across Alaria. To protect its reputation, the city-state assays all exports and brands approved ingots with the Sweivyon stamp.
 
-#### Working the Slopes
+### Working the slopes
 
-Mining the Silver Slopes is dangerous work. The rock is unstable—riddled with the same fractures that characterize the Shrapnel Strait coastline—and cave-ins claim lives every season. The altitude brings harsh weather, and the remoter claims can be cut off by snow for months at a time. Bandits prey on ore shipments, and the occasional monster wanders up from the deeper tunnels.
+Mining here is dangerous. The rock is riddled with the same fractures that run through the Shrapnel Strait coastline, and cave-ins kill miners every season. The weather at this altitude is harsh, and snow can cut off the remoter claims for months at a time. Bandits prey on ore shipments. Now and then a monster wanders up from the deeper tunnels.
 
-Despite this, the slopes attract a steady stream of fortune-seekers. A good strike can set a family up for generations. A mediocre strike can still fund a comfortable retirement. Even a poor strike usually produces enough to pay off debts and try again somewhere else. The mathematics of hope keeps the camps populated.
+Fortune-seekers keep coming anyway, because even a modest find pays. A good strike can support a family for generations, and a mediocre one can still fund a comfortable retirement. A poor strike usually brings in enough to pay off debts and try again somewhere else.
 
-The mining camps have developed their own rough culture: claims courts that settle disputes, mutual aid societies that care for injured miners, informal militias that patrol the roads. Sweivyon provides oversight in theory, but the city-state's authority diminishes rapidly with distance from its walls.
+The mining camps largely run themselves. Claims courts settle disputes, mutual aid societies care for injured miners, and informal militias patrol the roads. Sweivyon is supposed to oversee all of this, but its authority drops off quickly with distance from the city walls.
 
-#### The Sunbeam Catchment
+### The Sunbeam catchment
 
-Sweivyon has constructed an elaborate system of sluices and settling pools along the upper Sunbeam River, capturing mineral wealth that would otherwise wash down to the strait. The catchment system employs hundreds—dredgers, sluice operators, refiners, guards—and produces a significant fraction of the city-state's income.
+Sweivyon has built an elaborate system of sluices and settling pools along the upper Sunbeam River to capture metal that would otherwise wash down to the strait. The catchment employs hundreds of dredgers, sluice operators, refiners, and guards, and it produces a significant fraction of the city-state's income.
 
-The catchment also serves a political function. By controlling what reaches the lower river, Sweivyon limits the opportunities for independent prospectors to profit from runoff. This has created tension with the glitter-panners who work the river mouth, and occasional conflicts over water rights have escalated to violence.
+It also gives Sweivyon political control over the river. The less metal reaches the lower Sunbeam, the less independent prospectors can earn from the runoff. The glitter-panners, who work the river mouth for whatever the sluices miss, resent this, and conflicts over water rights have occasionally turned violent.
 
-#### Relation to Neighbors
+### Neighbors
 
-The Silver Slopes sit between the Miramar Peaks to the west and the Bellowing Mountains to the east. Sweivyon maintains cordial trade relations with Gondurak—Fengruk metalwork complements slope silver nicely—while keeping a wary distance from the Miramar region and its dragon problems. Kanzekill has never shown interest in the slopes' mineral wealth, but Sweivyon's leaders prefer not to test that indifference.
+The Silver Slopes lie between the Miramar Peaks to the west and the Bellowing Mountains to the east. Sweivyon has cordial trade relations with Gondurak, the Fengruk state in the Bellowing Mountains, whose smiths work slope silver into their metalwork. It keeps its distance from the Miramar region because the dragon Kanzekill hunts there. Kanzekill has never shown any interest in the slopes' mineral wealth, but Sweivyon's leaders are careful not to do anything that might draw her attention.

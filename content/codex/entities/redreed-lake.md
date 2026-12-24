@@ -2,7 +2,7 @@
 id: "1691"
 name: "Redreed Lake"
 entityType: water
-blurb: "Redreed Lake is a terminal lake in southern Tythikerys, fed by the Dutunimako River and ringed by distinctive reddish reeds."
+blurb: "Redreed Lake is a brackish lake in southern Tythikerys, fed by the Dutunimako River and ringed by tall red reeds."
 coordinates: [270, 522]
 zoomLevel: 5
 tags: ["lake", "geography"]
@@ -10,32 +10,34 @@ sources: ["all_sections_formatted/Aboyinzu.md#L2530"]
 relations:
   - { rel: spatial, kind: within, target: "1738" }
 ---
-Redreed Lake is a terminal lake in southern Tythikerys, fed by the Dutunimako River and ringed by distinctive reddish reeds. It serves as one of the few permanent water sources in the southern reaches of orc territory—and it sits uncomfortably close to the Agony Stones.
+Redreed Lake is a brackish lake in southern Tythikerys, fed by the Dutunimako River and named for the red reeds around its shore. It is one of the few permanent water sources in the southern part of Tytheri orc territory, so rival warbands end up camping beside each other here in the driest months. On bad days the campers can feel the pain of the Agony Stones, which lie to the north.
 
-#### Geography
+### Geography
 
-The lake occupies a shallow basin approximately 5 miles across, fed by the Dutunimako River from the east. With no outlet, the water is mildly brackish—drinkable but not pleasant.
+The lake fills a shallow basin about 5 miles across. The Dutunimako flows in from the east, and a smaller river leaves the southern end, turns west and reaches the sea through the Mumbling Forest. The water is mildly brackish. It is safe to drink, but it tastes unpleasant.
 
-The signature red reeds grow in dense bands around the shore, reaching heights of 8-10 feet. The coloration may come from mineral content in the water, adaptation to the local soil, or—as some suggest—proximity to the Agony Stones affecting the plant life.
+The reeds grow in dense bands along the shore and stand 8 to 10 feet tall. Nobody has established whether their color comes from minerals in the water, from the local soil, or from the influence of the Agony Stones.
 
-#### Proximity to the Stones
+### Proximity to the Stones
 
-Redreed Lake lies about fifty miles south of the nearest Agony Stones. On bad days the sympathy pain reaches even this far.
+The Agony Stones are the petrified body of the Dying One, a vast creature that is still alive and still in pain. Anyone who comes near them begins to feel that pain in their own body. This sympathy effect usually starts about ten miles from the Stones. Redreed Lake is roughly 50 miles south of them, and on bad days the effect reaches it anyway.
 
-The orcs report that the sensation is worse during certain seasons, possibly connected to whatever passes for the Dying One's biological rhythms. On these days, camping at the lake becomes unpleasant: headaches, joint pain, and disturbed sleep. The orcs simply move their camps farther south and wait for the effect to pass.
+Campers then suffer headaches, joint pain and disturbed sleep. The orcs report that it is worse in certain seasons, which may follow the slow rhythms of the Dying One's body. When it starts, they move their camps further south and wait for it to pass.
 
-This proximity may explain why the lake remains a camping ground rather than developing into anything permanent. Even addicted to the Ichor, the Tytheri don't want to live this close to the source.
+The Tytheri are addicted to Ichor, the Dying One's blood, and they send parties to the Stones to collect it. Even so, they do not want to live where the pain can reach them, and the lake has never become more than a camping ground.
 
-#### Tytheri Use
+### Tytheri use
 
-During the driest months, orc bands gather at Redreed Lake—one of the only reliable water sources in southern Tythikerys. The gatherings are not formal; different warbands simply end up in the same area when water becomes scarce elsewhere.
+Nobody calls the dry-season gatherings or sets a date for them. Warbands come to the lake as water runs out elsewhere, and they find other warbands already there.
 
-These seasonal concentrations are the closest the Tytheri come to anything resembling a society beyond individual warbands. Disputes are settled. Information is exchanged. Thralls are traded. Tythmasters size up their rivals. Then the rains return, water becomes available elsewhere, and the bands scatter back to their territories.
+At no other time do the Tytheri come so close to having a society larger than the warband. They settle disputes, exchange news and trade thralls, the captives they keep as slaves. The Tythmasters, the huge orcs who lead the warbands, use the time to size up their rivals. When the rains return and there is water elsewhere, the bands scatter to their own territories.
 
-#### The Water
+### The water
 
-Despite its proximity to the Agony Stones, the lake water shows no obvious supernatural properties. It doesn't cause sympathy pain when drunk. It doesn't spread the petrification curse. Whatever affects people near the Stones doesn't seem to transmit through the water.
+The lake water has no obvious supernatural properties. Drinking it does not cause sympathy pain, and it does not spread the petrification that can turn people to stone when they stay in contact with the Stones for days. The Dutunimako rises far from the Stones and brings clean water into the basin, and the lake itself is well away from them. The orcs drink from it without worrying about the Stones.
 
-This may be because the Dutunimako River originates far from the Stones, carrying clean water into the basin. Or the lake may simply be far enough away that the effect doesn't reach. Or there may be something about water itself that doesn't carry the Dying One's influence.
-
-The orcs don't question it. They just drink.
+<!-- author-notes -->
+- Position corrected from the painted map. The page used to put the lake 15 miles north of the Agony Stones. The map paints it south of them, about 50 miles from the nearest formation and 64 miles from the Agony Stones pin. The orcs now move their camps south, away from the Stones, where the page used to say north.
+- Outlet corrected from the painted map. The page used to call this a terminal lake with no outlet and gave that as the reason the water is brackish. The map paints a river leaving the southern end, running west and crossing the Mumbling Forest to the sea. The water is still brackish, with no cause given.
+- The ten-mile range of the sympathy effect comes from the Agony Stones page.
+- The map labels the feeder river "Dutunimaka". This page, Tythikerys and Royko River spell it "Dutunimako".

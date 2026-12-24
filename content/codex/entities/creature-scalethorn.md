@@ -2,7 +2,7 @@
 id: "creature-scalethorn"
 name: "Scalethorn"
 entityType: creature
-blurb: "A burnt-seed thornbush that roots in cinder-fall far from any fire, drinks ash, and chokes living ground into more of itself."
+blurb: "A thornbush that takes root in fallen ash far from any fire, poisons the soil around it, and spreads into the dead ground."
 tags: ["creature", "plant", "fire", "ash", "soldier"]
 weight: standard
 atmosphere: nature
@@ -15,17 +15,21 @@ review:
   aiWritten: false
   action: keep
 ---
-Scalethorn grows as a low scaled tangle of grey woody canes, a thornbush born in burnt ground and able to make more burnt ground around itself. Its first stands sprouted in the ash that fell when the Yolus seam tore open over Fleimrut, and it has ridden the cinder-winds outward ever since, taking root wherever enough hot ash settles to sour the soil against everything else. Crush a cane and it bleeds a thin grey sap that smells of cold ash. The fire that made it can pass on. The ground fire leaves behind is enough.
+Scalethorn is a thornbush that grows in ash. It forms a low tangle of woody grey canes covered in scales, and a crushed cane bleeds a thin grey sap that smells of cold ash. The first stands sprouted in 2500 SD, in the ash that fell when the Yolus seam tore open beneath the Fleimrut Mountains. Its seed has traveled outward on the cinder-winds ever since and takes root wherever enough hot ash settles to sour the soil for other plants. The fire itself can be long out or far away, because Scalethorn needs only the ash.
 
 ### How it spreads
 
-A Scalethorn poisons the dirt around itself, leaching the ash it stores back into the soil until nothing native will grow there, and into that dead ring it sends runners. A single bush becomes a thicket in a season and a thicket becomes an impassable scaled wall that turns a footpath into a half-mile detour. The canes are barbed and they move — slowly, but they move, leaning and lashing toward warmth and weight, and a thicket will close a gap behind a grazing animal and hold it until it starves, then feed on the ash of its own slow kill. Coalcrows know this and work the edges of a Scalethorn wall for the things caught inside it.
+A Scalethorn stores ash and leaches it back into the soil around its roots until nothing native will grow there. It then sends runners into the dead ring. A single bush becomes a thicket in a season, and a thicket grows into a wall that nobody can push through, which can turn a footpath into a half-mile detour.
 
-It will not burn. Fire is what it is bred from; a torch only wakes the canes and dries the sap to a harder, sharper husk. What kills a stand is cold, water enough to wash the ash out of the soil, or the labor of cutting and pulling every runner before the ground turns. Most farmers along the old ash-roads learn this the expensive way, after a hot dry wind drops a fresh seeding into a field they meant to keep.
+The barbed canes move. They lean and lash slowly toward warmth and weight. When an animal grazes its way into a thicket, the canes close the gap behind it and hold it until it starves, and the plant then feeds on the ash of the carcass. Coalcrows work the edges of a Scalethorn wall for the things caught inside.
+
+### Clearing a stand
+
+Scalethorn will not burn. A torch rouses the canes and dries the sap into a harder, sharper husk. Cold kills a stand, and so does enough water to wash the ash out of the soil. Otherwise someone has to cut the canes and pull every runner before the ground turns. Most farmers along the old ash-roads find out that fire is useless only after a hot, dry wind has dropped fresh seed into a field they meant to keep, and the mistake is expensive.
 
 ### Hooks
 
-*The field that turned.* A holding that fed a waystation has gone to Scalethorn in a single season after an ash-wind came off the burnt country, and the canes are already across the only road. Burning it back made it worse. The waystation will pay to have the ground reclaimed before it loses the route, which means cold, water, and the slow work of pulling runners — or finding and stopping whatever keeps seeding the wind from upcountry.
+*The field that turned.* A farm that fed a waystation has been overrun by Scalethorn in a single season, after an ash-wind came off the burnt country. The canes are already across the only road, and burning them back made them worse. The waystation will pay to have the ground reclaimed before it loses the route. The party can kill the stand with cold or water and pull the runners by hand, which is slow work. They can also go upcountry to find whatever keeps putting seed on the wind, and stop it.
 
 <!-- author-notes -->
 GM answer / lever: the Scalethorn is the cross-biome cluster's terrain-changer — a CR 1 soldier plant whose live lever is the spread, not the fight. It closes roads, encloses and starves livestock, and resists the obvious answer (fire makes it worse). The table's real problem is reclamation: cold/water/labor, or cutting off the upcountry seed-source. Soldier role: holds and denies a space, restrains with its canes, punishes anyone caught in the thicket. It earns its short body (over a footnote) on the live spread-hook, per the skill's plant-weight rule.

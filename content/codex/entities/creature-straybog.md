@@ -2,7 +2,7 @@
 id: "creature-straybog"
 name: "Straybog"
 entityType: creature
-blurb: "A Phirexes aberration spread across standing water that reroutes travelers into the deep mire — stilling the surface to a false mirror, never touching them."
+blurb: "A Phirexes aberration that spreads itself across standing water. It stills the surface into a mirror that hides the safe ground, and travelers walk into the deep mire on their own."
 tags: ["creature", "aberration", "swamp", "controller", "ambush"]
 weight: standard
 atmosphere: cursed
@@ -15,27 +15,31 @@ review:
   aiWritten: false
   action: keep
 ---
-A straybog is an aberration that has spread itself thin across a stretch of standing water and wants, more than anything a mind so alien can be said to want, to be left undisturbed. It does not eat what it kills. It kills to keep its water still. A thing crossing the marsh disturbs the surface the straybog has spread itself across, and the straybog answers the way you might smooth a wrinkled sheet — by folding the look of the water until the intruder takes themselves off into the deep, where they sink and stop troubling it. The bodies feed the lower fen. The straybog wanted only the quiet back.
+A straybog is an aberration that lives as a thin film across a stretch of standing water in the fog-channels of Phirexes. Its mind is alien, but it has one clear want, which is to be left undisturbed. Anything that crosses the marsh stirs the water it is spread through, so it changes how the water looks until the intruder wanders off into the deep mire and sinks. Then the surface is quiet again. The straybog does not eat what it kills, and the bodies feed the lower fen.
 
 ### The mirror
 
-The straybog's body is a film, near-invisible, laced through the top inch of a long pool. While it holds still the water it lies in goes glassy and perfectly flat, and a flat marsh in thick Phirexian fog becomes a mirror. The reflected reeds read as a solid bank. The reflected sky reads as open channel. A traveler picking a path by sight is picking it from a marsh that has been doubled and turned over, and the firm hummock they aim for is the image of a hummock floating on six feet of black water. They do not feel a lure and they hear no voice. They simply walk where the ground looks safe, and the ground that looks safe is the place the straybog has arranged for them to drown.
+The straybog's body is nearly invisible and runs through the top inch of a long pool. While it holds still, the water around it goes glassy and perfectly flat, and in thick Phirexian fog that flat water becomes a mirror. Reflected reeds look like a solid bank. Reflected sky looks like open channel. A traveler who picks a path by sight may head for a firm hummock that is only the reflection of one, lying on six feet of black water. They feel no pull and hear no voice, so nothing warns them that anything is wrong. They walk where the ground looks safe, and the straybog has arranged for that to be the place where they drown.
 
 ### No way back
 
-The cruelty is in the second move. Once a traveler is committed out across the false surface, the straybog raises the standing water behind them — a slow swell along the firm path they came in by, until the dry route is gone under and the only ground that still looks solid is further out, deeper in, toward the sucking center of the mire. A party that turns to retreat finds the way they entered is now open water, and the marsh, helpfully, shows them another firm bank ahead. There is always another bank ahead. That is the whole trick. The straybog herds without ever closing a jaw, walking its quarry deeper one reasonable step at a time until the mud has them to the waist and the next reasonable step is the one that goes under.
+Once a traveler is well out across the false surface, the straybog raises the standing water behind them. It comes up in a slow swell along the firm path they came in by until the dry route is gone. The only ground that still looks solid is farther out, toward the sucking center of the mire.
+
+A party that turns to retreat finds open water where it entered and what looks like another firm bank ahead. When they reach that one, there is another beyond it. Each step seems reasonable when they take it, and each takes them deeper, until the mud is up to their waists and the next step puts them under.
 
 ### Reaching them in time
 
-A person herded into the deep mire is not dead the moment they go to the waist. The sucking ground takes its time, and that time is the only mercy the straybog leaves, because it leaves it by accident — it has no interest in keeping anyone, only in being rid of them. A party that breaks the straybog's hold, by killing the film or by getting close enough that one of them can drag the surface back to honest water, can still haul the mired traveler out before the mud closes over them. The hard part is the same problem that drowned them: every reading of the ground is a lie until the aberration is dealt with, so the rescuers are wading the same false marsh toward a person they can hear but cannot trust their eyes to reach.
+A person stuck to the waist in the deep mire is still alive, because the mud pulls them down slowly. The straybog does nothing to hurry it along. It only wants to be rid of them, and it has no interest in holding on to anyone.
+
+That leaves a party time to haul the victim out before the mud closes over them, if it can break the straybog's hold on the water. Killing the film does it. So does getting close enough for one of the party to drag at the surface until the water shows what is really there. Until then the rescuers are wading through the same false marsh that trapped the victim. They can hear the person calling, but they cannot trust their eyes to find a way there.
 
 ### Hooks
 
-*The honest guide who isn't.* A fen-village's best fog-guide has begun, lately, to lead parties wrong — out onto banks that aren't there, always at the same stretch of channel — and the village is ready to hang him for selling travelers to the marsh. He is not selling anyone. A straybog has settled across his old safe route and turned it into a mirror, and the man's lifetime of reading that water is now the exact thing leading his charges to drown. Clear the channel and you clear his name; fail to, and an innocent guide hangs for an aberration's work.
+*The honest guide who isn't.* A fen-village's best fog-guide has lately begun to lead parties out onto banks that aren't there, always at the same stretch of channel. The village believes he is selling travelers to the marsh and is ready to hang him for it. He is innocent. A straybog has settled across his old safe route and turned it into a mirror, and because he has read that water all his life, he trusts what he sees there and leads his charges in to drown. Clearing the channel would clear his name. If nobody does, he hangs for what the straybog did.
 
-*The clock in the mud.* A Dengar surveyor and her two bearers walked into the deep fen four hours ago and have not come back, and one of them can still be heard calling, faint and steady, from somewhere out in the white. The fog will not lift and the ground cannot be trusted, and somewhere between the searchers and the voice lies the thing that made the marsh a mirror. Reach the survivor before the mud does, across a swamp that lies to your eyes the whole way out.
+*The clock in the mud.* A Dengar surveyor and her two bearers walked into the deep fen four hours ago and have not come back. One of them can still be heard calling, faint and steady, from somewhere out in the fog. The fog will not lift, and a straybog lies between the searchers and the voice, so the ground they see on the way out cannot be trusted. They have to reach the survivor before the mud closes over them.
 
-*The dry road that drowned.* A causeway that has stood passable for a generation flooded in a single night with no rain, stranding a tax-caravan on a shrinking island of true ground while the marsh around it shows a dozen false roads off. A straybog has spread under the causeway and raised the water to cut it. The caravan-master will pay anything to be told which of the visible paths is real. Only one is, and the straybog is making sure it does not look it.
+*The dry road that drowned.* A causeway that had stood passable for a generation flooded in a single night with no rain. A straybog has spread under it and raised the water to cut it. A tax-caravan is stranded there on a shrinking island of true ground, and the marsh around it shows a dozen false roads off. The caravan-master will pay anything to be told which of the visible paths is real. Only one is, and the straybog is making that one look false.
 
 <!-- author-notes -->
 GM answers:

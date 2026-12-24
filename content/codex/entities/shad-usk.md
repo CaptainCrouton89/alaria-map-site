@@ -2,15 +2,18 @@
 id: "2732"
 name: "Shad Usk"
 entityType: wilderness
-blurb: "The largest and most treacherous dune formation in central Kura, Shad Usk rises nearly three hundred feet at its peak and stretches for miles in…"
+blurb: "A crescent dune in eastern Kura, nearly three hundred feet high and miles long, that buries settlements and that sand wurms avoid."
 coordinates: [134, 238]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L2597"]
 relations:
   - { rel: spatial, kind: within, target: "2727" }
 ---
-The largest and most treacherous dune formation in central Kura, Shad Usk rises nearly three hundred feet at its peak and stretches for miles in a crescent shape. The dune moves—slowly, but perceptibly over years—and has swallowed more than one unwary settlement that built too close to its base.
+Shad Usk is the largest and most treacherous dune formation in eastern Kura, on the western side of the Dunes of Kunagi. It is a crescent that stretches for miles and rises nearly three hundred feet at its peak. The dune moves slowly, but over a span of years the change is easy to see, and it has buried more than one settlement built too close to its base.
 
-Shad Usk is considered sacred by some Kurans, who believe the dune is alive in some sense, or that something sleeps beneath it. The sand wurms that plague the Dunes of Kunagi avoid Shad Usk entirely, which some take as confirmation of this belief.
+Some Kurans hold Shad Usk sacred. They believe that the dune is alive, or that something sleeps beneath it. The sand wurms that hunt the rest of the Dunes of Kunagi avoid Shad Usk entirely, and these Kurans take that as proof.
 
-Local guides know the safe paths around Shad Usk, but crossing over it is considered both dangerous (the sand is unstable) and disrespectful.
+Local guides know the safe paths around the dune. Crossing over it is dangerous because the sand is unstable, and Kurans consider it disrespectful.
+
+<!-- author-notes -->
+Location corrected from "central Kura" to eastern Kura: the painted map puts the Shad Usk label east of the KURA lettering, beside the lettering for the Dunes of Kunagi. The dune itself is not drawn as a distinct feature, so its size and shape come from the original text.

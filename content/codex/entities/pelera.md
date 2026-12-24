@@ -10,8 +10,6 @@ sources: ["all_sections_formatted/Aboyinzu.md#L7667"]
 relations:
   - { rel: spatial, kind: within, target: "2345" }
 ---
-A dark emerald dragon who claims The Glog forest as her domain, laired at Shimmer Lake on the forest's eastern edge. Pelera rules through fear and mystery rather than overt destruction—every shadow in her territory might contain her, every silence might herald her approach.
+Pelera is a dark emerald dragon who claims The Glog forest as her domain. Her lair is at Shimmer Lake, on the forest's eastern edge. She rules by keeping people afraid of her and unsure where she is, and she seldom resorts to open destruction. Travelers in The Glog often feel watched, and Pelera is the one watching them. She can hide in any shadow in her territory, and the forest may fall silent as she approaches.
 
-She tolerates human activity at the margins but responds lethally to intrusions into her core territory. The forest's reputation for making travelers feel watched isn't superstition—it's Pelera.
-
-For full details, see the dragon entry: Pelera
+She tolerates human activity at the margins of the forest but kills those who intrude on her core territory around the lake. Her habits and the tribute that loggers leave her are covered in the dragon's own entry, [[creature-pelera|Pelera]].

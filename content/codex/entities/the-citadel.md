@@ -2,7 +2,7 @@
 id: "3932"
 name: "The Citadel"
 entityType: ruins
-blurb: "At the heart of the Carcass Hills stands the ruin of an ancient city-state, known simply as The Citadel."
+blurb: "A ruined limestone city on the largest of the Carcass Hills, abandoned for at least 3,000 years, with deep tunnels nobody has reliably mapped."
 coordinates: [97.17, 530.25]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L4519"]
@@ -14,28 +14,31 @@ review:
   action: keep
   notes: "Ancient ruined city-state in heart of Carcass Hills; coords [97,530] match 3929 [98,532]. Coherent."
 ---
-At the heart of the Carcass Hills stands the ruin of an ancient city-state, known simply as The Citadel. The original name—if it had one—has been lost.
+The Citadel is a ruined city-state in the middle of the Carcass Hills. It has been abandoned for at least 3,000 years, and possibly much longer. Nobody remembers its original name, or whether it had one.
 
-The Citadel was built on and into the largest hill, its walls and towers constructed from the same white limestone as the surrounding terrain. From a distance, the ruins blend into the hillside; only on approach do the worked stones become distinguishable from natural formations.
+The builders set the city on top of the largest hill and cut part of it into the slope. They used the same white limestone that makes up the hills, so from a distance the ruins look like more hillside. Travelers have to come close before they can tell the worked stone from the natural rock.
 
-The city was substantial. Outer walls enclose perhaps two square miles; interior structures suggest a population of 20,000 or more at its height. The architecture is unfamiliar—geometric, angular, with an emphasis on vertical structures that seems designed for beings who could fly or didn't mind climbing. Windows are placed too high for convenient access. Doorways are narrow. Staircases spiral upward with steps uncomfortably tall for human legs.
+### The surface city
 
-The Citadel has been abandoned for at least 3,000 years, possibly much longer. The walls still stand in many sections, testament to the quality of the original construction, but roofs have collapsed and interior chambers have filled with debris. What remains above ground has been picked clean by centuries of cautious treasure seekers.
+The outer walls enclose about two square miles. Judging by the buildings inside, at least 20,000 people lived here at the city's height.
 
-##### Below Ground
+The architecture matches no style that visitors recognize. The buildings are angular and geometric, and many are tall. Windows are too high to reach easily, and doorways are narrow. Spiral staircases climb the towers with steps too tall for human legs to manage in comfort. The city may have been built for beings who could fly, or who did not mind climbing.
 
-The surface structures are the least interesting part of The Citadel. The city extends downward into the limestone, with passages and chambers carved deep into the hill. The upper levels have been explored—barracks, storerooms, cisterns, the expected infrastructure of any fortified city. Below that, exploration becomes dangerous and maps become unreliable.
+The walls were well made, and many sections still stand. The roofs have fallen in and filled the inner chambers with debris. Treasure seekers have been searching the ruins for centuries, and they have taken everything of value above ground.
 
-The deep levels contain architecture that doesn't match the surface city. The geometric precision gives way to organic curves; corridors narrow and branch unpredictably; chambers open onto vertical shafts of unknown depth. Some explorers report finding carvings that depicted scenes of worship or sacrifice. Others report nothing but empty stone.
+### Below ground
 
-What everyone reports is the feeling of being watched. The deep Citadel doesn't want visitors.
+Passages and chambers run deep into the limestone under the city. Explorers have been through the upper levels and found the barracks, storerooms, and cisterns that any fortified city needs. Farther down, the going is dangerous and the maps are unreliable.
 
-##### The Mass Graves
+The deep levels look nothing like the city above. The straight lines give way to curves. Corridors narrow and branch without any pattern, and some chambers open onto vertical shafts that no one has measured. Some explorers have come back describing carvings of worship or sacrifice, while others saw only bare stone. All of them say they felt watched the whole time they were down there.
 
-The correlation between The Citadel and the mass graves in the surrounding hills is obvious but unexplained. Were these the city's inhabitants, killed in some catastrophe? Enemies, slain in a great battle? Sacrifices, offered to whatever the city's rulers worshipped?
+### The mass graves
 
-The bones offer few clues. They're too old for any remaining tissue, too jumbled for determining cause of death. They were buried deliberately—in some cases arranged in patterns—but the patterns' meaning is lost.
+The hills around The Citadel are full of mass graves. The graves are almost certainly connected to the city, but nobody has found out how. The dead could be its inhabitants, killed in some catastrophe, or enemies who fell in a great battle. They could also be sacrifices to whatever the city's rulers worshipped.
 
-One popular theory holds that The Citadel was a center for some form of necromancy, and that the dead in the hills were raised to serve as laborers or soldiers. The steep, narrow architecture would make sense for a population of undead servitors who didn't need comfortable access. The mass graves would be the storage areas, waiting for reanimation.
+The bones do not settle the question. No tissue is left on them, and they are too jumbled to show how anyone died. They were buried on purpose, and in some places they were laid out in patterns that no one can read.
 
-This theory has no evidence beyond architectural speculation. But no better theory exists.
+Many of the explorers who come here believe The Citadel was a center of necromancy. In their account, its rulers raised the dead from the hills to work and fight for them, and the mass graves are where they stored bodies they had not raised yet. Undead servants would not have minded the narrow doors and steep stairs. The shape of the buildings is the only evidence for this, but no one has offered a better explanation.
+
+<!-- author-notes -->
+- Open question: the lore does not yet say who built The Citadel, what emptied it, who is in the mass graves, or what watches explorers in the deep levels. The necromancy account is an in-world guess and has not been confirmed as the true answer. carcass-hills.md raises the same questions and adds that the bones are human or close to it, that the dead number in the tens of thousands, and that ulvsjael will not enter the ruins.

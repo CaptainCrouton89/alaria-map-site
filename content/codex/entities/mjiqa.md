@@ -17,8 +17,8 @@ review:
   action: keep
   notes: "Capital of Iqes at Shulka mouth; on-theme, consistent with capitalOf edge and coastal-city placement [50,290]."
 ---
-The capital of Iqes, situated at the mouth of the Shulka River. Mjiqa is where the coral-and-mica architecture reaches its most dramatic expression — towers of cultivated pink coral, walls that shimmer with mica flakes, broad plazas where the wealthy display their status in imported fashions and ostentatious jewelry.
+Mjiqa is the capital of Iqes and stands at the mouth of the Shulka River. The island's coastal cities are built in coral and mica, and Mjiqa has the most dramatic examples: towers of cultivated pink coral, and walls set with mica flakes that shimmer in the light. The wealthy come to its broad plazas to be seen in imported fashions and ostentatious jewelry.
 
-Look past the glitter and you see the machinery of power: the Ring Hall where the council meets, the Coral Docks where trade flows, the Privateers' Berths where licensed raiders spend their earnings. And in the crowded Qindo Quarter, the workers who make it all function — dockworkers, servants, sailors, craftspeople whose labor builds the wealth they'll never share.
+Most of that wealth belongs to the ring-holders, the foreign-descended merchant families who govern Iqes. Their council meets in the Ring Hall. Trade goods come and go through the Coral Docks, and licensed raiders spend their earnings at the Privateers' Berths.
 
-Mjiqa is two cities in one. The ring-holders see a jewel of commerce and culture. The Qindo see a stolen inheritance.
+The people who do the city's work live in the crowded Qindo Quarter. They are dockworkers, servants, sailors and craftspeople, and they get no share of the wealth their labor builds. The ring-holders are proud of Mjiqa as a jewel of commerce and culture. The Qindo were here first, and they regard the city as an inheritance stolen from them when foreign merchants took over the island and killed the native leaders who resisted.

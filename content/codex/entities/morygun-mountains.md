@@ -9,6 +9,6 @@ sources: ["all_sections_formatted/Aboyinzu.md#L797"]
 relations:
   - { rel: spatial, kind: within, target: "1475" }
 ---
-A major mountain range running northwest to southeast, connecting the southern tip of the Crystal Mountains to the northwestern edge of Dragon's Spine. West of the Morygun Mountains lies uncharted wilderness—grasslands, forests, and the Korgül region. The southern reaches of the Morygun Mountains connect to the Remakemizi Mountains north of Kadroka state.
+The Morygun Mountains are a major range running northwest to southeast, from the southern tip of the Crystal Mountains to the northwestern edge of Dragon's Spine. The land to the west is uncharted grassland and forest, including the Korgül region. At their southern end the Morygun Mountains join the Remakemizi Mountains, north of the state of Kadroka.
 
-The mountains are home to the fearsome Morygun mountain goats—thunderous ram-centaur creatures attuned to both air and earth magic. These vicious predators are violently territorial, charging at intruders with devastating force and using their elemental attunement to cause rockslides and wind blasts. Traversing the Morygun range means risking an encounter with these deadly guardians of the peaks.
+Anyone crossing the range risks meeting the Morygun mountain goats, ram-centaur predators attuned to both air and earth magic. They are violently territorial and charge intruders with devastating force. They also use their attunement to start rockslides and to hit travelers with blasts of wind.

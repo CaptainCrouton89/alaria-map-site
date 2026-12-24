@@ -2,27 +2,25 @@
 id: "1828"
 name: "The Aphenlein Forests"
 entityType: wilderness
-blurb: "West of Seyiy, descending toward Thrumbling Bay, the terrain flattens dramatically."
+blurb: "Flat, flooded jungle between the hills of Seyiy and Thrumbling Bay, where the channels move every season and travel is by canoe or raft."
 coordinates: [382, 450]
 zoomLevel: 3
 sources: ["all_sections_formatted/Aboyinzu.md#L3690"]
 relations:
   - { rel: spatial, kind: within, target: "1806" }
 ---
-West of Seyiy, descending toward Thrumbling Bay, the terrain flattens dramatically. Here the Elder Wilds transform into something different: the Aphenlein forests, where the jungle becomes as much water as land.
+West of Seyiy, the hills of the Elder Wilds drop toward Thrumbling Bay and the land goes flat. The Aphenlein forests cover this lowland. The rivers that come down from the highlands lose their slope here and spread out among the trees, so that as much of the jungle is water as land.
 
-#### North Aphenlein
+### North Aphenlein
 
-The transitional zone between Seyiy's hills and the true Aphenlein. Rivers from the highlands spread and slow here, beginning the process of flooding that defines the region. The forest is dense but navigable; the water channels are not yet the impassable moats of the southern reaches.
+North Aphenlein lies between Seyiy's hills and the fully flooded forest to the south. The highland rivers slow down and begin to spill over their banks here. The forest is dense, but a party can get through it, because the water channels are still small enough to cross.
 
-#### Aphenlein
+### Aphenlein
 
-True Aphenlein is flat, flooded jungle. Slow-moving rivers weave between ancient trees, their waters forming moat-like channels that separate islands of raised ground. During the dry season, the moats are chest-deep. During the wet season, they rise overhead.
+Aphenlein proper is flat, flooded jungle. Slow rivers wind between ancient trees and surround each patch of raised ground like a moat. In the dry season these channels are chest-deep. In the wet season the water is over a person's head.
 
-Travel here is exclusively by canoe or raft. Walking means wading—or swimming. The trees have adapted to permanent flooding: aerial root systems arch above the water, floating seed pods drift on the current, bioluminescent fungi cling to submerged trunks and glow faintly at night.
+People travel by canoe or raft. Anyone on foot has to wade from one island to the next, or swim once the rains come. The trees have adapted to standing in water all year, with aerial roots that arch above the surface and seed pods that float away on the current. Bioluminescent fungi grow on the submerged trunks and glow faintly at night.
 
-The danger in Aphenlein is not monsters—it's navigation. The channels shift seasonally. Landmarks submerge. Maps made in dry season become useless when the waters rise. People who enter without guides don't find their way out. They become lost in the endless green maze, paddling in circles until exhaustion or predators claim them.
+The greatest danger is getting lost. The channels shift with the seasons and landmarks go underwater, so a map made in the dry season is useless once the water rises. People who enter without a guide do not find their way out. They paddle in circles until they die of exhaustion or a predator takes them.
 
-Freshwater dolphins move through the deeper channels—the same species that swims up into the Runeglades during flood season. Giant salamanders lurk in the murky water. Fish that climb trees watch from branches overhead. It is beautiful and lethal in equal measure.
-
----
+Freshwater dolphins swim in the deeper channels. They are the same species that swims up into the Runeglades during flood season. Giant salamanders live in the murky water below the canoes, and fish that can climb trees watch from the branches overhead.

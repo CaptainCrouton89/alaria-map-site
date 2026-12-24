@@ -2,7 +2,7 @@
 id: "creature-cankerwade"
 name: "Cankerwade"
 entityType: creature
-blurb: "The patient-death ambusher of Nashua's marsh: it breaks skin, infects, and withdraws to wait days for the rot to drop its prey."
+blurb: "A wading ambush predator of Nashua's marsh. It wounds its prey once, then follows for days until the infection kills it."
 tags: ["creature", "beast", "swamp", "disease", "predator"]
 weight: standard
 atmosphere: dangerous
@@ -15,39 +15,45 @@ review:
   aiWritten: false
   action: keep
 ---
-A cankerwade is a long-legged wading predator of the toxic marsh that does not need to win the fight in front of it. It needs only to break skin once and then get away, because the wound it opens is filthier than the lance that opens it, and the rot does the rest over the following days. Nashua is called a patient death, and the cankerwade is the reason the name fits. It stands motionless in the murk for hours at a stretch, indistinguishable from a half-sunk snag, and when something warm wades close it lances out once, recedes, and follows the dying at its leisure.
+A cankerwade is a long-legged wading predator of Nashua's toxic marsh. It kills by infection. It breaks the skin once with a filthy beak and gets away, and over the following days the wound rots until the prey dies. It can stand motionless in the murk for hours, and it looks exactly like a half-sunk snag. When something warm wades close it strikes, backs off, and follows the dying animal at a distance. People call Nashua "a patient death," and the cankerwade is the main reason.
 
 ### How it hunts
 
-The body is built for stillness and for reach. Long stilt-legs hold it above the waterline; a long neck folds back over a deep chest and snaps forward to drive a hooked, crusted beak through hide and into meat. It does not grapple, drown, or maul if it can help it. It lances, and then it withdraws into the reeds, and the strike is so brief that a wounded traveller often never sees what hit them — only feels the line of pain and finds, hours later, that the small wound has gone hot and grey at the edges.
+Long stilt-legs hold the body above the waterline. The long neck folds back over a deep chest, then snaps forward to drive a hooked, crusted beak through hide and into meat. The cankerwade avoids grappling or mauling its prey if it can. It stabs and withdraws into the reeds, so quickly that a wounded traveller often never sees what did it. They feel a line of pain, and hours later the small wound has gone hot and grey at the edges.
 
-After that the cankerwade is simply patient. It shadows the failing prey across the marsh for as long as the dying takes, a day or a week, reading the slow collapse by scent. When the prey finally founders and goes down for good, the cankerwade is there to feed, and so are its young.
+The cankerwade then shadows its prey across the marsh for as long as the dying takes, which may be a day or a week. It can smell how far the sickness has gone. When the prey goes down for good, the cankerwade comes in to feed, and so do its young.
 
-### The rot it carries
+### Marrow-fever
 
-The wound carries marrow-fever, a wasting filth-rot that hides for a few days, then takes hold: the strength goes, sleep stops mending anything, and the body burns itself down by degrees until it cannot stand. It is not a fast death and it is not a clean one. A strong adult given clean water and a real healer can throw it off; most of what the cankerwade strikes gets neither, out in the marsh, and dies slow.
+The wound carries marrow-fever, a wasting rot that hides for a few days before it takes hold. The victim grows weak and feverish, and sleep no longer heals anything. In the end they cannot stand. A strong adult with clean water and a real healer can throw it off. Most of what the cankerwade strikes is out in the marsh with neither, and dies slowly.
 
-This is why Nashua kills even where no predator is. Every prey a cankerwade drops rots down into the standing water with the disease still live in it, and the next thing to drink there takes a milder dose of the same rot. The marsh is one vast slow infection, refreshed by every kill, and the cankerwade is both its vector and its beneficiary. The Ix'Vasyla, the black-scaled lizardfolk who rule Nashua and have made slow venom their whole art of war, did not invent the patient death. They learned it from the country, and the country learned it from this.
+The disease also spreads through the water. Prey that a cankerwade kills rots where it falls, with the marrow-fever still live in it, and the next creature to drink there catches a milder dose. This is why Nashua can kill a traveller with no predator anywhere near. Every kill infects more of the marsh, and the sickened animals are easy food for other cankerwades.
 
-### The thing that hunts the hunters
+### The cankerwade and the Ix'Vasyla
 
-There is a bitter joke in the cankerwade, and the Ix'Vasyla are the ones who have to live inside it. Their entire doctrine is the cankerwade's method worn by a soldier: strike from hiding, deliver the poison, retreat, let it work, return to finish what is left. The cankerwade is immune to that poison. Nothing the Ix'Vasyla carry slows it, sickens it, or kills it — a thing that has spent an age soaking in the worst water in the world has no fear left of venom. And it can smell their work. A creature already poisoned or diseased lights up to a cankerwade's nose across a mile of marsh, which means the lingering venom-trail of an Ix'Vasyla's days-delayed kill leads it straight up the line — to the dying prey first, to claim a kill the hunters thought was theirs, and sometimes onward to the hunters. To a people whose one weapon is patience and poison, the cankerwade is the one enemy their weapon does nothing to, and that out-waits them at their own game. They call it the thing that answers the venom, and they do not hunt it on purpose.
+The Ix'Vasyla are the black-scaled, venomous lizardfolk who rule Nashua, and they learned their way of war from the cankerwade. They strike from hiding, deliver their poison, and retreat while it works. Later they return to finish whoever is left.
 
-### What it leaves behind
+None of this works on the cankerwade itself. Its kind has lived in the marsh's poisoned water for so long that no venom can slow it, sicken it or kill it. It can also smell a poisoned or diseased creature from a mile away. When an Ix'Vasyla hunter bites something and leaves it to die over several days, a cankerwade can follow the scent to the dying prey and eat it before the hunter comes back. Sometimes it keeps following the trail to the hunters. The Ix'Vasyla call it the thing that answers the venom, and they do not hunt it on purpose.
 
-A cleaner predator leaves a carcass and moves on. A cankerwade leaves a nursery. It does not only feed on the prey it has dropped; it lays its young in the swollen wound and in the gut of the corpse, and the rotting body in the warm water is the perfect place for them to grow. Every slow kill is a clutch. This is the difference that makes it a problem rather than a danger — you can kill the wader standing in the reeds, but you cannot un-make the dozen kills it has already seeded into the water table upstream of you, each one cooking off a new brood into a marsh that was already a patient death. Clear a stretch of cankerwades and the stretch is clear for a season. Then the broods that were laid the summer before come up out of the mud, and the marsh is full of them again.
+### Broods
+
+A cankerwade lays its young in the swollen wound of its prey and in the gut of the corpse. The rotting body, lying in warm water, is an ideal place for them to grow, so every slow kill can produce a new brood.
+
+This makes the animals very hard to clear out. A party can kill the adult standing in the reeds, but it may already have left a dozen infested carcasses in the water upstream. A cleared stretch of marsh stays clear for a season. Then the broods laid the summer before come up out of the mud, and the marsh is full of cankerwades again.
 
 ### The Almsman of Svintiste
 
-The cankerwade is mindless and takes anything it can infect, which is the rule. The exception stands in the channels below Svintiste, the river-folk's last outpost at the edge of the deep marsh, and the river-folk call it the Almsman. It is old past any other of its kind, grey and slow, and within living memory it has not made a single kill of its own. It takes only what the marsh has already drowned — the bodies that come down the current after a flood, the beasts that founder on their own, the dead the war sends downstream — and it leaves wading children and careless fishers alone. The river-folk feed it the drowned on purpose and they do not let outsiders harm it, because they have worked out the cruel arithmetic: while the Almsman holds this stretch of channel, no young hunting cankerwade can settle here, and the day it finally dies, whatever moves into its empty water will not have learned the truce. Nobody knows why the Almsman stopped killing. The river-folk do not ask. They only keep it fed, and dread its age.
+Cankerwades are mindless and will attack anything they can infect. There is one exception, in the channels below Svintiste, the last outpost at the edge of the deep marsh. The human river-folk who live there call it the Almsman. It is grey and slow, older than any other of its kind, and it has not made a kill of its own within living memory. It eats only what the marsh has already drowned: bodies that come down on the current after a flood, beasts that founder on their own, and the war dead carried downstream. It leaves wading children and careless fishers alone.
+
+The river-folk feed the Almsman the drowned on purpose, and they do not let outsiders harm it. While it holds this stretch of channel, no young cankerwade can settle here. When it dies, a younger one will move in and hunt people as the rest of its kind do. The river-folk do not know why the Almsman stopped killing, and they do not ask. They keep it fed, and they worry about how old it is.
 
 ### Hooks
 
-*The wound that went grey.* A member of the party — or a patron they cannot afford to lose — took a small wound crossing a Nashua channel three days ago and has just begun to burn with marrow-fever, and the only healer with the right knowledge is a toxicologist of the Arcane Consortium at Vosx who will want a live cankerwade's gland in payment. Taking the gland means finding the wader that is, even now, following the patient downstream.
+*The wound that went grey.* Three days ago a member of the party, or a patron they cannot afford to lose, took a small wound while crossing a Nashua channel. The marrow-fever has just begun to burn. The only healer with the right knowledge is a toxicologist of the Arcane Consortium at Vosx, who will want a live cankerwade's gland in payment. To get the gland, the party can hunt the cankerwade that made the wound, which is following the patient downstream even now.
 
-*The line up the trail.* An Ix'Vasyla clan has lost three of its best hunters in a month, each killed days after a successful raid, each found with the same grey wound, and the clan has concluded that something is reading their venom-trails home. They will pay a foreign party to walk the next kill's trail backward and put down whatever is waiting at the end of it — an arrangement that lasts exactly as long as the party is more useful than they are expendable.
+*The line up the trail.* An Ix'Vasyla clan has lost three of its best hunters in a month. Each was killed days after a successful raid and found with the same grey wound, and the clan has concluded that something is following their venom-trails home. They will pay a foreign party to walk the next kill's trail backward and put down whatever is waiting at the end of it. Once the party is no longer useful, the clan will treat them as expendable.
 
-*The Almsman's heir.* The Almsman of Svintiste is dying, and the river-folk know it. A faction inside the outpost wants to find a young cankerwade and raise it to the same fragile truce before the old one is gone and the channel turns lethal again. Another faction says the only mercy is to burn out every brood in twenty miles while the Almsman still holds the water, and start the stretch clean. Both are about to act, and the party arrives in time to tip it.
+*The Almsman's heir.* The Almsman of Svintiste is dying, and the river-folk know it. One faction in the outpost wants to find a young cankerwade and raise it to keep the same truce before the old one is gone and the channel turns lethal again. Another wants to burn out every brood within twenty miles while the Almsman still holds the water, and start the stretch clean. Both are about to act when the party arrives, and the party's help could decide which plan goes ahead.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

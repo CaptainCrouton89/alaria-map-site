@@ -15,15 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-Cindershards are knee-high creation-scarred vermin crusted in fused slag, nesting inside the cooled spill of burnt places until warm prey comes close enough to bite. They bred first where the Fleimrut fire-geysers throw their slag, in the warm heaps the Cinder Swarms leave, and from there crept into ashen ruins where forge-spill cools slowly enough to hide a brood. They are built for the wait. At rest a Cindershard folds its glassy plates down and goes still, slag-colored and dead-warm, so a salvager picking through a heap for metal puts a hand down on what looks like spoil and gets a faceful of glass teeth.
+Cindershards are knee-high vermin, mutated by slag and crusted in it, that nest inside cooled spill in burnt places and bite warm prey that comes close. They first bred in the Fleimrut Mountains, where the fire-geysers throw out slag and the Cinder Swarms leave heaps of it that stay warm. From there they spread into ashen ruins, nesting wherever forge-spill cools slowly enough to hide a brood. A resting Cindershard folds its glassy plates down and stops moving. It is the color of the slag around it and just as warm, so a salvager picking through a heap for metal can put a hand on one before it moves. Its teeth are glass, and it goes for the face.
 
 ### How it hunts
 
-The whole of a Cindershard's method is patience and the bite. It does not chase and it does not swarm in the open; it lies in the heaps where prey has to come to it, feels the warm tread coming through the slag with the sense it has for that, and takes the first strike before anything knows it is alive. The bite is glass and fire both — slag-fused jaws that open a wound and scald it at once — and a thing surprised by a Cindershard usually takes the worst of the exchange in the first instant. Touch one carelessly even after it has shown itself and the crust scorches: its plates hold the heat of the spill it nests in.
+A Cindershard hunts by ambush. It lies in a slag-heap and waits, sometimes for a long time, until it feels the footsteps of something warm through the slag. Then it bites before its prey knows it is there. It does not chase prey or swarm in the open.
+
+Its jaws are fused with hot slag, so the bite cuts and burns at the same time. Most of the harm comes in that first moment, while the victim is still surprised. A Cindershard that has shown itself is still dangerous to touch, because its plates hold the heat of the spill it nests in and will scorch a bare hand.
 
 ### In the food web
 
-A Cindershard eats small — the lesser vermin of the ruins, the things that creep the slag, whatever warm-blooded scavenger is unwary in its heap. It is itself prey to bigger things. The Scrapclout packs dig the broods out of cooling slag and crack them for the meat; the ash-ravens take the ones caught in the open. It nests heaviest in the seams of whatever the Ironfettle has crushed and where the slag from a dying Pyresmelt has pooled and cooled, which is to say it follows the larger horrors at a safe distance and moves into the warm wreckage they leave once they have gone.
+Cindershards eat the smaller vermin that creep through the slag, along with any warm-blooded scavenger careless enough to climb into their heap. Larger scavengers eat them in turn. Scrapclout packs dig the broods out of cooling slag and crack them open for the meat, and ash-ravens take the ones caught in the open.
+
+The largest nests are in the wreckage left by two bigger monsters. One is the Ironfettle, a hulk of leaking pact-iron that crushes whatever it grips, and Cindershards nest in the seams of what it has crushed. The other is the Pyresmelt, a walking furnace in a slag shell. When one dies, its slag pools and cools, and Cindershards move in. They follow both creatures at a safe distance and settle in the warm wreckage once the monster has gone.
 
 <!-- author-notes -->
 GM answer: no mystery — it is the ambush-vermin layer of the batch-E ruins cluster. Live lever: the False Appearance / surprise-ambush in slag-heaps turns any "search the spoil for salvage" beat into a trap the GM can spring, and a nest of them makes a slag-field a hazard rather than loot.

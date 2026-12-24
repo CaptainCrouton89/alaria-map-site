@@ -3,7 +3,7 @@ id: "3413"
 name: "Gloomterror Forest"
 aliases: ["Gloomterror"]
 entityType: wilderness
-blurb: "An otherworldly forest that covers the island, where darkness is absolute and unnatural."
+blurb: "An otherworldly forest covering the Isle of the Night, where an unnatural darkness deepens until nothing can be seen."
 coordinates: [29, 321]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L575"]
@@ -15,12 +15,12 @@ review:
   action: keep
   notes: "Coherent, on-theme dark-fantasy forest covering the Isle of the Night; map-consistent (same coords as isle). Blackpoint sub-location and Kappa/Moigos ties are evocative leads, no map contradiction."
 ---
-An otherworldly forest that covers the island, where darkness is absolute and unnatural. The boundary between normal forest and Gloomterror isn't sharp — light fades gradually as you approach, colors drain away, and by the time you realize something is wrong, you're deeper than you meant to go.
+Gloomterror Forest covers the Isle of the Night, and an unnatural darkness fills it. The darkness has no clear edge. Light fades and colors drain away so gradually that travelers are usually deeper in than they meant to go before they notice anything wrong. Farther in, the dark is total.
 
-###### Blackpoint
+### Blackpoint
 
-An island location within the Gloomterror Forest, totally shrouded in impenetrable shadows. No source of light works on this island — torches gutter, magical light fails, and even the sun seems unable to pierce the supernatural darkness.
+Blackpoint is an island within the forest where no source of light works. Torches gutter out, magical light fails, and sunlight never reaches the ground.
 
-Immense treasure is said to be buried on Blackpoint, drawing countless treasure hunters despite the impossibility of searching in absolute darkness. The island is guarded by umbral citadels — living shadows that have taken fortress-form, attacking any who dare set foot on the lightless shore.
+Treasure hunters keep coming because of a rumor that an immense treasure is buried there. They have to search for it blind, and the island is guarded. Its guardians are the umbral citadels, living shadows that have taken the shape of fortresses. They attack anyone who comes ashore.
 
-The Kappa don't control Blackpoint — no one does. But they control who gets to try reaching it. Expeditions seeking the island's rumored wealth must pass through Moigos, and the Kappa take their cut coming and going. They've funded expeditions, profited from failures, and collected on debts owed by the dead.
+Nobody controls Blackpoint itself, but the Kappa decide who gets to try for it. These toad-folk crime lords run the state of Moigos, and every expedition to the island must pass through their territory. They take a cut on the way out and another on the way back. They have also funded expeditions themselves, made money from ones that failed, and collected on the debts of hunters who died.

@@ -2,7 +2,7 @@
 id: "1407"
 name: "Vadu Inat"
 entityType: fortress
-blurb: "The prison island at the mouth of Prison Bay, a black rock fortress that has held Aal Salma's most dangerous and valuable captives for over…"
+blurb: "A black rock fortress on an island at the mouth of Prison Bay, where Aal Salma has held its most dangerous and valuable captives for over three centuries."
 coordinates: [240, 410]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L148"]
@@ -14,12 +14,10 @@ review:
   action: keep
   notes: "Coherent, on-theme, geo-consistent with map placement; no contradictions with coordinates."
 ---
-The prison island at the mouth of Prison Bay, a black rock fortress that has held Aal Salma's most dangerous and valuable captives for over three centuries. Its name translates roughly as "the Final Ledger"—a merchant's term for accounts that will never be settled.
+Vadu Inat is a black rock fortress on an island at the mouth of Prison Bay. Aal Salma has kept its most dangerous and valuable captives there for over three centuries. The name translates roughly as "the Final Ledger," a merchant's term for accounts that will never be settled.
 
-Vadu Inat holds three categories of prisoner: pirates captured in Salmani waters, political prisoners whose continued existence serves some purpose, and those whose crimes are too embarrassing for public trial. The categories sometimes overlap. Escape is considered impossible—the currents around the island are treacherous, the guards well-paid, and the sharks well-fed.
+The fortress holds three kinds of prisoner. Some are pirates captured in Salmani waters. Others are political prisoners whom Aal Salma keeps alive because they are still useful to it. The rest committed crimes too embarrassing to try in public, and a prisoner can belong to more than one group. The Salmani consider escape impossible. The currents around the island are treacherous and full of well-fed sharks, and the guards are paid too well to risk helping anyone leave.
 
-The prison's most famous feature is its silence. Vadu Inat has no torture chambers, no public executions, no dramatic cruelties. Prisoners simply... remain. They're fed adequately, housed in cells that are uncomfortable but not inhumane, and left alone. Years pass. Decades. The outside world forgets them. This, the Salmani believe, is worse than any physical punishment.
+Vadu Inat is best known for its silence. It has no torture chambers and holds no public executions. Prisoners get enough to eat and live in cells that are uncomfortable but humane, and then they are left alone for years or decades while the outside world forgets them. The Salmani believe this is worse than any physical punishment.
 
-Some cells have held their occupants for lifetimes. The oldest prisoner, it's said, was there when the fortress was built—though that's surely legend. The guards don't discuss inmates with outsiders. The inmates don't discuss anything with anyone.
-
----
+Some prisoners have been in their cells for a lifetime. A story among the Salmani claims that the oldest has been there since the fortress was built, which is almost certainly a legend. The guards refuse to discuss inmates with outsiders, and the inmates do not talk to anyone.

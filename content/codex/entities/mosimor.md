@@ -15,26 +15,26 @@ review:
   action: keep
   notes: "Coherent processing-village lore tied to Ot'Pelyon. Coords (71,449) inside Tomgryir Eror. Member of 3620."
 ---
-A ruined processing settlement in Tomgryir Eror, within Deo Esari's territory. Abandoned 200 years ago after the contamination spread from nearby Ot'Pelyon.
+Mosimor is a ruined village in Tomgryir Eror, within Deo Esari's territory, where priests and workers once processed titan bone. It was abandoned 200 years ago, after the contamination spread from nearby Ot'Pelyon.
 
-#### History
+### History
 
-Mosimor served a similar function to Myrth in Eshbya Hills—it processed raw titan bone extracted from the surrounding quarries. The village handled materials from Ot'Pelyon and other Tomgryir sites.
+Mosimor did the same work as Myrth in the Eshbya Hills. Raw titan bone came in from the surrounding quarries, from Ot'Pelyon and from other sites in Tomgryir Eror, and the village's specialists processed it in their workshops.
 
-When contamination symptoms appeared in Ot'Pelyon, Mosimor was next. The processing specialists who'd been handling Ot'Pelyon's output began showing signs within weeks. The evacuation order came shortly after.
+Ot'Pelyon was the first village to fall sick, and Mosimor was the second. The specialists who had been handling Ot'Pelyon's bone showed symptoms within weeks. The evacuation order came shortly after, and Mosimor was emptied along with Ot'Pelyon. People left in the middle of their work, with bone from Ot'Pelyon still in the workshops.
 
-#### The Evacuation
+### Current state
 
-Mosimor was evacuated along with Ot'Pelyon. The processing facilities were abandoned mid-operation. Materials from Ot'Pelyon—possibly the most contaminated in the entire southern region—sat in the workshops when everyone left.
+Mosimor is off-limits. The Titanic Priesthood considers it extremely hazardous because it is so close to Ot'Pelyon and was probably processing the bone that started the contamination. Its observation teams watch the village from distant ridge lines and never approach.
 
-#### Current State
+The priesthood maintains that no one has entered in two centuries. In fact, the priest Esorin led a survey party through the dead villages of Tomgryir Eror a lifetime ago. His report is in the sealed archive at Thillesari.
 
-Mosimor remains off-limits. Given its proximity to Ot'Pelyon and the likelihood that it was processing the original contaminated materials, the priesthood considers it extremely hazardous.
+### The workshops
 
-Observation teams don't approach. The village is surveyed from ridge lines at distance. No one has entered in two centuries.
+The bone left in Mosimor's workshops may be the most contaminated in the whole southern region. Some of it may come from the titan that caused the Southern Wasting, which a harvest crew cut into before it had finished dying. Anyone who wants a sample from the source of the disaster should look here. Two centuries have not made the bone safer, because the Deoric charge in titan bone does not fade.
 
-#### The Processing Facilities
+The priesthood refuses to study it. Its stated position is that the southern sites will stay closed whatever the contamination turns out to be, so learning its exact nature would serve no practical purpose. The leadership has another reason to keep people out: a sample could expose the cause, which it has kept secret since the evacuation.
 
-Mosimor's workshops may contain materials from the original Ot'Pelyon deposits—the same remains that started the contamination crisis. If anyone wanted to study the source of the disaster, this is where they'd find samples.
-
-The priesthood has no interest in such studies. Their position is that understanding the contamination's exact nature serves no practical purpose. The southern sites are closed. They'll stay closed. Knowing more won't change that.
+<!-- author-notes -->
+- The page said no one had entered Mosimor in two centuries. That is now the priesthood's claim, because person-esorin.md and faction-titanic-priesthood.md say Esorin's survey walked the dead villages of Tomgryir Eror, and Mosimor is one of the two.
+- The page left the cause and persistence of the contamination open. Both now follow the public text of event-titan-contamination.md.

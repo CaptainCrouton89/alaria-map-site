@@ -2,7 +2,7 @@
 id: "creature-corrodewright"
 name: "Corrodewright"
 entityType: creature
-blurb: "A walking casting-scar off the star-forges that rots metal to slag with its touch and reshapes the ground it crosses into warped, grasping iron."
+blurb: "A failed casting from the star-forges that rots metal to slag with its touch and turns the ground it crosses into warped, grasping iron."
 tags: ["creature", "aberration", "astral", "corrosion", "controller"]
 weight: standard
 atmosphere: cursed
@@ -15,23 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-Corrodewrights are wrong castings from the dead Vyko forges, slumping man-high masses of half-melted iron that keep working and ruin metal wherever they set their weight. Each one was meant to become something; the makers' marks are still legible in the slag, a shape begun and abandoned mid-pour. The finishing working curdled and kept going, eating the foundry around it until the creature walked out of the forges entirely. Now it roams the burnt corridors below the astral islands and the ruins beyond them. The ground takes a warped grey scar wherever it has been, and the worked iron of anything it touches goes soft and runs.
+Corrodewrights are failed castings from the dead Vyko forges, slumping, man-high masses of half-melted iron that ruin any metal they touch. Each was meant to become something else. The casting was abandoned mid-pour, with the shape only begun, and the makers' marks can still be read in the slag. The magic that should have finished the piece went wrong and never stopped. It ate away the foundry around the casting until the creature walked out of the forges entirely. Corrodewrights now roam the burnt corridors below the astral islands and the ruins beyond them, leaving a scar of warped grey iron in the ground wherever they have been.
 
 ### What it does to metal and ground
 
-The Corrodewright corrupts the made the way rot corrupts the living, and it does this without malice or hunger, because the broken working at its core does only one thing and does it to everything. A blade that strikes it comes back notched and pitted; a second strike and the blade is failing; a third and the swordsman is holding a soft grey ruin. Armor sloughs off a fighter who stands too long in its reach. This makes it a slow death for anyone who fights it in iron and a manageable one for anyone who fought it in leather and reach — the smiths of the ruin-towns who have met one teach the second lesson hard.
+A Corrodewright feels neither malice nor hunger. The broken magic inside it corrodes worked metal, and it does this to every piece within reach. A blade that strikes the creature comes back notched and pitted. The second blow weakens it badly, and by the third the swordsman is holding a soft grey ruin. Iron armor softens and sloughs off a fighter who stands too close for too long. Smiths in the ruin-towns who have met one tell people to wear leather and fight with long weapons, because anyone who faces it in iron will lose their gear and then their life.
 
-The ground is worse, because the ground is permanent. Where a Corrodewright lingers, the dirt and stone reshape into a grasping warped iron the working pulls up out of nothing, a hummocked grey scar that snares feet and closes around the unwary. The thing can call this up under a fight in a breath, turning open ground into a trap that holds its enemies still while it works them over. A Coalcrow colony reads a fresh scar from a mile off and comes down to the soft-metal carcasses left in it.
+The damage to the ground is worse because it is permanent. Where a Corrodewright lingers, its magic turns dirt and stone into hummocks of warped grey iron that snare feet and close around anyone who walks in carelessly. In a fight it can do this in a breath, trapping its enemies on what was open ground and holding them there while it beats them down. Coalcrows, the carrion birds of the forges, can spot a fresh scar from a mile off. The colony comes down to feed on the carcasses left in it, which the creature has rotted down to soft metal.
 
 ### What draws it
 
-The broken casting steers toward worked metal the way water runs downhill, and that is the lever and the danger both. A Corrodewright that wanders into empty burnt country does little; one that turns toward a forge-town, an armory, a smithing caravan, or a fortress gate is a catastrophe walking, because it will reduce a season's ironwork to slag and warp the ground out from under the walls before anyone drives it off. Metal elsewhere can pull it away. The ruin-towns that have learned this keep scrap-hoards downwind specifically to lure a Corrodewright past them.
+A Corrodewright heads toward worked metal. In empty burnt country it does little harm, but one that turns toward a forge-town, an armory, a smithing caravan, or a fortress gate is a catastrophe. It will reduce a season's ironwork to slag and warp the ground under the walls before anyone drives it off.
+
+The same pull can be used to lead it away, since enough metal placed elsewhere will draw it off its course. Ruin-towns that have learned this keep hoards of scrap downwind to lure a Corrodewright past them.
 
 ### Hooks
 
-*The thing walking toward the armory.* A Corrodewright has come down out of the burnt country on a line that ends at a fortified town's arsenal, three days off and closing, and everything that makes the town defensible is metal the creature will ruin on contact. The garrison wants it stopped in the open, which means fighting a corrosion that eats iron — out of armor, at reach, on ground it can warp — or diverting it with a scrap-hoard large enough to pull it off its line, and large enough to bankrupt whoever provides it.
+*The thing walking toward the armory.* A Corrodewright has come down out of the burnt country and is heading straight for a fortified town's arsenal. It is three days away, and nearly everything the town would defend itself with is metal that the creature will ruin on contact. The garrison wants it stopped in the open. That means fighting it without iron armor, at reach, on ground it can warp under them. The other choice is to divert it with a scrap-hoard, but one large enough to pull it off its line would bankrupt whoever provides it.
 
-*The scar that spread.* A stretch of old road has gone to warped grey iron that snares carts and lames horses, and the scar is growing, which means a Corrodewright is still working the area or has settled nearby. The carters want the road back. No one has yet asked why the creature stopped wandering here, or what worked metal under the road it might have been drawn down to.
+*The scar that spread.* A stretch of old road has turned to warped grey iron that snares carts and lames horses. The scar is still growing, so a Corrodewright must be working the area or have settled nearby. The carters want the road back. No one has yet asked why the creature stopped wandering here, or whether there is worked metal buried under the road that drew it.
 
 <!-- author-notes -->
 GM answer / lever: the Corrodewright is the cross-biome cluster's mobile catastrophe — a CR 8 controller whose live lever is its draw toward worked metal (it walks at a town's armory/forge/gate) and its two control levers in a fight: it ruins metal gear (equipment attrition — fight it out of armor, at reach) and it warps ground into grasping iron that restrains and denies space. The non-combat answer is the lure: a scrap-hoard big enough to pull it off its line, big enough to hurt the one who pays. The "why did it settle here" hook answers to buried worked metal under the road (GM secret).

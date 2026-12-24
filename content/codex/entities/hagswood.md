@@ -9,8 +9,8 @@ sources: ["all_sections_formatted/Aboyinzu.md#L329"]
 relations:
   - { rel: spatial, kind: within, target: "1410" }
 ---
-A dark forest at the southwest tip of Chaal Nazzerox, home to a coven of hags who terrorize the surrounding waters. The hags were here before the empire—they welcomed Xynoth's rise, seeing opportunity in chaos, and have carved out a domain within his domain.
+Hagswood is a dark forest at the southwest tip of Chaal Nazzerox, home to a coven of hags who terrorize the surrounding waters. Its canopy blocks even the midday sun, so the forest floor is dim at every hour. The paths move, and a trail that led somewhere on one visit may lead somewhere else on the next. Travelers who enter without the hags' permission rarely leave.
 
-The relationship between the lich king and the Hagswood coven is unclear. They're not his servants; hags answer to no one. But they're not his enemies either. Some arrangement exists—territorial, transactional, or simply mutual disinterest. The hags get their hunting grounds; Xynoth gets whatever the hags provide in exchange.
+The hags lived here before the empire did. They welcomed the rise of the lich king Xynoth because they expected to profit from the chaos, and they now hold the forest as their own territory inside his borders.
 
-The forest itself is perpetually dim, its canopy blocking even midday sun. Paths shift between visits. Travelers who enter without hag permission rarely leave at all.
+Hags answer to no one, and the coven does not serve Xynoth. It is not at war with him either. The two sides have some kind of arrangement that leaves the hags their hunting grounds, but its terms are unclear. The hags may be giving Xynoth something in exchange, or each side may have agreed to stay off the other's land. It is also possible that neither cares much what the other does.

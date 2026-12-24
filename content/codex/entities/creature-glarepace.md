@@ -2,7 +2,7 @@
 id: "creature-glarepace"
 name: "Glarepace"
 entityType: creature
-blurb: "A lean Sandreach pack-hunter that never sprints — it keeps pace with one cut-out animal through the killing heat until the prey founders, then closes."
+blurb: "A lean Sandreach pack-hunter that follows one animal through the worst heat of the day until it collapses, then moves in to kill it."
 tags: ["creature", "wastes", "predator"]
 weight: standard
 atmosphere: dangerous
@@ -15,29 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A Glarepace is a lean, long-legged pack-hunter of the Sandreach glare that walks its prey to death — built for endurance, and its hunt is the slowest killing on the flats. A pack cuts one animal from a herd and simply keeps pace with it — never closing, never quite falling back — through the worst hours of the day, while the sun and the open ground do the work. The prey runs, then trots, then staggers, then founders, and only when it is down and blown and cannot rise does the pack close. By then there is no fight left to have.
+A Glarepace is a lean, long-legged pack-hunter of the Sandreach that follows its prey until the prey collapses from heat and exhaustion. A pack cuts one animal from a herd and keeps pace with it through the worst hours of the day. The prey runs at first, then slows to a trot, then staggers. The pack moves in when the animal is down and too spent to rise, and by then it can hardly fight back.
 
 ### How it hunts
 
-The Glarepace is made for distance. It carries almost no fat, sheds heat through great bare-skinned flanks, and breathes in a fast steady pant it can hold for half a day without slowing. One hunter shadows the chosen prey while the rest of the pack lopes wide and easy on the flanks, and when the lead tires another slides up to take the pace, so the animal being hunted never gets the rest its hunters keep trading around. There is no ambush and no chase to outrun. There is only the shape on the heat-haze that is always still there when the prey looks back, an hour later and a hundred yards nearer, until the prey's legs give out under it.
+The Glarepace is built for distance. It carries almost no fat and sheds heat through its great bare-skinned flanks. It breathes in a fast, steady pant that it can hold for half a day without slowing.
 
-### The glare as a weapon
+One hunter follows the chosen animal while the rest of the pack lopes along wide on either side. When the lead hunter tires, another moves up to take its place, so the hunters get to rest and the prey never does. They make no attempt to hide or to run the animal down. Each time the prey looks back, it sees the same shape in the heat-haze. An hour later the shape is a hundred yards nearer, because the prey is slowing and the Glarepace is not.
 
-This only works where the country itself can kill, and the Sandreach is that country. Its scour-flats throw a glare that blinds and a midday heat that drops a laboring animal in hours, and the Glarepace hunts the hottest part of the day on purpose, because that is when its prey founders fastest and its own endurance counts for most. Take the same pack to a temperate steppe and it would starve; nothing there collapses on schedule. It is endemic to the killing glare, and it eats the base of the wastes food web — the vermin-swarms, the strays and yearlings cut from the chimera herds, and above all the sick. A beast already thinning under a load of quills, or wasting under some rider on its back, is a beast that founders early, and a Glarepace pack will trail a failing animal for days, reading its stumble, waiting for the fall the parasite is already arranging.
+### Hunting in the glare
+
+The Glarepace depends on the climate of the Sandreach. The scour-flats there throw a blinding glare, and the midday heat can drop a laboring animal in hours. The packs hunt through the hottest part of the day on purpose, because that is when prey tires fastest and their own endurance gives them the greatest advantage. The Glarepace lives only in this country. On a temperate steppe the same pack would starve, because the animals there would not collapse from the heat.
+
+Glarepaces eat the smaller and weaker animals of the wastes: swarming vermin, strays and yearlings cut from the chimera herds, and above all the sick. An animal already growing thin from a load of parasite quills in its hide, or wasting under a parasite that rides on its back, will collapse sooner than a healthy one. A pack will trail such an animal for days, watching how badly it stumbles and waiting for it to fall.
 
 ### The starving pack
 
-The Glarepace never strikes early and never trades wounds, and it would lose a straight fight to a healthy adult of its own size — which is exactly why it refuses to have one. It does not beat its prey. It outlives its prey's strength.
+A fed Glarepace avoids any fight in which it could be hurt. It would lose to a healthy adult animal of its own size, so it waits until its prey has no strength left.
 
-That refusal has an edge, though, and the caravan-guards of the Sandreach know it. A Glarepace pack that closes early — that rushes a standing, unfoundered animal instead of pacing it — is not a bolder pack. It is a starving one, driven off its method by a bad season, and a starving Glarepace pack will take risks a fed one never would, a cornered party among them.
+The caravan-guards of the Sandreach know the exception. When a pack rushes an animal that is still strong and on its feet, the pack is starving. A bad season has left it too hungry to wait, and it will take risks a fed pack never would, including an attack on a cornered party of travelers.
 
 ### Hooks
 
-*The shape that keeps pace.* A surveyor crossing the scour-flats reports a single lean animal that has paced her party for two days, never nearer than a bowshot, never further than the horizon, and her bearers are unstrung by it because they have worked out it is not following them — it is waiting for one of them to fall. She wants it driven off. Driving off one Glarepace means answering the rest of the pack she has not yet seen.
+*The shape that keeps pace.* A surveyor crossing the scour-flats reports that a single lean animal has followed her party for two days. It never comes closer than a bowshot and never drops out of sight. Her bearers are badly frightened, because they have worked out that it is waiting for one of them to fall. She wants it driven off. Anyone who tries will also have to deal with the rest of its pack, which she has not yet seen.
 
-*The early rush.* A waystation has had three Glarepace attacks in a month, all of them frontal, all on healthy travelers who should never have been worth the risk, and the keeper is baffled because everything known about the animal says it does not hunt this way. Something has emptied the flats of the easy prey the packs live on, and the packs are going hungry and desperate; whatever drove off the herds and the vermin is the real problem, and it is still out there.
+*The early rush.* A waystation has had three Glarepace attacks in a month. All of them were frontal, and all were on healthy travelers. The keeper is baffled, because everything known about the animal says it does not hunt this way. Something has driven off the herds and the vermin the packs live on, and the packs are now desperate with hunger. Whatever did it is still out on the flats, and the attacks will go on until someone deals with it.
 
-*The host that founders.* A drover's prize ox has gone slow and strange, and a Glarepace pack has fixed on it, trailing the caravan at a distance and plainly certain the animal will drop. The drover wants the pack gone and the ox saved, and does not yet know the two are the same problem: the ox is failing because something is riding it under the hide, and the pack can read what the drover cannot.
+*The host that founders.* A drover's prize ox has turned slow and strange, and a Glarepace pack is trailing the caravan at a distance, waiting for it to drop. The drover wants the pack gone and the ox saved, and does not know that both problems have one cause. A parasite is riding the ox under its hide and killing it, and the pack has noticed the animal weakening. If the parasite is found and removed in time, the ox may live and the pack will have no reason to follow.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

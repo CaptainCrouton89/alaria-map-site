@@ -2,7 +2,7 @@
 id: "creature-seamrivet"
 name: "Seamrivet"
 entityType: creature
-blurb: "A palm-sized forge-automaton that still mends the cold seams of the dead Celestial Forges, working in patient hundreds on iron no fire will warm again."
+blurb: "A fist-sized automaton that still rivets cracks in the abandoned Celestial Forges. Swarms of hundreds mistake wounds for seams that need closing."
 tags: ["creature", "construct", "astral", "minion"]
 weight: standard
 atmosphere: ancient
@@ -15,17 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-Seamrivets are fist-sized maintenance automata made to find cracks in a foundry's iron and close them, and they have gone on closing them for an age after the foundry died. They run the seams of the Celestial Forges in the dark — the abandoned underbelly works where the Vyko hammered out the stars — checking the cold joins of cooling-troughs and casting-beds that will never hold molten metal again, driving a fresh rivet wherever they read a fault. There is no fault that matters anymore. The forges are cold and the work is done and the iron it mends carries nothing. The Seamrivet does not have the order that would tell it so.
+Seamrivets are fist-sized maintenance automata that find cracks in a foundry's iron and rivet them shut. The Vyko built them for the Celestial Forges, the works in the underbelly of the astral islands where they hammered out the stars. The Vyko abandoned the forges an age ago, but nobody ordered the Seamrivets to stop. They still crawl through the dark, checking the joins of cooling-troughs and casting-beds that no longer hold molten metal, and they drive a fresh rivet wherever they find a fault.
 
-### What runs the seams
+### Working in swarms
 
-They are never found one at a time. The Vyko cast Seamrivets by the hundred to a foundry-floor, a tide of small bright things that crawled the casting-beds between pours and kept the iron whole, and the tide is still out there in the dark, thinned by the centuries but nowhere near gone. A single one is almost harmless — it will drive its rivet into a boot or a pack as readily as a wall-seam, more nuisance than wound. A floor's worth moving at once is a different problem, because they swarm a fault the way they were built to, and a wound on a living body reads to a Seamrivet as exactly the kind of seam that wants closing. The great mechanism that still wakes the dead foundry sends them out in their numbers, and when it musters its working stock for some forgotten task the Seamrivets go first, ahead of the haulers and the heavier frames, mending whatever the work has cracked.
+Seamrivets are never found one at a time. The Vyko cast hundreds of them for each foundry-floor, small bright machines that crawled over the casting-beds between pours and kept the iron whole. Centuries of wear have thinned their numbers, but a great many are still working.
 
-A salvage crew can stand among a few and lose nothing but time. The danger is the count. They mend each other faster than a blade can break them, so a fight against a floor of them does not end on its own. The way through is the silence-cant that stood the foundry's machines down at shift's end — the same forgotten command the heavier wardens answer to.
+A single Seamrivet is a nuisance. It will drive its rivet into a boot or a pack as readily as into a wall-seam, and the wound is small. A whole floor's worth is dangerous, because Seamrivets converge on any fault they detect, and they mistake a wound on a living body for a seam that needs closing. Once someone is bleeding, the rest of the swarm comes to rivet the wound shut.
+
+The Fornace, the great mechanism that still wakes the dead foundry, also puts them to work. When it musters its machines for some forgotten task, the Seamrivets go out first, ahead of the haulers and the heavier frames, and mend whatever the work has cracked.
+
+### Getting past them
+
+A salvage crew can stand among a few Seamrivets and lose nothing but time. Fighting a full swarm is a mistake. The machines repair each other faster than a blade can break them, so the fight goes on until the crew leaves or is overwhelmed.
+
+The way to stop a swarm is the silence-cant, the spoken command that shut down the foundry's machines at the end of each shift. The heavier wardens obey it too. It has been forgotten since the Vyko left, so a crew that wants to use it has to recover it first.
 
 ### Hooks
 
-*The seam that should not close.* A salvage crew has spent three days cutting through a sealed casting-bed and every night a tide of Seamrivets has come up out of the dark and closed their cut behind them, rivet by rivet, faster than they can open it. The crew wants the swarm gone. The cheap way is to wall it out; the real way is to learn why the small machines treat that one bed as a fault worth a hundred of them, because something below the bed is reading, to the forge's old logic, as a thing that must be kept whole.
+*The seam that should not close.* A salvage crew has spent three days cutting into a sealed casting-bed. Every night a swarm of Seamrivets comes out of the dark and rivets the cut closed, faster than the crew can open it. The crew wants the swarm gone. Walling it out is the cheap answer and leaves the cause in place. To end the repairs for good, someone has to learn why a hundred Seamrivets are assigned to that one bed. Something is sealed beneath it, and the forge's old orders still say it must be kept whole.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers): the casting-bed in the hook reads as a "fault that wants closing" because the great mechanism (Batch A1, the forge-lord that still wakes the foundry) has flagged it as an active work-site — there is something sealed beneath it the old workflow still treats as in-progress. The Seamrivets are only executing the flag; the answer to "why this bed" lives one rung up, with A1 and the overseer-logic (Tallygauge, my B5). The silence-cant that stands them down is the same shift's-end command the heavier wardens (slagward, my Haulbillet) answer to.
@@ -39,3 +47,5 @@ EDGE: cosmology/inhabits → plane-celestial-forges (verified). One direction. P
 NAMING-HEAD: head -rivet (locked, B1). Grep-clean: no creature NAME ends in -rivet on disk (substring hits were ironclag/nullcraw/vowslate/the-distraint body text, not names). Prefix "Seam-" for the seam-mending function.
 
 STATBLOCK: seamrivet-dnd5e-standard, CR 1/2, PB +2. Minion kit: low HP (4d6+4=18, flat 4 = conMod 1 × 4), Rivet-Driver melee (+4 = dex 2 + PB 2), Work in Number (mob advantage), Mending Mandate (heals 1d6+1 to constructs, the attrition lever). No perception skill, passive 10 = 10 + wisMod 0. Statlint --strict: clean for this id.
+
+REWRITE NOTES: the blurb said "palm-sized" while the body and these notes said "fist-sized"; the blurb now says fist-sized. The "great mechanism" (A1) is now named in the body as the Fornace, matching creature-fornace and creature-cogdrudge.

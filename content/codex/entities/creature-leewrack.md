@@ -2,7 +2,7 @@
 id: "creature-leewrack"
 name: "Leewrack"
 entityType: creature
-blurb: "A stretch of astral current soured into an appetite for the things the current carries — it hauls sky-ships off their lane and beaches them on a reef of floating stone."
+blurb: "A knotted stretch of astral current that wants to gather things. It drags sky-ships off their lane and strands them on a reef of floating stone."
 tags: ["creature", "astral", "elemental", "sky-trade", "artillery", "hazard"]
 weight: standard
 atmosphere: dangerous
@@ -15,29 +15,39 @@ review:
   aiWritten: false
   action: keep
 ---
-A Leewrack is a length of astral current that has soured into a hunger for the things the current carries. The five great currents are the sky-trade's highways, slow predictable rivers in the transitional zone a few thousand feet up where the astral ocean thins into atmosphere, and almost all of any current is only moving medium doing nothing. Now and again a stretch of it knots. An eddy forms that does not smooth out, that keeps its shape across days and orbits and slowly develops a crude will, and the one thing that crude will wants is to gather. It draws loose stone and drifting wreck into a slow turning snarl, and when a ship comes near it draws that too, and it does not let the snarl go.
+A Leewrack is a stretch of astral current that has knotted into an eddy and developed a crude will. The only thing it wants is to gather whatever the current carries. It pulls loose stone and drifting wreckage into a slowly turning snarl, and when a ship comes near, it pulls the ship in too and does not let go.
+
+The five great currents are the sky-trade's highways. They run slowly and predictably through the transitional zone, a few thousand feet up, where the astral ocean thins into atmosphere. Almost all of any current is harmless moving medium. Now and again, though, an eddy forms that does not smooth out. It holds its shape for days, then for whole orbits, and the will grows in it over that time.
 
 ### How a current goes wrong
 
-Nobody knows the first cause, only the shape it takes. A Leewrack is the current locally — it does not ride the flow, it is the flow, knotted and aware enough to pull. That is why a ship cannot run from one. On a current every hull moves at the current's speed and no faster; outrunning anything means burning Aether to motor off-lane, and a Leewrack simply hauls the lane along with it, dragging a vessel off its course and toward the mass of buoyant stone it has spent seasons piling up. There it beaches the ship, keel-canted against a reef of rock that floats, somewhere off the charted lanes where a rescue costs more Aether than most houses will spend.
+Nobody knows what starts the knotting. Once it has happened, the Leewrack and that stretch of current are the same thing, which is why a ship caught in one cannot outrun it. Every hull on a current moves at the current's speed. A captain who wants to go faster has to burn Aether and motor off the lane, and a Leewrack drags the lane along after the ship.
 
-It does not eat the ship. It strands it, and the strandings feed it the only way a thing like this is fed, which is that a beached hull draws the scavengers of the high astral sea the way a carcass draws them anywhere, and a Leewrack lives in the middle of that gathering like a reef lives in the middle of a fishery. This is the difference between it and a sunkite. A sunkite is a grazer adrift on the current that rasps the lift-stone off a moored hull by simple mistake, one ship at a time, meaning nothing by it. A Leewrack hauls whole ships off the lane on purpose and piles them, and the pile is the point.
+It pulls the vessel off course toward the buoyant stone it has spent seasons piling up, and there it beaches the ship, with the keel tilted against a reef of floating rock. The reef is usually far enough off the charted lanes that a rescue would cost more Aether than most houses will spend.
+
+A Leewrack does not eat the ships it strands. Other things come for them. A beached hull draws the scavengers of the high astral sea the way a carcass draws them on the ground, and the Leewrack lives in the middle of that gathering, the way a reef sits in the middle of a fishery. Anyone who goes out to a stranded ship should expect to meet the scavengers as well.
+
+Sky-crews also lose ships to sunkites, which graze on astral stone and will rasp away the lift-stone of a moored hull by mistake, one ship at a time. A Leewrack takes whole ships on purpose and keeps adding to its pile.
 
 ### Meeting one
 
-You mostly do not see a Leewrack. It is astral solution and entrained grit, a shimmer and a wrongness in the bright medium, and what gives it away is what it carries: a slow-turning reef of stone lit from every face by Aurus, hanging on a lane where the charts swear no island rides. By the time the reef is close enough to read, the current under the keel has already begun to set the wrong way. When it fights, it throws what it holds — buoyant stones flung hard enough to stave a hull, and then its whole mass heaved forward in a beaching surge that drives everything in its path off-course and down onto the rock. It has no other weapon and needs none. In the weightless lanes, throwing mass is the only way anything strikes at a distance, and a Leewrack is most of a current's worth of mass.
+The Leewrack itself is hard to see. It is made of astral solution and the grit caught up in it, and it shows only as a shimmer in the bright medium. The reef is what gives it away: a slowly turning mass of stone, lit on every face by Aurus, hanging on a lane where the charts show no island. By the time a lookout can make the reef out clearly, the current under the keel has already begun to run the wrong way.
+
+When it fights, it throws the buoyant stones it has gathered, hard enough to stave in a hull. Then it heaves its whole mass forward in a surge that drives everything in its path off course and onto the rock. Stone and its own weight are its only weapons. Throwing mass is the only way anything strikes at a distance in the weightless lanes, and a Leewrack has a whole stretch of current to throw.
 
 ### Why the lanes fear it
 
-A Leewrack closes a current the way a bad sunkite season does, but it is worse, because it does not drift off. It sits on the lane and builds. Left a season, its snarl of stranded stone and wreck grows into a hazard in its own right, so the longer a house ignores a soured stretch the more dangerous that stretch becomes, and a convergence point with a Leewrack on it is a convergence point no captain will cross. The houses that have learned to live with them do not fight them, mostly. They chart which stretch has gone wrong and route the trade wide of it, and they send wreckers in after the snarl, because a Leewrack's reef is a season of beached hulls and netted lift-stone and undelivered cargo, salvage worth the trouble for anyone willing to work a reef with a current in it that wants them to stay.
+A bad season of sunkites can close a current, but the sunkites eventually drift away. A Leewrack stays and builds. Within a season its snarl of stranded stone and wreckage is a hazard in its own right, and the longer the houses ignore it, the more dangerous that stretch becomes. No captain will cross a convergence point that has a Leewrack on it.
+
+Houses that have learned to live with Leewracks mostly avoid fighting them. They chart which stretch has gone wrong and route their trade wide of it. Then they send in wreckers, because the reef holds a season of beached hulls, netted lift-stone and undelivered cargo. The salvage pays well, and the wreckers have to collect it while the current around them tries to keep them there.
 
 ### Hooks
 
-*The soured convergence.* The transfer point where two profitable currents overlap has gone bad — a Leewrack has set up exactly where ships must leave one flow and catch the other, and every hull that slows to make the crossing is being set toward its reef. The houses that depend on the transfer want the stretch cleared or the cause charted before the cheaper option, abandoning the convergence entirely, starts to look like the only one. No one has yet asked why this particular eddy, on this particular lane, chose this season to wake.
+*The soured convergence.* A Leewrack has settled at the transfer point where two profitable currents overlap. Ships have to slow there to leave one flow and catch the other, and every hull that does so is pulled toward the reef. The houses that depend on the transfer want the stretch cleared or the cause charted. If neither happens soon, they will take the cheaper option and abandon the convergence entirely. No one has yet asked why this eddy woke on this lane, in this season.
 
-*The beached fleet.* A wrecker crew has found a Leewrack's reef with most of a lost season's hulls in it, lift-stones and cargo and astral-steel chain worth a fortune to anyone who can cut it loose. The current still wants them there, the scavengers are already working the wrecks, and a rival salvage house has the same chart. Whoever reaches the reef first, and can work it without becoming part of it, takes the richest single salvage on the continent.
+*The beached fleet.* A wrecker crew has found a Leewrack's reef with most of a lost season's hulls in it. The lift-stones, cargo and astral-steel chain are worth a fortune to anyone who can cut them loose, and together they make the richest single salvage on the continent. Scavengers are already working the wrecks, and a rival salvage house has the same chart. Whoever gets there first still has to work the reef without being stranded on it.
 
-*The one it steered for.* A captain swears a Leewrack let her convoy's cheap hulls pass and hauled one specific ship off the lane — not the richest, not the nearest, a particular vessel it seemed to want. The ship is beached in the snarl now with its crew alive aboard it, and the captain wants them back and wants to know what a knot of mindless current could possibly want with one hull out of six. The answer is worth more than the salvage, and the only way to learn it is to go to the reef and read what the Leewrack has piled around the ship it chose.
+*The one it steered for.* A captain swears that a Leewrack let the cheap hulls in her convoy pass and hauled one specific ship off the lane. Of the six ships, the one it took was neither the richest nor the nearest. It is beached in the snarl now with its crew alive aboard. The captain wants them back, and she wants to know why the Leewrack chose that ship. The only way to find out is to go to the reef and study what it has piled around the hull.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

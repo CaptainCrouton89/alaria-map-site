@@ -2,7 +2,7 @@
 id: "creature-galecreed"
 name: "Galecreed"
 entityType: creature
-blurb: "A wind-borne thing packed with a caravan-season's hoarded desert prayers, which it rides the dune-gales flinging at anything it judges unworthy of the road."
+blurb: "A living desert wind formed from caravan prayers. It hurls the prayers it has stored at travelers it judges to have wronged the desert."
 tags: ["creature", "psywinds", "daemon-spawned", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -15,21 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-A Galecreed is what a dune-route's prayers become when too many of them gather with nowhere to go. Along the deep crossings the caravan-folk pray without pause to Zarn'ik, the desert-watch daemon, for the wind to favor them and the dust to close behind them — and where a route is heavy with that one petition, said the same way by thousands over years, the prayer-current thickens until something rides up out of it that is half a creature and half a creed. It takes the shape of a long gust with a will in it, and it packs the hoarded prayers into itself like shot, and it goes hunting the road it was raised over.
+A Galecreed is a wind creature formed from the prayers said along a desert caravan route. On the deep crossings, caravan-folk pray constantly to Zarn'ik, the desert-watch daemon, asking for the wind to favor them and the dust to close behind them. Prayers travel on the Psywinds, the currents that carry thought across Alaria. When thousands of people make the same request in the same words over many years, the current above the route thickens until a creature forms in it. The Galecreed looks like a long gust of wind that moves with a will of its own. It gathers up the prayers still hanging over the route and hunts the road where they were spoken.
 
-### The reservoir and the bolt
+### The stored prayers
 
-What makes a Galecreed dangerous is its store. It carries a caravan-season's worth of gathered devotion the way a sling carries stones, and it spends them as ordnance — a packed bolt of stored prayer flung across half a mile of open dune, fast and heavy, that hits like a thrown beam and finds its mark at any range open ground allows. It can empty a fistful at once in a burst that flattens a knot of travelers together. The store refills as fast as it empties, because the same devotion that made it feeds it: every prayer said and every working thrown near it tops the store back up, so a caravan that prays harder under attack is loading the thing that is shooting at them.
+A Galecreed carries about a caravan-season's worth of prayers and uses them as ammunition. It packs some of them into a bolt and flings it across as much as half a mile of open dune. The bolt is fast and accurate even at that range, and it hits as hard as a thrown beam. When travelers bunch together, the creature can spend a larger share of its store in one burst that knocks the whole group flat.
 
-### Whose road it judges
+Fresh devotion refills the store as fast as the Galecreed empties it. Any prayer said or spell cast close to the creature adds to its supply, so a caravan that starts praying when the attack begins is giving it more to throw.
 
-A Galecreed believes, in whatever way a half-living creed can believe, that the road belongs to those who have kept faith with the desert, and it looses its hoard on those it judges have not. Zarn'ik's doctrine holds that the desert sees its walkers back — that a traveler who has taken no more water than they returned and lied in no watch-circle finds the wind at their back, and one who has done badly finds the dust shows their path to whatever is hungry. The Galecreed is one of the hungry things the dust shows them to, and it reads worth off the current with a conviction nobody can argue with, because it is not reasoning. Caravans that know a route carries one travel scrupulous and pray clean and hope the thing judges them kept. The cruelty is that its judgment is only as good as the prayers it was raised on, and a route whose pilgrims have grown faithless or false raises a Galecreed that fires on nearly everyone. Killed, it comes apart in a single hard exhalation, loosing the whole hoarded store back into the current at once — a brief storm of a season's unspent prayers scattering up the wind, harmless and strange, gone by morning.
+### How it chooses targets
+
+Zarn'ik's followers teach that the desert watches the people who cross it. Travelers who return as much water as they take, and who tell the truth in the watch-circle where his prayers are spoken, will find the wind at their backs. For those who behave badly, the dust shows their path to whatever is hungry. The Galecreed is one of those hungry things. It believes, as far as it can believe anything, that the road belongs to people who have kept faith with the desert, and it attacks the ones it decides have not.
+
+It reads a traveler's worth from the Psywinds, and it cannot be argued with because it does not reason. Caravans that know a Galecreed works their route are scrupulous about water and honest in their prayers, and they hope it will let them pass. Even that may fail, because the creature's judgment is only as good as the prayers that formed it. If the pilgrims on a route have grown faithless or false, their Galecreed attacks nearly everyone.
+
+When a Galecreed is killed, it comes apart in one hard blast of air and releases all its stored prayers. They scatter up the wind in a brief, strange storm that harms no one and is gone by morning.
 
 ### Hooks
 
-*The clean caravan.* A caravan-master hires protection for a crossing he says is safe only for the honest — he means it literally, and will not explain until you are committed, because a Galecreed works the route and looses on anyone it reads as having cheated the desert. His own people are clean. The guards he is hiring are the variable, and the thing in the wind will read them too.
+*The clean caravan.* A caravan-master is hiring guards for a crossing he says is safe only for the honest. He means it literally, but he will not explain until the party has committed to the job. A Galecreed hunts the route and attacks anyone it reads as having cheated the desert. He is sure of his own people. He knows nothing about the guards, and the Galecreed will judge them too.
 
-*The reservoir someone is feeding.* A Galecreed on a minor route has grown far stronger and far less discriminate than its thin pilgrim-traffic should allow, firing on caravans that have done nothing, and the question is where the extra devotion is coming from. Someone is praying the route up on purpose — staging rites along it to gorge the thing — and either means to turn it loose on a rival's caravan or has not understood what they are building.
+*The reservoir someone is feeding.* A Galecreed on a minor route has grown much stronger than its few pilgrims could make it, and it now fires on caravans that have done nothing wrong. Someone is staging rites along the route on purpose to feed it. They may mean to turn it loose on a rival's caravan, or they may not understand what they are building. The party has to find out who is behind the rites and which it is.
 
 <!-- author-notes -->
 GM answer / what it is: D4 of the petition-pipeline. A CR 6 artillery, daemon-spawned (devotion-fauna of Zarn'ik) — a wind-thing condensed from a dune-route's hoarded prayers that hurls stored petitions as ordnance and judges travellers by the desert's "kept faith" doctrine. Its function is WEAPONIZING / FIRING stored prayer — distinct from skimming or misrouting it. Hidden answers: its judgment is real but mechanical (only as good as the prayers that raised it); the over-strong Galecreed in hook 2 is being fed deliberately by staged rites.

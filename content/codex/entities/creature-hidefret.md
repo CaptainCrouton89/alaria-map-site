@@ -2,7 +2,7 @@
 id: "creature-hidefret"
 name: "Hidefret"
 entityType: creature
-blurb: "A biting blood-fly swarm of the Gilded Plains that torments the grazing herds, bleeds the weak from a column, and blooms over anything freshly dead."
+blurb: "A swarm of biting flies on the Gilded Plains that torments the grazing herds and gathers in a tall column over anything bleeding or freshly dead."
 tags: ["creature", "swarm", "insect", "grass", "parasite"]
 weight: minor
 atmosphere: dangerous
@@ -15,17 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-A hidefret is first a smell, then a sound, then a stinging fog standing over the grass. The smell is the warm reek of a great many small bodies; the sound is a flat unbroken drone that does not rise and fall like wind; and the fog is the swarm itself, a column of biting flies thick enough to dim a patch of the golden plain, hung in the air above whatever blood it has found. Each fly is nothing — a fat grey speck with mouthparts that open a bead of blood. Ten thousand of them are a weather front that bleeds.
+A hidefret is a swarm of biting blood-flies that lives on the great grazing herds of the Gilded Plains. Each fly is a fat grey speck with mouthparts that open a bead of blood, and one alone is harmless. They travel ten thousand at a time, thick enough to dim the light over a patch of grass, and a swarm that size can bleed an animal badly.
+
+Travelers usually smell a hidefret first, a warm reek given off by all those small bodies. Then they hear it. The drone is flat and unbroken, which sets it apart from the rise and fall of the wind. By the time they can see the flies, the swarm is hanging in the air above whatever blood it has found.
 
 ### How it works the herds
 
-The hidefret does not herd the way a thing that herds on purpose does; it torments, and the torment moves animals. A swarm settles on the flank of a grazing herd and works it raw, and a beast driven half-mad by the biting will break from the herd and bolt blind in whatever direction first carries it clear of the cloud. The strong shrug it off and graze on. The weak, the sick, the young, the foot-sore — those are the ones the swarm rides longest and the ones it bleeds down, and a straggler run ragged and bleeding by a hidefret is a straggler the gristleskulk packs will have before nightfall and the stillswell will read from a mile off. The drovetide steers a herd on purpose, to a chosen ground; the hidefret only makes a herd miserable, and the culling is a side effect of the misery.
+A swarm settles on the flank of a herd and bites the animals raw. Strong beasts shrug it off and go on grazing. The flies stay longest on weak animals, such as the sick and the young, or any that have gone foot-sore. Sooner or later one of them is driven half-mad by the biting and breaks from the herd, bolting in whatever direction first gets it clear of the cloud.
+
+An animal that runs this way ends up alone, tired and bleeding, and the plain's other hunters notice. Gristleskulk packs will usually have it before nightfall. The stillswell, which hunts by the vibration of hooves, can feel it running from a mile off. The hidefret gains nothing from where the animal goes. On the Steppe of Aziirn, a drovetide will steer a whole herd to ground where predators are waiting, but a hidefret only bites, and the herd loses its weakest members as a result.
 
 ### The bloom over blood
 
-What makes a hidefret worth knowing is where it goes. The swarm can smell blood and broken skin across half a mile, and it pours toward any open wound or fresh carcass and stands over it in a dense slow-turning column. That column is legible from a long way off. A cloud of hidefret hanging low and unmoving in clear air is the steppe's plainest sign that something below it is bleeding, dying, or freshly dead — and the gristleskulk reads it, the carrion birds read it, and so does anyone who has learned that a hidefret-bloom over the grass marks a kill nobody has reached yet.
+A hidefret can smell blood and broken skin from half a mile away. It heads for any open wound or fresh carcass and gathers above it in a dense, slowly turning column called a hidefret-bloom. In clear air the bloom can be seen from a long way off, hanging low and staying in one place.
 
-*Follow the flies.* A scout reports a tower of hidefret standing two miles out over open ground where there should be nothing dead, and whatever is bleeding under that cloud — a lost outrider, a downed mount, the first of a herd the apex has begun to take — will be found by the scavenger packs at the same time the party reaches it, if the party reaches it at all.
+A bloom is the plainest sign on the steppe that something beneath it is bleeding, dying or freshly dead. Carrion birds and gristleskulks watch for it. People who know the plains do too, because it often marks a kill that nobody has reached yet. Anyone who goes to look should expect scavengers to be on their way.
+
+### Hooks
+
+*Follow the flies.* A scout reports a tower of hidefret two miles out, over open ground where there should be nothing dead. Something is bleeding under it. It could be a lost outrider or a downed mount, or the first animal from a herd that a stillswell has begun to feed on. The scavenger packs have seen the flies as well, and they will get there at about the same time as the party, if the party gets there at all.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

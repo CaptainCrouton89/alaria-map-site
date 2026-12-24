@@ -10,16 +10,19 @@ sources: ["all_sections_formatted/Clueanda.md#L3418"]
 relations:
   - { rel: spatial, kind: within, target: "905" }
 ---
-The glacial highlands between the Nirvanis Mountains and the Knives are claimed by the white dragon Nyinsylys. This desolate region of ice fields, frozen peaks, and howling wind serves as her hunting ground and lair.
+The glacial highlands between the Nirvanis Mountains and the Knives are claimed by the white dragon Nyinsylys. She hunts and lairs in this desolate region of ice fields, frozen peaks, and howling wind.
 
-See Nyinsylys for details on the dragon herself.
+### Character
 
-#### Character
+Nyinsylys's domain is the most inhospitable stretch of the northern Kharvorn. The glaciers here are ancient, the crevasses are deep, and the weather kills travelers. Even the hardened Zwaeron avoid the region. They route their caravans through the Pelmar passes to the north, which are only slightly less deadly.
 
-Nyinsylys's domain is arguably the most inhospitable stretch of the northern Kharvorn. The glaciers here are ancient, the crevasses deep, and the weather lethal. Even the hardened Zwaeron avoid this region, preferring to route their caravans through the marginally less deadly Pelmar passes to the northeast.
+The dragon has held this territory for centuries. The bones of enormous creatures litter the ice. Some are her kills, and others died here long before she arrived. Her lair is deep within a glacier, and the only way in is through ice tunnels that she can collapse at will.
 
-The dragon has shaped her territory over centuries. Bones of enormous creatures litter the ice—some her kills, others ancient things that died here long before she arrived. Her lair is said to be deep within a glacier, accessible only through tunnels of ice that she can collapse at will.
+### The boundary
 
-#### The Boundary
+Her domain ends in the south at the Nirvanis Mountains, where massive stone statues protect the land from the murderous spirits called Kyth. Nyinsylys does not hunt among the statues, and the Kyth do not venture onto her glaciers. Outsiders do not know whether the dragon and the spirits made a pact long ago, respect each other, or simply keep apart because it is safer.
 
-The southern edge of Nyinsylys's domain borders the Nirvanis Mountains with their Kyth spirits and protective statues. The two territories seem to acknowledge each other—the dragon does not hunt in the statue-fields, and the Kyth do not venture onto the glaciers. Whether this represents some ancient pact, mutual respect, or simply pragmatic avoidance remains unknown.
+<!-- author-notes -->
+The Pelmar passes were described as northeast of the domain. The painted map puts the Pelmar Mountains due north, so the direction was corrected.
+
+The reason Nyinsylys and the Kyth leave each other alone has not been decided. The page offers three possibilities and needs a true answer for the GM.

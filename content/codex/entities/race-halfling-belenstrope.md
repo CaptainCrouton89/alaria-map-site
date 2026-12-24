@@ -4,7 +4,7 @@ name: "Belenstrope"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Noble merchant halflings of Erasnus who trade in influence, information, and favors with generational precision."
+blurb: "Noble merchant halflings of Erasnus who trade in influence, information, and favors, and keep track of who owes whom across generations."
 relations:
   - { rel: culture, kind: subraceOf, target: "race-halfling" }
   - { rel: culture, kind: worships, target: "daemon-nellwen" }
@@ -15,11 +15,15 @@ review:
   aiWritten: false
   action: keep
 ---
-The Belenstrope are a people of the halfling, not a separate lineage — a noble merchant culture of Erasnus who carry their identity in trade routes and ledgers across generations, not in any distinct biology.
+The Belenstrope are the noble merchant halflings of Erasnus. They share their biology with every other halfling, and what sets them apart is their culture, built on trade routes and ledgers handed down through the generations.
 
-The Belenstrope halflings of Erasnus have transformed commerce into high art. Their noble merchant houses don't just trade goods—they trade in influence, information, and favors with a complexity that makes even seasoned diplomats dizzy. Every Belenstrope maintains a mental ledger of who owes what to whom, tracking social debts across generations with the same precision their competitors use for gold. Their olive skin bears subtle tattoos in expensive inks that mark major trade victories, and their fingers are always stained with the particular blue-black ink used for contracts in Erasnus. They dress in calculated opulence, each silk thread and jeweled button precisely chosen to convey their exact level of wealth—never so much as to invite robbery, never so little as to seem unworthy of serious negotiation.
+Their merchant houses trade in goods, and also in influence, information, and favors. The dealings get complicated enough to confuse seasoned diplomats. Every Belenstrope keeps a mental ledger of who owes what to whom, and tracks social debts across generations as precisely as their competitors track gold.
 
-In Belenstrope society, a merchant's route defines their identity more than their family name. Young halflings spend years as apprentice traders before earning the right to establish their own routes, and the most successful can trace their commercial lineages back through centuries of carefully maintained ledgers. Their wedding ceremonies involve the literal joining of trade routes, with couples exchanging not rings but sealed contracts establishing their combined commercial territory. They view the world as an endless series of arbitrage opportunities, and their greatest cultural heroes are those who turned worthless goods into fortunes through clever routing and timing.
+Belenstrope have olive skin, which they mark with subtle tattoos in expensive inks to record major trade victories. Their fingers are always stained with the blue-black ink used for contracts in Erasnus. They dress richly and with care, choosing each silk thread and jeweled button to show exactly how wealthy they are. Too much finery invites robbery, and too little makes a merchant look unworthy of serious negotiation.
+
+A merchant's route says more about who they are than their family name does. Young halflings spend years as apprentice traders before they earn the right to establish routes of their own. The most successful merchants can trace their commercial lineages back through centuries of carefully maintained ledgers. A wedding joins the couple's trade routes, and instead of rings they exchange sealed contracts that establish their combined commercial territory.
+
+The Belenstrope see the world as an endless series of chances to buy cheap in one place and sell dear in another. Their greatest cultural heroes are merchants who turned worthless goods into fortunes through clever routing and timing.
 
 #### Aspects
 - My family's routes are written in my blood

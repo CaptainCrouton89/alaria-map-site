@@ -15,19 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-A marginscroll is a colony of armored mites that takes a single great roll and holds it the way a garrison holds a fort. It hollows the document's core into galleries and chambers, leaves the outer skin of parchment intact so the roll still looks whole on its shelf, and from that fortress it does the one thing it knows how to do: keep ground. Where a blotcreel swarm boils and spreads, the marginscroll stays put. It is the other half of the vermin base of the stacks, sharing the wet-ledger galleries with the blotcreel, but it will not be drawn off its roll. It stays, and gives way to nothing.
+A marginscroll is a colony of armored mites that lives inside a single great roll of parchment and defends it. The mites are found in the stacks of Zylogmus Eternus, in the wet-ledger galleries where spilled ink pools, and they share those galleries with the ink-drinking swarms called [[creature-blotcreel|blotcreel]]. A colony hollows the core of its roll into galleries and chambers but leaves the outer skin of parchment intact, so the roll still looks whole on its shelf. Blotcreel spread from page to page. A marginscroll stays with its one roll and cannot be lured away from it.
 
-### the garrison
+### The garrison
 
-The soldier-caste marches the margins of the roll in ranked columns, and that drill is not decoration. Lift the document or start to turn it, and the columns close on your hand and shear. A clerk who reaches into a colonized roll comes back short a finger or two. The colony does not pursue him; it settles back to the margins, because the line is defended. Fire is the usual answer. Most corridors burn a marginscroll roll the moment they find one, document and all, and write off whatever the roll said.
+The colony's soldier mites march the margins of the roll in ranked columns. If someone lifts the document or starts to turn it, the columns close on the hand and shear through it. A clerk who reaches into a colonized roll comes back short a finger or two. The mites do not chase him. Once he lets go and backs away, they return to patrolling the margins.
 
-But some archive-factions have learned that a mite garrison is cheaper than a posted guard, and quieter. They will seed a colony into a roll they want no one to read and let the vermin become the lock. So a sealed truth in the deep stacks may be guarded by the very thing every other corridor exterminates on sight — and the surest sign that a roll is worth reading is that something has been left living in it to maim whoever tries.
+Most corridors burn a marginscroll roll the moment they find one and write off whatever was written on it. Some archive-factions have learned that the mites are cheaper than a posted guard, and quieter. When they want a document left unread, they seed a colony into it. A party that finds a colonized roll nobody has burned should suspect that someone put the mites there, and that the roll is worth reading.
 
 ### Hooks
 
-*The roll they will not burn.* A corridor that torches every infested document on principle keeps one colonized roll behind a grille and feeds it. Whatever that roll says, someone wants it defended by something that cannot be bargained with or tired out.
+*The roll they will not burn.* A corridor that torches every other infested document keeps one colonized roll behind a grille and feeds the mites. Someone there wants it protected by a guard that cannot be bargained with or tired out.
 
-*Short a finger.* A scribe the party needs is missing two fingers and will not say to what. The roll that took them is still on its shelf, still whole to look at, still patrolled — and still the only copy of the thing the party came to read.
+*Short a finger.* A scribe the party needs is missing two fingers and will not say what took them. It was a marginscroll. The roll is still on its shelf, looking undamaged, with the colony still patrolling it, and it is the only copy of the text the party came to read.
 
 <!-- author-notes -->
 GM answers / build log:

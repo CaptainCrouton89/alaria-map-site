@@ -2,7 +2,7 @@
 id: "3420"
 name: "Phylos Bay"
 entityType: water
-blurb: "A large bay on the western coast of Petrona Septia Island, where the Dipindre River meets the sea and the city of Methons maintains its…"
+blurb: "A broad, silted bay on the west coast of Petrona Septia Island, too shallow for large ships to reach the harbor at Methons."
 coordinates: [31, 352]
 zoomLevel: 4
 tags: ["sea", "geography"]
@@ -10,36 +10,43 @@ sources: ["all_sections_formatted/Upoceax.md#L625"]
 relations:
   - { rel: spatial, kind: within, target: "3346" }
 ---
-A large bay on the western coast of Petrona Septia Island, where the Dipindre River meets the sea and the city of Methons maintains its shallow harbor. Phylos Bay is broad and sheltered from the worst weather, but its waters are treacherously shallow — the bay floor rises gradually from the open sea, limiting access to vessels with modest drafts.
+Phylos Bay is a large bay on the western coast of Petrona Septia Island. The Dipindre River meets the sea here at the city of Methons, which has a shallow harbor. A long peninsula shelters the bay from the worst of the ocean weather. The water is dangerously shallow, because the bay floor rises gradually from the open sea, and only vessels with a modest draft can cross it.
 
-The bay's limitations have shaped the development of western Petrona Septia. A deep harbor here would have made Methons a significant port; instead, the city remains a fishing town with delusions of maritime commerce. Ships that want to trade with Ios must either anchor in the outer bay and transfer cargo to smaller boats, or find other routes entirely.
+With a deep harbor, Methons would have become a significant port. It has remained a fishing town that thinks of itself as a trading one. Ships that want to trade with Ios must anchor in the outer bay and transfer their cargo to smaller boats, or find another route entirely.
 
-#### The Shallows
+### The shallows
 
-The central problem of Phylos Bay is the seafloor. Sediment from the Dipindre River has accumulated over centuries, building up sandbars and mudflats that extend far from the shoreline. The navigable channel shifts with storms and seasons, and even local pilots sometimes misjudge the depth.
+The Dipindre has been carrying sediment into the bay for centuries. The silt has built up into sandbars and mudflats that extend far from the shoreline. The navigable channel shifts with storms and seasons, and even local pilots sometimes misjudge the depth.
 
-Large merchant vessels don't attempt the inner bay at all. They anchor in the deeper water near the bay's mouth and wait for lighters — small, flat-bottomed boats — to ferry cargo to and from Methons. This adds cost, time, and complication to every shipment, making trade with Ios less profitable than it might otherwise be.
+Large merchant vessels don't attempt the inner bay at all. They anchor in the deeper water near the bay's mouth and wait for lighters, which are small, flat-bottomed boats, to ferry cargo to and from Methons. The extra handling makes every shipment slower and more expensive, so trade with Ios earns merchants less than it otherwise would.
 
-The fishing boats that work Phylos Bay have no such problems. Their shallow drafts let them navigate anywhere in the bay, and the same silted bottom that frustrates merchants creates excellent habitat for the fish and shellfish that sustain Methons's economy.
+Fishing boats have shallow drafts and can go anywhere in the bay. The silted bottom is excellent habitat for fish and shellfish, and the catch sustains Methons's economy.
 
-#### Methons Harbor
+### Methons harbor
 
-The harbor at Methons is adequate for fishing — protected from weather, with beaches where boats can be hauled out and docks where catches can be landed. It's inadequate for serious commerce, lacking the depth for merchant vessels and the infrastructure for large-scale cargo handling.
+The harbor at Methons is protected from the weather. It has beaches where boats can be hauled out and docks where catches can be landed, which is all a fishing fleet needs. Merchant vessels need deeper water than it has, and there is no infrastructure for handling large cargoes.
 
-The Ios ruling families have discussed dredging the harbor for generations. The stone dolls could have done it easily; human labor makes it impractical. The harbor remains as it's always been — useful for fish, frustrating for everything else.
+The ruling families of Ios have discussed dredging the harbor for generations. Their stone dolls, the magically animated servants that did the state's heavy labor, could have done it easily, but the work was never done. The dolls are now failing, and dredging the harbor with human labor is impractical.
 
-#### The Skraigos Outflow
+### The northern shore
 
-The Skraigos River empties into the northern reaches of Phylos Bay, adding its sediment to the Dipindre's. The river mouth is even shallower than Methons harbor — navigable only for the smallest boats, and even those must know the channels. The Moigos towns on the Skraigos have no meaningful sea access through Phylos Bay.
+A second river runs down from the hill town of Petras and enters the northern part of the bay at Rhodanos, adding its sediment to the Dipindre's. Its mouth is even shallower than Methons harbor. Only the smallest boats can use it, and their crews must know the channels.
 
-#### Western Approaches
+The Skraigos River, in the neighboring state of Moigos, reaches the ocean farther up the coast, on the other side of the Screech Peaks. The Moigos towns on its banks have no meaningful sea access through Phylos Bay.
 
-Beyond Phylos Bay lies the open western sea — the Ocean of Elorinia, stretching toward distant lands. Ships heading west from Petrona Septia must navigate out of the bay's shallows before finding deep water, a process that takes hours and requires careful attention to the bottom.
+### Entering and leaving the bay
 
-The bay's mouth is marked by a series of rocky islets that provide some protection from storms but also narrow the entrance. In bad weather, the waves breaking over these rocks make the approach dangerous. Sensible captains wait for calmer conditions rather than risk the bay entrance in a storm.
+The bay opens to the south. A ship leaving Methons for the west sails southwest and rounds the tip of the peninsula to reach the Ocean of Elorinia. Getting clear of the shallows and into deep water takes hours, and the crew must watch the bottom carefully the whole way.
 
-#### Isolation
+A series of rocky islets marks the bay's mouth. They provide some protection from storms, but they also narrow the entrance, and in bad weather the waves breaking over the rocks make the approach dangerous. Sensible captains wait for calmer conditions before they try it.
 
-Phylos Bay's shallows contribute to Petrona Septia's isolation from maritime trade. The island's position should make it a useful waypoint for ships traveling the western Seacleft Coast, but the difficulty of actually reaching its ports discourages most traffic. Merchants prefer routes that don't require lightering cargo through a silted bay.
+### Isolation
 
-This isolation was less significant when Ios's stone dolls made overland transport practical. Now that the dolls are failing, Phylos Bay's limitations are becoming a genuine problem. Ios needs to trade but can't easily get goods to market; the shallow harbor that never mattered when dolls carried everything now matters very much indeed.
+Petrona Septia is well placed to be a waypoint for ships traveling the western Seacleft Coast. Most of them pass it by because its ports are so hard to reach, and merchants prefer routes that don't require moving cargo by lighter through a silted bay.
+
+This mattered less while the stone dolls could haul Ios's goods overland. Now that the dolls are failing, Ios needs to trade by sea and can't easily get its goods to market.
+
+<!-- author-notes -->
+- Geography corrected to the painted map. This page used to have the Skraigos River empty into the northern reaches of the bay. The map draws the Skraigos reaching the open west coast just past Ragusa, well north of the bay and across the Screech Peaks. The river it draws entering the northern part of the bay is the unnamed one from Petras, with its mouth at Rhodanos, so the description of a shallow, silted river mouth now belongs to that river.
+- The page used to describe the bay as opening straight onto the western sea. The map draws a long peninsula along its west side and the mouth at the south, with the shipping lane from Methons running southwest around the peninsula's tip.
+- The map draws three islets inside the bay and none across the mouth. The rocky islets at the mouth are kept from the original text.

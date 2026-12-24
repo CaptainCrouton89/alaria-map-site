@@ -9,6 +9,6 @@ sources: ["all_sections_formatted/Ve.md#L579"]
 relations:
   - { rel: spatial, kind: within, target: "61" }
 ---
-A cluster of hot springs in eastern Blyss, where geothermal vents heat the water to near-boiling. Steam rises constantly, creating a microclimate of fog and warmth that cuts through the usual humidity. The pools "breathe"—water levels rise and fall in slow cycles that take hours to complete, as pressure builds and releases in the underground system.
+The Breathing Pools are a cluster of hot springs in eastern Blyss, where geothermal vents heat the water to near-boiling. Steam rises constantly and keeps the surrounding jungle foggy and warm. The pools "breathe" as pressure builds and releases in the underground system: the water level rises and falls in slow cycles, each of which takes hours to complete.
 
-The pools are sacred to local tribes, used for coming-of-age rituals and the treatment of certain illnesses. Outsiders are not welcome. The last expedition to reach the Breathing Pools—a Shyonan scholarly party in 3,289 SD—was found three weeks later, bones scattered across a wide area, their notes and specimens vanished.
+The pools are sacred to the local Ix'Meglyakuk tribes, who hold coming-of-age rituals there and use the water to treat certain illnesses. Outsiders are not welcome. The last expedition to reach the pools was a Shyonan scholarly party in 3,289 SD. The scholars were found three weeks later with their bones scattered across a wide area, and their notes and specimens were gone.

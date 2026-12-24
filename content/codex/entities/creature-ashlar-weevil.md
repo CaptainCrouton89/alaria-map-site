@@ -2,7 +2,7 @@
 id: "creature-ashlar-weevil"
 name: "Ashlar Weevil"
 entityType: creature
-blurb: "A stone-boring beetle that nests in dressed masonry and eats the joints out of it — the reason Nyavminthk Castle keeps shedding its own walls."
+blurb: "A stone-boring beetle that nests in dressed masonry and eats out the joints. It is the reason Nyavminthk Castle keeps losing its walls."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-ashlar-weevil/banner.webp
 tags: ["creature", "ruins", "swarm-vermin", "soldier"]
 weight: minor
@@ -16,17 +16,27 @@ review:
   aiWritten: false
   action: keep
 ---
-An ashlar weevil is a thumb-long beetle that eats dressed stone, and a wall full of them is a wall coming down on a schedule no one set. The name is for the cut blocks they prefer — ashlar, the squared masonry of a built wall — which they bore through in fine galleries, working the soft mortar-courses and the joints rather than the block-face, so that a wall stays standing and looks sound long after its insides have been honeycombed to lace. They are slow and they are patient and one alone is nothing. They do not come one alone. A founding colony spreads through a course of masonry over years, and the swarm is the colony roused, a seething sheet of carapace pouring out of the joints when the stone they have hollowed is finally struck or stressed.
+An ashlar weevil is a thumb-long beetle that eats dressed stone and the mortar between the blocks. It is named for ashlar, the squared masonry of a built wall, which is where it prefers to nest. The weevils bore fine galleries through the soft mortar and the joints and leave the faces of the blocks alone, so a wall can look sound for years after its insides have been hollowed out.
 
-Nyavminthk Castle is the great case of them. The crumbling fortress at the heart of Echem Yiakraxes has been shedding courses of wall for as long as anyone has watched it, and the cause lives in its stone: weevils, generation on generation of them quietly turning the curtain walls into shells. The Chulpe predators that ring Nyavminthk get in through the gaps the weevils open; a breach no one cut, appearing in a wall that stood yesterday, is the swarm's work finishing under its own weight. The weevils themselves are no great danger to a person until the masonry they have been working gives way, or until a colony is disturbed at its nest, at which point they swarm with a soldier's stubbornness and will not be driven off the stone they hold — they bore into armor-joints as readily as mortar-joints, and a person caught against a weevil-riddled wall can have the wall come down as the swarm comes up.
+They are slow, and a single weevil is harmless, but they live in colonies. A new colony takes years to spread through a course of masonry. When something finally strikes or strains the hollowed stone, the whole colony pours out of the joints as a swarm.
 
-The way to be rid of them is the old mason's answer and it is unglamorous: deny them the joint. A colony cannot found in stone pointed with a hard lime-and-ash mortar they cannot work, so a wall repointed properly and kept repointed sheds them; the trouble at Nyavminthk is that repointing a fortress of failing curtain walls means scaffolding miles of stone the Chulpe will not let masons reach. Burning a roused swarm out of a single nest is easy enough. Keeping a whole castle's worth of mortar too hard to nest in is the work of a garrison that Nyavminthk no longer has.
+A person is in little danger from the weevils until the wall gives way or someone disturbs a nest. A roused swarm defends its stone stubbornly and cannot be driven off it. The weevils bore into the joints of armor as readily as the joints of a wall, and the fight itself can bring the wall down on whoever is standing beside it.
+
+### The walls of Nyavminthk
+
+The worst known infestation is at Nyavminthk Castle, the crumbling fortress at the heart of Echem Yiakraxes. It has been losing courses of wall for as long as anyone has watched it, because generations of weevils have hollowed out the curtain walls. A wall that stood yesterday can have a breach in it this morning with no attacker to blame. The Chulpe predators that ring the castle get in through these gaps.
+
+### Getting rid of them
+
+Masons have long known the cure. Weevils cannot bore through a hard lime-and-ash mortar, so they cannot start a colony in a wall whose joints have been raked out and refilled with it. The wall stays clear as long as the pointing is kept up.
+
+Burning a roused swarm out of a single nest is easy enough. Clearing Nyavminthk would mean putting scaffolding along miles of failing curtain wall, and the Chulpe will not let masons reach it. Keeping the mortar sound afterward would take a full garrison, which the castle no longer has.
 
 ### Hooks
 
-*The breach that opens itself.* A garrison still holding part of Nyavminthk wakes to find a length of curtain wall simply gone in the night, the stone slumped into rubble and the Chulpe already testing the gap. There was no attack. The weevils finished a course they had been working for a decade, and the wall the defenders were counting on is now the way in. Holding the line means either a fast crude repair the swarm will be through again by next season, or finding and burning the nests behind the next three sections before they go the same way.
+*The breach that opens itself.* A garrison still holding part of Nyavminthk wakes to find that a length of curtain wall has collapsed into rubble overnight, and the Chulpe are already testing the gap. Nobody attacked. The weevils had been working on that course for a decade, and it finally gave way. The defenders can make a fast, crude repair, which the swarm will bore through again by next season. They can also find and burn the nests behind the next three sections before those fall too.
 
-*The mortar that holds.* A mason who has worked out exactly which mortar the weevils cannot bore is selling the recipe — and the knowledge that a rival's new-built keep was pointed with the wrong stuff, and is quietly being eaten from the inside, and will start shedding walls in a few years with no one the wiser until it does. Whoever buys the recipe can save a fortress or condemn one, and the mason does not much care which.
+*The mortar that holds.* A mason has worked out exactly which mortar the weevils cannot bore and is selling the recipe. The mason is also selling a secret: a rival's new-built keep was pointed with the wrong mortar, and weevils are already eating it from the inside. It will start shedding walls in a few years, and nobody there knows. A buyer could use what the mason knows to save the keep or to let it fall, and the mason does not much care which.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -44,3 +54,5 @@ EDGE. culture/originatedIn -> 1653 (Nyavminthk Castle). Verified. One direction;
 VOICE/STRUCTURE. Tight minor-weight shape, distinct silhouette from the four heavier entries (no multi-section march). No boldface, straight quotes, no rule-of-three, burstiness. Hook quest-givers unnamed (a garrison, a mason). Statblock ashlar-weevil-dnd5e CR2 (PB+2), swarm chassis: Bites +4 (DEX2+PB2), 14 (4d6) / 7 (2d6) at half hp, swarm condition-immunity set, tremorsense 30 for stone-sensing; passivePerception 12 (10 + perception 2) computed by hand; 0 statlint warnings.
 
 NAME. "Ashlar weevil" — ashlar (dressed/squared masonry, the real architectural term) + weevil (a real stone/wood-boring beetle family). Head -weevil, distinct from the batch's other heads and grep-clean across the corpus; not a reserved pattern, not one of the banned -hound/-burr/-jack/-back.
+
+GARRISON. The page said the castle no longer has a garrison, while the first hook has one still holding part of it. The body now says it no longer has a full garrison, so both can be true.

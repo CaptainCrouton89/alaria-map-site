@@ -4,7 +4,7 @@ name: "Luma"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Grove-bonded living libraries of Nykotheryx Amberylika; translucent wings carry captured tree memories, guardians of the balance between dragon totems and the living forest."
+blurb: "Pixies of Nykotheryx Amberylika, each bound to a grove whose memories show on its translucent wings. They keep the balance between dragon totems and forest."
 aliases: ["Grove Keepers"]
 relations:
   - { rel: culture, kind: subraceOf, target: "race-pixie" }
@@ -15,14 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-The Luma are a people of the pixie, not a separate bloodline — grove-bonded living libraries whose bond with ancient trees is a way of life, not a biological departure from pixie stock.
+The Luma are pixies who live as the guardians and record-keepers of ancient groves. They come from Nykotheryx Amberylika, a dream-warped forest in the south of the Dalizi Wildlands. Like all pixies they are condensed Faesong, the music of Melera that pools in old and uncut places, and they are the gentlest of the pixie peoples.
 
-The Luma are condensed Faesong of Nykotheryx Amberylika, the dream-warped forest east of the Dalizi wilds, and they are the gentlest shape the song takes anywhere. Each Luma condenses already bound to a grove of ancient trees, and spends its whole life as that grove's guardian and its living memory. Their translucent wings hold what the grove has seen: when a Luma concentrates, faint images of past events rise across them like reflections surfacing in still water. They keep time in tree-rings rather than years, and their oral histories reach back to when the Dark Elves first walked among the silver birches.
+Each Luma is already bound to one grove of ancient trees when it condenses, and it spends its whole life guarding that grove and remembering for it. Its translucent wings hold what the trees have seen. When a Luma concentrates, faint images of past events rise across the wings like reflections in still water. The Luma count time in tree-rings instead of years, and their oral histories go back to when the Dark Elves first walked among the silver birches.
 
-The forest still holds those elves. Ancient dragon totems of bone and silver stand throughout it, and inside them sleep the spirits of dark-elf dead who refused Celestia rather than fade. The Luma keep the balance between those totems and the living wood, and they alone still carry the spirits' true names — the most dangerous thing a living library can hold, since a true name spoken aloud wakes the power inside the totem. They live under Magera, the Frost Prince, and answer to no court beyond their own groves.
+The spirits of some of those elves are still in the forest. Ancient dragon totems of bone and silver stand throughout it, and dark-elf dead sleep inside them. In Celestia a spirit fades once its true name is forgotten, so these elves refused to cross and stayed in the totems. The Luma keep the balance between the totems and the living trees. They are also the only people who still know the spirits' true names, which is dangerous knowledge to hold: speaking a true name aloud wakes the power inside its totem.
 
-Their patron is Ikvanel, daemon of illusion and the negotiated reality — which sits strangely on a people whose whole vocation is faithful memory, until you watch them work. A Luma does not merely store what its grove saw. It tends the memory, smooths it, decides which version of an old event the rings are made to show. A grove remembers what its Luma has agreed it remembers. Outsiders who come to the living libraries for the unvarnished past leave with something carefully kept and quietly shaped, and never learn the difference.
+The Luma live under Magera, the Frost Prince, and answer to no court beyond their own groves.
+
+Their patron is Ikvanel, the daemon of illusion and the negotiated reality. He seems an odd choice for a people who keep records, but the Luma alter the memories in their care. A Luma smooths over parts of an old event and decides which version the tree-rings will show, and from then on that version is what the grove remembers. Outsiders call the Luma living libraries and come to them for an exact account of the past. They leave with an edited one and never find out.
 
 #### Aspects
 - Patient as ancient trees
 - Living memory of the forest
+
+<!-- author-notes -->
+- Location: the page used to put Nykotheryx Amberylika "east of the Dalizi wilds". The painted map letters it across the southern part of the Rootspire Wilds, and dalizi-wildlands.md and dalizi-confederation.md both place it inside the Dalizi Wildlands, so the text now says the south of the Dalizi Wildlands.

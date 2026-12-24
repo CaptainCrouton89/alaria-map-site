@@ -2,7 +2,7 @@
 id: "creature-faintleech"
 name: "Faintleech"
 entityType: creature
-blurb: "A clinging thin-air parasite of the high passes that rides altitude-stunned pack animals, deepening the faint it feeds on until the host drops."
+blurb: "A parasite of the high passes that latches onto pack animals already sick from the thin air. Its bite worsens their breathlessness until they drop."
 tags: ["creature", "highland", "parasite", "skirmisher"]
 weight: minor
 atmosphere: dangerous
@@ -15,17 +15,21 @@ review:
   aiWritten: false
   action: keep
 ---
-A faintleech rides the animals that the thin air has already half-killed. It is a flat, fist-sized clinging thing of the high Lyagnadarr passes, all grip and proboscis, that waits in the rocks along the worst climbs and drops onto pack animals labouring through air too thin to fill a lung. It does not bring down a healthy beast. It picks the one already failing — the mule blowing hard, the laden horse gone glassy-eyed with altitude — latches to the throat or the soft belly, and feeds, and the feeding makes the faint worse.
+The faintleech is a parasite of the high Lyagnadarr passes that feeds on pack animals already sick from the thin air. It is flat and about the size of a fist, with a proboscis for feeding and a grip that is hard to break. It waits in the rocks along the worst climbs and drops onto a passing animal that is struggling to breathe, such as a mule blowing hard or a laden horse gone glassy-eyed with altitude. Then it latches to the throat or the soft belly and drinks.
 
-That is the cruelty of the thing and the whole of its method. A faintleech does not just drain blood; its bite deepens the breathlessness the host is already suffering, so a beast that might have walked off the altitude with rest instead sinks, staggers, and goes down — at which point the leech is feeding at leisure on a host that cannot throw it off. It senses the failing the way other parasites sense blood; a caravan can have a dozen healthy animals and the leeches will find the one that is struggling every time. They ride in numbers when the passes are crossed hard, dropping off a dead host before it cools and clinging to the rocks to wait for the next train, so that a single bad pass can be lousy with them for a season and a muleteer learns to dread a climb where the animals start dropping for no wound anyone can see.
+The bite drains blood and also makes the host's breathlessness worse. An animal that might have recovered from the altitude with rest starts to stagger and then goes down, too weak to throw the leech off while it feeds. Faintleeches can sense which animal is failing, much as other parasites sense blood. They leave healthy animals alone, and in a caravan with a dozen sound beasts they will find the one in trouble every time.
 
-People are not the preferred host — a person can usually pull the thing off, or have a companion do it — but a climber alone and gasping at the top of a long ascent is exactly the kind of failing prey the leech is built to read, and a faintleech that gets a grip on someone already faint with altitude can put them on the ground beside their animals. The high garrisons and caravan masters who work the Lyagnadarr treat them as a hazard of the route, like rockfall or frostbite: you cannot clear the passes of them, so you cross fast, rest your animals below the worst air, and check the blowing ones before they drop.
+When caravans push hard over a pass, the leeches feed in numbers. They drop off a dead host before it cools and cling to the rocks until the next train comes through, so one bad pass can stay infested for a season. Muleteers dread a climb where animals start dropping with no wound anyone can see.
+
+Faintleeches prefer animals to people, since a person can usually pull one off or have a companion do it. A climber alone and gasping at the top of a long ascent is in real danger, though. If a leech gets a grip on someone already faint with altitude, that person can collapse just as the animals do.
+
+The high garrisons and caravan masters who work the Lyagnadarr treat faintleeches as a hazard of the route, like rockfall or frostbite. Nobody can clear the passes of them. Caravans rest their animals below the worst air, cross fast, and check any animal that is blowing hard before it drops.
 
 ### Hooks
 
-*The train that kept dropping.* A caravan crossing the Lyagnadarr has lost four pack animals on a climb that has always been hard but never deadly, each beast going down with no wound, and the master is convinced of sabotage or a poisoned spring. The truth is in the rocks above the trail, breeding up thicker than the route has ever carried, and the better question is why this season — what has driven the leeches to numbers, and what larger hunters those numbers are now drawing to the pass.
+*The train that kept dropping.* A caravan crossing the Lyagnadarr has lost four pack animals on a climb that has always been hard but never deadly. Each went down with no wound, and the caravan master is convinced of sabotage or a poisoned spring. The cause is faintleeches in the rocks above the trail, breeding in greater numbers than the route has ever carried. Something has changed this season to let them multiply, and the weakened animals are now drawing larger hunters to the pass.
 
-*Below the worst air.* A waystation at the foot of a Lyagnadarr pass has built its whole trade on being the place caravans rest their animals before the thin-air climb, and a rival waystation higher up is quietly seeding the lower rest-ground with faintleeches to ruin its safety reputation and steal the traffic. Proving the sabotage means catching someone moving leeches downslope on purpose, which no one has thought to look for because everyone treats the things as simple vermin of the heights.
+*Below the worst air.* A waystation at the foot of a Lyagnadarr pass has built its whole trade on being the place where caravans rest their animals before the thin-air climb. A rival waystation higher up is secretly seeding that rest-ground with faintleeches, to ruin its reputation for safety and steal the traffic. Proving the sabotage means catching someone carrying leeches downslope on purpose. No one has thought to look, because everyone takes the leeches for ordinary vermin of the heights.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

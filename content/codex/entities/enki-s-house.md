@@ -2,15 +2,15 @@
 id: "3806"
 name: "Enki's House"
 entityType: poi
-blurb: "A mysterious structure in the southwestern mountains, near Eyrar."
+blurb: "A strange building in the southwestern mountains near Eyrar, larger inside than outside, with rooms that change between visits."
 coordinates: [118.36, 448.16]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L3703"]
 relations:
   - { rel: spatial, kind: within, target: "3793" }
 ---
-A mysterious structure in the southwestern mountains, near Eyrar. Enki's House appears to be a single building of unusual architecture—curved walls, no visible doors at ground level, and windows placed too high for human use. Local legend holds it was built by a giant or titan named Enki who retreated here in ancient times.
+Enki's House is a strange building in the mountains at Breia's southwestern edge, near the town of Eyrar. Its walls are curved, it has no visible doors at ground level, and its windows are set too high for a human to use. Local legend says that a giant or titan named Enki built it in ancient times and retreated here. Nobody has confirmed that Enki existed.
 
-The house is larger inside than outside. Explorers who have entered through the high windows report corridors that loop back on themselves, rooms that appear in different configurations on subsequent visits, and the persistent sense of being watched. Some claim to have heard breathing from behind the walls.
+The house is larger inside than outside. Explorers who have climbed in through the windows report corridors that loop back on themselves and rooms that are arranged differently on each visit. They felt watched the whole time they were inside, and a few heard breathing behind the walls.
 
-Whatever Enki was, if Enki ever existed, the house remains. Breians avoid it. The few treasure hunters who've gone in searching for giant artifacts have emerged empty-handed and shaken—or haven't emerged at all.
+Breians avoid the place. A few treasure hunters have gone in looking for giant artifacts. Some never came out, and the rest came back shaken and empty-handed.

@@ -15,17 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-A gloamtoad is a broad, silt-crusted amphibian of Ogzwad that hunts by being mistaken for the ground. It sits in the shallows under a coat of swamp-moss and dried scum, utterly still, looking like one more hummock in a marsh full of them, and it stays that way for hours — through the fog Ogzwad never quite loses, which the toad wears like a second skin, vanishing into the murk until the moment it strikes. Then a wide trap-jaw opens where the hummock was, a tongue takes a wading bird or a careless dog off its feet, and the marsh is quiet again.
+A gloamtoad is a broad, silt-crusted amphibian that hunts by passing for solid ground. It lives in Ogzwad Swamp, the southeastern corner of Phirexes, where the fog seldom clears. It settles in the shallows under a coat of swamp-moss and dried scum and stays there for hours without moving. In a marsh full of hummocks it looks like one more, and the fog makes it harder still to pick out. When a wading bird or a careless dog comes close enough, the toad pulls it off its feet with its tongue and into a wide trap-jaw.
 
-### The patient mouth
+### Feeding and predators
 
-The gloamtoad takes the middle of the food web, the part the big hunters can't be bothered with. A greywither wading through the deep fen flushes frogs and fish and fledgling things by the score and eats almost none of them; the gloamtoad is what waits at the edge of that churn to swallow what the great wader stirred up and left. It is an opportunist and a glutton, and it is in turn exactly the right size to be food itself: the grey waders take adult gloamtoads where the two ranges overlap in the broader wetlands, and in Ogzwad proper the dragon Pfustias's domain is thick with things that would crack one open without slowing down. A gloamtoad's whole life is a wager that the fog will hide it from the thing above it for one more day. Most of them lose the wager eventually. There are always more, because a marsh this rich grows them faster than it eats them.
+Gloamtoads eat the small prey that the swamp's bigger animals pass over. Where they share a wetland with a greywither, a wading beast the size of a barn, they wait along the edge of its path. The greywither flushes out frogs, fish and fledglings by the score as it moves through the deep fen and eats almost none of them, so the toads swallow what it stirs up.
+
+An adult gloamtoad is also large enough to be worth eating. Greywithers take them where the two ranges overlap in the broader wetlands. In Ogzwad itself, the domain of the dragon Pfustias, plenty of other hunters can crack one open with little effort. Fog and stillness are the toad's main protection, and most gloamtoads are eventually caught and eaten. The marsh is rich enough that they breed faster than they are killed.
 
 ### Hooks
 
-*The safe ground that isn't.* A Dengar refugee party sheltering at the edge of Ogzwad has lost a child who wandered out onto what the adults swear was solid ground — and the ground that took them is one of forty identical hummocks in the fog, fat and motionless and impossible to tell from the real ones. The child is past saving by the time anyone works out what the swamp did. The live problem is which hummock to put a spear through before the next person trusts the same footing, because a gloamtoad that has fed well on a crossing will sit it again and take whoever steps out next.
+*The safe ground that isn't.* A party of Dengar refugees is sheltering at the edge of Ogzwad. One of their children wandered out onto what the adults swear was solid ground and was swallowed by a gloamtoad. By the time anyone works out what happened, the child is past saving. The toad is still there, one of forty hummocks in the fog that all look the same, and a gloamtoad that has fed well at a crossing will return to it and take the next person who steps out. The refugees need someone to work out which hummock to put a spear through before anyone else uses the crossing.
 
-*The tribute that bites.* Pfustias accepts tribute from Dengar who wander into Ogzwad, and a desperate smuggler means to pay the dragon with rare live specimens, a clutch of gloamtoads taken from the deep marsh, not understanding that catching one means finding it first in a fog that hides it on purpose, and that the deep marsh where the biggest ones sit is also where the dragon's less patient servants hunt.
+*The tribute that bites.* Pfustias accepts tribute from Dengar who wander into Ogzwad, and a desperate smuggler means to pay her with rare live specimens: a clutch of gloamtoads from the deep marsh, where the biggest ones sit. The smuggler has not understood how hard they are to find in the fog, or that the dragon's less patient servants hunt the same stretch of marsh.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

@@ -2,7 +2,7 @@
 id: "4209"
 name: "Drifting Isles"
 entityType: region
-blurb: "Islands that are literally adrift, carried on a combination of currents and magic."
+blurb: "An archipelago of moving islands, carried by magical currents and seasonal tides."
 coordinates: [61, 216]
 zoomLevel: 3
 tags: ["archipelago"]
@@ -21,8 +21,10 @@ review:
   action: keep
   notes: "Rewrote 4-sentence stub into 3-paragraph entry. Para 1: drifting/submerged island mechanics and navigation hazard; Para 2: Swordsmen tribal culture and sacred swordfish bond; Para 3: Swordsmen pilot trade economy. Preserved all original facts, expanded both leads per worklist."
 ---
-The Drifting Isles are what their name promises: a loose archipelago of landmasses that move. Carried by a combination of deep magical currents and seasonal tides, the islands shift position over weeks and months, making accurate charts nearly impossible. Most dangerous are the islands that lie just beneath the surface—invisible from a ship's deck, shallow enough to rip away a keel. Experienced captains rely on local knowledge, purpose-drawn charts updated after each major shift, and navigational magic to read the current's intent. Novice sailors attempting the crossing rarely complete it; the waters between Sheîr to the northeast and Istokos to the southeast see regular wreck recoveries after storms push the islands out of their expected positions.
+The Drifting Isles are a loose archipelago whose islands move. Deep magical currents and seasonal tides carry them to new positions over weeks and months, so an accurate chart is nearly impossible to make. The most dangerous islands lie just beneath the surface, where a lookout on deck cannot see them and a passing ship can tear its keel off on the rock.
 
-The Swordsmen are the people shaped by this landscape. A tribal culture who have lived among the moving islands for generations, they build no permanent settlements—instead following the islands as they drift and making camp on whatever landmasses are stable at a given time. Their name comes from twin bonds: mastery of the sword, and a sacred affinity with the swordfish that inhabit these waters. Swordsmen treat the swordfish as partners, not prey. The fish swim alongside their canoes as scouts, signaling submerged hazards and incoming crosscurrents; in return, the Swordsmen drive away sharks and protect spawning grounds. A Swordsman who harms a swordfish is cast out from the tribe.
+Experienced captains use local knowledge and magic that tells them where the currents are heading. They also buy charts made for the crossing, which are redrawn after each major shift. Novice sailors who attempt it rarely reach the other side. Storms push the islands out of their expected positions, and afterward wrecks are regularly recovered from the waters between Sheîr to the northeast and Istokos to the southeast.
 
-The Swordsmen trade navigation through the archipelago to passing ships, and most of those ships are Drachma. The seafaring humans crew the merchantmen and pirate craft that work every western channel, and a Drachma captain who values his keel hires a Swordsman pilot rather than trust a chart the islands have already outrun. A Swordsman pilot is the surest way across the Drifting Isles, and they name their price in iron.
+The Swordsmen are a tribal people who have lived among the moving islands for generations. They build no permanent settlements. They follow the islands as they drift and camp on whichever ones are stable at the time. Their name refers both to their mastery of the sword and to their sacred bond with the swordfish of these waters, which they treat as partners. The fish swim alongside their canoes as scouts and warn them of submerged hazards and incoming crosscurrents. In return, the Swordsmen drive away sharks and protect the swordfish's spawning grounds. A Swordsman who harms a swordfish is cast out of the tribe.
+
+Swordsmen also work as pilots for passing ships, and they ask to be paid in iron. Most of their customers are Drachma, the seafaring humans who crew merchant and pirate ships in every western channel. The islands may have moved since a captain's chart was drawn, so a Drachma captain who wants to keep his ship hires a Swordsman. There is no safer way to cross the Drifting Isles.

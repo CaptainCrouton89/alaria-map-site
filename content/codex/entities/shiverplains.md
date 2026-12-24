@@ -2,7 +2,7 @@
 id: "759"
 name: "Shiverplains"
 entityType: region
-blurb: "The Shiverplains stretch across the central interior, a vast grassland that gets its name from the way the wind makes the tall grass ripple in…"
+blurb: "A wide grassland in the central interior where dozens of Scalawag goblin broods fight each other and raid their neighbors."
 coordinates: [246, 238]
 zoomLevel: 4
 tags: ["plains", "region"]
@@ -22,30 +22,34 @@ review:
   action: keep
   notes: "Coherent on-theme Scalawag-goblin grassland lore. Geography matches map: Bygone Hills NE (470), Jinxz Plains S/SE (624), Azawahasi/Plains of Eregnar E (752), Eloweir NW (no entity pin). Sachi Plains = northern section (Sarih Plains 755 pin). No member settlement pins (semi-permanent camps, none placed)."
 ---
-The Shiverplains stretch across the central interior, a vast grassland that gets its name from the way the wind makes the tall grass ripple in waves that look like shivering. It's Scalawag goblin territory—dozens of broods spread across the plains, fighting each other, raiding neighbors, and generally creating chaos.
+The Shiverplains are a vast grassland in the central interior, with Glidwyn Forest to the north, the Glass Forest to the southwest, and the Elephant Groves to the south. The name comes from the tall grass, which ripples in the wind as if the ground were shivering. Dozens of Scalawag goblin broods live here. They fight each other over land and food, and they raid the peoples on their borders.
 
-#### The Scalawag Broods
+### The Scalawag broods
 
-The goblins of the Shiverplains are classic Scalawags—mischievous, impulsive, and up-to-no-good in ways that can be either amusing or deadly depending on your perspective. Each brood follows a single lineage, with hundreds of half-siblings living together under their brood-father's guidance.
+Each brood is a single lineage: hundreds of half-siblings who live together under the brood-father who sired them. The goblins are mischievous and impulsive. Some of what they do is funny to outsiders, and some of it gets people killed.
 
-The broods compete constantly. Territory, resources, pride—any excuse for a fight will do. These conflicts rarely produce lasting victories; a brood that loses ground one season will raid it back the next. The plains have been in perpetual low-grade warfare for as long as anyone can remember.
+The broods fight over territory, resources, and wounded pride. A brood that loses ground one season usually raids it back the next, so few victories last. This fighting has gone on for as long as anyone can remember.
 
-#### Relations with Neighbors
+### Life on the Shiverplains
 
-The Shiverplains goblins raid in every direction. Eloweir settlements to the northwest get hit occasionally—the elves retaliate efficiently, but the goblins don't learn or don't care. The Bygone Hills to the northeast are avoided; too many goblins have walked in and never returned.
+The goblins live in semi-permanent camps. A brood may stay in one place for a season or for a generation. It moves when food and materials run short, or when a bigger brood drives it out.
 
-The Jinxz Plains to the south are enemy territory—different broods, different rivalries, same chaos. The border between Shiverplains and Jinxz is a constant low-grade war zone, though "border" implies more organization than actually exists.
+The goblins hunt the animals of the plains, gather wild plants, and steal whatever else they can from their neighbors. They admire cleverness most, then audacity, then loyalty to brood-mates. A goblin who steals a rival brood's best weapon and escapes laughing is celebrated at home. One who dies in the attempt gets a brief commemoration, and another goblin takes over their place in the brood. Most goblins here die young, and it does not seem to trouble them.
 
-The Sharabha of Azawahasi to the east are occasionally targets, but the lion-folk are dangerous enough that most broods think twice. Raids happen, but they're less frequent than the inter-goblin fighting.
+### The Sarih Plains
 
-#### The Sachi Plains
+The northwestern part of the grassland is called the Sarih Plains. It lies closest to the Eloweir, the sea elves of Eloesi, and its broods deal with outsiders more than any others. They trade with their neighbors at some times and raid them at others, and peace rarely lasts long.
 
-The northern section of the Shiverplains, sometimes called the Sachi Plains, lies closest to Eloweir territory. The broods here have the most contact with outsiders—sometimes trading, sometimes raiding, rarely peaceful for long.
+### Relations with neighbors
 
-#### Life on the Shiverplains
+The Shiverplains broods occasionally raid Eloweir settlements to the northwest. The elves strike back quickly and effectively, but the raids continue.
 
-Goblin settlements on the plains are semi-permanent camps rather than fixed towns. A brood might stay in one location for a season or a generation, then move when resources thin out or a bigger brood pushes them away.
+The Jinxz Plains to the southeast belong to other Scalawag broods, who have rivalries of their own. The Shiverplains broods treat them as enemies, and small raids cross between the two grasslands all the time. No one has ever fixed a border there.
 
-The goblins hunt the plains animals, gather what grows, and supplement with whatever they can steal from neighbors. Their culture values cleverness, audacity, and loyalty to brood-mates—in that order. A goblin who can steal a rival brood's best weapon and escape laughing is celebrated; one who dies trying is commemorated briefly and then replaced.
+To the east is Azawahasi, the homeland of the lion-folk called the Sharabha. Most broods think twice before raiding people that dangerous. A few still try it, though far less often than they attack other goblins.
 
-Life expectancy is short. The goblins don't seem to mind.
+The broods stay out of the Bygone Hills to the northeast, because too many goblins have walked in and never returned. The cause is Eidlsandres, a hidden gnome city whose illusions lead intruders astray. The goblins do not know it is there.
+
+<!-- author-notes -->
+- The northern section was called the "Sachi Plains" here. The painted map and the page for pin 755 both read "Sarih Plains," so the name was corrected. The map letters it northwest of the Shiverplains, beside the Eloesi border, so "northern" became "northwestern."
+- The Jinxz Plains were placed to the south. The map letters them to the southeast, which matches the border note in this page's frontmatter.

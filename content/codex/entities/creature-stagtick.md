@@ -15,11 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A Stagtick is a seed that learned to ride. It waits in the Wildwood undergrowth on barbed legs and springs — a clean twenty-foot leap onto a passing deer or boar or unlucky traveler — then sets its mouthparts and drinks, slow and patient, riding the host for days and dropping off fat to digest before it leaps again. A single one is a nuisance and a fever. The danger is that it is also a planting: a creature that dies still carrying a latched Stagtick sprouts a pale sapling from the wound over the following days, and the next clutch of ticks comes off that sapling. So they follow the grazers, and the grazers follow the green, and the Wildwood seeds itself in the carcasses of the things it feeds. Pull the tick before the end, or burn the body after, and that one line of them stops there.
+A Stagtick is the seed of a Wildwood tree, and it lives as a tick until it can sprout. It waits in the undergrowth on barbed legs and leaps up to twenty feet onto a passing deer, boar or traveler. Then it sets its mouthparts and drinks slowly, riding the host for days. When it is full it drops off to digest, and later it leaps onto another animal.
+
+One Stagtick is a nuisance that leaves its host with a fever. The greater danger comes if the host dies with the tick still latched on. Over the following days a pale sapling sprouts from the wound, and the next clutch of ticks comes off that sapling. Stagticks spread as far as the Wildwood's grazers wander, because new saplings grow only where an infested animal has died. Pulling the tick off before the host dies prevents the sapling, and so does burning the body afterward.
 
 ### Hooks
 
-*The herd that won't fatten.* A Westwilds drover is losing beasts on the Wildwood margins — animals that waste and then drop, each carcass left with a strange pale sapling growing out of it — and he wants the cause found before his whole herd thins. The cause is a bad year for Stagticks off the wood's edge, and the fix is unglamorous and grim: find the parent saplings the clutches are coming off and burn them, which means going a little way into the Wildwood, which the drover will not do himself.
+*The herd that won't fatten.* A Westwilds drover is losing beasts on the margins of the Wildwood. The animals waste away and drop, and a pale sapling grows out of each carcass. He wants the cause found before he loses the rest of the herd. It is a bad year for Stagticks along the edge of the wood, and the way to stop them is to find the parent saplings that the clutches are coming off and burn them. Those saplings are a little way inside the Wildwood, and the drover will not go in himself.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

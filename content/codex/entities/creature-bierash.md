@@ -2,7 +2,7 @@
 id: "creature-bierash"
 name: "Bierash"
 entityType: creature
-blurb: "A scavenger that lies still as a heap of grave-ash, then gorges on the cold grace pilgrims leave when they die short of the seam."
+blurb: "A scavenger that passes for a heap of pyre ash and eats the blessings left by pilgrims who died short of the Palace of Light."
 tags: ["creature", "light", "scavenger", "lurker"]
 weight: standard
 atmosphere: cursed
@@ -15,25 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A bierash is a scavenger that lies down among the dead and waits to be taken for the ash they were burned on. Where the high passes give out onto the lower approaches of the Palace of Light's road, the bodies of pilgrims who died short are gathered and burned — by the way-wardens, who cannot carry them up and will not leave them for the crows — and the cold grace those pilgrims carried does not all go up with the smoke. Some settles. It sinks into the ash and the scorched ground and lies there, a spent blessing nobody collected, and the bierash is the thing that grew up to eat it.
+A bierash is a scavenger that disguises itself as a heap of pyre ash and feeds on the blessings dead pilgrims leave behind. It lives on the road to the Palace of Light, at the cold foot of the high passes. Pilgrims on that road carry grace with them, light taken at the way-shrines and bound into a cord or a lantern when they make their vows. Many die before they reach the top. The way-wardens cannot carry the bodies up and will not leave them for the crows, so they gather them on the lower approaches and burn them.
+
+The fire does not destroy all of the grace. Some of it sinks into the ash and the scorched ground and stays there, and the bierash eats it.
 
 ### How it feeds
 
-The bierash is built to be overlooked. It is a low gray bulk, ash-colored and ash-textured, and when it draws its limbs in and stops it is a heap of pyre-leavings and nothing more, down to the cold of it and the way the wind takes grit off its back. It can hold that stillness for days. What it waits for is not prey exactly — it is a scavenger, and most of what it takes is already dead or nearly so. It takes the cold residue out of the burn-grounds first. It takes the wanshrifts that drop off their pilgrims swollen and sluggish, easy gleanings. It takes the pipfallow that come to graze the same scattered grace, snapping them out of the air when they drift too low over what they mistook for a safe heap. Anything living that comes to dig through the ash — a grave-robber after a pilgrim's rings, a starving man after nothing in particular — it takes too, and those are the deaths that get it noticed, because a bierash that has held still for a week strikes like the ground itself opening.
+A bierash is a low gray bulk, larger than a person, with a hide the color and texture of ash. When it draws in its limbs and stops moving, it looks like one more heap left over from a pyre. It is as cold as old ash to the touch, and the wind blows grit off its back. It can lie like this for days.
 
-It does not hunt up the road toward the living. It has no need. The road delivers the dead to its end of it, season after season, and the bierash sits at the bottom of the failed ascent and lets the failure come down to it.
+Most of what it eats is already dead or nearly so. It starts with the cold grace in the burn-ground itself. It also eats wanshrifts, the fist-sized parasites that drink the light from a failing pilgrim's cord, because they drop off swollen and slow and are easy to catch. Pipfallow come to graze on the same grace, and the bierash snaps them out of the air when they fly too low over what they take for a safe heap.
 
-### The cold it carries
+It will also take any living person who comes to dig in the ash, such as a grave-robber after a pilgrim's rings or a starving man looking for anything at all. A bierash that has not moved for a week can strike without warning, and to the victim it seems that the ground has opened. These killings are usually how people find out that a burn-ground has a bierash in it.
 
-Everything a bierash eats, it renders. The scavenged grace does not feed it the way meat feeds a beast; it banks, packed into a crop that swells over years into a dense cold mass, a lump of distilled blessing gone gray and heavy and quiet. A bierash that has fed a long time carries a fortune in it, and that is the thing that gets bierashes killed, because the rendered grace is the find — a concentrate of the same oath-light the sun-churches spend their lives gathering by the thimbleful, and the Order of the Aureate Eye would pay in titles for a clean lump of it.
+It never hunts up the road toward living travelers. Pilgrims die in the passes season after season, and the way-wardens bring the bodies down to where it lies.
 
-The catch is in the getting. Kill a bierash and the crop ruptures, and the rendered grace comes out all at once: a hard cold flare that blinds and sears whatever stands too close, the whole bank of it discharging in the instant the thing that held it dies. What survives the flare is worth the trouble — a cooled nugget of slagged blessing, inert now, harvestable, the only concentrated grace anyone can get without a leyline and a lifetime. Hunters who know the creature kill it from a distance and behind cover and wait for the light to finish before they come for what is left. Hunters who do not know it kill it up close, once.
+### The grace in its crop
+
+A bierash stores the grace it eats in its crop, a pouch in its throat. Over years the crop swells into a cold, dense mass of gray, concentrated blessing. This is the same oath-light that the sun-churches spend their lives gathering by the thimbleful, and an old bierash carries a fortune in it. The Order of the Aureate Eye, which holds the Palace, would grant titles in exchange for a clean lump. People hunt bierashes for what is in the crop.
+
+When a bierash dies, its crop ruptures and releases the stored grace all at once in a cold flare that blinds and sears anyone standing too close. A cooled nugget of slagged blessing is left behind. It is inert and safe to pick up, and it is the only concentrated grace a person can get without a leyline and a lifetime of work.
+
+Hunters who know about the flare kill the bierash from a distance, behind cover, and wait for the light to fade before they go in for the nugget. Hunters who do not know about it attack at close range and are caught in it, which is often fatal.
 
 ### Hooks
 
-*The assayer's commission.* A factor for one of the sun-churches has worked out what a bierash carries and wants three of them taken and their crops rendered, quietly, before the Order of the Aureate Eye realizes the burn-grounds below the Palace are growing a cash crop. The commission pays well and says nothing about the flare, because the factor has lost two crews already and would rather hire a third than explain why.
+*The assayer's commission.* A factor for one of the sun-churches has worked out what a bierash carries. He wants three of them killed and the grace from their crops brought to him, quietly, before the Order of the Aureate Eye realizes what is growing in the burn-grounds below the Palace. The commission pays well and does not mention the flare. The factor has already lost two crews to it, and he would rather hire a third than explain what happened to them.
 
-*The heap that moved.* A way-warden's apprentice swears the pyre-heap she tends at the foot of the pass sat twelve feet further down the slope this morning than she left it, and that the dead she stacked on it are gone. She is right on both counts. A bierash has settled into her burn-ground and is working through the season's stacked pilgrims, and the next thing it will take is the apprentice, who keeps coming back alone to count a heap that keeps coming up short.
+*The heap that moved.* A way-warden's apprentice tends a pyre-heap at the foot of the pass. She swears that this morning it sat twelve feet farther down the slope than where she left it, and that the dead she had stacked on it are gone. She is right on both counts. A bierash has settled into her burn-ground and is eating its way through the season's stacked pilgrims. She keeps going back alone to count the bodies, and she is the next thing it will take.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

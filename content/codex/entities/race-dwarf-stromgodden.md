@@ -3,7 +3,7 @@ id: "race-dwarf-stromgodden"
 name: "Strømgodden"
 entityType: race
 entityCategory: culture
-blurb: "Battle-devoted dwarves of Trømgar whose spiked armor turns their bodies into weapons; glorious combat is a sacred offering and rite of passage."
+blurb: "Dwarves of Trømgar who offer combat to their gods. Making the spiked armor that turns their bodies into weapons is a rite of passage."
 aliases: ["Battle Dwarves"]
 tags: ["playable"]
 relations:
@@ -17,10 +17,15 @@ review:
   aiWritten: false
   action: keep
 ---
-The Stromgodden are a people of the dwarf, not a separate lineage — a tradition-bound community whose distinction is cultural, not biological. The Strømgodden have forged a culture around sacrifice, fury, and glorious combat, developing unique armor embedded with spikes and blades that turns their very bodies into weapons. This signature spiked armor is crafted through ancient techniques passed down through generations, with each piece custom-fitted to its wearer and considered a sacred extension of their fighting spirit. Their dangerous fighting style reflects their belief that true honor comes only through risking everything in battle.
+The Strømgodden are dwarves of the same stock as their kin, set apart by their traditions. Their culture is built on sacrifice, fury, and glorious combat, and they are known for armor covered in spikes and blades. A Strømgodden warrior fights by charging and slamming into the enemy, using the whole body as a weapon. The spikes wound the wearer as well as the target. The Strømgodden accept this because they believe a warrior earns true honor only by risking everything in battle.
 
-These battle-scarred dwarves view each conflict as a sacred offering to the gods of war, and their society celebrates those who achieve the most spectacular and dangerous victories. Their settlements in Trømgar are built like fortresses, constantly ready for the next glorious battle. The creation of spiked armor is a rite of passage, with young Strømgodden spending years learning the specialized smithing techniques required. Their ongoing war against Nashua defines their era—a conflict without peace, without surrender, and without end.
+The armor is made with ancient techniques handed down through the generations. Each suit is custom-fitted to its wearer, who treats it as a sacred extension of their own fighting spirit. Making one is a rite of passage, and young Strømgodden spend years learning the specialized smithing it requires.
+
+Every battle is a sacred offering to the gods of war. One of them is [[daemon-tromgodd|Trømgodd]], who counts the wounds a warrior takes from their own armor. The most celebrated Strømgodden are those who win the most spectacular and dangerous victories. Their settlements in [[2974|Trømgar]] are built as fortresses and kept ready for the next battle. They have been at war with the lizardfolk of [[2921|Nashua]] for generations. Neither side has surrendered, and the Strømgodden refuse to make peace because ending the war would mean renouncing their gods.
 
 #### Aspects
 - Glory through sacrifice
 - My armor is my weapon
+
+<!-- author-notes -->
+Prose pass: the blurb called combat itself the rite of passage. The body and `race-dwarf` both say the rite is making the armor, so the blurb now says that. The spikes that wound the wearer come from `tr-mgar` and `daemon-tromgodd`, the charge from the Spiked Charge ability on `race-dwarf`, and the reason for refusing peace from `nashua` and `daemon-tromgodd`.

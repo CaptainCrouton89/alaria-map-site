@@ -2,7 +2,7 @@
 id: "creature-peaklevin"
 name: "Peaklevin"
 entityType: creature
-blurb: "A leyline-born storm-cell that sits on one Shrieking Peak, hurling lightning and hail at whatever climbs into it — wild weather given appetite, not a haunt."
+blurb: "A living storm-cell, born of leyline Air, that stays on one summit of the Shrieking Peaks and attacks climbers with lightning and hail."
 tags: ["creature", "mountain", "wild-elemental", "storm", "shrieking-peaks", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -16,23 +16,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A peaklevin is a storm-cell that has crossed into appetite — a free, leyline-born thing of the high wind and the charge that builds in it, born of the Air strand where it runs strongest along the spine of the Shrieking Peaks, and it turns on whatever climbs into it. Some peaks keep a storm the way other peaks keep snow: in the Shrieking Peaks there are summits where the cloud never fully lifts and never fully breaks — a slate-dark cell of weather that sits on the one mountain, year over year, crackling to itself in clear air on every side, and a traveller who has crossed the range more than once learns the named ones by sight and routes around them without being told why. The cell is alive, and it has the one appetite weather should not have, which is that it notices what climbs into it.
+A peaklevin is a living storm that stays on a single mountain and attacks whatever climbs into it. It is a wild elemental, born from the Air strand of the leylines, which runs strongest along the spine of the Shrieking Peaks. On a few summits in the range there is a slate-dark cloud that never fully lifts or breaks. It sits there year after year, crackling with lightning, while the air on every side of it is clear. Travelers who have crossed the range more than once know these summits by sight and by name. They route around them, often without ever having been told why.
 
 ### What it is made of
 
-A peaklevin has no body to speak of — it is a churning column of black cloud, hail, and grit perhaps the size of a small barn, lit from within by the lightning it is forever making and never quite spending. The charge is the whole of it. It strikes from inside its own cloud, throwing bolts at anything on the summit faster than the eye tracks, and a creature that closes to arm's reach finds the air itself bites: the static standing in the cell discharges into anything that touches it. When it means to clear a slope it wrings the cloud out all at once — a falling sheet of driven hail and stone-grit that hammers a wide circle of the summit and leaves the footing churned and treacherous. It fights at range because it is range; it has nothing else, and it needs nothing else.
+A peaklevin is a churning column of black cloud, hail and grit, perhaps the size of a small barn. It has no solid body. Lightning lights it from within, because it is always building up more charge than it can spend.
 
-### No one inside it
+It throws bolts from inside its cloud at anything on the summit, faster than the eye can follow. Getting close is no safer. The whole cell is full of static, which discharges into anyone who touches it or strikes it at arm's reach.
 
-There is no one inside a peaklevin. No will animates it, no dead person's grief, no bound spirit — it is wild weather that crossed into appetite where the Air strand pools thickest, and magic that detects or commands the dead finds nothing in the cloud to grip. It is a force that happens to bite, and that is the entire horror of it. It can be killed all the same — drive enough charge out of the cell and it scatters to harmless static and a last cold gust off a bare summit, leaving nothing to find, harvest, or lay to rest; a summit cleared of its peaklevin stays clear unless, on the rare worst luck, the Air strand pools that thick again and a new cell begins as a cloud that will not leave.
+When it means to clear a slope, it drops its hail all at once. The hail and stone grit hammer a wide circle of the summit and leave the ground churned and treacherous for anyone trying to cross it.
+
+### Killing one
+
+A peaklevin is wild weather that developed an appetite where the Air strand pools thickest. No dead person or bound spirit is inside it, so magic that detects or commands the dead has no effect.
+
+It can be killed. Once enough charge has been driven out of the cell, it scatters into harmless static and a last cold gust off the bare summit. There is no carcass to harvest and nothing to lay to rest. The summit then stays clear unless the Air strand pools that thickly there again, which is rare. If it does, the first sign of a new peaklevin is a cloud that will not leave.
 
 ### Hooks
 
-*The marked summit.* A waypoint, a shrine, or the only sheltered col on a high crossing sits under a peak that has grown a peaklevin, and the route is now a death sentence in clear weather. The cell can be killed — but it fights from inside a cloud on the worst footing in the range, and getting into bolt-range at all is half the encounter.
+*The marked summit.* A peaklevin has formed on the peak above a high crossing, and below it lies a waypoint, a shrine, or the only sheltered col on the route. Travelers now die there even in clear weather. The peaklevin can be killed, but it fights from inside a cloud on the worst footing in the range, and getting within range of it is half the encounter.
 
-*The clear-air storm.* A party crossing the Shrieking Peaks in flawless weather sees one mountain ahead wearing a cap of black cloud that crackles to itself, and a guide who knows the range will not go near it. A guide who does not know the range is the adventure.
+*The clear-air storm.* A party crossing the Shrieking Peaks in flawless weather sees one mountain ahead wearing a cap of black cloud that crackles to itself. A guide who knows the range will refuse to go near it. A guide who does not know the range will lead the party straight toward it.
 
-*The strand that pools.* A summit long known to be safe has begun to hold a cloud, and the herders below have noticed. A spring rockfall stripped the shale cap off a leyline vent on the ridge, and the exposed cut now hisses in clear weather — the new cell is the visible part of a larger kink in the Air strand.
+*The strand that pools.* A summit long known to be safe has begun to hold a cloud, and the herders below have noticed. In spring a rockfall stripped the shale cap off a leyline vent on the ridge, and the exposed cut now hisses in clear weather. The new peaklevin is the visible part of a larger kink in the Air strand.
 
 <!-- author-notes -->
 GM answers:

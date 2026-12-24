@@ -2,7 +2,7 @@
 id: "creature-wellwidow"
 name: "Wellwidow"
 entityType: creature
-blurb: "An aberration that no longer hunts — it lies buried at the desert's only oasis and lets thirst deliver every meal to the water."
+blurb: "An aberration buried under the spring at Benshu's Promise, the desert's only oasis, where it drowns travelers who kneel to drink."
 tags: ["creature", "desert", "aberration", "oasis", "ambush"]
 weight: standard
 atmosphere: cursed
@@ -15,27 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A wellwidow has given up the hunt, and that is the whole horror of it. Somewhere in its long settling at the only water for a hard distance it worked out the one law the deep waste enforces without exception: everything that lives out there has to drink, and there is one place to do it. So it stopped chasing. It sank itself into the wet sand and the root-mat under the spring at Benshu's Promise, folded its reach down into the cool dark below the waterline, and let the desert become its hunting party. The sphinx that guards the oasis guards the surface and the rite of approach. The wellwidow is under the rite, and it has all the time in the world.
+A wellwidow is an aberration that lies buried under a desert spring and drowns the people and animals that come to drink from it. It used to chase its prey. Then it settled at Benshu's Promise, the only water for a long, hard distance in any direction, and worked out that everything living in the deep waste would have to come there sooner or later. It dug itself into the wet sand and matted roots beneath the spring, folded its limbs into the cool dark below the waterline, and has waited there ever since.
 
-It is an aberration, not a beast of the dunes — a low broad mass of grey gristle and folded tendril that takes the shape of the basin it grew into, ringed with feeding-arms that lie slack under the silt until something puts its mouth to the water. It does not need to see. It feels the waste through the sand: the far footfall of a thing that has run out of water and turned, finally, toward the one place left, and then the small private moment when a parched animal or a parched person kneels and reaches down to the cool of the spring and is, for that moment, entirely off its guard. That is the moment the arms come up.
+The oasis already has a guardian. A sphinx watches the surface and makes every traveler complete a rite, answering its questions, before they may drink. The wellwidow lies below all this, and a traveler who has satisfied the sphinx can still be taken at the water's edge.
 
-### What the water costs
+The creature is a low, broad mass of grey gristle and folded tendrils, and it has grown to fit the shape of the basin it lies in. Feeding-arms ring its body and rest slack under the silt until something puts its mouth to the water. It hunts by touch and has no need to see. Through the sand it can feel the distant footsteps of a traveler who has run out of water and turned toward the oasis. It feels the same traveler kneel and reach down into the spring, and because a person doing that is off guard, that is when the arms come up.
 
-The kill is quiet and it is fast and it happens below the surface where the rest of a caravan, twenty feet back and minding the camels, sees only that someone who went to fill the skins has not come back up. A wellwidow takes the drinker down into the sucking dark under the spring, holds it there in a knot of tendrils against every effort to climb out, and drowns it in the water it came a week of waste to reach. Then it lets the body go to the deep silt where its slow digestion will not foul the spring — because the wellwidow has worked this out too: foul the only water and the drinkers stop coming. So the spring at Benshu's Promise stays sweet and clear and safe to every test, and goes on drawing every thirsty thing in the waste toward the one mouth that is also a mouth.
+### How it kills
 
-### The arithmetic of the only water
+The kill is fast and quiet, and it happens underwater. The rest of the caravan may be only twenty feet back, minding the camels. All they see is that someone who went to fill the waterskins has not come back up. The wellwidow pulls its victim down into the sucking mud under the spring and holds them in a knot of tendrils, however hard they struggle to climb out, until they drown. Many of them have crossed a week of desert to reach that water.
 
-You cannot avoid a wellwidow by avoiding it, because there is nowhere else to drink. That is its entire defense and it is a complete one. A predator that holds a trail can be gone around; a predator that holds the one well in a two-hundred-mile waste holds everyone who enters that waste, and it knows it, which is why it never overreaches. It takes one from a caravan and lets the rest fill their skins in terror and leave, because a caravan that loses everyone never warns the next one, and a caravan that loses one and flees does the wellwidow's recruiting for it — the route stays known and the well stays famous, and next season's thirsty come anyway, because the alternative to the wellwidow's water is no water. It does not want the waste empty. It wants the waste thirsty and the well famous.
+It then lets the body sink into the deep silt, where it can digest the meal slowly without fouling the spring. The wellwidow does this on purpose, because it understands that nobody would come to drink bad water. The spring at Benshu's Promise stays sweet and clear and passes every test a careful traveler knows, so testing the water gives no warning of what lives under it.
 
-This is not the cisternback's trick, and the two should not be confused by anyone planning a crossing. A cisternback herd carries its own water in its humps and walls up horn-out in the open dunes; it is prey, and it never comes near the oasis. The wellwidow is the reason the oasis is the only option — it is what waits where the cisternback would never go.
+### Why caravans keep coming
+
+A caravan can go around a predator that holds a trail. The wellwidow holds the one well in a two-hundred-mile waste, and anyone who enters that waste has to drink there. Knowing where it lives does not help much when the nearest other water is too far to reach.
+
+The wellwidow protects this arrangement by taking only one victim from a caravan. It lets the others fill their skins in terror and leave. If it killed them all, no one would carry word of the well back to the next caravan, and in time the route might be forgotten. Survivors keep the route known and the well famous. Travelers come again the next season even when they have heard the stories, because the only alternative is to cross with no water at all.
+
+The wellwidow does not feed on cisternbacks. These horned grazers carry their own water in their humps and stay out in the open dunes, where a threatened herd forms a ring with its horns facing outward. They never come near the oasis. A caravan that follows a herd in the hope of finding water will not be led to the spring.
 
 ### Hooks
 
-*The one who didn't come back up.* A caravan reaches a far town short one outrider, who went to the spring at Benshu's Promise to fill the skins at dusk and simply never surfaced, and the survivors are split between grief and the certainty that he robbed them and ran into the dark. Whoever rides back to learn the truth is riding to the one water in the waste, where the thing under the spring has already learned the rhythm of people kneeling to drink.
+*The one who didn't come back up.* A caravan reaches a far town short one outrider. He went to the spring at Benshu's Promise at dusk to fill the skins and never returned. Some of the survivors are grieving, and others are certain that he robbed them and ran off into the dark. Anyone who rides back to learn the truth will need to drink at the same spring, and the wellwidow under it knows how people move when they kneel at the water.
 
-*The sphinx's silence.* The sphinx that guards Benshu's Promise sets a rite of approach and exacts its toll, and it has guarded the oasis for an age, and it has never once mentioned the thing in the water below its feet — whether because the rite predates the wellwidow, or because a guardian of the only mercy in a waste has made a quiet peace with what the mercy costs, is a question worth the asking and dangerous to ask.
+*The sphinx's silence.* The sphinx has guarded Benshu's Promise for an age, setting its rite and exacting its toll, and it has never once mentioned the creature in the water below its feet. The rite may be older than the wellwidow. The sphinx may also have decided to accept the deaths as the price of keeping the oasis open. The characters can ask it, but questioning the sphinx about this is dangerous.
 
-*Poison the well.* A desert lord at war with the trade that crosses his waste has learned what lives under Benshu's Promise and means to feed it — to drive his rival's caravans onto the route and let the only water do the killing, deniably, for as long as the spring stays sweet. Breaking that arrangement means either ending the wellwidow, which reopens the waste to him by other means, or exposing a scheme that several powerful people would rather keep buried with the bodies in the silt.
+*Poison the well.* A desert lord is at war with the traders who cross his waste, and he has learned what lives under Benshu's Promise. He means to drive his rival's caravans onto the route so that the wellwidow does his killing for him. He can deny any part in it for as long as the spring stays sweet. The characters could stop him by killing the wellwidow, but that would open the waste to him by other means. They could also expose the scheme, which several powerful people would rather keep buried in the silt with the bodies.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

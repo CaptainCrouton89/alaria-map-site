@@ -3,7 +3,7 @@ id: "race-elf-gamori"
 name: "Gamori"
 entityType: race
 entityCategory: culture
-blurb: "Nocturnal jungle elves who ride giant bats on territorial raids; matriarchal moon-worshippers who have rejected civilization for canopy savagery."
+blurb: "Nocturnal jungle elves who ride giant bats on territorial raids; matriarchal moon-worshippers who have rejected civilization and live wild in the canopy."
 aliases: ["Jungle Elf"]
 tags: ["playable"]
 relations:
@@ -15,23 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-The Gamori are a people of the elf, not a separate lineage — a group defined by cultural tradition, not a split in ancestry. The Gamori are brutally wild elves who have rejected civilization for the savagery of the deep jungle. With wild, tangled hair and senses trained to a razor edge by a lifetime of hunting in the dark, they are the terrors of the canopy. They have formed a symbiotic bond with giant jungle bats, riding them through the night skies on raids against any who dare encroach on their territory.
+The Gamori are jungle elves who hunt by night and ride giant bats. They share their ancestry with every other elf, and their traditions are what make them a separate people. They have rejected civilization to live wild and brutal lives in the deep jungle. Their hair is wild and tangled, and a lifetime of hunting in the dark has made their senses razor-sharp. Gamori and giant jungle bats depend on each other. Riders take the bats out through the night sky to raid anyone who encroaches on Gamori territory.
 
-They are nocturnal hunters who fear the burning sun and worship the moon and the darkness beneath the trees. Their society is matriarchal and fiercely territorial, with each tribe controlling vast swaths of jungle that they patrol from above. To outsiders, the Gamori seem like savage monsters, but among themselves they maintain complex social bonds and oral traditions passed down through generations of moonlit gatherings.
+The Gamori fear the burning sun, and they worship the moon and the darkness beneath the trees. Their society is matriarchal and fiercely territorial. Each tribe controls a vast stretch of jungle and patrols it from above. Outsiders who meet them on a raid take them for savage monsters. Among themselves they keep complex social bonds, and they pass their oral traditions from one generation to the next at moonlit gatherings.
 
-The Gamori arrived in L'Coth D'hari at an unknown point in the early Third Eon, finding the peninsula already inhabited by the ancient druid Thorne. They reached an accommodation with this entity that persists to this day, the terms of which they do not discuss with outsiders.
+The Gamori arrived on the peninsula of [[1817|L'Coth D'hari]] early in the Third Eon, though the exact date is unknown. The ancient druid [[person-thorne|Thorne]] was already living there. The Gamori reached an agreement with the druid that still holds today, and they do not discuss its terms with outsiders.
 
-### Body Modification as History
+### Body modification as history
 
-Gamori identity is carved into flesh. Scarification, bone-shaping, implantation of natural materials (thorns, stones, shells), extensive tattooing, and piercing all mark status, achievement, and spiritual growth. Crucially, this is their primary form of record-keeping: important events are literally inscribed on skin and passed down through generations of modification. A Gamori's body tells their full history. Eye modifications are common among spiritually advanced Gamori—pupils altered to resemble predator animals, sclera darkened, irises artificially multicolored.
+The Gamori keep their history on their bodies. They scar and tattoo their skin, pierce it, reshape their bones, and implant thorns, stones, and shells. Each mark records status, an achievement, or spiritual growth, so a Gamori's full history can be read from their body. This is also how the people as a whole keep records. Important events are inscribed on skin, and each generation carries them forward in its own modifications.
 
-### The Sacred Hunt
+Spiritually advanced Gamori often alter their eyes. Some reshape their pupils to resemble those of a predator, darken the whites, or color their irises in several artificial shades.
 
-The Gamori believe that consuming what you kill transfers its strength and spirit to you, and that different prey grants different qualities. Children learn to track and kill before they learn other skills. The greatest hunters become living repositories of accumulated power.
+### The sacred hunt
+
+The Gamori believe that when they eat what they have killed, its strength and spirit pass into them, and that different prey grants different qualities. Children learn to track and kill before they learn any other skill. The greatest hunters are believed to hold the power of everything they have killed and eaten.
 
 ### Trade
 
-Trade occurs reluctantly through intermediaries—usually at Urzula or the edges of Gamori territory. They have no interest in outside politics.
+The Gamori trade reluctantly and through intermediaries, usually at [[nation-urzula|Urzula]] or at the edges of their own territory. They have no interest in outside politics.
 
 #### Aspects
 - Rider of the night sky

@@ -2,7 +2,7 @@
 id: "creature-shardwarden"
 name: "Shardwarden"
 entityType: creature
-blurb: "A shard-glass automaton the wind buries and uncovers, still walking a dead patrol across the glass-waste whenever cleared sand lets its lenses see."
+blurb: "A man-high glass automaton that lies buried until wind clears its lenses, then patrols the perimeter of a structure lost under the sand."
 tags: ["creature", "desert", "construct", "glass"]
 weight: minor
 atmosphere: ancient
@@ -15,21 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-Buried, a shardwarden is just a seam of green-black glass in the shard-waste, indistinguishable from the million other shards of the Desert of One Million Shards until the wind that buried it uncovers it again. It is an automaton, old past dating, cast in fused desert-glass by whatever order belonged to Asha's long-dead age — a man-high figure of welded panes and counterweighted glass limbs, with two clear lenses set where eyes would be. Sand chokes those lenses for years at a stretch and it lies dormant, a statue under a dune. Then a season of hard wind scours the dune away, light reaches the lenses, and the shardwarden stands up and resumes a patrol whose purpose died with the people who set it.
+A shardwarden is an automaton of green-black glass that patrols the Desert of One Million Shards, guarding a structure that is no longer there. It stands as tall as a man, with a body of welded panes, counterweighted glass limbs, and two clear lenses where eyes would be. Its makers lived in the age of Asha, the dead daemon of deserts and wastes, and they cast it from fused desert-glass. Nobody can date it more closely than that.
+
+It can only move while its lenses are clear. When sand covers them it goes dormant, sometimes for years at a stretch, and a buried shardwarden looks like one more seam of glass among the desert's shards. Then a season of hard wind scours the dune away. Light reaches the lenses, and the shardwarden stands up and goes back to its patrol.
 
 ### The order it still keeps
 
-It is keeping a perimeter. You can watch it walk one: a slow rectangle, or an arc around nothing, pacing the bounds of a structure that the shard-waste swallowed so long ago there is not a footing-stone left to show it ever stood. The shardwarden does not know the wall is gone. Inside that invisible boundary it tolerates nothing — it turns toward anything that crosses the line, advances on its slow counterweighted stride, and brings a glass fist down with enough mass to stave in a man, then turns back to its pacing as if a chore has been completed. It does not pursue past the bound. Step back over the line it is patrolling and it loses interest entirely, because the order was to hold the perimeter, not to hunt, and it has only ever had the one order.
+The shardwarden was ordered to hold a perimeter, and it has never been given another order. It walks the bounds of the structure it guarded, usually a slow rectangle, sometimes an arc around empty ground. The desert swallowed that structure so long ago that not even a footing-stone shows on the surface. The shardwarden does not know the wall is gone.
 
-It is not the forge-cast sentry still keeping a door that is still standing, and it is not the deep-road engine grinding out a road no one needs. Both of those hold a post that outlived them. The shardwarden's post did not: the structure it rings is gone under the sand, and the line it walks is one nothing marks but its own feet, on a waste of green glass it is built from and the wind alone decides to show.
+It attacks anything that crosses the line. It turns toward the intruder, advances at a slow, heavy stride, and swings a glass fist with enough mass to stave in a man's chest. Once the intruder is dead or gone, it returns to its pacing. It never pursues past the perimeter, so anyone who steps back over the line is safe and can watch it walk away. The difficulty is finding the line, because nothing marks it except the shardwarden's own tracks.
 
-Glass is its strength and its flaw both. The fused panes shrug off a blade and turn a spear, but they ring, and a hard enough concussion, a war-hammer's swing or a thunder-working, finds the stress already in old desert-glass and runs a crack through a limb or a lens. Blind it by fouling the lenses and it stops mid-stride and waits, patient as the dune, for the sand to clear again.
+### Fighting one
+
+Blades skid off the fused panes, and spears glance aside. Concussion works much better. Old desert-glass is already under stress, and a hard swing from a war-hammer or a thunder spell can run a crack through a limb or a lens.
+
+A party can also stop one without breaking it. If its lenses are fouled, it halts in mid-stride and stays there until they are clear again.
 
 ### Hooks
 
-*The thing that guards nothing.* A surveyor mapping the Desert of One Million Shards for a salvage charter reports a glass figure pacing a clean rectangle in the open waste, attacking anyone who steps inside it and ignoring anyone who steps out — and the rectangle is exactly the footprint of something that is no longer there. Whatever the shardwarden was set to guard may still be under the sand inside its line, or the line may be all that is left.
+*The thing that guards nothing.* A surveyor mapping the Desert of One Million Shards for a salvage charter reports a glass figure pacing a clean rectangle in the open waste. It attacks anyone who steps inside and ignores anyone who steps out. The rectangle is the exact footprint of a vanished structure, and whatever the shardwarden was set to guard may still be under the sand inside it. The charter would have to dig while the shardwarden is on patrol, and it may find that nothing is left.
 
-*Asha's mark.* The same welded-glass sigil sits on the shardwarden's chest-pane and on a buried door three days' ride off, and a patron who has matched the two wants proof they belong to the same vanished work — that the perimeter the construct still walks once ringed whatever the door opens onto. Earning the fee means crossing the shard-waste to a boundary that does not want to be crossed.
+*Asha's mark.* The same welded-glass sigil appears on a shardwarden's chest-pane and on a buried door three days' ride away. A patron who has matched the two wants proof that they belong to the same vanished work, and that the shardwarden's perimeter once ringed whatever the door opens onto. To earn the fee, the party must cross the desert and search inside the line while the shardwarden attacks them for being there.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -45,3 +51,5 @@ DEDUP. The "old construct still executing a dead order" hook overlaps creature-s
 CANON / VOICE. Asha confirmed (daemon-asha.md: domain deserts/wastes, dead Golden-Age cohort). No new cosmology; the "age that set it walking" is left unspecified rather than invented. Voice: definitional opening on the BURIED state (varying the silhouette — opens on what it is when dormant, not on appearance-in-motion), straight quotes, no boldface, no rule-of-three, burstiness. Hook quest-givers unnamed (surveyor, scholar) per the attribution gate.
 
 NAMING. "Shardwarden" — shard (the glass-waste it is of) + warden (it keeps a perimeter). Head -warden at corpus-2 with creature-tithewarden.md (legal under the ≤2 gate; not a banned at-2 head). Grep-clean as a full name; distinct from Wave-5's reserved "Shardscout" (-scout, different head). Ledger-appended (W4-6).
+
+GLASS AND DATING. Asha died about 75,000 years ago, and the Scorching of Clueanda fused the desert's sand into glass around 25,000 BSD, long after. The shardwarden's glass was therefore made by its builders and is older than the shards around it, which agrees with the createdBy note ("before the waste was glass"). The body used to say it was built from the same glass as the waste; that line was removed.

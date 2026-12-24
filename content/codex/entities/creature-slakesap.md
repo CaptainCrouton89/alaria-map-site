@@ -15,19 +15,23 @@ review:
   aiWritten: false
   action: keep
 ---
-A slakesap is a barrel-bodied succulent that hunts the thirsty by smelling like the water they are dying for. It weeps clear beads from the seams of its pads, and the beads throw a sugar-and-spring scent a long way downwind, sweet and wet and exactly what a parched traveler's nose has been straining toward for two days. The scent does the work the plant cannot. Rooted and slow, the slakesap waits for the smell to walk someone in close, and the closer they come the surer they are that there is water here, until they kneel at the beaded pads to drink.
+A slakesap is a barrel-bodied succulent that preys on thirsty travelers by smelling like fresh water. Clear beads of sap weep from the seams of its pads and give off a scent of sugar and spring water that carries a long way downwind. The plant is rooted and cannot chase anything, so it depends on the scent to bring people within reach. Someone who has been short of water for two days will follow the smell, growing surer with every step that there is a spring ahead, and then kneel at the beaded pads to drink.
 
 ### What the drinker gets
 
-The sap is real and it is poison. A mouthful slows the limbs and clouds the head within a minute, and a person already worn down by the crossing goes from kneeling to sprawled before they understand the sweetness was the trap. While they fold, the pads fold too — broad barbed leaves that close over a kneeling body and hook it fast against the trunk. The slakesap has a hard grip and no hurry. It holds what it caught and lets the sap do the rest, drawing the body down over hours into the spongy core, so that a thing rooted in one spot can feed on prey that walked itself in from miles off.
+The sap is poisonous. A mouthful slows the limbs and clouds the head within a minute, and a person already worn down by the crossing collapses before they understand what they drank. As they go down, the plant's broad barbed leaves close over them and hook them against the trunk. The grip is hard to break. Over the following hours the slakesap draws the body into its spongy core and feeds on it. Its prey may have walked in from miles off.
 
-It grows where the thirsty pass and the water is real, which in the deep Kunagi means the rim of Benshu's Promise. The spring there is sweet and famous and held by a wellwidow that drowns the kneeling drinker at the water itself; the slakesap takes the other victim, the one who never reaches the spring because a sweeter smell pulled him off into the scrub first. The lureshuck on the dead grove fishes for wonder and takes the rested and curious. The slakesap fishes for thirst and takes the desperate. Three things wait at the one oasis, and they do not compete, because each works a different weakness in the same arriving caravan.
+### Where it grows
+
+Slakesaps grow near real water, along routes that thirsty people already travel. In the deep Kunagi that means the scrub on the rim of Benshu's Promise, downwind of the spring. A traveler coming in from the dunes can smell the plant before reaching the water, and some turn aside into the scrub and never get to the spring.
+
+Two other predators share the oasis. A wellwidow lives under the spring, which is sweet and famous, and drowns people as they kneel to drink. A lureshuck stands in the dead grove and draws in travelers who have already rested and gone to look at something curious. The slakesap catches the ones who are still desperate for water. All three can feed on the same caravan without competing.
 
 ### Hooks
 
-*The sweet wind on the rim.* A caravan reaches Benshu's Promise intact and drinks safely at the spring, and still loses a drover overnight — gone off into the rim-scrub toward a smell the others half-noticed and dismissed as the oasis itself. He is held in the pads, slowed and sinking but not yet dead. Cut him loose within a day or two and he lives; the rescue is a knife and the nerve to reach into a thing that has already folded over a man.
+*The sweet wind on the rim.* A caravan reaches Benshu's Promise intact and drinks safely at the spring, but loses a drover overnight. He went off into the rim-scrub after a smell that the others half-noticed and took for the oasis itself. A slakesap has him in its pads, slowed and sinking but still alive. If he is cut loose within a day or two, he lives. The rescuers need a knife, and one of them has to reach in among the barbed pads to use it.
 
-*The watered map.* A water-broker selling crossings of the Kunagi has marked a "sweetwater seep" on the dune approach to the oasis, a stop short of the spring where his clients can smell water and rest. The seep is a stand of slakesap. Whether the broker knows, and what he is being paid to route caravans past it, is the rest of the thread.
+*The watered map.* A water-broker who sells crossings of the Kunagi has marked a "sweetwater seep" on the dune approach to the oasis, a stop short of the spring where his clients can smell water and rest. The seep is a stand of slakesap. Someone is paying the broker to route caravans past it. The party can find out who, and whether he knows what grows there.
 
 <!-- author-notes -->
 GM answer / mystery: none hidden — both hooks resolve plainly (the held drover is recoverable within ~1–2 days; the broker's map is the human lever). Resolution beat = (iii) rescue-clock (free the held victim in time). This is the ONLY rescue-clock beat in batch C.

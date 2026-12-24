@@ -2,7 +2,7 @@
 id: "creature-the-deep-maw"
 name: "The Deep Maw"
 entityType: creature
-blurb: "A subterranean megafauna in the deepest Nykthos galleries that drags whole corridors into its jaw-lifted corridor and feeds where light and sound both fail."
+blurb: "A huge eyeless predator in the deepest Nykthos galleries, past the reach of light and sound, that closes a corridor at both ends and swallows whatever is inside."
 tags: ["creature", "cave", "subterranean", "megafauna", "apex"]
 weight: major
 atmosphere: dangerous
@@ -15,39 +15,37 @@ review:
   aiWritten: false
   action: keep
 ---
-The Deep Maw is a cavernous predator without eyes and without sound, a brute that moves by pressure and holds whole corridors closed until it chooses to feed.
+The Deep Maw is a huge, eyeless predator that lives in the deepest galleries of the Caves of Nykthos. It makes no sound. It hunts by lying still in a corridor until something walks in, then closing the way out at both ends and swallowing whatever is trapped between them.
 
-### What it is and where it lives
+### Body and lair
 
-The Deep Maw is a solitary apex lurking in the deepest reaches of the Caves of Nykthos, in places where the canceled leyline has left the dark too thick for anything sighted to survive. It is large enough that its body fills the passage shape, and old miners' maps record it as a natural widening of a gallery because it can hold still for seasons.
+The Deep Maw is mostly a head and a throat, and its jaw can unhinge to the full width of a corridor. The throat is lined with inward-curving teeth and with pits that sense pressure, which is how it follows prey it cannot see. It has no limbs and no tail. Its body is big enough to fill a passage from wall to wall, and it can hold still for seasons at a time. Old miners' maps mark it as a place where the gallery naturally widens.
 
-What it is: a head and a throat that can unhinge to the width of a full corridor, lined with pressure-sensing pits and lined also with teeth that curve inward. It has no tail and no limbs because it does not need them. It waits in a place and the place becomes its body.
+It lives alone, and nothing in the deep galleries preys on it. The leyline that once ran through Nykthos was canceled, and in the lowest passages the dark that followed is too thick for any animal that depends on sight. The Deep Maw needs only pressure to hunt, so it does well there. It never leaves that territory to hunt in the upper galleries.
 
-### How it ends things
+### How it hunts
 
-The Deep Maw hunts by staying still and letting prey read the corridor as safe, then closes every path the prey thought it had out. A group that enters one corridor finds the far end is now the creature's throat. A group that tries to reverse finds the other end closed behind them. It swallows what remains by drawing pressure through the gallery itself, a slow drag-and-pull that takes everything down to a place where pressure ends and the void begins.
+Quakeburrows dig new tunnels through this rock and leave them open behind them. The Deep Maw uses tunnels that already exist. It waits until a group has come far enough into a corridor to think it safe, then blocks both ends with its body. Those who press on find that the far end is now the creature's throat. Those who turn around find the passage behind them closed.
 
-When it has finished feeding, the corridor is empty again. The bodies do not remain, and the signs of what happened do not remain either. Only the pressure-map changes — all the little vibrations of a live canyon vanish, and what was there is gone into the dark below.
+It feeds by drawing pressure through the gallery. The pull is slow, and it drags everything in the corridor down to the depth where the pressure ends and the void begins. Afterward the corridor is open and empty again, with no bodies and no marks of a struggle. The one sign is in the rock. An occupied gallery carries many small vibrations, which miners use to sound its depth, and where the Deep Maw has fed those vibrations are gone.
 
-### What it is not
+The Deep Maw is fully conscious, and it takes care over who gets away. Survivors could mark its corridor on a map or draw competitors to it, so it leaves as few as it can.
 
-The Unmade is a half-erased remnant left behind by a Nilus negation and dims with every year. The Deep Maw is fully alive and fully conscious, and its whole strategy is to keep witnesses and competition off the map by controlling who survives.
+### What people know of it
 
-Quakeburrow breaks stone and creates tunnels that remain open to be crossed. The Deep Maw only uses existing tunnels and closes them by blocking both ends with its body.
+Few people have reported seeing the Deep Maw, because most who reach it die there. The Mez settlements and the Nykthos expeditions share a saying about the place: "The deep galleries are the deep galleries, and you either come back or you don't." The Deep Maw is what they are talking about. The few survivors all describe the same order of events. The corridor went silent first, and then the way out was gone. After that they lost everything else around them.
 
-### Who knows it lives there
+Expeditions that stay in the shallower galleries are mostly safe from it. The danger is to those that push down toward the old ritual chambers and the rumored Lyzine caches, because the Deep Maw's corridor lies among them. A party that keeps searching there will eventually walk into it.
 
-The Mez settlements and the Nykthos expeditions have a saying: the deep galleries are the deep galleries and you either come back or you don't. What they mean is the Maw. Not many people report seeing it because most people who reach it do not come back to report. The ones who do come back say the silence was the warning, and then the way out was gone, and then everything else was gone.
-
-It has a territory, and that territory has boundaries. It does not move from the deepest place, and it does not hunt in the upper galleries. Expeditions that stay in the upper dark, in the shallower reached places, are mostly safe. But expeditions that push for the rumored places around old ritual chambers and the Lyzine caches will eventually find the one corridor that closes from both ends and learn why no one goes back from that decision.
+The depths of Nykthos also hold the Unmade, a half-erased remnant left by the Nilus working that canceled the leyline. The Unmade grows fainter every year. The Deep Maw is a living animal at full strength.
 
 ### Hooks
 
-*The empty gallery that shouldn't be.* An expedition mapped the deep chambers last season, and the maps showed a clear route to a sealed chamber below. The same route this season opens with no resistance and no wildlife traces — nothing living in or around the approach, and no corpses of things that tried. The people who ask why it is empty are the ones who understand what emptied it.
+*The empty gallery that shouldn't be.* Last season an expedition mapped the deep chambers and found a clear route to a sealed chamber below. This season the same route is still open, but nothing lives in it or near it. There are no animal traces and no corpses of anything that tried to get through. The Deep Maw has emptied the route, and the next party to use it needs to work that out before going in.
 
-*The pressure change.* Miners working in mid-deep galleries start noticing the small vibrations they use for depth-sounding are all gone at one level, and that level is moving deeper. The silence is not random: the corridor closes in one place and opens in another, and the map itself changes underfoot.
+*The pressure change.* Miners in the mid-deep galleries sound depth by the small vibrations in the rock. At one level those vibrations have all stopped, and the silent level is moving deeper. The silence follows the Deep Maw, which closes a corridor in one place and opens one in another as it goes, so the miners can no longer trust their maps.
 
-*The expedition that returned too quickly.* A team goes into the deep galleries with food for ten days. They come back in three days, still fed and still loud, but with blank names for the last two rooms they crossed. One of them, the leader, asks if it is possible to see something in absolute darkness, something that is known only because everything else is gone from the map.
+*The expedition that returned too quickly.* A team went into the deep galleries with food for ten days and came back in three, well fed and talking loudly. None of them can name the last two rooms they crossed. Their leader keeps asking whether a person can see something in absolute darkness, if the only way to know it is there is that everything else has gone from the map.
 
 <!-- author-notes -->
 GM answers: the Deep Maw is a mega-predator; the encounter turns on whether the party realizes they are already inside its body before it closes. Once that happens, the best response is to find a secondary gap, map pressure, and move toward a side route the Maw left untouched.
@@ -63,3 +61,5 @@ EDGE: one outward relation only, culture/originatedIn -> 916. This is a place-le
 NAME / ID / FILES: id creature-the-deep-maw and stat id the-deep-maw-dnd5e-standard are new and collision-checked. No head reuse within batch (the Maw is standalone and not compound-headed).
 
 BEAT: none; no self-renewal, no rescue-clock, no corpse-seeds, no disgorge. The resolution is pure evasion and pressure-mapping, and corpses do not remain.
+
+PROSE REWRITE: the public section "What it is not" was removed. Its facts moved: the Unmade comparison is under "What people know of it", and the Quakeburrow comparison opens "How it hunts". The dedup reasoning above still holds.

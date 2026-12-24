@@ -2,7 +2,7 @@
 id: "creature-pallshimmer"
 name: "Pallshimmer"
 entityType: creature
-blurb: "Walking heat-haze, a fragment of a dead goddess's dry-emptiness, advancing in silent ranks that pull the water from everything the line reaches."
+blurb: "A moving patch of killing-dry desert air, left over from a dead goddess's domain. Pallshimmers advance in silent ranks and pull the water out of everything they cross."
 tags: ["creature", "desert", "daemon-spawned"]
 weight: standard
 atmosphere: cursed

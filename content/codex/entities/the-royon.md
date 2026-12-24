@@ -9,8 +9,12 @@ sources: ["all_sections_formatted/Rimihuica.md#L2137"]
 relations:
   - { rel: spatial, kind: within, target: "2620" }
 ---
-Where the Green Wilds meet the Dunes of Kunagi, the forest thins into scrubland. The Royon stretches for perhaps thirty miles—trees growing shorter and sparser until they give way to thornbush, then to sand and heat shimmer.
+The Royon is a belt of scrubland, perhaps thirty miles across, between the northern edge of the Green Wilds and the Dunes of Kunagi. Leaving the forest, a traveler sees the trees grow shorter and sparser until only thornbush is left. Past the thornbush there is sand and heat shimmer. The Royon River runs along the edge of the forest and south into Raric Bay.
 
-Nothing lives here that doesn't have to. The scrub is too dry for jungle creatures, too vegetated for desert dwellers. Game animals pass through during seasonal migrations, and predators follow them. Otherwise, the Royon sits empty—a no-man's-land between two hostile ecosystems.
+Few animals stay here all year. The scrub is too dry for jungle creatures and too overgrown for desert ones. Herds of game cross it on their seasonal migrations, and predators follow them. The rest of the year it is mostly empty.
 
-Scattered across the scrubland are stone foundations and toppled columns, remnants of some civilization that predated the Dwelyn. No one knows who built them or why. The ruins are picked clean of anything obviously valuable, but occasionally a sandstorm will uncover something new—a buried chamber, a sealed jar, a skeleton clutching something that glints.
+Stone foundations and toppled columns are scattered across the scrub. They were left by a civilization older than the Dwelyn, and nobody knows who its people were or why they built here. Looters have already taken everything obviously valuable. Now and then a sandstorm uncovers something they missed, such as a buried chamber, a sealed jar, or a skeleton still clutching something that glints.
+
+<!-- author-notes -->
+- The painted map puts the name Royon on a river that runs along the northeastern edge of the Green Wilds into Raric Bay, and rimihuica.md also calls the Royon a river. This page, green-wilds.md, byzkus-river.md and race-elf-caerene.md use the name for the scrubland. The river sentence was added from the map. The scrubland itself has no painted label.
+- The builders of the ruins have not been identified anywhere in the codex. This still needs an answer for the GM.

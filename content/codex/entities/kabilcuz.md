@@ -2,7 +2,7 @@
 id: "4436"
 name: "Kabilcuz"
 entityType: town
-blurb: "The oldest port in Roule, Kabilcuz on the northwestern coast is where halfling colonists first made landfall three centuries ago."
+blurb: "The oldest port in Roule, on the northwestern coast, where halfling colonists first made landfall three centuries ago."
 coordinates: [94.79, 385.01]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L737"]
@@ -14,8 +14,12 @@ review:
   action: keep
   notes: "Kabilcuz: oldest port, NW coast (coord [95,385], W per map - close). First-landfall lore. Consistent."
 ---
-The oldest port in Roule, Kabilcuz on the northwestern coast is where halfling colonists first made landfall three centuries ago. The original harbor has been rebuilt several times, but locals insist on showing visitors the "First Stone"—a weathered boulder supposedly touched by the first halfling to step ashore.
+Kabilcuz, on the northwestern coast, is the oldest port in Roule. Halfling colonists first made landfall here three centuries ago. The original harbor has been rebuilt several times since, but locals still take every visitor to see the First Stone, a weathered boulder that they say the first halfling ashore touched.
 
-The city trades heavily on its history. Museums display colonial artifacts. Tour guides explain (with careful omissions) how the brave settlers tamed a wilderness. There's a performative quality to Kabilcuz's identity, as if the city is constantly trying to justify what happened here.
+Much of the town's trade depends on that history. Its museums display colonial artifacts, and its tour guides tell visitors how brave settlers tamed a wilderness. The guides leave out the humans who already lived in Roule, most of whom died of plague within two generations of the landing. The townspeople repeat the settlers' story so often, and so insistently, that they seem to be trying to justify what happened here.
 
-Beneath the historical theater, Kabilcuz is a working port. Shipyards line the harbor's edge. Fishing fleets depart before dawn. The city's craftspeople are known for fine woodworking, particularly furniture and musical instruments made from Murderwood timber—harvested, they insist, only from the forest's edge.
+Kabilcuz is also a working port. Shipyards line the harbor, and the fishing fleets leave before dawn. Its craftspeople are known for fine woodworking, particularly furniture and musical instruments made from the timber of the Murderwood, the forest at the center of Roule where the plague's survivors fled. The woodworkers insist that the timber is cut only at the forest's edge.
+
+<!-- author-notes -->
+- The guides' omission is spelled out from the public text of roule.md: the plague killed nine in ten of the native humans within two generations of the landing, and the survivors fled into the interior forest.
+- Unsettled: race-halfling-arinsfold.md lands the first Arinsfold ships on the southern shore of Roule. This page puts the first landfall at Kabilcuz, which the map shows in the northwest, at the head of an inlet on the west coast.

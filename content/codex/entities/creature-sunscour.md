@@ -2,7 +2,7 @@
 id: "creature-sunscour"
 name: "Sunscour"
 entityType: creature
-blurb: "A walking sandstorm of heat and dust that holds the one road across the Kunagi dunes and keeps whatever caravan it buries."
+blurb: "A walking sandstorm of heat and dust that settles on the caravan crossings of the Kunagi dunes and guards whatever it buries."
 tags: ["creature", "desert", "fire", "wild-elemental", "sandstorm"]
 weight: standard
 atmosphere: dangerous
@@ -16,29 +16,39 @@ review:
   aiWritten: false
   action: keep
 ---
-Sunscour is what the noon becomes over the Dunes of Kunagi when the heat has nowhere left to go but upward into a shape. It is not a storm that a thing rides and it is not a beast that raises a storm. It is the heat and the driven sand of the deep dune-sea drawn up into one body and one will, a standing column of glare and grit that walks the sand on a base no wider than a well-mouth and towers from there into a churning crown a caravan can see a day out and still not outrun. The Kunagi nomads do not call it weather. Weather passes. Sunscour chooses.
+Sunscour is a sandstorm with a will of its own, formed from the noon heat and driven sand of the deep Dunes of Kunagi. It walks the dunes as a standing column of glare and grit. The base is no wider than the mouth of a well, but the column widens as it rises into a churning crown that a caravan can see from a day away and still fail to outrun. The Kunagi nomads refuse to call it weather, because weather passes over a place by chance and Sunscour chooses where it goes.
 
 ### What the dunes give back
 
-A storm scatters. Sunscour gathers. Where it crosses, it does not merely bury the track and the half-dug well — it takes them down into the deep sand on purpose and holds them, the way a miser holds coin, and the dune it raises over a swallowed caravan it will come back and tend, walling the spot higher against the scouring of ordinary wind so that what it has put under stays under. This is the part the nomads fear past the killing. A thing that kills and moves on can be mourned. Sunscour keeps. The deep lee of its favored dunes is a graveyard of intact things: a stoppered water-skin, a child's sandal, both preserved bone-dry and findable by anyone who can read where the storm has been tending and is willing to dig in a place it comes back to.
+When Sunscour crosses a track, a half-dug well or a caravan, it drags what it finds down into the deep sand on purpose. Then it guards the spot. It raises a dune over a swallowed caravan and comes back to build that dune higher, so that ordinary wind never uncovers what is underneath.
 
-It eats nothing, in the way a beast eats. It is fed by the seam of fire-element bleeding live under the Kunagi waste, and it spends that heat walking and gathering and tending, and when the seam runs thin in the cool months the storm lies down into a long low haze that a traveler can walk through and mistake for a hot afternoon, right up until it stands.
+The nomads fear this more than the killing. They can mourn people a storm kills and leaves behind, but Sunscour keeps the ones it takes. The dry sand preserves everything. Under the sheltered side of the dunes it favors lie water-skins with their stoppers still in and a child's sandal as sound as the day it was lost. Anyone who can read which dunes the storm has been tending can find these things, provided they are willing to dig in a place it comes back to.
+
+Sunscour does not eat. It draws its strength from a seam of elemental fire that runs under the Kunagi waste, and it spends that heat on walking and on tending its dunes. In the cool months the seam runs thin, and the storm sinks into a long, low haze. A traveler can walk into that haze and take it for a hot afternoon until the column stands up around them.
 
 ### The road it will not give up
 
-A waste this size has one or two ways across that a loaded caravan can actually take, the firm gravel reaches between the soft dunes where the wheat-shimmer does not swallow a cart axle-deep, and Sunscour has learned every one. It does not patrol them like a sentry. It sits on them. A town on the far edge of the Kunagi that lives by the dune-trade can wake to find the only viable crossing held by a standing haze that does not lift on its own, and there is no one to bribe and no flank to go around, because going around means the soft sand, and the soft sand in high summer is its own death. Sunscour on the crossing closes a kingdom's overland trade as surely as a siege, and unlike a siege it raises no demand a person can meet — only the slow understanding, in the dune-cults that tend its shrines, that the storm is keeping the road for the daemon of dust and sun the way a faithful thing keeps a vigil, and that the caravans it buries are kept the way an offering is kept.
+A loaded caravan has only one or two workable ways across a desert this size. They follow stretches of firm gravel between the soft dunes, where a cart will not sink to its axles. Sunscour has learned every one of these stretches, and it will settle on one and stay there.
+
+A town on the far edge of the Kunagi that lives by the dune trade can wake to find a standing haze over its only usable crossing. The haze does not lift on its own. Going around it means taking carts through soft sand, which in high summer kills a caravan as surely as the storm would. Sunscour can shut down a kingdom's overland trade as completely as a besieging army, and it makes no demands that anyone could meet to end it.
+
+The dune-cults that tend its shrines have an explanation. They teach that the storm keeps the road for Zarn'ik, the living daemon of dust and sun, and that the caravans it buries are offerings it holds for him.
 
 ### Why you cannot wait it out
 
-Sunscour is not a predator and cannot be starved off the way one can. It keeps the road and its burials the way a custodian keeps a charge, and denying it prey changes nothing, because it never hunted for prey. Destroying it is hard, and it is the point. Drive enough force into the column and it comes apart into a falling curtain of sand and a wave of dead heat — and the crossing it sat on clears and stays clear. There is one Sunscour over the Kunagi, not a season's weather that renews itself; the waste does not draw up another. What it buried stays buried and findable; what it held is given back for good. The reckoning that follows is not the storm. It is the dune-cult that tended it, who will not name its ending anything but the murder of their daemon's own breath.
+A predator leaves when the prey runs out. Sunscour never hunted for food, so closing the road to caravans and waiting changes nothing. The crossing opens again only if someone destroys the storm.
+
+That is hard, but it can be done. Enough force driven into the column breaks it apart into a falling curtain of sand and a wave of spent heat. The crossing then clears and stays clear, because there is only one Sunscour and the waste will not produce another. Everything it buried is still under the dunes, and people can dig for it without the storm coming back.
+
+The danger afterward comes from the dune-cults. They hold that Sunscour is the breath of Zarn'ik himself, and they will treat its destruction as murder.
 
 ### Hooks
 
-*The held crossing.* The gravel reach that carries the whole season's caravan trade out of a Kunagi border-town has been sat on by a standing haze for six weeks, three trains are overdue, and the town's factor will pay well to have the road opened — and opening it, for the first time in living memory, opens it for good. What the factor has not reckoned with is the dust-cult downwaste, for whom the storm's death is the murder of zarn-ik's own breath, and whose retaliation against the town and the people who freed its road is the real price of the contract.
+*The held crossing.* For six weeks a standing haze has covered the gravel stretch that carries a Kunagi border town's whole season of caravan trade. Three caravans are overdue, and the town's factor will pay well to have the road opened. Destroying Sunscour would free it for good, for the first time in living memory. The factor has not considered the dust-cult deeper in the waste, which will retaliate against both the town and the people it hired.
 
-*The tended dune.* A nomad who can read the waste has marked a dune Sunscour keeps coming back to and is certain a caravan lost two years ago lies under it whole, strongboxes and all, dry and perfect. He wants diggers and he wants them fast, and he has not mentioned that to dig there is to work in a place the storm returns to tend, on a clock no one can read, for a haul no one can confirm until the sand is open and the storm is on the horizon.
+*The tended dune.* A nomad who can read the waste has marked a dune that Sunscour keeps returning to. He is certain that a caravan lost two years ago lies under it whole, with its strongboxes dry and intact, and he wants to hire diggers quickly. He has not mentioned that the storm comes back to tend the dune. Nobody can predict when it will return, and nobody can confirm the caravan is there until the sand is open.
 
-*The shrine-keepers.* A dune-cult tends Sunscour's wind-worn shrines and reads its burials as offerings kept for zarn-ik, and they have begun steering lost travelers onto the soft sand where the storm will take them, calling the deaths tithe. A caravan-house that has lost three trains too many to be chance wants to know why its guides keep choosing the wrong reach, and the answer runs back to a faith that holds the storm holy and the buried blessed.
+*The shrine-keepers.* A dune-cult that tends Sunscour's wind-worn shrines has begun steering lost travelers onto the soft sand, where the storm will take them. The cult calls these deaths a tithe to Zarn'ik and considers the buried blessed. A caravan-house has lost three caravans, too many to put down to chance, and it wants to know why its guides keep choosing the wrong route. The trail leads back to the cult.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -58,3 +68,5 @@ EDGES (two, one direction each; reverses compute):
 CANON. Kunus/light = sunscald's seam; I kept Sunscour off the light register to avoid contradicting it. zarn-ik confirmed LIVING (not a dead-cohort daemon), so present-tense worship is coherent (Asha, the dead-cohort desert daemon, was deliberately NOT used here to keep a present-tense devotion). No new cosmology asserted beyond a fire-element seam under the Kunagi (consistent with leyline-native fauna, method §4.2). Hook quest-givers unnamed (factor, nomad, caravan-house) per scholar-attribution gate.
 
 NAMING. "Sunscour" — sun (heat/glare) + scour (it scours the track/well/cairn away). Head -scour grep-clean (0 prior name-endings; fresh). Not a reserved/daemon-title pattern. Ledger-appended (W4-6).
+
+PROSE REWRITE. Blurb changed from "the one road across the Kunagi dunes" to "the caravan crossings": this page's body gives one or two workable crossings, and dunes-of-kunagi.md names two (the northern-rim road and the southwestern approach). The daemon's name is spelled Zarn'ik in the body to match daemon-zarn-ik.md.

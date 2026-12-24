@@ -2,7 +2,7 @@
 id: "creature-tally"
 name: "The Tally"
 entityType: creature
-blurb: "A desert swarm that thinks once enough gathers — a Golden-Age plague that outlived its dead god and now decides which caravan road dies."
+blurb: "A swarm of desert flies that gains a single mind when enough of them gather, then closes caravan roads by spreading a Golden-Age plague."
 tags: ["creature", "swarm", "vermin", "desert", "plague", "leader"]
 weight: major
 atmosphere: dangerous
@@ -15,31 +15,41 @@ review:
   aiWritten: false
   action: keep
 ---
-The Tally is a swarm of desert flies that becomes a single mind once enough of them gather in one place, and the mind it becomes wants the road shut. Below a certain number they are only flies, a nuisance over carrion and standing water. Past that number something turns over in the mass and it begins to act with one cold purpose, the way a column of figures resolves all at once into a sum. The flies do not change. The count does.
+The Tally is a swarm of desert flies that becomes a single mind once enough of them gather in one place. Below that number they are a nuisance over carrion and standing water. Above it the swarm starts to act with one purpose, which is to take a stretch of caravan road and keep everyone off it.
 
-### The number that thinks
+### How the swarm thinks
 
-No fly in the Tally carries any of the will. Open one, and it is an ordinary biting fly of the Sandreach, stupid and short-lived. The deciding happens in the aggregate, in the sheer density of them reading each other's motion faster than a single body could, and it holds only while the density holds. This is the one thing worth knowing before you fight a Tally. You are not killing an animal that will die when its heart stops. You are trying to drive a number below the threshold at which it can think, and until you do that, every fly you kill is replaced out of the swarm's own depth and nothing has happened. Drop it past the threshold and the change runs backward in an instant. The purpose goes out like a snuffed lamp. What is left is a cloud of common flies that drifts apart with no more intent than weather.
+Each fly in the Tally is an ordinary biting fly of the Sandreach, stupid and short-lived, and cutting one open shows nothing unusual. The mind comes from crowding. When the flies are packed densely enough, they read and answer each other's movements faster than a single body could, and the swarm as a whole can make decisions. It keeps that ability only while it stays dense.
 
-### Why a road dies
+This matters to anyone who has to fight one. The Tally has no heart to stop, and when a few flies die, others from deeper in the swarm take their places. Killing them slowly achieves nothing. If enough die at once, the swarm loses its mind in an instant, and what remains is a cloud of common flies that soon drifts apart.
 
-The Tally claims a stretch of caravan trail and holds it, and a stretch the Tally holds is closed as surely as if the mountain had come down across it. It does this without ever needing to win a fight. The flies carry a wasting sickness the caravan folk call the grey tithe, and the Tally seeds it ahead of itself: water sours, draft animals sicken and balk at the trail, a scratch a man would have ignored goes bad in an afternoon. A trade-master who can read the country reads the closed road and turns his caravan around, and the ones who cannot read it are the ones who do not finish crossing. There is no toll to pay here and no raider-chief to buy off. The road is simply gone for as long as the count sits on it, and the count chooses which road by some logic of water and traffic and old burial-ground that no one has ever talked it out of.
+### How it closes a road
 
-### Ozravak's orphan
+The Tally can shut a stretch of caravan trail as completely as a landslide would, and it does not have to win a fight to do it. Its flies carry a wasting sickness that the caravan folk call the grey tithe, and the sickness spreads ahead of the swarm. Water sours. Draft animals fall ill and balk at the trail, and a scratch that a traveler would normally ignore festers in an afternoon.
 
-The grey tithe is far older than any fly now carrying it. It was loosed in the Golden Age by Ozravak, the daemon of plague, as that kind of god loosed such things — and when Ozravak died in the God War, killed past any prayer, the sickness he had made did not die with him. It went on without a god to answer to, running on its own machinery through the long desert, and somewhere across the uncounted years it learned to gather the flies that spread it into a thing that chooses where to spread next. Here is the part to hold onto, because it is where the horror is. The Tally is not a miracle and it is not a cult. There is no one above it. The daemon that made the disease is dead and forgotten past any tithe, and the swarm does that dead god no service and draws no power from him. It only kept his appetite. A plague held the hunger of a plague-god after the god himself was gone, and taught itself to feed.
+A trade-master who recognizes these signs turns the caravan around. Those who miss them do not finish the crossing. The Tally wants no toll and cannot be bought off as a raider-chief might be, so the road stays closed for as long as the swarm sits on it. It chooses its roads by their water, their traffic and the old burial grounds along them. No one has ever talked it out of a choice.
 
-### Breaking the count
+### Where the plague came from
 
-You do not clear a Tally the way you clear a nest. You break its quorum, which means hurting the mass fast enough and hard enough to drop the number past where the mind can hold, all at once rather than over a long grind it can replace from. Do that and it scatters into ordinary flies that disperse and forget. Deny it its claimed road for a full day — burn it off, smoke it out, force it to lift — and the precise gathering it needs to re-form is lost, and a new Tally would have to assemble itself from the beginning somewhere else. A broken Tally leaves nothing worth keeping: a drift of dying insects, a reach of trail that smells of sickness for a week, and the grey tithe still in whoever caught it. That last part does not lift because the swarm did. The disease is a plain wasting contagion once it is in a person, curable by a healer's craft or a restoring working, and it will run its course in the sick whether or not the thing that delivered it still lives.
+The grey tithe is far older than the flies that carry it now. Ozravak, the daemon of plague, loosed it in the Golden Age. He died in the God War, but the sickness was a living disease that no longer needed him, and it went on spreading through the desert. At some point in the long years since, it began gathering the flies that carried it into a swarm that could choose where to spread it next.
+
+Ozravak is dead and forgotten, and nobody commands the Tally in his place. The swarm does not worship him or draw any power from him. It spreads his plague because that is how it feeds.
+
+### Breaking the swarm
+
+To break a Tally, a party has to kill a great many flies very quickly, before the swarm can close the gaps. Once it is too thin to think, it scatters into ordinary flies that remember nothing.
+
+The other way is to keep it off its road for a full day by burning it, smoking it out, or otherwise forcing it to lift. After a day away, the swarm can no longer re-form. A new Tally would have to gather from the beginning, somewhere else.
+
+A broken Tally leaves drifts of dying insects and a stretch of trail that smells of sickness for a week. Anyone who caught the grey tithe still has it. In a person it is an ordinary wasting disease, and it runs its course whether or not the swarm survives. A healer's craft can cure it, and so can restorative magic.
 
 ### Hooks
 
-*The chart with a hole in it.* A caravan-master's road-chart marks one reach of the Sandreach as closed, two seasons running, with no cause written beside it — and every old hand who knows the route turns back at that reach without quite explaining why. A trading house that needs the road open will pay well to learn the reason and better to clear it. They will hire it out as a beast to be put down, and the crew that takes the work will discover halfway in that there is no beast, only a number that has to be broken, and that nobody told them how much of it there is.
+*The chart with a hole in it.* A caravan-master's road-chart has marked one reach of the Sandreach as closed for two seasons running, with no cause written beside it. Every old hand who knows the route turns back there and avoids explaining why. A trading house needs the road open. It will pay well to learn the reason and better to have the reach cleared, and it is hiring for the job as if a beast had to be put down. The crew that accepts will find out halfway in that they are facing a swarm that has to be broken all at once, and that nobody told them how large it is.
 
-*The well the flies chose.* A caravan town's one reliable well has gone foul and thick with flies in a single season, and the people are carrying water from a day off and dying of the carry. The Tally has settled onto the water and will not be brushed off it. Driving it from the well means driving it somewhere, and the town's own grain-road runs in exactly the direction a smoked-out swarm would lift — so the question the elders will not say aloud is whether they would rather keep the well or the road, because they are not going to keep both for free.
+*The well the flies chose.* A caravan town's one reliable well has gone foul and thick with flies in a single season. The people now carry water from a day away, and some are dying of the effort. The Tally has settled on the well and will not be brushed off it. If it is smoked out, it will lift toward the town's own grain-road and may close that instead. The elders know that saving both will cost them something, and they will not say aloud which one they would rather keep.
 
-*The ones who came through carrying it.* A trade-party crossed a closed reach against every warning and arrived alive, which is the problem, because they arrived with the grey tithe and did not know it, and a healer three towns on cannot place the wasting that is now moving through her patients. Where they caught it matters — a Tally sits on that reach still, and it will take the next caravan too — but the only people who can point to the spot are the sick who came through, and they are going downhill faster than anyone can question them gently.
+*The ones who came through carrying it.* A trade-party ignored every warning, crossed a closed reach and arrived alive. They had caught the grey tithe without knowing it, and three towns on, a healer cannot identify the wasting sickness that is now moving through her patients. A Tally still sits on the reach where they caught it, and it will take the next caravan too. Only the sick travelers can point to the spot, and they are fading faster than anyone can question them gently.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

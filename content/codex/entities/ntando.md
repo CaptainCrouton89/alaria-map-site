@@ -2,7 +2,7 @@
 id: "3391"
 name: "Ntando"
 entityType: region
-blurb: "The forested western interior of Iqes, Ntando is the traditional Qindo heartland — the region where native culture survived most intact after foreign merchants took…"
+blurb: "The forested western coast of Iqes and the traditional Qindo heartland, where village elders govern and the ring-holders in Mjiqa struggle to enforce their law."
 coordinates: [38, 294]
 zoomLevel: 4
 sources: ["all_sections_formatted/Upoceax.md#L403"]
@@ -16,10 +16,13 @@ review:
   action: keep
   notes: "Corrected: 'forested western interior' changed to 'forested western coast' (pin [38,294] is a western coastal landmass with open ocean to the W); 'highlands along Ntando's western edge' changed to 'eastern edge' (the interior-facing side, not the ocean side). Qindo-heartland prose otherwise coherent."
 ---
-The forested western coast of Iqes, Ntando is the traditional Qindo heartland — the region where native culture survived most intact after foreign merchants took control of the coastal cities. The name means something like "the old places" in the Qindo tongue, and the description is apt.
+Ntando is the forested western coast of Iqes and the traditional heartland of the Qindo. When foreign merchants took control of the island's coastal cities, native culture survived here more intact than anywhere else. The name means something like "the old places" in the Qindo tongue, and many of the customs kept in its villages are older than the merchant takeover.
 
-While the coastal cities glitter with coral architecture and foreign fashions, Ntando remains a land of forest villages, subsistence farming, and traditions that predate the merchant takeover. The foreign elite consider it backwards and poor. The Qindo consider it *real* — the place where ancestors are properly honored, where the old ways persist, where being Qindo means something more than a servant class in someone else's city.
+The people of Ntando live in forest villages and farm to feed themselves. The foreign elite, in their coral-built cities and imported fashions, consider the region backwards and poor. To the Qindo it is the place where the ancestors are properly honored and the old ways are still kept. In the cities most Qindo work as servants for foreign families, and in Ntando they live under their own elders and customs.
 
-Ntando is governed by village elders rather than voting rings. The council in Mjiqa claims authority here, but enforcement is spotty; ring-holders who venture into the deep forest find their writs carry little weight. Tax collectors come through seasonally; they take what they can and leave. Open rebellion is rare, but so is genuine compliance.
+Village elders govern here. The council in Mjiqa, whose members hold their votes through voting rings, claims authority over Ntando but enforces it unevenly, and ring-holders who travel into the deep forest find that their writs carry little weight. Tax collectors come through each season, take what they can, and leave. The villagers rarely rebel openly. They rarely comply in earnest either.
 
-The highlands along Ntando's eastern edge hold particular significance. This is where the halflings once had their mountain caves — elaborate underground communities destroyed during the foreign consolidation. The entrances are collapsed now, poisoned or buried, but the halflings remember. Some still make pilgrimages to the ruined sites.
+The highlands along Ntando's western edge, near the village of Qonwabi, once held the mountain caves of the halflings. These were elaborate underground communities, and they were destroyed when the foreign merchants consolidated their power. The entrances have been collapsed, poisoned, or buried. The halflings have not forgotten them, and some still make pilgrimages to the ruined sites.
+
+<!-- author-notes -->
+The highlands are on the western edge. An earlier review pass moved them to the eastern edge (see the review notes in the frontmatter) by inference from the coastline. The original text said western, and both the Iqes and Shelwin pages put the caves in the western highlands near Qonwabi, which is painted on Ntando's west coast. The map draws no hills on either side of Ntando.

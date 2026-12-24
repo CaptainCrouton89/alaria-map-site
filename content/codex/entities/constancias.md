@@ -11,8 +11,8 @@ relations:
   - { rel: polity, kind: capitalOf, target: "1670" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-amverela" }
 ---
-The capital of Qintas, a city of white stone and silver filigree built on terraces rising from the coastal plain. Constancias is beautiful in the way that only Amverela construction can be—every building positioned to catch light at optimal angles, every street aligned with sight lines to distant landmarks, every public space designed for contemplation.
+Constancias is the capital of Qintas, a city of white stone and silver filigree built on terraces rising from the coastal plain. Its Amverela builders planned every part of it to be looked at. Each building is placed to catch the light at the best angle, and each street lines up with a distant landmark. The public spaces are designed for quiet contemplation.
 
-The city is old, not ancient in the way of ruins but old in the way of living things that have simply continued existing. Buildings erected in ages past still house the same families. Gardens planted by elves long dead still bloom according to their original designs. The Amverela do not change Constancias; they maintain it.
+The city is old, and it has been lived in without a break. Buildings put up in ages past still house the same families, and gardens planted by elves long dead still bloom according to their original designs. The Amverela maintain Constancias as it was built and do not change it.
 
-Government is conducted through councils that meet rarely and decide slowly. Urgent matters are handled by delegated officials; truly urgent matters—war, plague, catastrophe—are handled by emergency procedures that have been invoked perhaps twice in living memory. The Amverela approach to crisis is to have planned for it centuries ago.
+Councils govern the city. They meet rarely and decide slowly, so delegated officials handle urgent matters. War, plague, and catastrophe fall under a separate set of emergency procedures, which have been invoked perhaps twice in living memory. The Amverela prefer to plan for a crisis long before it comes, and these plans were made centuries ago.

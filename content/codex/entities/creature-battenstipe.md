@@ -2,7 +2,7 @@
 id: "creature-battenstipe"
 name: "Battenstipe"
 entityType: creature
-blurb: "A fungus that roots only in song-residue and melody-rot, firing infectious spores at range and fruiting wherever a soured gaeic working has passed."
+blurb: "A swamp fungus that grows only where a spoiled gaeic song has poisoned the ground. It fires bursts of spores that take root in living flesh."
 tags: ["creature", "fungal", "swamp", "artillery"]
 weight: standard
 atmosphere: cursed
@@ -15,21 +15,29 @@ review:
   aiWritten: false
   action: keep
 ---
-A battenstipe is a fungus that eats the leavings of song. It grows nowhere a gaeic working has not first soured the ground — the slick of melody-rot a bellcanticle's curdled note loosens out of the bodies it drowns, the residue a soddendirge works into a reach it holds. On clean ground it cannot take. On that ground it thrives, throwing up a tall pale stalk capped with a swollen, taut spore-head that it points and fires like the swamp's own siege-engine.
+A battenstipe is a swamp fungus that grows only where a song has poisoned the ground. In Plenjorn that usually means a bellcanticle, a ring of reeds whose spoiled gaeic song draws people in to drown and loosens the flesh from their bodies. The slick this leaves behind is called melody-rot. A battenstipe feeds on it and cannot take root in clean ground.
+
+The fungus grows as a tall pale stalk with a swollen spore-head on top, its skin stretched tight. It can point the head at whatever disturbs it and fire a burst of spores across the water.
 
 ### Where it fruits
 
-The battenstipe is the last link in the song-death chain and the one that makes the whole reach contagious. Where the bellcanticle draws the living in to drown and the soddendirge holds the drowned, the melody-rot piles up — half-loosened tissue, soured ground, the residue of a song that keeps working — and the battenstipe roots straight into it. It is the decomposer the rest of the cluster feeds, the thing that finally turns a drowned reach back into open ground, except that it does the turning by firing the rot outward in a spore that plants the next bloom wherever it lands. A reach with one battenstipe in it soon has a stand of them, each fruiting on the residue the last one's victims left, walking the contagion out along the channels a stalk at a time.
+Melody-rot builds up wherever a bellcanticle has drowned its victims. It also builds up along any stretch of fen held by a soddendirge, the wraith that can form over such a place and command the drowned there. The song's magic keeps working in the soured ground and half-loosened tissue, and battenstipes root straight into them.
+
+As they feed, they break down the remains, and in time they turn the drowned stretch back into open ground. They also carry the rot outward. Each burst of spores can start new stalks where it lands, provided there is residue there to feed them, and the bodies of the creatures it kills supply more. One battenstipe soon becomes a stand, and the stand extends along the channels a stalk at a time.
 
 ### The spores
 
-The spore-head is a pressurized sac, and a battenstipe fires it. At a thing that disturbs it — a wader, a fen-bird, a Glivornaxi patrol poling through — it lobs a burst of spores across open water with enough force to cake an eye shut, and the spores that land in a wound or a lung take root in living flesh the way the fungus takes root in soured ground. The infection is slow and miserable rather than quick, a wasting that fills the breath with the same melody-rot the fungus eats, and a creature that carries it long enough becomes ground the next bloom can fruit from before it has finished dying. Ripe, the whole stalk can split at once and vent its sac in a cloud, which is how a single startled battenstipe seeds a wide patch of bank in one burst and why the fen-folk pole wide around any stand of pale capped stalks leaning toward the channel.
+The spore-head is a sac under pressure. A battenstipe fires at anything that disturbs it, whether that is a wader, a fen-bird or a patrol of Glivornaxi, the orcs who guard the swamp, poling their boat past. The burst hits hard enough to cake an eye shut.
+
+Spores that land in a wound or a lung take root in the living flesh. The infection is slow and miserable. The victim wastes away with a cough, and their breath fills with the same melody-rot the fungus eats. If they carry it long enough, new stalks can sprout from their body before they have finished dying.
+
+A ripe stalk can also split from top to bottom and empty its whole sac in one cloud, so a single startled battenstipe can seed a wide patch of bank. The fen-folk steer well clear of any stand of pale capped stalks leaning toward the channel.
 
 ### Hooks
 
-*The walking bank.* A stand of battenstipe has been working its way down a Plenjorn channel toward a village's poling-route, fruiting a little farther along each wet season, and the village healers are seeing the wasting-cough in waders who swear they never touched the things. The stand is following a trail of melody-rot laid down by something upstream — a bellcanticle ring or a soddendirge's reach — and clearing the stalks does nothing while the thing that feeds them keeps laying the residue down. The village wants the cough stopped and has not worked out that the fungus is the symptom.
+*The walking bank.* A stand of battenstipe has been spreading down a Plenjorn channel toward the route a village uses for its boats, and each wet season it fruits a little farther along. The village healers are seeing the wasting cough in waders who swear they never touched the stalks. The stand is following a trail of melody-rot from upstream, where a bellcanticle ring or a soddendirge is still producing it. Clearing the stalks will not help while that source remains. The villagers want the cough stopped and have not worked out that they need to look upstream.
 
-*The competing rot.* A fungal mind of the drowned wood — the Pale Congregation — has begun losing its preserved corpses to battenstipe, which fruits from the same drowned the Congregation wants for its communicants and rots them past use first. Where the two overlap the drowned wood is turning to soured spore-ground, and a naturalist who has noticed wants to know which decomposer wins a reach, because the answer decides whether that stretch of Plenjorn fills with walking communicants or with wasting spore-clouds.
+*The competing rot.* The Pale Congregation is a single fungal mind that lives under Plenjorn's drowned wood and turns preserved corpses into its walking servants, called communicants. It has begun losing those corpses to battenstipe, which fruits from the same bodies and rots them until the Congregation cannot use them. Where the two overlap, the drowned wood is turning into soured ground full of spores. A naturalist who has noticed wants to know which fungus will win. If the Congregation does, that part of Plenjorn fills with walking communicants. If the battenstipe does, it fills with spore-clouds that spread the wasting infection.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -47,3 +55,5 @@ EDGE (one, one-direction, reverse computes; target verified on disk): culture/or
 STATBLOCK — battenstipe-dnd5e-standard, CR 4, PB +2, validated 0 statlint warnings. SRD analog: a ranged plant/fungal artillery chassis. Residue-Fruiting (regrows only in song-residue — its breeding constraint AND the GM lever: cut the residue source and it can't reproduce) + Spore Bloom (poison puff when struck) are the traits; Spore-Burst (ranged +3, range 30/60, the artillery primary) and Bursting Sporestalk (Recharge 5–6, the 15-ft infectious cloud, DC 13 = 8+2+3 con) carry the role. CR-4 artillery.
 
 VOICE — no boldface, straight quotes, definitional opening, burstiness, no rule-of-three, no "not X but Y," no scholar hedges (hook naturalist unnamed), hook quest-givers unnamed.
+
+Prose pass: the short explanations of the bellcanticle, the soddendirge and the Pale Congregation come from the public text of their own pages.

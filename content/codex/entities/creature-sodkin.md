@@ -2,7 +2,7 @@
 id: "creature-sodkin"
 name: "Sodkin"
 entityType: creature
-blurb: "A colony grazer of the savanna whose vast warrens collapse under a galloping horse — a cavalry charge across a sodkin town is a catastrophe."
+blurb: "A small burrowing grazer of the Azawahasi savanna. Its colonies hollow out acres of ground, which collapses under a galloping horse and can wreck a cavalry charge."
 tags: ["creature", "beast", "grassland", "prey"]
 weight: minor
 atmosphere: nature
@@ -15,17 +15,23 @@ review:
   aiWritten: false
   action: keep
 ---
-A sodkin is a stout, chisel-toothed burrowing grazer of the Azawahasi grass, no larger than a fat hare, that lives in colonies thousands strong beneath the open savanna. It crops the grass at dawn and dusk and spends the heat underground, and it is near the bottom of the food chain — the Sharabha barely note it, the lions take it without thought, and the coursing packs of the wider grass belt dig it out by the litter. On its own a sodkin is nothing. A sodkin town is a feature of the landscape, and an unmarked one is a trap.
+A sodkin is a stout, chisel-toothed burrowing grazer of the Azawahasi grass, no larger than a fat hare. It lives in colonies thousands strong beneath the open savanna, crops the grass at dawn and dusk, and spends the heat of the day underground. Lions eat sodkins whenever they come across them, and the coursing packs of the wider grass belt dig them out by the litter. The Sharabha barely take notice of a single sodkin, but they do watch for its colonies, called sodkin towns, because the ground over one can collapse under a galloping horse.
 
 ### The warren is the danger
 
-A long-settled colony hollows out the top few feet of soil for acres — a honeycomb of runs, chambers, and grain-caches packed so dense that the turf above is held up by little more than root-mat and habit. A walking person crosses it without noticing. A galloping horse does not. The hoof punches through the crust, the leg goes into a run to the hock, and at speed that means a snapped cannon-bone and a thrown rider, repeated across a whole line of horse in the space of a few strides. The grass-nomads' herds learn to skirt the colonies; the Sharabha read the low, cropped, faintly mounded ground at a glance and steer wide. An outsider's cavalry, charging across what looks like clean flat grass, founders its whole front rank into the dirt — and the histories of more than one over-confident incursion into the open country end, without a battle, at the edge of a sodkin town nobody mapped.
+A long-settled colony hollows out the top few feet of soil for acres. The runs, chambers, and grain-caches are packed so densely that little more than matted roots holds up the turf above them. A person can walk across without noticing. When a horse gallops across, its hoof punches through the crust and its leg drops into a run up to the hock. At that speed the cannon-bone snaps and the rider is thrown, and in a cavalry line the same thing happens to horse after horse within a few strides.
 
-A colony posts sentries. At any threat a sentry looses a shrill whistle and the surface empties in a heartbeat, every grazer pouring down the nearest hole. The larger warrens also keep a soldier-caste — broader-skulled, heavier in the jaw, slow to flee and quick to swarm — that will mob a digging predator with chisel-teeth until it gives up the litter and leaves. It is rarely enough to save the pups. It is enough to make a lone hunter bleed for them.
+From a distance a sodkin town looks like clean, flat grass. Up close the grass is cropped low and the ground is faintly mounded, and the Sharabha recognize it at a glance and steer wide. The herds of the grass-nomads learn to skirt the colonies too. Outsiders rarely know what to look for. More than one invasion of the open country has ended without a battle, when the whole front rank of a charge went down at the edge of a sodkin town that was on nobody's map.
+
+### How a colony defends itself
+
+A colony posts sentries. When one sees a threat it gives a shrill whistle, and every grazer on the surface runs for the nearest hole. The ground is empty within a heartbeat.
+
+The larger warrens also keep a soldier-caste, with broader skulls and heavier jaws. Soldiers are slow to flee and quick to swarm. They mob a predator that is digging for a litter and bite it with their chisel-teeth to drive it off. That is rarely enough to save the pups, but a predator hunting alone will be badly bitten before it leaves.
 
 ### Hook
 
-*The mapped ground.* A mercenary company hired to ride down a Sharabha camp wants a guide who can lead its horse across the Plains of Eregnar at the gallop. The honest guides have all refused, and the one who agreed has quietly steered the route straight over the largest sodkin town in the district, meaning to be on foot and well clear when the charge reaches it. The party can be the guide, can be the company, or can be the Sharabha who left the ground unmarked on purpose.
+*The mapped ground.* A mercenary company has been hired to ride down a Sharabha camp, and it wants a guide who can lead its horses across the Plains of Eregnar at the gallop. The honest guides have all refused. The one who agreed has quietly steered the route straight over the largest sodkin town in the district, and means to be on foot and well clear when the charge reaches it. The party can be the guide, the company, or the Sharabha who left the ground unmarked on purpose.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

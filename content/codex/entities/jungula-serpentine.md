@@ -2,7 +2,7 @@
 id: "3219"
 name: "Jungula Serpentine"
 entityType: wilderness
-blurb: "The northwestern peninsula, a finger of jungle extending toward the Sea of Seven Snakes."
+blurb: "A snake-infested jungle peninsula in northwestern Kyagos, where pirates and smugglers hide from Vassum's weak navy."
 coordinates: [345, 338]
 zoomLevel: 3
 sources: ["all_sections_formatted/Rimihuica.md#L6211"]
@@ -14,6 +14,6 @@ review:
   action: keep
   notes: "NW peninsula jungle — consistent."
 ---
-The northwestern peninsula, a finger of jungle extending toward the Sea of Seven Snakes. Named for the serpents that infest its waterways—some venomous, some constrictors large enough to take a man, and rumors of something larger still in the deep interior.
+Jungula Serpentine is the northwestern peninsula of Kyagos, a stretch of jungle that narrows to a point in the Sea of Seven Snakes. It is named for the snakes that infest its waterways. Some are venomous, and some are constrictors large enough to kill a man. There are rumors of something larger still in the deep interior.
 
-Vassum nominally controls Jungula Serpentine, but "control" means they patrol the coast and maintain a few logging camps. The interior belongs to the snakes and whatever else lives there. Pirates from the Sea of Seven Snakes sometimes use the peninsula's hidden coves as anchorages, and Vassum's navy—such as it is—plays an eternal game of cat and mouse with smugglers running contraband through the serpent-infested waters.
+The city-state of Vassum claims the peninsula, but it only patrols the coast and maintains a few logging camps. Nobody controls the interior, where the snakes live alongside whatever else is in there. Pirates from the Sea of Seven Snakes sometimes anchor in the hidden coves. Smugglers run contraband through the snake-infested waters, and Vassum's navy is too weak to do more than chase them.

@@ -14,12 +14,10 @@ review:
   action: keep
   notes: "Coherent Prince's Bay lore (Veldoraine prince / big-catch dual etymology). Placement S of region toward Gyosha matches pin."
 ---
-The large southern bay where Enavadi's coast curves toward Gyosha's waters. The name carries a double meaning that locals argue about endlessly.
+Prince's Bay is the large southern bay where Enavadi's coast curves toward Gyosha's waters. The biggest fish in Enavadi school here. Locals tell two stories about how the bay got its name, and they argue about them endlessly.
 
-The historical explanation: centuries ago, a prince of Veldoraine wrecked his ship in this bay during a storm. The Enavadi rescued him, healed his injuries, and then—true to their isolationist traditions—refused to let him leave. Once you've lived among them, once you've seen how they fish, you don't go back to tell outsiders. Prince Aldric of Veldoraine lived out his decades as a fisherman, reportedly became quite skilled at it, and is buried somewhere along the bay's northern shore. His descendants, if any survive, have been Enavadi for generations.
+In the first, a prince of Veldoraine was wrecked in the bay during a storm, centuries ago. The Enavadi rescued him and healed his injuries, then refused to let him leave, because he had lived among them and seen how they fish, and they did not want outsiders to learn it. Prince Aldric of Veldoraine spent the remaining decades of his life as a fisherman and reportedly became quite good at it. He is buried somewhere along the bay's northern shore. Any descendants he has left have been Enavadi for generations.
 
-The practical explanation: "prince" is Enavadi slang for an exceptionally large catch. Prince's Bay is where the biggest fish school, so it's "where you catch a prince."
+The second story is about the fish. "Prince" is Enavadi slang for an exceptionally large catch, so Prince's Bay is "where you catch a prince." An Enavadi fisherman asked which story is correct will smile and say "both."
 
-Ask an Enavadi fisherman which explanation is correct, and they'll smile and say "both."
-
-Somewhere in Veldoraine's dusty archives, there's still a theoretical claim to "Prince Aldric of the Enavadi Shore." No one has pressed it in two hundred years, and any envoy who tried would find the Enavadi remarkably unimpressed by foreign titles.
+Veldoraine's archives still hold a claim to the title "Prince Aldric of the Enavadi Shore." Nobody has pressed it in two hundred years. An envoy who came to press it now would find that foreign titles carry no weight with the Enavadi.

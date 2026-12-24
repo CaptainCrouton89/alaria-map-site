@@ -2,7 +2,7 @@
 id: "creature-underloam"
 name: "Underloam"
 entityType: creature
-blurb: "A mind with no head — a forest-sized fungus thinking slowly under M'Svyla, farming rot and herding the wild fungi and oozes like a patient gardener."
+blurb: "A single thinking fungus that fills the soil beneath the forest of M'Svyla, eats what dies there, and herds the wild fungi and oozes."
 tags: ["creature", "fungal", "forest", "mind", "leader"]
 weight: standard
 atmosphere: nature
@@ -15,27 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-The Underloam is a mind with no head. It is one fungus filling the soil beneath much of M'Svyla as a single connected web, miles of pale thread laced through the loam and the root-mat and the season's fallen leaves, and somewhere across all that wet acreage it is thinking — without hurry, the way the old forest itself might think if it could. There is no center to cut. There is no face to read. It pushes fruiting bodies up into the air when it wants hands or a voice, and the rest of the time it is simply the ground, doing the slow work of turning everything that dies in the forest back into soil.
+The Underloam is a single fungus that fills the soil beneath much of the forest of M'Svyla, and it can think. Its body is a web of pale threads, miles of them, running through the loam, the tree roots and the season's fallen leaves. The whole web does the thinking, very slowly, and it has no head or central organ that an enemy could destroy. When it wants to handle something or speak to someone, it pushes a fruiting body up out of the ground. The rest of the time it stays under the soil and digests whatever has died in the forest.
 
 ### One mind under the floor
 
-Pull up a fruiting node and you have taken a fingertip from something that hardly notices. The node was never the creature; the creature is the web, and the web grows another node by the next wet season. This is the first thing the Ix'Lorett teach an outsider who arrives meaning the forest harm: there is nothing here you can kill. Burn a bloom or poison a whole acre, and the Underloam regards the wound the way an old tree regards a snapped branch — as weather, not as an enemy. A thing with no head cannot be beheaded, and a thing that is mostly underground and mostly patient does not frighten and does not bleed out.
+The fruiting bodies are called nodes, and the Underloam can afford to lose them. If one is pulled up or burned, the web grows another by the next wet season. Poisoning a whole acre does it about as much harm as a snapped branch does an old tree, and it does not treat the person responsible as an enemy.
+
+The Ix'Lorett, the lizardfolk who live in M'Svyla, explain this first to any outsider who arrives meaning the forest harm. Nobody can kill the Underloam by attacking the parts they can see, and threatening it does not frighten it.
 
 ### The garden
 
-What separates the Underloam from a merely enormous fungus is that it farms. It tends the lesser decomposers of the forest the way a herder works a flock: it steers the wild fruiting colonies toward the richest rot, walls the aggressive oozes away from the Ix'Lorett villages, and breaks down the forest's deadfall so quickly and so cleanly that M'Svyla's floor stays oddly bare of carrion and rot. Much of why the forest reads as a healthy place, the kind of place where broken people come to mend, is that something underneath is keeping the decay moving and the ground clean. The Underloam does none of this as a kindness. It does it because a well-kept garden feeds the gardener, and the Ix'Lorett simply happen to live on top of the garden and to have had the patience to notice what tends it.
+The Underloam farms the smaller fungi and the oozes of the forest, much as a herder works a flock. It steers wild fungus colonies toward the richest rot and keeps aggressive oozes away from the Ix'Lorett villages. It also breaks down deadfall and carcasses so quickly that the forest floor is oddly clean. Wounded soldiers and refugees come to M'Svyla to recover, and the clean ground is much of the reason the forest is a healthy place to do it.
+
+It does this work for its own benefit, because a well-kept garden keeps it fed. The Ix'Lorett happen to live on top of that garden, and they were patient enough to notice that something was tending it.
 
 ### Two slow councils
 
-The Ix'Lorett, who will give thirty years to a single sculpture and three years to settling one question, are nearly the only people in the world built to hold a conversation with a thing like this. They answer it in spore-scent and in the deliberate planting of marker-fungi, and across seasons a kind of exchange accumulates between the Slow Council above the ground and the slower mind below it. The lizardfolk do not worship the Underloam and do not command it. They keep it as a neighbor — older, slower, and never to be rushed — and the peace between them is as old as the Council itself. The oldest of the Ix'Lorett hold a harder idea: that the Underloam has been at work on something of its own beneath the Unfinished Work for as long as they have been raising that vast sculpture above, and that the two projects may, in a way no one now living will see completed, turn out to be one project. The ones who believe this do not say it often. It is not a comfortable thing to believe about the ground you sleep on.
+Few other peoples could hold a conversation with the Underloam. An Ix'Lorett may give thirty years to one sculpture, and their governing body, the Slow Council, has spent three years on a single question. The Underloam speaks by releasing scented spores. The Ix'Lorett answer with spore-scent of their own and by planting marker-fungi in deliberate patterns. One exchange can take several seasons.
+
+The Ix'Lorett neither worship the Underloam nor command it. They treat it as an older neighbor who must not be hurried, and the two have been at peace for as long as the Slow Council has existed.
+
+The oldest Ix'Lorett believe the Underloam is also working on something of its own. In the western forest their people have spent generations on the Unfinished Work, a vast complex of sculpture and gardens. These elders think the Underloam has been at work directly beneath it for just as long, and that the two projects may turn out to be one. Nobody now alive will see either finished. The elders seldom mention the idea, because it troubles them to think that the ground they sleep on has plans they do not know.
 
 ### Hooks
 
-*The slow negotiation.* The Ix'Lorett mean to extend the Unfinished Work into ground the Underloam has long held, and the only honest way through is to ask — a negotiation that will run a full season of planted messages and demands a go-between patient enough not to insult a thing that counts in years. The Council wants an outsider to carry the question, because the lizardfolk are too close to it to ask the part that might give offense, and an offended Underloam answers with a slow withdrawal of every quiet thing it does for the forest.
+*The slow negotiation.* The Ix'Lorett want to extend the Unfinished Work into ground the Underloam has long held, and they mean to ask its permission. The negotiation will take a full season of planted messages, and the go-between must be patient enough not to insult a creature that counts time in years. The Slow Council wants an outsider to do it, because its own people are too close to the Underloam to ask the part that might give offense. If the Underloam is offended, it will slowly stop doing the work that keeps the forest healthy.
 
-*The poisoned acre.* Someone has been killing the Underloam in patches — a frightened refugee, a southern alchemist after a sample, no one yet knows — and the forest floor is starting to choke with un-rotted deadfall where the web has died back. The Ix'Lorett want the poisoner found before the Underloam concludes the forest itself has turned on it and decides to stop keeping the peace, which it can do simply by going still and letting the rot rise.
+*The poisoned acre.* Someone is killing the Underloam in patches, and nobody yet knows who. It could be a frightened refugee, or an alchemist from the south who came for a sample. Where the web has died back, deadfall is piling up on the forest floor without rotting. The Ix'Lorett want the poisoner found before the Underloam decides that the forest itself has turned on it. It could end the peace simply by stopping work and letting the dead matter build up everywhere.
 
-*What it is asking about.* A refugee who has spent years learning to read the Underloam's spore-messages claims it has lately begun asking after things it never cared for before: the dead-dark caves under the eastern mountains, the rotting mind in the drowned wood, the other fungal powers of the world. A thing that has only ever tended its own garden has started taking an interest in the neighbors, and they want help understanding why before the Slow Council rules the question too dangerous to keep asking.
+*What it is asking about.* A refugee who has spent years learning to read the Underloam's spore-messages says it has begun asking about places far outside M'Svyla. It wants to know about the lightless Caves of Nykthos, in the eastern Aqueandrekons, and about the Pale Congregation, the fungal mind that rots in the drowned wood of Plenjorn Swamp. It asks about the world's other powerful fungi too. Until now it had shown no interest in anything beyond its own garden. The refugee wants help finding out why before the Slow Council decides the subject is too dangerous and forbids the questions.
 
 <!-- author-notes -->
 WHAT IT IS — the MYCELIAL NETWORK MIND slot: a distributed colony intelligence under the forest floor that coordinates its fruiting bodies and the oozes/fungi around it. Role leader, CR 4, standard weight. The statblock ("Underloam Node") is a single fruiting/speaker node; the real organism is the unkillable-in-the-field web. Leader kit: Tend the Garden (a +2 aura to allied plant/ooze creatures), Spur the Colony (directs an ally's reaction-attack), Directed Bloom (a commanded spore-burst control AoE), Lashing Roots (grapple). High Int 16 / Wis 16 / Cha 14 is the signature — it THINKS and can be parleyed with (Slow Counsel), which is what makes it a leader and not a mindless ooze.
@@ -56,3 +64,5 @@ CANON COHERENCE — m-svyla.md (id 1623): the Ix'Lorett iguana-lizardfolk, "pati
 EDGE (one, one direction; reverse computes): culture/originatedIn → "1623" (M'Svyla). Verified target resolves (m-svyla.md, id 1623). No reverse authored. Prose names Ix'Lorett / Slow Council / Unfinished Work / Pale Congregation / Xia Lake for autolink; no second edge.
 
 NAME — "Underloam": under (beneath the forest floor) + loam (the soil it is and works). A proper name for the singular network-mind. Grep-clean across content/codex/entities/. Not a reserved naming-head. No bold, straight quotes, definitional opening, hard burstiness, no rule-of-three triads, no scholar hedge (quest-givers/eldest unnamed individually).
+
+PROSE REWRITE: hook 3 used to say "the dead-dark caves under the eastern mountains" and "the rotting mind in the drowned wood." These are now named as the Caves of Nykthos (id 916) and the Pale Congregation of Plenjorn. On the map Nykthos lies far to the west of M'Svyla, in the eastern part of the Aqueandrekons, so "the eastern mountains" was misleading when read from the forest.

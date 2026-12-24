@@ -2,7 +2,7 @@
 id: "creature-graveskein"
 name: "Graveskein"
 entityType: creature
-blurb: "Over a field thick with the unmourned dead, the thoughts they died thinking rise as one cloud and swamp a living mind with borrowed endings."
+blurb: "A cloud of last thoughts that forms over ground where many died at once and went unmourned, and floods any living mind that walks into it."
 tags: ["creature", "psywinds", "grass", "swarm", "controller"]
 weight: standard
 atmosphere: cursed
@@ -16,24 +16,31 @@ review:
   aiWritten: false
   action: keep
 ---
-Over the Massacre Hills on a still afternoon, with the bones still lying where fifteen thousand fell, the dead get up as thought. A Graveskein is the last thing a dying mind sheds, multiplied by a field of the dead and not yet gone. Every living creature pours thought into the Psywinds without stopping, and a mind in its final moment pours the hardest, a bright clot of terror and pain and one last clear image that the current is supposed to carry off and disperse. Most do disperse. Over ground thick enough with the unmourned, where the dying happened all at once and no one stayed to grieve it loose, the last-thoughts snag on each other instead and hang there, thousands of them, a low grazing cloud of other people's endings waiting for a living head to pour into.
+A Graveskein is a cloud made of the last thoughts of the dead. It forms low over ground where a great many people died at once and nobody stayed to mourn them. One rises on still afternoons over the Massacre Hills, where fifteen thousand soldiers fell and their bones still lie.
+
+Every living creature sheds thought into the Psywinds all the time, and a dying mind sheds the most. Its last thought is a burst of terror and pain with one clear image in it. Normally the current carries that thought away and it disperses. When thousands of people die together and go ungrieved, their last thoughts catch on one another and stay where they are. The cloud they form hangs over the field until something living walks into it.
 
 ### What the cloud carries
 
-It is not memory and it is not the self. It is the final instant, over and over, ten thousand of them at once: the spear that came in low, the cold of the water closing, the face of someone who was not there. A living mind that walks into the cloud is swamped. The borrowed endings flood in and mix with your own thought until you cannot find the seam — you reach for your own next step and your hand closes on a stranger's last one, and you flinch from a blow that landed on a man dead a thousand years. A few breaths of it and a traveler stops being able to tell which fear is theirs to act on. Long enough in it and they forget, for a while, something simple and load-bearing: which way they were going, whose side they came in on, the shape of their own name. The cloud does not hunt and cannot follow. It only hangs over its field and waits to be walked through, and a road that crosses such a field at dusk is a road that loses people who never come out the far side, found later sitting in the grass arguing with the dead. The Graveskein is ten thousand last moments pooled into weather; it does not snag, it drowns the self whole. There is no one in it to talk to, no one to lay to rest, no one to free; it is weather made of endings.
+A Graveskein holds only the final instant of each life, and it may hold ten thousand of them. One is a spear coming in low. Another is cold water closing overhead, or the face of someone who was not there. The rest of each person is gone, so there is nobody in the cloud to talk to, and no ghost to free or lay to rest.
 
+A traveler who walks in feels all of those deaths at once, mixed in with their own thoughts. They flinch from a blow that killed somebody else. On an old enough field, that person may have been dead a thousand years. They try to take a step and find themselves making a stranger's last movement. After a few breaths they can no longer tell which fear is their own and worth acting on. If they stay longer, they forget something basic for a while, such as which way they were going, whose side they are on or their own name.
+
+The cloud does not hunt, and it cannot follow anyone off its field. People are lost to it because they cross the field at dusk and never reach the far side. Searchers find them later, sitting in the grass and arguing with the dead.
 
 ### Walking out of it
 
-The cloud cannot be killed in any lasting way, because it is not really alive — scatter the fragments and the field breeds more from the same dead by the next still day. But it does not have to be killed. It has to be left. A Graveskein cannot hold together far from the ground it rose over, and it comes apart in a strong day-wind; a traveler who keeps moving, who fixes on one true thing of their own and walks a straight line for the edge of the field, walks out the far side shaken and intact within the hour. The danger is entirely in stopping. A mind too swamped to hold which way it was going stops walking, and sits, and pours deeper into the cloud, and a person who sits down in a Graveskein at dusk is still sitting there at dawn with the dead, no longer sure they were ever anyone else. The cure is to not stop, and the cruelty is that the cloud's whole work is to make you.
+Killing a Graveskein does no lasting good. If the cloud is scattered, the same dead give rise to another by the next still day. It does fall apart in a strong daytime wind, and it cannot hold together far from the ground it rose over, so the way to survive one is to leave.
+
+A traveler should pick one true thing about their own life, hold on to it, and walk in a straight line for the edge of the field. Anyone who keeps moving will be out within the hour, shaken but unharmed. The danger is in stopping, which is what the cloud makes people do. Someone who has forgotten which way they were going stops walking and then sits down, and the longer they sit, the more of the cloud gets into them. A person who sits down in a Graveskein at dusk will still be there at dawn, no longer sure they were ever anyone but the dead.
 
 ### Hooks
 
-*The shortcut nobody takes.* A caravan road skirts the Massacre Hills by a long, costly day, and a new factor with a tight contract wants to know why the obvious straight line across the grass is never used. The old hands cannot explain it past a feeling, because the ones who tried the shortcut do not come back able to say what stopped them. Cross it and you learn: the Graveskein is thickest in the low ground at dusk, and the caravan is committed to the low ground by the time it rises.
+*The shortcut nobody takes.* A caravan road goes around the Massacre Hills and adds a long, costly day to the trip. A new factor with a tight contract wants to know why nobody uses the straight line across the grass. The old hands can only say it feels wrong, because the people who tried it could not explain afterward what had stopped them. The Graveskein is thickest in the low ground at dusk. A caravan that takes the shortcut is already down there, with no quick way out, when the cloud rises.
 
-*The veteran who sat down.* A scout who crossed an old killing-field came back wrong — alive, unhurt, but unable to keep hold of where she is or whose orders she follows, lapsing mid-sentence into a death that happened before she was born. Her company thinks her broken or cursed. She is neither; she sat too long in a Graveskein and carried borrowed endings out in her head, and they will fade if she is kept moving, kept talking about her own life, and kept off any ground where the dead lie thick enough to call to what she brought back.
+*The veteran who sat down.* A scout crossed an old killing-field and came back alive and unhurt, but she cannot keep track of where she is or whose orders she follows. She breaks off mid-sentence to relive a death that happened before she was born. Her company thinks she is broken or cursed. In fact she sat too long in a Graveskein and carried some of its last thoughts out in her head. They will fade if her companions keep her moving and talking about her own life. They also have to keep her away from any ground where the dead lie thick, because the last thoughts gathered there will call to the ones she carries.
 
-*The field someone wants crossed.* A relic, or a body, or a hidden cache lies in the middle of a grave-field a Graveskein owns, and an employer needs it brought out. The cloud will not be fought through; it has to be timed — crossed in the bright wind of midday when it thins, on a fixed bearing, by people briefed never to stop walking no matter whose voice they hear in their own head telling them to rest.
+*The field someone wants crossed.* An employer wants something brought out of the middle of a grave-field where a Graveskein hangs. It might be a relic, a body or a hidden cache. The party cannot fight its way through the cloud, so it has to time the crossing for midday, when the wind is up and the cloud is thin. Everyone needs a fixed bearing and a warning beforehand: keep walking, even when a voice in your own head tells you to rest.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -57,3 +64,5 @@ NAME: "Graveskein" — grave (the grave-field it rises over) + skein (a tangled 
 VOICE: no boldface, straight quotes, definitional-adjacent opening (the dead get up as a thought), burstiness, no rule-of-three, no scholar hedges; hooks unnamed quest-givers. Does NOT open on the Psywinds themselves (opens on the grave-field rising); cluster anti-convergence honored.
 
 ROLE/STAT: controller (Swamp of Borrowed Dying — save-or-confused AoE that denies actions/reactions and, sustained, strips a fact of the self; pure tempo/disorientation control). CR 4. Numbers by hand: PB+2; Swamp DC 13 = 8+2+cha3(16); HP 82 = 15×4.5+15, flat 15 = con1×15; standard swarm condition-immunity set; passive 12 = 10+wis2 (no perception skill). Statlint --strict clean.
+
+PROSE REWRITE. The body used to have a traveler flinch from a blow that landed on "a man dead a thousand years," with the Massacre Hills as the only field named. That battle was three centuries ago (the-massacre-hills.md, free-isles.md, yibiye.md), so the thousand years now applies to older fields only.

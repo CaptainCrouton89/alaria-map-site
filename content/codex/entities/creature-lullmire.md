@@ -2,7 +2,7 @@
 id: "creature-lullmire"
 name: "Lullmire"
 entityType: creature
-blurb: "A rooted Phirexes ambusher that lays false-firm footing and a half-heard voice across the fog, then folds whoever follows down to drown slowly."
+blurb: "A rooted Phirexes ambusher that weaves a floating mat resembling firm ground, calls travelers onto it with a human-sounding voice, and drowns them slowly."
 tags: ["creature", "swamp", "fey", "plant", "ambush", "controller"]
 weight: standard
 atmosphere: cursed
@@ -15,27 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A lullmire is a rooted thing that lives in the fog-channels of Phirexes by making the swamp lie to you. It does not chase and it cannot leave the water it grows in. What it does instead is build a path: a mat of woven root and bladderwort laid flat across a channel, pale and dry-looking, exactly the firm footing a lost traveler in the fog has been praying for. Then it lays a voice over that path, and waits for someone to take the one and follow the other down into the dark.
+A lullmire is a predatory plant that grows in the fog-channels of Phirexes and tricks travelers into walking out over deep water. It is rooted to the channel bed, so it cannot chase anyone or leave the water it grows in. It weaves a floating mat of root and bladderwort across the channel, pale and dry-looking, which a lost traveler takes for firm ground. Then it makes a sound like a human voice calling from the far side, and drowns whoever comes across to answer.
 
 ### The soft path
 
-The body of a lullmire is mostly underwater: a knot of pale root anchored in the channel bed, and a crown of long tendrils that it weaves, over weeks, into a floating mat. The mat is the lure. In clear air no one would be fooled, but Phirexes is never clear air. Queen Phendexelas keeps the fogs thick, and in fog at arm's length a mat of pale weed reads as a solid green bank, a safe causeway across. A traveler steps onto it because the alternative is standing lost in a swamp that thickens by the hour, and the mat takes the weight just long enough to get them out over deep water before it gives.
+Most of a lullmire's body is underwater. A knot of pale root anchors it to the channel bed, and from its crown grow long tendrils that it weaves into the mat over several weeks. The mat would fool nobody in clear air, but the air in Phirexes is never clear, because Queen Phendexelas keeps the fogs thick. When a traveler can see no farther than arm's length, the pale weed looks like a solid green bank and a safe way across. Most people who find it are already lost, and the fog is getting thicker by the hour, so they step onto it. The mat holds their weight just long enough for them to get out over deep water, and then it gives way.
 
 ### The voice in the fog
 
-The cruelty doubles because the lullmire does not only show you a path. It calls you onto it. The thing vents a slow moan through gas-bladders in its crown, low and wordless, and the fog bends the sound until it arrives as a half-heard human voice, someone ahead who got out alive and is calling back the way. A traveler chasing that voice has stopped reading the ground. The longer they follow, the surer they become that they know whose voice it is, a brother or a drowned daughter, and by then they are already out on the mat. The Dengar know not to answer a voice in the deep fog. They teach it the way they teach fog-reading, early and hard, because the swamp that addicts them is also the swamp that calls their lost ones' names back at them.
+The lullmire calls travelers onto the mat by venting gas through bladders in its crown. The sound is a low, wordless moan, but fog distorts it, and by the time it reaches a traveler it resembles a half-heard human voice. It seems to come from someone up ahead who has found the way out and is calling back. People who follow it stop checking the ground under their feet. The longer they follow, the surer they become that they recognize the voice as a brother's, or a drowned daughter's, and by then they are already out on the mat.
 
-### What the river keeps
+The Dengar halflings who live in Phirexes know not to answer a voice in the deep fog. They teach their children this rule early and strictly, alongside fog-reading, the skill of judging the queen's mood from the thickness of the fog. The rule is hard to keep when the voice seems to belong to a dead relative calling by name. Moving away is no answer either, because years of breathing the fog have left many Dengar dependent on it.
 
-When the mat gives, the lullmire's tendrils take hold and fold the catch down into a cage of root below the waterline, and there it drowns them — slowly, on purpose. A lullmire does not need a fresh kill. It needs a body it can drink from for days, so it holds the drowning thing intact and gripped rather than letting it die clean. This is the one mercy in the creature, and it is a narrow one: a person folded into the root-cage is not gone the instant they go under. While they are held, they are being drunk, not yet consumed, and a party that reaches the channel fast and tears the cage open can still pull a living person out of it. Past a few days there is nothing left to pull. The bodies a lullmire cannot keep, the ones torn loose in a flood or dropped when something bigger disturbs it, wash down into the still pools downstream, where the chokedamp sludges lie waiting to finish what the channel started. Nothing in this swamp is wasted. It only changes whose mouth it goes into.
+### The root-cage
+
+When the mat gives way, the lullmire's tendrils seize the victim and fold them into a cage of root below the waterline. It drowns them slowly and on purpose. A lullmire feeds by drinking from a body over several days, so it grips its victim and keeps them intact and alive for as long as it can.
+
+This means a victim can be rescued. A party that reaches the channel quickly and tears the cage open can still pull out a living person. After a few days there is nobody left to save.
+
+A lullmire sometimes loses a body when a flood tears it loose or a larger creature disturbs the cage. These bodies wash down into still pools downstream, where the scavenging sludges called chokedamps digest them.
 
 ### Hooks
 
-*The trail of the vanished.* A Dengar village has lost eleven people in two seasons along one stretch of fog-channel, always alone, always at dusk, always following what the survivors who turned back describe as a voice they knew. The village reads it as the queen's displeasure and has stopped using the path. The truth is a lullmire that has grown fat enough to weave a mat forty feet across, and the next person it calls may still be down in its roots, on the clock, if anyone goes in after them instead of praying.
+*The trail of the vanished.* A Dengar village has lost eleven people in two seasons along one stretch of fog-channel. Each was alone, and each vanished at dusk. A few others turned back in time, and they all describe following a voice they knew. The village believes the queen is displeased with it and has stopped using the path. The real cause is a lullmire that has fed well enough to weave a mat forty feet across. The next person it takes may still be alive in its roots for a few days, if someone can persuade the villagers to stop praying and mount a rescue.
 
-*The voice that knew the name.* A grieving Dengar woman swears she heard her drowned husband calling her from the fog a month after his funeral, by name, and the priests of Maurevelious have declared it a sign and are building a shrine at the spot. What is actually at the spot is a lullmire that drank the husband and learned the shape of his voice from the drinking. If the shrine-builders keep gathering there at dusk to listen, the lullmire will have a congregation, and it will call every one of them by a name it has tasted.
+*The voice that knew the name.* A grieving Dengar woman swears that her drowned husband called to her from the fog, by name, a month after his funeral. The priests of Maurevelious have declared it a sign and are building a shrine at the spot. A lullmire grows there. It drank the husband, and in doing so it learned his voice and the names he knew. The shrine-builders have begun gathering at dusk to listen for him. If they keep coming, the lullmire will start calling them by name too.
 
-*The thing the fog feeds.* A naturalist in the queen's tolerated service has noticed that lullmires grow largest and weave fastest exactly where the fog sits thickest, and suspects the two are connected — that Phendexelas's mists feed the creature as well as covering it. Proving it means going into the deepest fog with instruments and a reason, and the queen does not love being studied; she may decide the naturalist has learned a thing about her swamp that she would rather drown.
+*The thing the fog feeds.* A naturalist whose work the queen tolerates has noticed that lullmires grow largest and weave fastest where the fog is thickest. The naturalist suspects that Phendexelas's mists feed the creatures as well as hiding them. Proving it means taking instruments into the deepest fog and having a reason to be there. The queen dislikes being studied. If she learns what the naturalist is looking for, she may have them drowned to keep it quiet.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -51,3 +57,5 @@ CANON consumed from phirexes.md: the semi-sentient Fogs that thicken/thin with Q
 VOICE / lore-complication — the rule "the Dengar know not to answer a voice in the fog" is inverted by the grieving-widow hook (the one who DID answer, and the priests building a shrine on it). No boldface; straight quotes; deliberate burstiness; no tidy triads; no "not undead" lead (stated nowhere — the lullmire is plainly a living plant-thing, so the disclaimer is unnecessary and omitted). No scholar attribution; the naturalist and priests are unnamed quest-givers.
 
 EDGE (one, one direction; reverse computes): culture/originatedIn → "3087" (Phirexes). Target verified (phirexes.md, id "3087"). Reverse NOT authored on the place. Name "lullmire" (it lulls you into the mire) grep-collision-checked clean; the originally-planned "Greenmantle" was REJECTED after the check found Greenmantle is the surname of Queen Teyara Greenmantle (creature-surrey-mahaila / lise / westrim / enapay) — a naming collision avoided. No reserved compound head. Statlint --strict: 0 warnings for lullmire-dnd5e-standard.
+
+MAP CHECK on the food-web link: the painted map puts the Thunderdark Peaks and Trømgar between Phirexes and Nashua, and Phirexes' rivers are drawn running to its own coasts. No drawn channel carries water from Phirexes to Nashua. The body here says only "still pools downstream" and does not name Nashua. creature-chokedamp.md calls the chokedamp endemic to Nashua and has lullmire bodies arriving there from upstream; that is unresolved.

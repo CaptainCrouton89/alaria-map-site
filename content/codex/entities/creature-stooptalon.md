@@ -2,7 +2,7 @@
 id: "creature-stooptalon"
 name: "Stooptalon"
 entityType: creature
-blurb: "A great desert falcon that nests in the Bone Hills crags and kills by the dive, the apex of the mid-air food web above the dune-crossings."
+blurb: "A great desert falcon that nests in the Bone Hills crags and kills by diving, the top predator in the air above the dune-crossings."
 tags: ["creature", "desert", "flyer", "predator"]
 weight: standard
 atmosphere: nature
@@ -15,17 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-A stooptalon is the falcon the open desert built to kill from above, a raptor the size of a tall man's reach across the wings, and it owns the air over the dune-crossings the way a wolf owns a valley. It nests in the wind-cut crags of the Bone Hills, where the salt-flat edge folds up into ridges and the updrafts run steep enough to carry it to a height a man on the sand cannot pick out against the glare. From there it watches. Then it folds and falls.
+A stooptalon is a great desert falcon, as wide across the wings as a tall man's reach, that kills by diving on its prey from high above the dune-crossings. It nests in the wind-cut crags of the Bone Hills, where the edge of the salt flats rises into ridges. The updrafts there are steep enough to carry it so high that a man on the sand cannot pick it out against the glare.
 
-The kill is the dive. A stooptalon climbs until it is a speck, picks a target moving on the open sand, and stoops — a near-vertical plunge fast enough that the strike alone can break a hare's spine or knock a gritfeather out of its own flock before the flock knows one is gone. It eats what the desert offers and is not particular: the small raptors that mob the storm-fronts, snakes caught in the open, the young of the cisternback herds when the wall of horns has a gap, carrion when hunting is poor. Where the great dust-elementals pass, the stooptalon works above them the way the gritfeathers work behind them, taking the prey the wind drives up into the clear air. It is the top of that mid-air web. Nothing else on the wing over the deep dunes hunts it.
+From that height it watches for something moving on the open sand, then folds its wings and drops almost straight down. Falconers call this dive a stoop. The strike alone can break a hare's spine, or knock a gritfeather out of its flock before the other birds know it is gone. Gritfeathers are the small raptors that mob the storm-fronts, and the stooptalon eats a good many of them. It also takes snakes caught in the open and the calves of the cisternback herds, when the adults leave a gap in the ring of horns they form around their young. When hunting is poor it eats carrion. The great dust-elementals drive small animals out of cover as they pass, and while gritfeathers pick through the ground behind the storm, the stooptalon hunts above it, taking whatever the wind has pushed up into the clear air. No other flyer over the deep dunes hunts the stooptalon.
 
-People mostly meet it as a shadow and a sound, the rising whistle of a stoop that ends in a crack of impact a hundred feet off, and most caravans never lose more than a dog to one. The trouble comes when a stooptalon decides a moving caravan is a moving larder. A pair holding a crossing will work the train for its outriders' hawks, its herd-dogs, the goats, dropping out of the glare and gone again before a bow can answer, and an animal struck at a stoop's speed rarely lives. The falconers of the dune-cities prize a taken eyas above almost any bird, because a stooptalon flown to the fist is a weapon, and because the only way to get one is to climb to a Bone Hills eyrie past the adult that built it.
+People mostly know the bird by its shadow and by the rising whistle of a stoop, which ends in a crack of impact a hundred feet off. Most caravans never lose more than a dog to one. The trouble comes when a pair claims a crossing and starts feeding on the caravans that use it. They take the outriders' hawks, the herd-dogs and the goats, dropping out of the glare and climbing away before a bow can answer. An animal hit at that speed rarely lives.
+
+The falconers of the dune-cities prize a stooptalon eyas, a chick taken from the nest, above almost any other bird, because a stooptalon trained to the fist is a weapon. The only way to get one is to climb to an eyrie in the Bone Hills and get past the adult that built it.
 
 ### Hooks
 
-*The held air.* A caravan crossing out of the Bone Hills is losing an animal a day to a pair of stooptalons that have claimed the route's one stretch of open sand, and the master will pay to have the nest found and the birds driven off — except the eyrie sits on a crag a dune-cult holds sacred, and the cult reads the falcons as the desert's own wardens and will not see them touched.
+*The held air.* A pair of stooptalons has claimed the one stretch of open sand on a caravan route out of the Bone Hills, and a caravan crossing it is losing an animal a day. The caravan master will pay to have the nest found and the birds driven off. The eyrie sits on a crag that a dune-cult holds sacred. The cult believes the falcons are the desert's own wardens and will not allow anyone to harm them.
 
-*The eyas.* A dune-city falconer wants a stooptalon chick taken from a specific marked eyrie and will pay a climber's ransom for it, live and unhurt. The climb is the easy part. The adults hunt anything on their crag by the stoop, and a person pinned to a rock face cannot dodge a falcon coming down out of the sun at a speed that kills.
+*The eyas.* A dune-city falconer wants a stooptalon chick from one particular marked eyrie, live and unhurt, and will pay a climber very well for it. The climb is easy compared with surviving the adults, which dive on anything that sets foot on their crag. A person clinging to a rock face cannot dodge a falcon coming down out of the sun at killing speed.
 
 <!-- author-notes -->
 GM answers / canon-coherence:

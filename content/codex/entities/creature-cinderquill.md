@@ -2,7 +2,7 @@
 id: "creature-cinderquill"
 name: "Cinderquill"
 entityType: creature
-blurb: "An ash-feathered forge scavenger that nests in cinder-drifts and rides the slag-horror's wake to fresh leavings."
+blurb: "An ash-feathered forge scavenger that nests in cinder-drifts and follows the Drossbloom to strip the machinery it cripples."
 tags: ["creature", "beast", "astral", "flyer", "skirmisher"]
 weight: standard
 atmosphere: eerie
@@ -15,25 +15,27 @@ review:
   aiWritten: false
   action: keep
 ---
-A Cinderquill is the scavenger that moved into the dead forges after the smiths left, a sharp grey bird grown to the size of a hunting dog, its plumage the dull matte of cooled ash and its beak made for prising metal apart. It lives on what the foundry wastes. Failed castings, the spent shells of broken constructs, the leavings of larger predators — the Cinderquill works them all, and in a place where nothing decays and nothing grows, it has made a living out of the one thing the forges produce without end, which is ruin.
+A Cinderquill is a sharp grey scavenger bird the size of a hunting dog. Its plumage is the dull matte of cooled ash, and its beak is made for prising metal apart. Cinderquills live in the Celestial Forges, the foundries under the astral islands where the Vyko once made the stars, and they moved in after the smiths left. Nothing grows there and nothing decays, so the birds live on what the foundries waste: failed castings, the shells of broken constructs, and whatever larger predators leave behind.
 
 ### Where it nests and what it eats
 
-The cinder-drifts pile deep in the cold galleries of an abandoned foundry, ash and grit and spent slag heaped in the corners the old ventilation no longer clears. A Cinderquill nests there, hidden against the grey, and it ranges the floors below for anything worth prising open. A casting that came off the line wrong and was thrown aside holds star-iron worth swallowing. A construct that has finally seized and fallen holds warmer metal still. The bird's gut grinds what it eats and renders out the spent forge-fire and the good iron both, and it carries that wealth back to the drift, which is why a Cinderquill nest, found and opened, is sometimes worth more than the bird that built it.
+Ash, grit and spent slag pile up in the corners of a foundry's cold galleries, where the old ventilation no longer clears them. A Cinderquill nests in one of these cinder-drifts, hidden by its grey feathers, and ranges the floors below for anything worth prising open. A casting that came off the line wrong and was thrown aside still holds star-iron worth swallowing. A construct that has finally seized and fallen holds warmer metal.
 
-It rides the thermals the foundry still throws — even a cold forge breathes heat in slow columns — and it hunts on the wing, dropping fast through the dark to strip a find before a rival reaches it. Catch one in the open and it is gone, flicking past your reach and out across the floor before you have closed the distance.
+The bird's gut grinds up what it eats and separates out the good iron and the spent forge-fire. It carries both back to the drift, so a Cinderquill nest is sometimes worth more than the bird that built it.
 
-### Following the corruption
+Even a cold foundry gives off slow columns of rising heat, and the Cinderquill rides them while it hunts. When it spots a find, it drops fast through the dark to strip the metal before a rival reaches it. Anyone who surprises one in the open will have trouble catching it, because it flies out of reach and across the floor before they can close the distance.
 
-The Cinderquill has learned the most reliable larder in the dead forges, and the lesson is grim. Where a Drossbloom passes, machinery dies — and the slag-horror cripples far more than it consumes, leaving constructs corroded into immobility and castings ruined past use. The birds follow its wake. A flock of Cinderquills tracking across a gallery is a fair sign the corruption has come through recently, stripping the warm metal out of what the Drossbloom left too broken to fight back. They do not go near the horror itself. They work the edges of its passage, patient and quick, and they have grown fat on a thing the foundries would give much to be rid of.
+### Following the Drossbloom
 
-This makes them useful to read, if you can stomach the logic. A salvager who learns to follow the Cinderquills follows them to fresh corrosion, and fresh corrosion means the Drossbloom is close — a warning written in birds, for anyone who knows the dead forges well enough to take it.
+The most reliable food in the dead forges comes from the Drossbloom, a huge slag-horror that grows from a failed casting and corrodes any machinery it comes near. It cripples far more than it eats. Constructs are left too corroded to move, and castings are ruined past use. Cinderquills follow behind it in flocks and strip the warm metal from constructs that can no longer fight back. They keep to the edges of its path and never go near the Drossbloom itself. The birds have grown fat this way, on a creature the foundries would give a great deal to be rid of.
+
+A flock crossing a gallery is therefore a fair sign that the Drossbloom has come through recently. Salvagers who know the dead forges well watch for the birds as a warning. A salvager can also follow a flock to freshly corroded machinery, but the Drossbloom will be close by.
 
 ### Hooks
 
-*The nest worth opening.* A Cinderquill flock has been working a gallery for years, and a fence in the astral lanes has worked out that their drift-nest must by now hold a fortune in rendered star-iron, swallowed and carried home one casting at a time. He wants it. The trouble is reaching a nest the birds defend in a gallery they know far better than any climber, and the deeper trouble is what the flock has been feeding on, because the warm metal in that drift came off the Drossbloom's leavings, and the corruption is still in the gallery below.
+*The nest worth opening.* A Cinderquill flock has been working one gallery for years, carrying star-iron home one casting at a time. A fence in the astral lanes has worked out that the nest must hold a fortune by now, and he wants it. The birds will defend the nest, and they know the gallery far better than any climber does. The birds are the smaller danger. The warm metal in that drift was stripped from the Drossbloom's leavings, and the Drossbloom is still in the gallery below.
 
-*The birds that came back.* A salvage crew that has worked a foundry floor for a season has noticed the Cinderquills returning to a bay they had thought picked clean — which means something has freshly died or freshly corroded there, in a stretch the crew swears they cleared. The birds know what the crew does not. Following them in means learning it.
+*The birds that came back.* A salvage crew has worked one foundry floor for a season. Now the Cinderquills are returning to a bay the crew swears it cleared and thought was picked clean, which means something has freshly died or freshly corroded there. The crew does not know what it is, and the only way to find out is to follow the birds in.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

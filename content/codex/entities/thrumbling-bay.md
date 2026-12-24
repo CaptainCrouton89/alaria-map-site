@@ -9,8 +9,9 @@ sources: ["all_sections_formatted/Aboyinzu.md#L3764"]
 relations:
   - { rel: spatial, kind: within, target: "1843" }
 ---
-The bay on the western coast where the rivers of Aphenlein empty into the South Sea. Thrumbling Bay earned its name from the sound—the constant low rumble of water flowing from dozens of river mouths, creating a background noise that visitors describe as both soothing and unsettling.
+Thrumbling Bay lies on the western coast of the Elder Wilds, where the rivers of Aphenlein empty into the South Sea. It is named for its sound, a constant low rumble of water flowing from dozens of river mouths. Visitors describe the noise as both soothing and unsettling.
 
-The bay itself is shallow, the water brown with silt, the coastline a maze of river deltas and mangrove-like vegetation. This is not a natural harbor—ships cannot easily approach, and there's nothing to approach for. Thrumbling Bay marks the edge of the navigable world. Beyond lies only the endless green of the Aphenlein, and beyond that, the hostile heights of Seyiy.
+The bay is shallow and brown with silt, and its coastline is a maze of river deltas and mangrove-like vegetation. It makes a poor harbor. Ships cannot easily approach the shore, and nothing there would repay the effort, so the bay is as far as they go. Inland to the east is the flooded jungle of Aphenlein, which can be crossed only by canoe or raft, and beyond the jungle rise the dangerous highlands of Seyiy.
 
----
+<!-- author-notes -->
+The older text said the bay "marks the edge of the navigable world." The body now says that ships go no farther than the bay, because canoes and rafts do travel the rivers inland (see The Aphenlein Forests and Seyiy).

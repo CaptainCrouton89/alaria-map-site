@@ -2,7 +2,7 @@
 id: "1327"
 name: "Northern Plains"
 entityType: region
-blurb: "The Northern Plains of the Northlands region."
+blurb: "Frozen grasslands in the Northlands, crossed by the Beathamuir River and broken by mountain ranges made of titanwurm bones."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/1327/banner.webp
 coordinates: [96, 68]
 zoomLevel: 1
@@ -17,20 +17,28 @@ review:
   notes: "Rewrote from stub: frozen grasslands, Beathamuir River, four member features (Wurmling Mountains, Temple of Zicadia, The Plumes, Jemco Mountains) each given a tight section."
 bannerPosition: "50% 31.8%"
 ---
-The Northern Plains are the frozen grasslands at the heart of the Northlands, stretching between the Titanwurm mountain ranges that break this part of the tundra. The Beathamuir River cuts east-west across the plains—one of the few sources of liquid water in a region otherwise locked in permafrost year-round, fed by glacial melt from the Nysanna Range to the north. The plains sit west of the Wurmling Mountains and south of the Gwyndolsong Mountains. There are no permanent settlements; travel across the open expanse is slow except in the brief window when frozen ground supports loaded sleds.
+The Northern Plains are frozen grasslands in the Northlands, lying between several mountain ranges that are the bones of titanwurms, extinct beasts larger than mountains. The plains begin south of the Gwyndolsong Mountains and continue east past the Wurmling Mountains, which split them in two. The Beathamuir River winds across them on an east-west course. Glacial melt from the Nysanna Range, to the north, feeds the river and makes it one of the few sources of liquid water in a region where the ground stays frozen all year.
+
+Nobody has built a permanent settlement here. Crossing the open ground is slow for most of the year, and travelers with cargo wait for the short period when the surface is hard enough to carry loaded sleds.
 
 ### Wurmling Mountains
 
-Not true mountains but the colossal vertebrae of a titanwurm, the Wurmling range was the first titanwurm formation in the Northlands identified as such. The bones have stood long enough that ice and tundra vegetation have colonized them entirely. The range divides the eastern portion of the plains from the rest of the tundra.
+The Wurmling Mountains are the vertebrae of a single titanwurm, and were the first range in the Northlands to be recognized as one. The bones have been there so long that ice and tundra plants cover them completely. The range separates the eastern part of the plains from the rest.
 
 ### Temple of Zicadia
 
-At the northern tip of the Wurmling Mountains, where force and air leylines intersect, stands the Temple of Zicadia—a remote institution dedicated to turning air into solid structures capable of deflecting attacks. Master Felwana runs it: a reclusive woman who came north after losing her husband to distant war and became a master of the discipline. Life at the temple is brutal; students face constant threats from the creatures of the snowplains while mastering a demanding magical art.
+The Temple of Zicadia is a remote school at the northern tip of the Wurmling Mountains, where a force leyline crosses an air leyline. Its students learn to turn air into solid structures that can deflect attacks. Master Felwana runs the temple. She came north after her husband died in a distant war, mastered the art here, and now keeps mostly to herself. Life at the temple is brutal, because the creatures of the snowplains are a constant threat and students have to defend themselves while they are still learning a difficult kind of magic.
 
 ### The Plumes
 
-East of the Wurmling range, the Plumes are a cluster of geothermal vents that periodically release intense columns of fire and steam. Strange archea grow in the hot vents, sustaining crab colonies around the vent rims and docile Magma Snails throughout the area—an ecosystem of warmth carved into otherwise lifeless tundra.
+The Plumes are a cluster of geothermal vents east of the Wurmling range. From time to time they throw up intense columns of fire and steam. Strange archea, a kind of microbe, grow in the hot vents and feed the colonies of crabs that live around the rims. Docile Magma Snails are found throughout the area. The tundra around the vents is lifeless.
 
 ### Jemco Mountains
 
-A second titanwurm range on the Northern Plains, the Jemco Mountains mark the western reaches of the sub-region's terrain features.
+The Jemco Mountains are a second titanwurm range, running along the eastern side of the southern Wurmling Mountains.
+
+<!-- author-notes -->
+Map corrections made in the plain-prose rewrite:
+
+- The Jemco Mountains were described as marking the western reaches of the plains. The painted map puts them against the eastern side of the southern Wurmling Mountains, so the text now says that.
+- The plains were described as lying west of the Wurmling Mountains. The painted "Northern Plains" label runs across the range and continues east of it, and The Plumes, a member of this region, are on the eastern side. The text now has the Wurmling Mountains dividing the plains.
