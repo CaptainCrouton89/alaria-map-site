@@ -24,10 +24,10 @@ To most crews, the life-grid is a rumor that keeps the dead count neat. To a sin
 A captured being does not die the first round. It slows, goes quiet, and then stays. The sinktap does this for one creature at once, never for many. It does not devour everything at once, because its power is not appetite, it is debt. If a strike team finds the sinktap while it is mid-hold, the held prey is still there. The creature under it does not breathe like a corpse and does not rise like a survivor.
 
 ### Why this place
-Zylogmus is a moving stack with a monthly ritual appetite: one dead in a square, every square by law in the grid. A sinktap lives where that logic is strongest, exploiting the edge that law gives it. One corridor can feed two routes at once, a sacrifice lane and a rescue lane, and the sinktap knows both by the same vibration pulse.
+A sinktap hunts where the condemned pass on their way to a brazier. It feels their footsteps through the stone and can tell when a rescue party follows them. Its kills never spare the square.
 
 ### What a slain sinktap gives back
-Destroy it and the cache breaks. Creatures it has half-held, if any, are released together in a violent spill, and the line below the Wastes can sometimes retrieve one body. Retrieval is not automatic mercy: half of what a sinktap took may be beyond recovery, and those half-rescued can be marked by the same square-magic that held them. Others are gone, and the corridor learns the difference quickly.
+When a sinktap dies, the fold of skin opens and drops its one captive. A rescue party can catch the victim, who may still be alive. Killing the sinktap does nothing to heal the damage it has already done.
 
 *The square that must hold.* A family in the lower stacks loses the same worker every ninth day. Not from combat, and not from disease. He is seen, unhurt, on his way to the brazier and then found later in a shaft with his hands still locked on the railing. The sinktap that sits over the square wants the second worker at that hour, and the only chance to break the pattern is to cut the square’s rhythm without feeding it a clean second beat.
 

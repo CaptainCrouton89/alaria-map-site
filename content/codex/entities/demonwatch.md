@@ -18,9 +18,9 @@ A large darkstone palace on the southern cape of the Ishnit Jungles, its towers 
 
 ##### The Summoning
 
-The wizard Veleth Korrandus built Demonwatch roughly three centuries ago, far from civilization and prying eyes. He was one of the few mortals who had acquired genuine Deoric knowledge, fragments of the god-language that can reshape reality when spoken with sufficient blood sacrifice.
+The wizard Veleth Korrandus built Demonwatch roughly three centuries ago, far from civilization and prying eyes. He had learned to recite a few Deoric commands. He could pay for them in blood, but he could not compose a new one.
 
-Veleth's ambition was to summon servants from the Stalactites of Geth, the demon-haunted formations that hang from the underside of the Material Plane, over the Wastes. Deoric ritual magic can reach across planar boundaries, the same mechanism by which daemons grant miracles to their worshippers, reversed. With the right words and enough sacrifice, a sufficiently knowledgeable mage can call entities from nearly anywhere.
+Veleth's ambition was to summon servants from the Stalactites of Geth, the demon-haunted formations that hang from the underside of the Material Plane, over the Wastes. The demons lived on the same plane as Veleth. He had a command that could bring them to his palace and a separate one that he thought would make them obey him.
 
 The blood sacrifice required was... substantial. The South Naruaghin still tell stories of entire villages that vanished during Veleth's years of preparation.
 
@@ -42,7 +42,7 @@ Occasionally, something wanders too close to Demonwatch. A Naruaghin hunting par
 
 ##### The Demortik Bay Connection
 
-The waters of Demortik Bay, the inlet surrounding Demonwatch's cape, have been spiritually poisoned by three centuries of demonic presence. Fish avoid the bay. Ships that anchor there report nightmares and crew who walk into the water and don't return. Whether the demons can project some influence beyond their physical prison, or whether the corruption has simply seeped into the environment, the effect is real enough that no sane captain enters Demortik Bay after dark.
+The waters of Demortik Bay, an inlet northeast of Demonwatch along the same coast, have been spiritually poisoned by three centuries of demonic presence. Fish avoid the bay. Ships that anchor there report nightmares and crew who walk into the water and don't return. Whether the demons can project some influence beyond their physical prison, or whether the corruption has simply seeped into the environment, the effect is real enough that no sane captain enters Demortik Bay after dark.
 
 <!-- author-notes -->
 FACT CHANGED. The Stalactites of Geth used to hang from Malstaris. They hang from the underside of the Material Plane (creature-stalactites-of-geth).

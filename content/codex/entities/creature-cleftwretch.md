@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A cleftwretch is a thumb-length scavenger that arrives where a seam has torn open and exposed fresh flesh. It strips the soft layers before the pull drags them away, then vanishes before another hunter notices the new scent.
+A cleftwretch is a thumb-length scavenger that arrives where a seam has torn open and exposed fresh flesh. It strips the soft tissue and vanishes before a larger hunter picks up the scent.
 
 Clever crews read two signals after it passes: a clean run of tracks and the shape of the residue. Quiet rock with none usually means the route was crossed by a cleaner that leaves no trail, or by a different hunter that keeps less residue.
 
@@ -32,7 +32,7 @@ GM answers (mysteries must-have-answers):
 
 WHAT IT IS — required slot 1 and CR 1 minion, role MINION. The cleftwretch is the deep-road scavenger for this batch: it follows fresh wounds, turns remains into short-lived route information, and lets parties infer what moved recently without opening a combat first.
 
-CANON — culture/originatedIn is `"918"` (Argysis deep-roads), matching the anchor requirement. The creature sits in the inverted-seam ecology as a mobile aftermath cleaner with no daemon-level dependency.
+CANON — culture/originatedIn is `"918"` (Argysis deep-roads), matching the anchor requirement. The cleftwretch scavenges in the deep roads of Argysis, above Emphathum, where weight pulls down as usual.
 
 DEDUP — explicit in-body:
 - Compared to Charnjamb, the cleftwretch remaps the seam after others pass and turns residue into a short-lived signal.

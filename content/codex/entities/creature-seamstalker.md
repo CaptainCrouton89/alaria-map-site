@@ -17,23 +17,14 @@ review:
   action: keep
 ---
 ### Definition
-A seamstalker is a corridor predator that keeps marked prey on repeating wrong turns, then hunts them in a narrow seam corridor until route choices collapse.
+A seamstalker waits beside a bend in a corridor of Zylogmus Eternus. A traveler bearing the mark of a blood debt feels compelled to take the same turn again. On the second pass the seamstalker attacks. Its bite marks anyone who tries to help.
 
-A marked caravan can still trip one pattern. A seamstalker waits beside a familiar bend, and the second pass becomes a long, hard run into packed rock and narrow choice.
+### What it follows
 
-A seamstalker can keep a convoy from splitting by reading a single bad turn and then forcing repeated turns toward the same seam. That motion is what makes its predation work.
-
-### Route logic
-Bloodpact marks the route, then seamleeches carry residue into it. A seamstalker turns that movement into catch. Its trigger is pure motion through the seam: a prey body already close to a debt seam keeps choosing the same turn.
-
-Hushbloom forms keep close to mold surfaces and shadow-thick surfaces. This hunter stays inside pressure geometry and keeps its action in open corridor bends.
-
-The tithereave tracks worship routes and tithe currents, and the tithewarden drives condemned people to the braziers. This one tracks marked body movement and corridor bottlenecks.
+A Bloodpact leaves a mark at a crossing when someone breaks a promise made in blood. Seamleeches spread the mark to travelers they bite. The seamstalker hunts those travelers in the open bends between cracks in the stone. A tithewarden drives the condemned to the braziers. The seamstalker drives its prey back to the same bend to feed.
 
 ### Counterplay
-A sealed false marker laid on a neutral wall can lure a seamstalker into one chosen branch. If a scout drives all marked bodies into that branch, the remaining route can reopen before the second sweep.
-
-A collapsed crawl segment also breaks the creature's line-logic. Teams that close one seam and leave the next one open can force repeated false marks to happen where guards can defend.
+Put a false seal on the wall of a side passage to draw the seamstalker away from the main corridor. Get the marked travelers past the bend before the hunter doubles back. If a low tunnel connects the two passages, bringing down its roof will force the hunter to go the long way around.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):

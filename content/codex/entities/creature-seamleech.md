@@ -33,7 +33,7 @@ WHAT IT IS. creature-seamleech is the CR1 feeder/minion in the required blood-de
 
 CANON SAFETY. Inhabitant plane and region targets are canonical `plane-malstaris` and `region-zylogmus-eternus`. No new planes, no daemon transport claims.
 
-DEDUP CHECK. The creature is set apart from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall through ecology: this one remains in debt residue corridors, while those forms occupy shade ecology. It is also set apart from tithereave/tithewarden/falsethurible by behavior: this one follows residue cues, they follow devotion channels.
+DEDUP CHECK. The creature is set apart from hushbloom/wanspit/gloamharrow/mirkspeck/gravepall through ecology: this one remains in debt residue corridors, while those forms occupy shade ecology. It is also set apart from tithereave/falsethurible by behavior: this one follows residue cues, they follow devotion channels.
 
 EDGE DECISION. Two canonical edges ground origin and habitat.
 

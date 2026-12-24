@@ -24,15 +24,13 @@ Its ballast is not magic. The frame swallowed sky-stone in an old docking ritual
 Unlike living animals, a Draftframe does not decide to attack. It decides to load. It picks up fallen construct frames, broken rail carts, and cargo that still carries a stamped mark from the dead forges, then drives until those loads are arranged in a chain behind it.
 
 ### The waybill it follows
-The waybill is a stripped command strip, mostly char and corrosion. It opens one option per day: proceed to the next waypoint, gather one more load, and keep the lane open so the train can keep pace. A party that cuts the strip learns a hard rule quickly; the chain will either move through them as an obstacle, or drag them into the convoy for a route they did not choose.
+A strip of corroded metal bears the Draftframe's orders for the day. It must reach the next waypoint and pick up another marked load. If someone cuts away the waybill, the Draftframe circles the nearest intact waypoint, then takes the nearest abandoned route. It rams whatever blocks its path or drags it into the train.
 
-It has one economy, one predator, and one prey loop. Its prey loop is not flesh; it is movement itself. Anything that lingers in its way becomes load material, and that is why local crews treat the Draftframe as a scheduled migration hazard. The same crews know where it will pass by reading the hot sky-stone dust it leaves on the rock at each turn.
-
-Its route is not a lair, but it behaves like one. The three markers at each pass, and the short pause after a load, make a map in a line. A place where the convoy has halted for a day is where the next crash or extraction happens, and a place where the draft has turned is where a route marker is always broken.
+Crews can follow the trail of hot sky-stone dust to each turn. Three markers show where the train will pass. The safest time to get across is the short pause after it takes on a load.
 
 ### Hooks
 
-*The unkept waybill.* A mapmaker who can read broken forge runes has the waybill for one dead sky-dock and can show the next turn in time. The Draftframe will ignore the warning if she cannot keep a full convoy behind it for the same window, so the party must decide whether to protect a stranger or protect the next village under its wake.
+*The unkept waybill.* A mapmaker has worked out where the Draftframe will turn next. A salvager is caught in the last wagon, and the train is about to pass over a village. Cutting the wagon loose will free it from the train, but the wagon and the salvager will fall on the houses below. The mapmaker can show the party where to board during the next loading stop.
 
 *The stolen ballast.* A black-market sky-stone buyer wants one swallowed stone from the Draftframe, saying the convoy will collapse without it and the way opens to anyone who steals. The truth is narrower. With one stone fewer the frame still holds itself up, but it can no longer hold up its whole train. The rearmost loads break away and fall to the ground a few thousand feet below, along with anyone who is standing on them.
 

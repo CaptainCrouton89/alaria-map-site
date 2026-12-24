@@ -31,7 +31,7 @@ traits:
   - name: "Sunlight Powerlessness"
     text: "While in sunlight, the Gridfast has disadvantage on attack rolls, ability checks, and saving throws. Firelight does not affect it."
   - name: "Ambusher"
-    text: "The Gridfast attacks creatures that are forcing someone toward the brazier, and creatures that have attacked it. On the first round of combat, it has advantage on attack rolls against any creature it has surprised, and a hit against a surprised creature is a critical hit."
+    text: "The Gridfast attacks a creature forcing someone toward its lit brazier. Whether the brazier is lit or cold, it fights anyone who attacks it. On the first round of combat, it has advantage on attack rolls against any creature it has surprised, and a hit against a surprised creature is a critical hit."
 actions:
   - name: "Multiattack"
     text: "The Gridfast makes two Grasping Hands attacks. If both hit the same creature, it can use Drag to the Coals against that creature. Against an ordinary person, such as a guard, it uses only Drag to the Coals, so that they reach the fire alive."

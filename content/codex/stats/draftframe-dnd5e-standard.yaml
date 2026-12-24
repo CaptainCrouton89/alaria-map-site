@@ -41,4 +41,4 @@ actions:
   - name: "Convoy Drag"
     text: "The Draftframe chooses one creature or construct in its train within 60 feet and drags it 20 feet toward the next waypoint. The target must succeed on a DC 18 Strength saving throw or be pulled and restrained." 
   - name: "Route Break"
-    text: "The Draftframe makes a thunderous pull on its own anchor, opening a 20-foot-wide path in 60 feet of open space. Each creature in the line must succeed on a DC 18 Dexterity saving throw or take 28 (4d12) bludgeoning damage and be knocked prone."
+    text: "The Draftframe makes a thunderous pull on its own anchor, opening a 20-foot-wide path in 60 feet of open space. Each creature in the line must succeed on a DC 18 Dexterity saving throw or take 26 (4d12) bludgeoning damage and be knocked prone."
