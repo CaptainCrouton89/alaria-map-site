@@ -15,7 +15,7 @@ review:
 ---
 More than fifteen thousand years ago, a mage named Vakhreon built a house in the forest that is now the middle of Bestacia. The land belonged to no country then, and he wanted quiet. He kept no living staff. When he needed a butler, he had a fresh corpse laid on one table and a living person tied to another, and he worked for an hour in Deoric, a language of commands that the world obeys at the cost of life. At the end of the hour the living person was dead and the corpse got up and asked what he would like done first.
 
-Many mages of his time kept ghouls, and Vakhreon kept more than most. He made butlers to run the house and maids to clean it. He made a larger number to be used up in his experiments. By the end there were a little over three hundred.
+Many mages of his time kept ghouls, and Vakhreon kept more than most. The servants did not age. He made butlers to run the house and maids to clean it. He made a larger number to be used up in his experiments. By the end there were a little over three hundred.
 
 ### The last order
 
@@ -44,7 +44,7 @@ Vakhreon is one of the "ancient, powerful wizards" in the Ghoul entry. He made t
 
 The household follows his last order and replaces losses only up to its size on the day he died. The number, a little over three hundred, is ours. So are the wording of the order, the way he died, and the fact that nobody in Bestacia has understood the replacements.
 
-Whether a ghoul ages is not decided. "The household still knows" can mean that the first ghouls are still there or that each new one is taught. Leave it that way.
+Ghouls do not age. Nobody knows how many of Vakhreon's first servants have been killed and replaced, so "the ghouls still know" can mean that the first ones are still there or that each new one is taught. Leave that open.
 
 The forgetting is the Oblivion Years in the Lost Ages entry, which says that all information was lost. The household kept its routine and its last order. Whether any ghoul remembers more than that is not decided, so do not use one as a witness to the time before. The name on the doorstep is ours.
 
