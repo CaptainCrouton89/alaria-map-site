@@ -51,11 +51,11 @@ Four people want the players on the morning of the 9th. Bring them in one after 
 
 ### How the time works
 
-There are two halves: the 9th and 10th, and the 11th and 12th. The players do one task in each. The council can only be held in the second half. The other three fit in either.
+There are two halves: the 9th and 10th, and the 11th and 12th. The players do one task in each. The council can only be the second task, and it begins early: the ships sail at dusk on the 10th, so the first task has to be finished by noon that day. The other three fit in either half.
 
 A player who goes off alone to a third task cannot change how it comes out, but they are there to see it. Use the paragraph "If they leave it alone" at the end of that task and let them take part in it.
 
-**In every version, one thing happens on the evening of the 10th.** Tommasa goes to Caterina on the quay and tells her everything, unless Caterina has already heard it. From then on Caterina knows.
+**In every version, one thing happens on the evening of the 10th.** Tommasa goes to Caterina on the quay and tells her everything, unless Caterina has already heard it. If there is to be a council, this is at dusk, just before the ships sail. From then on Caterina knows.
 
 If the players do nothing at all, go through the four "leave it alone" paragraphs in order, and then run "The death of Don Jacopo" and "The night of the 12th".
 
@@ -144,7 +144,7 @@ There are twenty-seven Marrovini, and every one of them must be in the room. Fiv
 
 **Corrado** agrees if Tommasa has been named, or if none of the nine wharf bosses sails with them. **Don Jacopo** agrees if he trusts the players. If he does not, one of them has to sail in his ship, next to him, as a hostage. **Caterina** agrees at once.
 
-Three relatives are hard to bring. The players have the afternoon and evening of the 10th to do it, and can split up:
+Three relatives are hard to bring. The players have the afternoon of the 10th to do it, until the ships sail at dusk, and can split up:
 
 | Who | The trouble | What works |
 |---|---|---|
