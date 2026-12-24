@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "manual-mpjrcf71-enapy" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwelyn" }
 ---
-The capital of Enapay and seat of the Dragonbound Queen. Lise sprawls at the head of the Ishtar River delta, where the river leaves the denser jungle of the Green Wilds, a city built to accommodate both its Dwelyn inhabitants and their ancient dragon protector.
+The capital of Enapay and seat of the Dragonbound Queen. Lise sprawls at the head of the delta of the Mote, which the Dwelyn call the Ishtar. Here the river leaves the denser jungle of the Green Wilds. The city was built to accommodate both its Dwelyn inhabitants and their ancient dragon protector.
 
 #### Character
 
@@ -26,7 +26,7 @@ Above it all, visible from anywhere in the city, rises the Dragon's Roost, a col
 
 **The Canopy**: The oldest and most prestigious neighborhood, built into the highest branches of the ancient trees surrounding the Dragon's Roost. Clan chiefs and their households live here, their platforms connected by bridges decorated with the beads of generations. Status is measured in elevation: the higher you live, the more influential you are.
 
-**River Market**: Where the Ishtar meets the delta, Dwelyn traders gather to exchange goods with the occasional merchant brave enough to travel upriver. The market operates on platforms just above the waterline, and during flood season, traders conduct business from boats. This is the only part of Lise that regularly sees outsiders.
+**River Market**: Where the Mote meets the delta, Dwelyn traders gather to exchange goods with the occasional merchant brave enough to travel upriver. The market operates on platforms just above the waterline, and during flood season, traders conduct business from boats. This is the only part of Lise that regularly sees outsiders.
 
 **The Stilts**: Ground-level Lise, where common Dwelyn live in raised houses connected by boardwalks. The area floods regularly, and residents have adapted. Everything of value stays above high-water mark. Warriors train here, children play in the shallows, and the business of daily life continues despite the mud.
 
@@ -50,7 +50,7 @@ Clan chiefs increasingly make decisions without royal consultation. The queen's 
 
 Lise's markets trade in jungle products: feathers from birds found nowhere else, medicines distilled from rare plants, ironwood harvested from the Ishnit, and Dwelyn craftsmanship. The city exports more than it imports. The Dwelyn need little from the outside world and prefer it that way.
 
-Trade happens slowly. The Ishtar River is the only reliable route in or out, and the journey is long and dangerous. Merchants who make the trip can name their prices for goods heading in either direction.
+Trade happens slowly. The Mote is the only reliable route in or out, and the journey is long and dangerous. Merchants who make the trip can name their prices for goods heading in either direction.
 
 #### The Sickness in the Air
 
@@ -62,7 +62,7 @@ Some residents have begun experiencing symptoms: troubled sleep, inexplicable sa
 
 #### Getting There
 
-**By River**: The Ishtar flows from the jungle interior to the Gulf of Norag. Most traders approach from upstream, following established routes from other Westrim settlements. Downstream from Lise, the river passes a string of smaller towns and reaches the gulf at Inteus, about fifty miles to the southwest. Naruaghin raiders watch that stretch and the coastal waters are cursed, so few ships ever put in there. Not recommended.
+**By River**: The Mote flows from the jungle interior to the Gulf of Norag. Most traders approach from upstream, following established routes from other Westrim settlements. Downstream from Lise, the river passes a string of smaller towns and reaches the gulf at Inteus, about fifty miles to the southwest. Naruaghin raiders watch that stretch and the coastal waters are cursed, so few ships ever put in there. Not recommended.
 
 **By Land**: Jungle trails connect Lise to other Dwelyn settlements in the Green Wilds. These paths are maintained and relatively safe, but outsiders require guides. The trails leading west, toward Naruaghin territory, are watched by both sides and should be avoided. East of the city, raiders also reach the Green Marches.
 
@@ -71,4 +71,4 @@ Some residents have begun experiencing symptoms: troubled sleep, inexplicable sa
 <!-- author-notes -->
 - The front and the Warrior's Rest are west of the city, because the painted map puts the East Naruaghin homeland west of Lise.
 - Inteus, at the mouth of the river about 50 miles southwest, is painted on the map. That it is a Dwelyn town is inferred from its place at the end of the line of Dwelyn towns.
-- The painted map labels the river past Lise "Mote". The pages call it the Ishtar.
+- The map letters the river Mote. Ishtar is its Dwelyn name, and the page used to give only that.

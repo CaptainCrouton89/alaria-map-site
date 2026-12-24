@@ -18,7 +18,7 @@ The demons of Malstaris are made of shadow and native to the plane. They were ne
 
 A demon can be called, bound, and killed. It cannot become a god. The gods of Alaria are daemons, the spirits of mortals who died carrying Ezz, and they reach back into the world from Celestia because they are worshipped and remembered. A demon never lived a mortal life and has no such spirit, so worship does nothing for it, however old or clever it grows.
 
-People confuse the two words, and the mistake can kill them. The Unbinding, a cult in the Jahazai Desert, prays to a buried demon as a stolen god. Kazül's caste laws keep the cult's laborers in the same jobs their families have held for generations. They believe freeing the demon will end the caste system and make the desert green again. If they free it, it will kill them first, because they will be standing nearest the circle.
+People confuse the two words, and the mistake can kill them. The Unbinding, a cult in the Jahazzi Desert, prays to a buried demon as a stolen god. Kazül's caste laws keep the cult's laborers in the same jobs their families have held for generations. They believe freeing the demon will end the caste system and make the desert green again. If they free it, it will kill them first, because they will be standing nearest the circle.
 
 A bound demon is strong, but its intelligence makes it more dangerous. It can study the statement that holds it, find the flaws, and wait an age for someone to make one worse. A patient demon will try to get a careless or frightened person to damage the circle for it.
 
@@ -54,7 +54,7 @@ Very few people can bind a demon. Mortals hold only a fragmentary reconstruction
 Demons also have to be fetched one at a time. A binder who can call one cannot call ten, and a bound demon cannot bring others across after it. Nobody has ever raised an army this way, even when the art was at its height.
 
 ### The Ederhi master-bindings
-The greatest binders were the Ederhi, who held the southern coast when the Jahazai was still green. They bound demons at a scale no living binder can approach, and their bindings were permanent. Titan-bone does not decay, and it holds a Deoric charge without tending. A binding completed on it in absolute Deoric needs no upkeep and costs no one any life to maintain. The Ederhi had finished their master-bindings by the time the Blight of Arcanus struck. Deoric still worked, but the communion that had to come first now killed the summoner. The makers died in the fall of the empire, known as the Glassing, without ever teaching anyone else how to finish a permanent binding.
+The greatest binders were the Ederhi, who held the southern coast when the Jahazzi was still green. They bound demons at a scale no living binder can approach, and their bindings were permanent. Titan-bone does not decay, and it holds a Deoric charge without tending. A binding completed on it in absolute Deoric needs no upkeep and costs no one any life to maintain. The Ederhi had finished their master-bindings by the time the Blight of Arcanus struck. Deoric still worked, but the communion that had to come first now killed the summoner. The makers died in the fall of the empire, known as the Glassing, without ever teaching anyone else how to finish a permanent binding.
 
 Two of the master-bindings still hold, both in Kazül. The larger is the Prime Engine, a great demon bound to labor in a colossus of dark glass, which now lies buried under the desert. The smaller is the summoning ring worn by King Salomor. The ring is a finger-sized key cut from the binding that holds the Prime Engine. It summons a separate, lesser demon that the Ederhi bound into a shell the size of a human. No one alive can make a third.
 
@@ -102,3 +102,4 @@ PROSE PASS, FACTS CHANGED:
 CHANGED FACTS:
 - Permanent bindings ended because their makers died without teaching the craft. The mechanics used to say the Blight closed the window.
 - The anchor strokes have to be learned before anyone reaches the circle, because reading a finished clause through burns it (magic-deoric.md). The yoke and the anchor are separate finished commands, so reading one leaves the other in place.
+- The desert is spelled Jahazzi, as painted. The page used to say Jahazai.

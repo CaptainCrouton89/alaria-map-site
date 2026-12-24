@@ -20,7 +20,7 @@ The water is warm, clear, and productive. Fishing villages dot the eastern shore
 
 #### Watalina
 
-Watalina is a Kendor town of Flurin, in the open sea about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. The Kendor meet traders from the mainland at this outpost.
+Watalina is a Kendor city of Flurin, on the seabed about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. The Kendor meet traders from the mainland at this outpost.
 
 Watalina controls:
 - **Pilotage**: No ship enters or leaves the bay without a Kendor pilot, by longstanding agreement

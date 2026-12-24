@@ -57,7 +57,7 @@ The blood gets spent; the bone does not. Titan blood is hydrated and worked into
 
 It does not tarnish, and no house can mint more of it. A store of value that cannot be inflated and cannot be counterfeited is the only one that holds when every coin in the room is suspect, which is precisely the moment the largest debts come due. The great houses settle their largest balances against bone and back their heaviest loans against it too.
 
-Adron's biggest paper rests on bone. The southern war-creditors of Azantir lend instead against ground their empire has not yet taken, so the continent's two great debts sit on opposite footings: a reserve that cannot be made, against a conquest that may never come. The reserves themselves are rarely seen and almost never moved. The great houses lodge their bone in the Bank of Infindior, where time does not pass, so a deposit neither ages nor can be reached by any hand but the depositor's.
+Adron's biggest paper rests on bone. The southern war-creditors of Azantir lend instead against ground their empire has not yet taken, so the continent's two great debts sit on opposite footings: a reserve that cannot be made, against a conquest that may never come. The reserves themselves are rarely seen and almost never moved. The great houses lodge their bone in the Bank of Infindior, where time does not pass, so a deposit does not age. No hand but the depositor's can reach it, and it opens only on the terms agreed at deposit.
 
 The supply is fixed and held overwhelmingly by Deo Esari, nineteen parts in twenty, shrinking as the old veins run dry; how it is mined and hoarded belongs to the markets, but the floor under all credit gets a little smaller every year. That sets the money against the magic. Every ounce of bone sealed in a vault as reserve is an ounce that will never be ground to paste and worked into a hand. Handmagic and the banking houses draw on the same finite stock, and the houses win, because a great house can outbid a tattooist without feeling the price.
 
@@ -75,3 +75,4 @@ It is not working. Dragon blood cannot hold Deoric charge. It does not resonate 
 
 <!-- author-notes -->
 Changed: the titan-gods came before the titans (era-age-of-titans); titans had a soul and a shadow but no spirit (approved by Silas on 24 December); Velkoreth is a rare titan who survived the Ezz Rift and died in the God War (the-face); only a finished, charged Deoric text turns to ash when read (magic-deoric).
+- A deposit at the Bank of Infindior opens only on the terms agreed when it was made.

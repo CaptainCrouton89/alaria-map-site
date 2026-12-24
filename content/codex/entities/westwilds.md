@@ -20,7 +20,7 @@ review:
 ---
 ### Geography
 
-The Westwilds are the southwestern corner of Clueanda, where the frozen Northlands give way to the milder coast. In the north the tundra thins into arid scrubland. To the southeast the region meets Tarkhon along a border that includes some desert coastline. From there its shore runs west along the open ocean, within sight of the Western Isles.
+The Westwilds are the southwestern corner of Clueanda, where the frozen Northlands give way to the milder coast. In the north the tundra thins into arid scrubland. To the southeast the region meets Tarkhon along a border that includes some desert coastline. From there its shore runs west along the open ocean, within sight of the Western Isles. The fishing towns of Toilir and Peri Selir, on this shore, sell salt fish to the island city of Iypos.
 
 Most of the open country is dry steppe, yellowish-green from a distance, with hardy grasses growing among wind-worn rock. The winds off the Northlands lose much of their bite by the time they arrive, but they bring little rain. The soil is poorer than in the Middle Sea lands, though people can live here far more easily than on the tundra.
 
@@ -79,3 +79,4 @@ An Earth leyline sustains the three Twaan Forests in the dry northeast, where th
 - The Scorches' vents catch fire at midday, matching `scorches`.
 - Cut the section on Laeire, a city-state with no page, no pin and no other lore.
 - Shazuihn is no longer called heavily forested, matching `shazuihn`.
+- Toilir and Peri Selir follow their own pages.

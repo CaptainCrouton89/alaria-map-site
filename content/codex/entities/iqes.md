@@ -41,11 +41,12 @@ The Myusha valley is more integrated than the Shuikra. Qindo and foreign-descend
 
 **Zendile**: A fishing town on Ntando's Ripmaw Sound coast, with connections to the Cast Cays. The local pilots who guide ships through Ripmaw Sound's dangerous channels often come from Zendile.
 
-**Qonwabi**: A traditional Qindo village in the western highlands of Ntando, near the ruined halfling caves. Relatively isolated, maintaining old customs with minimal foreign interference.
+**Qonwabi**: A traditional Qindo village on the west coast of Ntando, below the highlands that hold the ruined halfling caves. Relatively isolated, maintaining old customs with minimal foreign interference.
 
 **Feza**: A crossroads town on the east coast of Ntando, where the sea lane from Zuko meets the forest paths leading west. Small but strategic; travelers heading anywhere in southern Iqes likely pass through.
 
 <!-- author-notes -->
+- Qonwabi is painted on the west coast of Ntando. The page used to put it in the highlands.
 - Iqes was one island of 300 by 250 miles here. The map paints several islands that together span about 190 by 160.
 - The border edge to Qwonga is removed, because Qwonga is one of the islands of Iqes.
 - The river was spelled Shulka here. The map paints Shuikra, and draws it running north to Mjiqa.

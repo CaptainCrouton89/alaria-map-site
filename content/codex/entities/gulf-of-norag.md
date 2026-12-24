@@ -18,7 +18,7 @@ The gulf's primary danger isn't the reefs or the sharks. It's what watches from 
 
 ### Strategic Significance
 
-The Gulf of Norag represents an untapped trade route. Merchants in the Greenwater Isles who want to trade with Enapay currently unload on Westrim's western coast and send their goods overland. With a safe passage through the gulf and a friendly port at Inteus, they could sail north from Movasi and send the goods about fifty miles up the Ishtar to Lise.
+The Gulf of Norag represents an untapped trade route. Merchants in the Greenwater Isles who want to trade with Enapay currently unload on Westrim's western coast and send their goods overland. With a safe passage through the gulf and a friendly port at Inteus, they could sail north from Movasi and send the goods about fifty miles up the Mote to Lise.
 
 No one controls the gulf. The Naruaghin tribes don't build ships. The Dwelyn of Enapay maintain no naval presence. The waters are technically unclaimed, which means they belong to whoever's willing to fight for them.
 
@@ -28,7 +28,7 @@ Merchant houses have discussed opening a trading post at Inteus. So far the curs
 
 **The Coral Maze**: Shallow reefs extend miles from shore, with channels that shift seasonally as storms rearrange the coral. Local knowledge is essential.
 
-**Jungle Rivers**: The Ishtar River and several smaller waterways dump fresh water and debris into the gulf, creating unpredictable currents and reducing visibility near shore.
+**Jungle Rivers**: The Mote and several smaller waterways dump fresh water and debris into the gulf, creating unpredictable currents and reducing visibility near shore.
 
 **Weather**: Sudden tropical squalls blow in from the open sea with little warning. The gulf's shallow waters become violent chop in heavy weather.
 
@@ -36,10 +36,11 @@ Merchant houses have discussed opening a trading post at Inteus. So far the curs
 
 ### Settlements
 
-The only permanent settlement on the gulf's mainland shore is **Inteus**, an Enapay town at the mouth of the Ishtar River. **Lise**, the capital of Enapay, is about fifty miles inland to the northeast, at the head of the river's delta. Naruaghin raiders watch the lower river and the coastal waters are cursed, so few ships ever put in at Inteus. Naruaghin fishing camps dot the coast temporarily, abandoned when the tribes move or when dragon activity increases.
+The only permanent settlement on the gulf's mainland shore is **Inteus**, an Enapay town at the mouth of the Mote, which the Dwelyn call the Ishtar. **Lise**, the capital of Enapay, is about fifty miles inland to the northeast, at the head of the river's delta. Naruaghin raiders watch the lower river and the coastal waters are cursed, so few ships ever put in at Inteus. Naruaghin fishing camps dot the coast temporarily, abandoned when the tribes move or when dragon activity increases.
 
 Ambitious merchants occasionally anchor in the gulf's eastern reaches, trading with whatever Naruaghin are willing to approach. These transactions are tense, brief, and conducted with weapons visible on both sides.
 
 <!-- author-notes -->
-- Inteus, an Enapay town, is painted at the mouth of the Ishtar (lise, enapay). The page used to say that the gulf had no settlements.
+- Inteus, an Enapay town, is painted at the mouth of the Mote (lise, enapay). The page used to say that the gulf had no settlements.
 - The route through the gulf would open direct trade between the Greenwater Isles and Enapay. The page used to say it would shorten voyages to the western mainland, which lies on the other side of the Ishnit peninsula.
+- The map letters the river Mote. Ishtar is its Dwelyn name, and the page used to give only that.

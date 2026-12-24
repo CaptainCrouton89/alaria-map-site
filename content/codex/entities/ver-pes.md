@@ -2,7 +2,7 @@
 id: "3607"
 name: "Ver Pes"
 entityType: water
-blurb: "The central river, rising on the northern side of the Vokas Pendi and running west, then north around the western side of the Extolmni Furis, before turning east into Kro Shiik."
+blurb: "The central river, rising on the northern side of the Vokas Pendl and running west, then north around the western side of the Extolmni Furis, before turning east into Kro Shiik."
 coordinates: [44, 398]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L2196", "all_sections_formatted/Upoceax.md#L2499"]
@@ -14,11 +14,11 @@ review:
   action: keep
   notes: "Ver Pes central river of Rakite. Merged from duplicate Ves Pes (3648, same coords [44,398]). Ves body folded in; Ves entity deleted."
 ---
-The central river, rising on the northern side of the central Vokas Pendi and running west, then north around the western side of the Extolmni Furis, before turning east into Kro Shiik. "Pes" means "brown" in Rakiten; the river carries heavy sediment from the forested hills, running murky most of the year.
+The central river, rising on the northern side of the central Vokas Pendl and running west, then north around the western side of the Extolmni Furis, before turning east into Kro Shiik. "Pes" means "brown" in Rakiten; the river carries heavy sediment from the forested hills, running murky most of the year.
 
 #### Source
 
-Ver Pes begins as snowmelt and spring seepage in the gentler slopes of Vokas Pendi. Unlike the dramatic mountain springs of Ver Kanis to the north, these headwaters emerge gradually—dozens of small streams collecting in high meadows before joining into a recognizable river.
+Ver Pes begins as snowmelt and spring seepage in the gentler slopes of Vokas Pendl. Unlike the dramatic mountain springs of Ver Kanis to the north, these headwaters emerge gradually—dozens of small streams collecting in high meadows before joining into a recognizable river.
 
 The source region is prime summer hunting ground. Elk and deer congregate in the alpine meadows, and the clear upper streams hold trout worth catching. Tribes rotate through traditional camping sites, each family knowing which pools their grandparents fished.
 
@@ -45,3 +45,6 @@ The river's condition each autumn is taken as an omen for the year ahead. High w
 Ver Pes runs brown with sediment from spring through autumn, clearing only in winter when flow drops and the source pools freeze over. The water is drinkable but tastes of earth and leaf rot. Carp and perch thrive in the muddy water near the lake. There are few fish along the middle course.
 
 The river floods unpredictably. Snowmelt years bring high water that reshapes the delta and drowns established camps. Dry years reduce Ver Pes to a series of connected pools. The Rakiten treat this variability as natural and plan accordingly; outsiders expecting reliable water levels are consistently disappointed.
+
+<!-- author-notes -->
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

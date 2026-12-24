@@ -22,4 +22,7 @@ The dunes are named for Tithonius, a figure from the time before the covenant. T
 
 Ruins beneath the dunes predate the covenant by unknown centuries. The Hierophancy has excavated some, found others by accident, and suspects more remain hidden. What they've uncovered includes architectural styles no Xothic scholar recognizes, inscriptions in no known language, and artifacts that sometimes... do things. The temples keep these finds secure and don't discuss them publicly.
 
-The living population is sparse. Ascetics seek visions in the deep desert, claiming Theros speaks more clearly where distractions are few. Military units train here, learning to fight in brutal conditions. Herders graze animals at the dunes' edges. The few permanent settlements—Iphikrates, Gryllus—serve as supply points and temples for those passing through.
+The living population is sparse. Ascetics seek visions in the deep desert, claiming Theros speaks more clearly where distractions are few. Military units train here, learning to fight in brutal conditions. Herders graze animals at the dunes' edges. There are no permanent settlements on the sand. Those passing through use the temples and supply stores of two Sacred Cities on the Tipholes River, Gryllus to the west and Iphikrates to the north.
+
+<!-- author-notes -->
+- Gryllus and Iphikrates are painted on the Tipholes, west and north of the sand. The page used to count them as settlements of the dunes.

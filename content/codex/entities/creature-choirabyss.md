@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A choirabyss is an enormous, soft-bodied creature that lies folded around the rock of the Slumber Deep, far below the depths where salvage crews can work. Its thoughts are more dangerous than its body. They spread through the cold water as a kind of song, which no ear can hear but every mind in range receives. Most minds misunderstand it. They feel it as hunger, or as a certainty that the right course is down.
+A choirabyss is an enormous, soft-bodied creature that lies folded around the rock of the Slumber Deep, in parts of the trench that salvage crews seldom reach. Its thoughts are more dangerous than its body. They spread through the cold water as a kind of song, which no ear can hear but every mind in range receives. Most minds misunderstand it. They feel it as hunger, or as a certainty that the right course is down.
 
 Lesser creatures are drawn to the broadcast and gather around it in the dark. Some are siltgleaners too old to rise, and some are hollowbrine warmed into movement by the kills nearby. For as long as the song holds them, they act together as the choirabyss's court.
 

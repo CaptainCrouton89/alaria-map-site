@@ -1,6 +1,7 @@
 ---
 id: "mote"
 name: "Mote"
+aliases: ["Ishtar", "Ishtar River"]
 entityType: water
 blurb: ""
 coordinates: [180.88, 304.0]

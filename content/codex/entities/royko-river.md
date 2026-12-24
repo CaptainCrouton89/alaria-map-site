@@ -14,17 +14,17 @@ The Royko River drains Kadroka and flows southwest through the orc lands of Tyth
 
 #### Course
 
-The Royko flows south through the Kadrokan heartland, past Seyezka and Ibasaka, and enters the Bloodswamp, where the Sikuri River joins it. From the swamp it runs southwest for about 120 miles to the open sea south of Bluesong Bay, first through the dry scrub of Tythikerys and then through the Mumbling Forest.
+The Royko rises in the Remakemizi Mountains and flows southwest past Noka, Gomato, Seyezka and Ibasaka. It then enters the Bloodswamp, where the Sikuri River joins it. From the swamp it runs southwest for about 120 miles to the open sea south of Bluesong Bay, first through the dry scrub of Tythikerys and then through the Mumbling Forest.
 
 #### Tributaries
 
 **From the North (Kadrokan territory):**
 - **Moiatai River**: Drains the Lonesome Lake region and joins the Royko near Gaku
 - **Hurikono**: Stream system feeding the Moiatai
-- **Sikuri River**: Southern tributary joining at the Bloodswamp
 
 **From the East:**
-- **Lagasuki River**: Drains the Remakemizi foothills, joining the system through Kadrokan territory
+- **Sikuri River**: Comes down from the Remakemizi Mountains past Ponoigari, Arigaska and Dranabaru, and joins the Royko in the Bloodswamp
+- **Lagasuki River**: Drains the mountains around Sukinada and runs west to join the Sikuri at Arigaska
 
 The Dutunimaka, farther south in Tythikerys, is a separate river. It enters Redreed Lake from the east, and a smaller river leaves the southern end of the lake and reaches the sea through the Mumbling Forest.
 
@@ -47,3 +47,5 @@ In Kadrokan territory, the upper tributaries support limited boat traffic—prim
 - Spelling: the painted label reads Remakemizi. The page had Ramakemizi.
 - Mouth: the map paints it on the open coast south of Bluesong Bay, near [254.4, 519.2]. The page used to give it a marshy delta on the bay.
 - Upper course: the map letters the river through Seyezka and Ibasaka Royko River. The page used to call that stretch the Noara and start the Royko at the Bloodswamp. The Moiatai was spelled Molotai.
+- Source: the map paints two streams from the Remakemizi Mountains meeting between Noka and Gomato, and letters neither. The one through Noka is taken as the Royko, because Noka's page puts the town on the upper Royko. The page used to give no source.
+- The Sikuri is painted coming from the mountains in the east, and the Lagasuki joins it at Arigaska. The page used to list the Sikuri as a southern tributary from the north.

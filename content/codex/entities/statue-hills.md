@@ -22,9 +22,9 @@ The army that invaded Phyr Island in 3,041 SD remains exactly where Queen Haegst
 
 Time and weather have damaged some of the statues. Arms have broken off. Faces have eroded. A few have toppled entirely, lying in fragments among the undergrowth. But most remain standing, an army that will never complete its march.
 
-**The Treasures of the Hills**: The petrified soldiers still carry their equipment. Weapons, armor, coins, personal effects—three thousand soldiers' worth of military gear, untouched for three centuries. The temptation to loot the Statue Hills draws occasional treasure hunters to Phyr Island.
+**The Treasures of the Hills**: Most of the three thousand soldiers still carry the weapons, armor, coins and personal effects they brought ashore three centuries ago. The temptation to loot the Statue Hills draws occasional treasure hunters to Phyr Island.
 
-Most of them regret it. The curse lingers strongest here, at the site of its origin. Spending too long among the statues—sleeping in their shadow, touching them, disturbing their belongings—accelerates the spine sickness dramatically. Treasure hunters who fill their packs with ancient coins often find their fingers hardening before they reach the coast.
+Most of them regret it. The curse is strong here, where it struck the army. Spending too long among the statues—sleeping in their shadow, touching them, disturbing their belongings—accelerates the spine sickness dramatically. Treasure hunters who fill their packs with ancient coins often find their fingers hardening before they reach the coast.
 
 The people of Attlu occasionally harvest from the hills, but carefully. They know which areas are safer, how long they can stay, which items carry more of the curse than others. They do not share this knowledge freely.
 
@@ -40,3 +40,5 @@ The smiling faces are not a mystery. They're a reminder that Haegstra used peopl
 
 <!-- author-notes -->
 - The village is Attlu, as painted. The page used to spell it Attla.
+- Most of the soldiers still carry their gear, because Attlu harvests some of it. The page used to call all of it untouched.
+- Haegstra worked the curse from her tower, and it is strongest there (queen-haegstra-s-tower, phyr-island). The page used to call the hills its origin and its strongest point.

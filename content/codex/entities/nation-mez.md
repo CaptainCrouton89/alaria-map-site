@@ -101,7 +101,7 @@ Tsuicht — A minor domain, almost a footnote. Controlled by Queen Mylassia, an 
 
 Perhaps 2,000 Lyzine live here, including a disproportionate number of elderly. Mylassia tolerates them; she has no ambition left except survival, and a large population of dependents discourages rivals from bothering to conquer her. The domain produces nothing of value and launches no raids of consequence.
 
-Curiously, Tsuicht maintains the closest thing Mez has to contact with the surface. A handful of humans, former slaves who earned freedom through unknown service, dwell in the outer tunnels, serving as intermediaries for the rare occasions when Lyzine and surface dwellers must communicate. The Dernish know these "tunnel-speakers" exist but officially deny it.
+Curiously, Tsuicht maintains the closest thing Mez has to contact with the surface. A handful of humans, former slaves who were freed for helping old Lyzine out of their shells, dwell in the outer tunnels, serving as intermediaries for the rare occasions when Lyzine and surface dwellers must communicate. The Dernish know these "tunnel-speakers" exist but officially deny it.
 
 ### Primary Conflicts
 
@@ -138,8 +138,10 @@ The last major offensive, the Silk War (40 years ago), saw three queens unite fo
 
 <!-- author-notes -->
 Possible answers: What would it take to meet a tunnel-speaker, and what do they know and want?
-Mylassia freed the first speakers for getting food into Tsuicht during a siege. Anyone who brings food for the old Lyzine there will be met by one. They know that Vexara is reopening the tunnels to the ruins of Greyvein, which is the offensive the Dernish are worried about. They want their relatives out of the slave pens in Glik before the fighting starts.
+Mylassia freed the speakers for helping old Lyzine out of their shells, as on tsuicht. Anyone who brings food for the old Lyzine there will be met by one. They know that Vexara is reopening the tunnels to the ruins of Greyvein, which is the offensive the Dernish are worried about. They want their relatives out of the slave pens in Glik before the fighting starts.
 
 Possible answers: Are the Lyzine and the Bloodlings negotiating?
 Yes. Vexara has offered to dig the Bloodlings a way into Candelum, where the stored sunlight that their oldest families need as medicine is kept (blood-mountains). In return her warriors could pass under the Blood Mountains.
 No. The two peoples meet at the border only to ransom prisoners back from each other. Thessivara started the rumor to turn the other queens against Vexara.
+
+Changed: the speakers were freed for "unknown service" in the body and for bringing food during a siege in these notes. Both now follow tsuicht.

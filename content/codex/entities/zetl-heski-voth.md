@@ -10,11 +10,11 @@ sources: ["all_sections_formatted/Rimihuica.md#L4668"]
 relations:
   - { rel: spatial, kind: within, target: "2897" }
 ---
-"The Lake of First Breath" in the giant tongue. A geothermally-heated lake in the western basin of Giants Cradle where giant tradition holds the first of their kind emerged from the earth.
+"The Lake of First Breath" in the giant tongue. A geothermally-heated lake in the western basin of Giant's Cradle where giant tradition holds the first of their kind emerged from the earth.
 
 #### Geography
 
-Zetl Heski Voth is fed by geothermal springs that keep its waters warm year-round, steaming in the cold mountain air of Giants Cradle. The lake is long and narrow, about twenty miles from west to east and five miles across at its widest point, with a depth that varies significantly—shallow near the shores but dropping sharply toward the center where the thermal vents lie.
+Zetl Heski Voth is fed by geothermal springs that keep its waters warm year-round, steaming in the cold mountain air of Giant's Cradle. The lake is long and narrow, about twenty miles from west to east and five miles across at its widest point, with a depth that varies significantly—shallow near the shores but dropping sharply toward the center where the thermal vents lie.
 
 The water is clear but tinged slightly mineral-blue from dissolved minerals. It smells faintly of sulfur, though not unpleasantly so. The lake bottom is visible in the shallows, revealing smooth stones and the occasional glint of offerings left by pilgrims.
 
@@ -41,3 +41,7 @@ The afterbirth is offered to the lake. The mother rests in the warm shallows. Th
 Zetl Heski Voth remains active and sacred. Giants still make the pilgrimage, though in smaller numbers than in ancient times. The guardian giants maintain the birthing shelters and perform the old rites with careful precision.
 
 The lake itself shows no signs of diminishing—the geothermal activity that feeds it has continued unabated for as long as giants have recorded history. The thermal system reaches deep into the earth, likely connecting to volcanic activity far below. The guardians care nothing for its depth; the lake is sacred regardless of its geology.
+
+<!-- author-notes -->
+- The valley is spelled Giant's Cradle, as painted. The page used to say Giants Cradle.
+- The lake is painted in the western basin, long and narrow. The page used to put it in the eastern basin and call it roughly oval, about three miles across.

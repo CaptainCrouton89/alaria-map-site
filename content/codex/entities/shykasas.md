@@ -26,9 +26,9 @@ The Alekroin do not participate in the Shacklands slave trade. They have no inte
 
 #### Settlements
 
-**Sornas** — A fishing village on the western islands, known for its shell-divers who harvest rare specimens from deeper waters. The village supplies Vila Bonsa with most of its decorative shells and pearls.
+**Sornas** — A fishing village on the south coast of the western island, known for its shell-divers who harvest rare specimens from deeper waters. The village supplies Vila Bonsa with most of its decorative shells and pearls.
 
-**Bixesarri** — A town on the outer archipelago where the few foreign traders permitted in Shykasas conduct their business. Alekroin rarely enter the trading posts themselves; intermediaries handle the actual exchanges.
+**Bixesarri** — A town on the southeast coast of the western island, where the few foreign traders permitted in Shykasas conduct their business. Alekroin rarely enter the trading posts themselves; intermediaries handle the actual exchanges.
 
 **Erez** — A settlement on the southwestern island, across the water west of Sosa Mari, functioning as an informal coastwatch. The Alekroin stationed here track all vessel movements in the surrounding waters.
 
@@ -36,8 +36,9 @@ The Alekroin do not participate in the Shacklands slave trade. They have no inte
 
 **Molleres** — An eastern settlement near the border with Lyoki Ingi Ingi. Relations with the Mudzwiti goblins of the jungle are neither friendly nor hostile—both peoples respect territorial boundaries and leave each other alone.
 
-**Arinsal** — A central town in the archipelago's interior, notable for its extensive aquaculture pools where the Alekroin cultivate shellfish and certain medicinal plants.
+**Arinsal** — A town at the eastern end of the great marsh in the middle of the archipelago, notable for its extensive aquaculture pools where the Alekroin cultivate shellfish and certain medicinal plants.
 
 <!-- author-notes -->
 - Erez used to stand near the mouth of Sosa Mari, as if that were a river. The map paints it on a separate island about 65 miles west of the Sosa Mari lettering, which is on land.
 - The southern land is spelled Sosa Mari, as painted. The page used to say Soso Mari.
+- Arinsal is painted at the eastern end of the great marsh, and Bixesarri and Sornas on the southeast and south coasts of the western island. The page used to call Arinsal central and put Bixesarri on the outer archipelago.

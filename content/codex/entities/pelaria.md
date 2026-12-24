@@ -34,9 +34,9 @@ Pelaria stretches across the volcanic ridge marking the southern edge of the Agr
 - **Saphinia** (capital): Built into an ancient volcanic cone, from warm shallows to near-boiling depths. Population ~12,000.
 - **Brilina**: Northern border village, relatively cool, transition zone for visitors.
 - **Caecadis**: Border town in the northeast, where disputes with Glador are resolved.
-- **Osirey**: Western settlement, most productive mineral vents.
-- **Purine**: Western village, deepest and hottest vents, Cendoriln-dominated.
-- **Levirus**: Central town, Steam Shaper training center.
+- **Osirey**: Settlement north of Saphinia, most productive mineral vents.
+- **Purine**: Village southwest of Saphinia, deepest and hottest vents, Cendoriln-dominated.
+- **Levirus**: Town southeast of Saphinia, Steam Shaper training center.
 - **Naurey**: Southern outpost facing the open Agreben.
 - **Coralona**: Southernmost settlement, early warning station.
 
@@ -47,5 +47,5 @@ Pelaria has diverged significantly from traditional Kendrel culture. The fire-at
 See Pelaria (State) for governance, culture, and political details.
 
 <!-- author-notes -->
-- Purine is painted west of Saphinia. The page used to call it eastern.
+- Osirey is painted north of Saphinia, Purine southwest of it and Levirus southeast. The page used to call them western, eastern and central.
 - Caecadis is painted on Pelaria's side of the border. It used to be on Glador's list.

@@ -2,7 +2,7 @@
 id: "4016"
 name: "The Pugrai Lakes"
 entityType: water
-blurb: "Three coastal lakes along Wycendeula's eastern shore where the White Wastes meet God's Bathtub."
+blurb: "Three lakes in eastern Wycendeula, in the country between the White Wastes and God's Bathtub."
 coordinates: [154, 482]
 zoomLevel: 5
 tags: ["lakes", "geography", "leyline"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L5386"]
 relations:
   - { rel: spatial, kind: within, target: "4054" }
 ---
-Three coastal lakes along Wycendeula's eastern shore where the White Wastes meet God's Bathtub. The lakes—Pugrai D'had, Pugrai Shisk, and Pugrai Naihim—share one strange trait: their waters are unnaturally still.
+Three lakes in eastern Wycendeula, in the country between the White Wastes and God's Bathtub. Pugrai Naihim is about 20 miles from the sea, Pugrai D'had about 50 and Pugrai Shisk about 70. The lakes—Pugrai D'had, Pugrai Shisk, and Pugrai Naihim—share one strange trait: their waters are unnaturally still.
 
 #### The Stillwater Phenomenon
 
@@ -29,3 +29,6 @@ The fire leyline also crosses nearby (both converge at Nabledron to the southeas
 "Pugrai" appears in no known language spoken in modern Wycendeula. The satyr adopted the name from whoever came before them, and its origin, whether an ancient human tongue from before the plains fell or something older than human settlement, is unknown.
 
 The word's meaning is unknown, though its consistent application to stillwater features suggests it was descriptive rather than commemorative.
+
+<!-- author-notes -->
+- The lakes are about 20, 50 and 70 miles inland, measured on the painted map. The page used to call them coastal.

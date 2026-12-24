@@ -44,7 +44,7 @@ The Attlu elders understand this. They've tracked the dreams for generations, no
 
 She won't have a body. But within another generation, she'll likely be coherent enough to direct the curse precisely: extend spines toward specific targets, control the creatures as extensions of her will, perhaps animate the stone soldiers as puppets. The island will stop being passively dangerous and become actively hostile.
 
-The elders don't share this knowledge with outsiders. They don't want treasure hunters getting ideas about "killing the curse" by destroying the shard. An uncontrolled release could petrify everything within miles, including Attlu.
+The elders don't share this knowledge with outsiders. They don't want treasure hunters getting ideas about "killing the curse" by destroying the shard. The elders fear a burst powerful enough to reach the village, more than a hundred miles away.
 
 <!-- author-notes -->
 - The tower is in the western interior, as painted. The page used to say northwestern.

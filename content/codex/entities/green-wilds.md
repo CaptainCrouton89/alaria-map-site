@@ -14,7 +14,7 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-elnir" }
   - { rel: culture, kind: inhabitedBy, target: "race-elf-caerene" }
 ---
-The Green Wilds begin where the Ishnit Jungles thin enough to walk through. They are still dangerous, but a careful party can cross ground here that would be impassable in the deep jungle. The Dwelyn of Enapay claim the whole territory. Their capital, Lise, stands on the Ishtar River. Their control extends only as far as their settlements and patrol routes.
+The Green Wilds begin where the Ishnit Jungles thin enough to walk through. They are still dangerous, but a careful party can cross ground here that would be impassable in the deep jungle. The Dwelyn of Enapay claim the whole territory. Their capital, Lise, stands on the Mote, which they call the Ishtar. Their control extends only as far as their settlements and patrol routes.
 
 ### Character
 
@@ -22,11 +22,11 @@ The trees tower two hundred feet, as they do in the Ishnit, but they stand far e
 
 In the deep forest there are no permanent villages. The Caerene camp high in the canopy, where even Dwelyn hunters can pass beneath them without seeing a hammock. Nobody builds roads here. The Dwelyn follow game trails that boughgrazers keep open as they feed. The only patrols this far in are occasional Dwelyn hunting parties, and some of them never return.
 
-To the north the forest thins into scrubland called the Royon, where the jungle gives way to the Dunes of Kunagi. To the east it reaches the sea. To the west are the Dwelyn settlements along the Ishtar. Farther west and to the southwest, the canopy thickens into the Ishnit Jungles. The forest between the settlements and the East Naruaghin hunting grounds serves as a buffer that neither side controls.
+To the north the forest thins into scrubland called the Royon, where the jungle gives way to the Dunes of Kunagi. To the east it reaches the sea. To the west are the Dwelyn settlements along the Mote. Farther west and to the southwest, the canopy thickens into the Ishnit Jungles. The forest between the settlements and the East Naruaghin hunting grounds serves as a buffer that neither side controls.
 
 ### The rivers
 
-Three rivers drain the Green Wilds into the Sea of Selagos, and none of them are safe. The Byzkus runs through the center, the Pino through the southwest, and the Morsuye marks the southern edge. What little trade Enapay sees travels on the Ishtar, past Lise. The other three run through country that no one has mapped and few have survived.
+Three rivers drain the Green Wilds into the Sea of Selagos, and none of them are safe. The Byzkus runs through the center, the Pino through the southwest, and the Morsuye marks the southern edge. What little trade Enapay sees travels on the Mote, past Lise. The other three run through country that no one has mapped and few have survived.
 
 ### Dangers
 
@@ -59,6 +59,7 @@ The Byzkus shows signs of corruption. Hunters report that its waters glow strang
 The Royon is scattered with stone foundations older than the Dwelyn, and they occasionally yield artifacts. Most are worthless and some are dangerous. A few might be valuable enough to retire on, if the finder survives getting them out.
 
 <!-- author-notes -->
-- The painted map places the East Naruaghin on the Ishnit fringe west of Lise and the sea east of the Wilds. The Byzkus, Pino and Morsuye empty into the Sea of Selagos. The Ishtar, on the other side of the peninsula, reaches the Gulf of Norag.
+- The painted map places the East Naruaghin on the Ishnit fringe west of Lise and the sea east of the Wilds. The Byzkus, Pino and Morsuye empty into the Sea of Selagos. The Mote, on the other side of the peninsula, reaches the Gulf of Norag.
 - Control follows the settlements and patrol routes in enapay.md and westrim.md. The deep forest has temporary camps (race-elf-caerene.md) and game trails used as roads (creature-boughgrazer.md).
 - The sickness reached Melera Skeyad after it afflicted Surrey Mahaila (artifact-the-cage.md, magic-faesong.md). Its first cause is unknown (creature-surrey-mahaila.md). The watcher is a sensation reported by hunters (byzkus-river.md).
+- The map letters the river Mote. Ishtar is its Dwelyn name, and the page used to give only that.

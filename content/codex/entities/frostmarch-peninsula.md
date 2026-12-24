@@ -26,7 +26,7 @@ bannerPosition: "50% 17.5%"
 ---
 ### Geography
 
-The Frostmarch Peninsula is a long landmass that juts eastward from the Celedrim Plains, forming the mainland anchor of the Northern Isles archipelago. It serves as a layered transition between the continental interior and the fragmented island chains of the Ocean of Azeros.
+The Frostmarch Peninsula is a long landmass that juts eastward from the Celedrim Plains, forming the mainland anchor of the Northern Isles archipelago. It serves as a layered transition between the continental interior and the fragmented island chains of the Ocean of Azuros.
 
 #### Position and Shape
 
@@ -34,9 +34,9 @@ The Frostmarch Peninsula is a long landmass that juts eastward from the Celedrim
 
 *East.* Reaches across toward the Northern Isles, forming the "underneath" section of the archipelago.
 
-*North.* The Ocean of Azeros and the scattered islands of the Northern Isles.
+*North.* The Ocean of Azuros and the scattered islands of the Northern Isles.
 
-*South.* Faces the Denrik Sea on the Kyorda coast and the open Ocean of Azeros farther east.
+*South.* Faces the Denrik Sea on the Kyorda coast and the open Ocean of Azuros farther east.
 
 The peninsula and Celedrim Plains create a stepped geography—the plains occupying the upper layer, with Frostmarch extending as a lower shelf beneath them, reaching eastward into the island chains.
 
@@ -62,9 +62,9 @@ The western half of the peninsula is dominated by massive forests that provide s
 
 ##### Central Regions
 
-*Knulak.* A forest-and-lake region in the heart of the peninsula, centered on the Knulak Lakes—a cluster of interconnected bodies of water fed by glacial melt.
+*Knulak.* A forest-and-lake region in the heart of the peninsula, centered on the Knulak Lakes—a cluster of interconnected bodies of water fed by snowmelt and warm springs.
 
-*Nevadi.* A smaller forest south of Knulak, bordering the Qynxlis Mountains.
+*Nevadi.* A smaller forest south of Knulak, bordering the Qynxis Mountains.
 
 ##### Eastern Regions
 
@@ -154,3 +154,5 @@ Whether Ural sleeps, schemes, or simply waits is a question that keeps the Spind
 <!-- author-notes -->
 - The forest is spelled Plutachranes, as on the map. The page used to have Plutochranes.
 - Shykasas, the Alekroin kingdom, is in the Shacklands (shykasas), and the map paints nothing of that name here. The page used to put it on the peninsula, as a jungle in the arctic south.
+- The ocean is spelled Azuros and the mountains Qynxis, as on the map. The page used to have Azeros and Qynxlis.
+- The Knulak Lakes are fed by snowmelt and warm springs (the-knulak-lakes). The page used to say glacial melt.

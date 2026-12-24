@@ -18,7 +18,8 @@ The ruins of **Nedgar's Castle** stand on the western slopes of the Egül Mounta
 
 Nedgar is long dead, but his creations remain. Animated stone guardians patrol the halls. They crush anyone who tries to enter without an attunement to stone. Those who have it can enter, though the guardians sometimes lead them onward and sometimes block a passage.
 
-The castle contains **earth-stones**—concentrated geomantic crystals of significant value to those who practice stone magic. Reaching them requires navigating both the animated guardians and the structure's disorienting geometry. Few succeed.
+The castle contains **earth-stones**, crystals of concentrated earth magic that are worth a great deal to anyone who practices stone magic. Reaching them requires navigating both the animated guardians and the structure's disorienting geometry. Few succeed.
 
 <!-- author-notes -->
 - The builder is named Nedgar, as in kharvorn-mountains.
+- Earth-stones are crystals of concentrated earth magic, as in kharvorn-mountains. The page used to call them geomantic crystals.

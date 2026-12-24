@@ -2,7 +2,7 @@
 id: "brattholt"
 name: "Brattholt"
 entityType: town
-blurb: "A forest-edge holding up the Rabbit's headwaters whose ruling family buries its dead in the Fragenstor on purpose, against the faith of the ebb."
+blurb: "A forest-edge holding on the Mogrask whose ruling family buries its dead in the Fragenstor on purpose, against the faith of the ebb."
 coordinates: [320.2, 554.85]
 zoomLevel: 5
 tags: ["town", "tangiern", "crimson-coast", "human"]
@@ -10,7 +10,7 @@ relations:
   - { rel: spatial, kind: within, target: "2443" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 ---
-Brattholt is a small holding far up the Rabbit's headwaters, where the heartland thins out and the Fragenstor Mielthøn closes over the river. It belongs to the Vøllund family, who have held the surrounding timber for as long as Tangier records run, and it is the one place in the kingdom where the dead are buried in the ground as a matter of conviction rather than necessity. Every other inland family that grounds its dead does so in shame, beaten by winter and a body that turned before the coast. The Vøllund do it openly. The port of Tirenthar is about fifty miles to the south, and they would go on burying their dead if the river ran clear to the sea in midwinter.
+Brattholt is a small holding on the Mogrask eight miles above Nøsen, where the heartland thins out and the Fragenstor Mielthøn closes over the river. It belongs to the Vøllund family, who have held the surrounding timber for as long as Tangier records run, and it is the one place in the kingdom where the dead are buried in the ground as a matter of conviction rather than necessity. Every other inland family that grounds its dead does so in shame, beaten by winter and a body that turned before the coast. The Vøllund do it openly. The port of Tirenthar is about fifty miles to the south, and they would go on burying their dead if the river ran clear to the sea in midwinter.
 
 Their reasoning is not the funeral fleet's. The Vøllund hold that the Forest of a Thousand Thoughts keeps its dead awake, and they want theirs kept near. A Vøllund is laid among the old trees behind the hall, and the family walks out to those graves to put questions to them, the way another household might consult an elder. They say they get answers. What troubles Nøsen is that the Tangier have spent generations insisting that a body in still ground is a body that comes back, and the Vøllund agree completely. They simply consider it the point.
 
@@ -20,7 +20,7 @@ Their reasoning is not the funeral fleet's. The Vøllund hold that the Forest of
 <!-- author-notes -->
 NEW pinned holding per the Fork C lore-complication mandate (locked-decisions §Fork C). entityType: town
 (small forest-edge holding), zoomLevel 5, coordinates [320.2,554.85] in the trees on the
-painted river above Nøsen, on the upper Rabbit. The port of Tirenthar is 49 miles south, so outside winter the coast
+painted river above Nøsen, on the Mogrask. The port of Tirenthar is 49 miles south, so outside winter the coast
 is within reach and burying is a choice.
 
 INVERSION: Tangiern's load-bearing rule is sea-burial (never the ground, never still water). Brattholt
@@ -34,3 +34,5 @@ collision check clean for both stems before commit. Two-way link: tangiern.md pr
 the Vøllund; this file carries within → 2443. No edge into out-of-cluster entities.
 
 Changed: the pin was on dry ground at [323,560], about 29 miles east of Tirenthar. It is now on the wooded river about 8 miles above Nøsen.
+
+Changed: the river at Brattholt is the Mogrask, which takes the name Rabbit at Nøsen (magrask, tangiern). The page used to put it up the Rabbit's headwaters.

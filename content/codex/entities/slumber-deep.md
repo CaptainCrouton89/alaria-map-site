@@ -37,6 +37,8 @@ Anyone trying to reach the graveyard has to pass through the Crushing Approaches
 
 The pressure also shifts, because the Force leyline pulses. An area that was merely dangerous can turn lethal in an instant, and a lethal one can briefly relax enough to survive. Experienced navigators claim to sense a rhythm in the pulses, but no one has charted a reliable safe passage.
 
+Salvage crews reach the trench floor in diving bells. Even inside a bell, they need magic to survive the pressure.
+
 ### Mirsalyenar and Aphoryis
 
 The fortress of Aphoryis stands at the heart of the stasis. Its master, the lich Mirsalyenar the Cruel, keeps narrow channels open through the stasis and maintains a bubble in the middle of the fortress where people can move almost normally. He hardly ever seeks contact with the surface. He does not raid shipping or threaten coastal settlements, and it suits him that so few people know the trench for what it is.
@@ -55,3 +57,5 @@ The painted map decides where the trench is: under the Slumbering Abyss, with th
 The stasis catches wrecks at the crossing, not throughout the trench (creature-hollowbrine). The passages through it and the bubble are described in aphoryis. What Mirsalyenar wants, and the other way out, are in creature-aphoryis.
 
 Ours: the trench running for hundreds of miles, the reason the lost squadron was there and how it went down, and the small boats being blown out from Aboyinzu.
+- Salvage crews go down in diving bells with magic against the pressure (creature-hollowbrine).
+- The map paints no name for the trench. The pin stands in the middle of it, and Aphoryis is painted at the crossing, about 240 miles to the east.

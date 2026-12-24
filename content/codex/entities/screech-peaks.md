@@ -26,19 +26,21 @@ The creatures are most active in the upper elevations, above where the forest th
 
 The Screech Peaks formed from volcanic activity in the distant past, though no active volcanism remains. The rock is dark basalt in most places, with occasional veins of lighter stone and mineral deposits that have attracted prospectors over the centuries. The mountains trap moisture from the eastern winds, creating wetter conditions on the Rilyn side (where Pumawood grows) and drier terrain on the Ios side.
 
-The range contains three significant passes:
+Four routes cross the range:
 
-**The Calentia Pass** — The primary route between Moigos and Ios, connecting the town of Calentia to the upper Dipindre valley. This is the easiest crossing, relatively low and well-maintained, used by most legitimate traffic between the states.
+**The Calentia Pass**: The primary route between Moigos and Ios, connecting the town of Calentia to the upper Dipindre valley. This is the easiest crossing, relatively low and well-maintained, used by most legitimate traffic between the states.
 
-**The Eastern Traverse** — A higher, more difficult route connecting the Nioplenese valley to the approaches to Rilyn. Rarely used except by those specifically traveling to or from the Splinkreen city-state.
+**The trail from Hepetas**: A trail running south from Hepetas, on the upper Skraigos River in Moigos, over the western peaks toward Phylos Bay.
 
-**The Shepherd's Path** — A series of connected trails through the middle elevations, used by those who graze animals in the mountain meadows. Not a true pass, but knowledgeable locals can use it to cross the range if necessary.
+**The Eastern Traverse**: A higher, more difficult route connecting the Nioplenese valley to the approaches to Rilyn. Rarely used except by those specifically traveling to or from the Splinkreen city-state.
+
+**The Shepherd's Path**: A series of connected trails through the middle elevations, used by those who graze animals in the mountain meadows. Not a true pass, but knowledgeable locals can use it to cross the range if necessary.
 
 #### The Peaks and Ios
 
 Todakres is built against the southwestern slopes of the Screech Peaks, using the mountains for defense and the rivers that flow from them for water. The relationship is ambivalent: the mountains protect Ios from easy invasion but also limit its connections to the rest of Petrona Septia.
 
-The quarries at Petras are located in the foothills, extracting stone from the mountains for construction. The specialized stone once used for the stone dolls allegedly came from a specific deposit higher in the peaks, now exhausted, though undiscovered veins may remain in the more remote areas.
+The quarries at Petras are located in the foothills, extracting stone from the mountains for construction. The special stone once used for the stone dolls came from Petras too. The town's craftspeople say it ran out generations ago, though undiscovered veins may remain in the more remote parts of the peaks.
 
 #### The Peaks and Rilyn
 
@@ -53,3 +55,5 @@ Rumors persist of other things in the peaks: ruins from before any current settl
 <!-- author-notes -->
 - The range used to run northeast to southwest. The painted map runs it northwest to southeast.
 - Pumawood is the painted spelling. The page used to have Puma Wood.
+- The stone for the dolls came from Petras, as `ios` says. The page used to put the deposit higher in the peaks.
+- The trail south from Hepetas is on `moigos`. The page used to leave it out.

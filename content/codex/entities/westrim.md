@@ -73,7 +73,7 @@ Atriik is a confederation of four city-states in southwestern Westrim. Lupuno, S
 
 The Milras Forest, a dense old-growth woodland, forms the northern border and contains the ruins of Milreun Palace. To the east, the caravan road crosses the Shyalaviin hills on its way into the Dunes. The Bloodlands, scarred by fighting, separate Atriik from Naruaghin territory in the Ishnit Jungles to the south. Fatiik Forest, on the same border, is also contested.
 
-Shark Bay, to the west, is Atriik's only sheltered harbor for seagoing ships, and the Kendor sea-folk of Watalina control it. Sprenwood, a managed forest on the coast, supplies timber and furs.
+Shark Bay, to the west, is Atriik's only sheltered harbor for seagoing ships. The Kendor sea-folk of Watalina, a city on the seabed about 195 miles to the south, control the bay from an outpost of floating platforms. Sprenwood, a managed forest on the coast, supplies timber and furs.
 
 All four city-states hold Mykala sacred. It is a ruined fortress at the base of a colossal tree whose canopy is 30 miles across.
 
@@ -81,11 +81,11 @@ All four city-states hold Mykala sacred. It is a ruined fortress at the base of 
 
 Enapay is the monarchy of the Dwelyn, who have lived in the Green Wilds at the edge of the Ishnit Jungles since before written history. Its queens are bonded to the emerald dragon Surrey Mahaila through a ritual known only to the royal line. The present queen is Teyara Greenmantle. Surrey Mahaila is sick, and Enapay is at war with the East Naruaghin tribes without her full protection.
 
-Enapay claims all of the Green Wilds but controls only the land around its settlements and patrol routes. Its heartland lies along the Ishtar River. The capital, Lise, stands at the river's delta, and Surrey Mahaila's lair, the Dragon's Roost, is built into a colossal tree there.
+Enapay claims all of the Green Wilds but controls only the land around its settlements and patrol routes. Its heartland lies along the Mote, which the Dwelyn call the Ishtar. The capital, Lise, stands at the river's delta, and Surrey Mahaila's lair, the Dragon's Roost, is built into a colossal tree there.
 
 The East Naruaghin live to the west, and the two sides fight hardest over the border crossing at Ishtar Ford. Naruaghin raiders also reach Enapay's eastern territories, called the Green Marches, where the frontier settlements are vulnerable.
 
-Enapay has very little use of the sea. The Ishtar reaches the Gulf of Norag at Inteus, about fifty miles southwest of Lise, but Naruaghin raiders and cursed waters keep ships away. Almost all trade moves overland or along the river above Lise.
+Enapay has very little use of the sea. The Mote reaches the Gulf of Norag at Inteus, about fifty miles southwest of Lise, but Naruaghin raiders and cursed waters keep ships away. Almost all trade moves overland or along the river above Lise.
 
 <!-- author-notes -->
 Facts changed in the prose pass, to agree with the member pages:
@@ -101,3 +101,5 @@ Empty headings removed, still to be written: Political Climate, What Makes It In
 - The East Naruaghin are west of Lise on the painted map, and Inteus stands on the Gulf of Norag about 50 miles southwest of the city. Enapay was described as having no coastline, with the Gulf 30 miles south.
 - The present dispute over the Spotted Forest is the one in `spotted-forest.md`.
 - The caravan road from the Dunes crosses the hills lettered Shyalaviin. The page used to say the Kunagi Hills, which are farther southeast.
+- The map letters the river Mote. Ishtar is its Dwelyn name, and the page used to give only that.
+- Watalina is painted in Flurin, about 195 miles south of Shark Bay, and keeps an outpost in the bay (shark-bay). The page did not say where the town was.

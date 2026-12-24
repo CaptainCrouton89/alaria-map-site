@@ -38,7 +38,7 @@ A goblin lineage ends abruptly. If a brood-father dies before he has chosen a qu
 - **Darkling** — Pitch-black shadow goblins of Lethos who subsist on rodents and bats, wielding impenetrable darkness that only they can see through. See [[race-goblin-darkling]].
 - **Rudding** — Vengeful, justice-driven goblins of the Copper Hills who practice Deoric enchantment, ride domesticated Desert Mammoths, and prize copper above all. See [[race-goblin-rudding]].
 - **Blitzling** — Electric goblins of the hills on the southwestern edge of the Dunes of Kunagi who accumulate and discharge devastating bursts of static electricity. See [[race-goblin-blitzling]].
-- **Mudzwiti** — Jungle tribes who wear bone piercings and ride utahraptors into battle. Their kings live for centuries, and the tribes build elaborate tombs for them. See [[race-goblin-mudzwiti]].
+- **Mudzwiti** — Jungle tribes who wear bone piercings and ride utahraptors into battle. Their kings live for centuries, and the tribes build elaborate tombs for them. They live in separate families. See [[race-goblin-mudzwiti]].
 - **Spine Goblin** — Goblins born with the effects of a disease like leprosy that forced their ancestors' bones through their skin. They bind spikes to the exposed bone to use as weapons. See [[race-goblin-spine-goblin]].
 - **Wydling** (Icelings) — Pale blue frost goblins of the frozen north; patient nomadic hunters who track prey across the tundra in small family packs. See [[race-goblin-wydling]].
 - **Stravlar** — Fire-attuned goblin scholars, now scattered. Their raised tattoos record family history in living ink. They fear a scar more than death because it can erase the record. See [[race-goblin-stravlar]].
@@ -135,3 +135,4 @@ The origin substrate is deliberately left ungeographic ("low, wet country") rath
 - The general account allows siblings to share a mother when one father has thousands of children by hundreds of mothers. The brood-hall inset keeps the original wording. Brood sizes follow the Etherweaver and Wydling pages. The examples of Coghead grafts, the inherited Spine Goblin condition, the scattering of the Stravlar and the cost of Aciabro grafts follow their heritage pages.
 - Aether-tapper and Moon Goblin added to the heritages, from race-goblin-aether-tapper and hills-of-the-moon-goblins. Neither has a racial ability yet.
 - An Etherweaver has one attunement at birth. Those who leave the brood learn a second, which is why a player character has two.
+- The Mudzwiti live in separate families (race-goblin-mudzwiti).

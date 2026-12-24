@@ -58,6 +58,6 @@ DEDUP / WHAT IT IS NOT. Distinct from existing wild elementals (earth/air/void/w
 
 RESOLUTION BEAT. None of the four banned beats. Resolution is a NAMING/negotiation beat (learn or appease the name), not "killing is futile, deny it bodies" — Standing Weather reforms in-basin, but the intended resolution is the name-bargain, not attrition. Deliberately distinct from a kill-clock.
 
-FOOD-WEB (highland cluster). Crosswend herds the basin's grazing beasts (incl. brennox-kin from the same uplands) and gates the skarrow's hunting over the high country; the faintleech-weakened stragglers are exactly the animals it lets the cols claim when it withdraws herding. Cross-referenced with creature-brennox, creature-skarrow, creature-faintleech in this batch.
+FOOD-WEB (highland cluster). Crosswend herds the basin's own grazing beasts.
 
 STATBLOCK: crosswend-dnd5e.yaml, CR10, legendary (3) + lair + regional effects (a standing-weather basin keystone earns the lair/regional frame). All mods/saves/skills/HP(189=18d12+72)/passive(18)/DCs(16 = 8+4+4) computed by hand; statlint --strict clean.
