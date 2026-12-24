@@ -70,7 +70,7 @@ Laeire is a city-state in the Westwilds.
 
 ### Seyiki
 
-The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatann pillars in the southwestern Piktiniti Desert. They sell crystal, chitin, and locust-flour through the port of Jüt.
+The Seyiki are a nation of dragonfly-riding gnomes, spread among the Chakatann pillars in the western Piktiniti Desert. They sell crystal, chitin, and locust-flour through the port of Jüt.
 
 ### Twaan Forests
 
