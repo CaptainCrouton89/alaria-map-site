@@ -14,7 +14,7 @@ review:
   notes: "Western Godahi jungle, largest of the five by area. 3,000 Ulvsjael in nomadic packs with no government, per Silas's notes. Painted settlements are camping grounds."
 relations:
   - { rel: spatial, kind: within, target: "2857" }
-  - { rel: spatial, kind: borders, target: "3037", note: "north" }
+  - { rel: spatial, kind: borders, target: "3037", note: "northeast" }
   - { rel: spatial, kind: borders, target: "3046", note: "south" }
   - { rel: culture, kind: inhabitedBy, target: "race-ulvsjael-ulvskyn" }
 ---
@@ -24,8 +24,8 @@ Qet Yemani is the western part of the [[3061|Jungles of Godahi]]. It is the larg
 
 Qet Yemani's territory is defined by three major terrain types: the elevated forest of Tora Mazîl, the treacherous swamplands scattered throughout, and the western valleys and hills.
 
-- **North**: Borders Da Trang, with Darkwater Swamp and the Greenflow river marking the frontier. The packs of Qet Yemani often skirmish here with the Ix'Tyrann, most of all with the village of [[3044|Evurcluuh]]
-- **East**: Jungle frontiers with New Chimea and Vystrilik, with Deadwood Swamp in the eastern interior
+- **North**: Borders the United Free Nations, with Da Trang to the northeast, where Darkwater Swamp and the Greenflow river mark the frontier. The packs of Qet Yemani often skirmish on that frontier with the Ix'Tyrann, most of all with the village of [[3044|Evurcluuh]]
+- **East**: Meets Vystrilik only at the lake below the Cascades of Ygg. A narrow strip of Eoga along the Ellis Gozwa forms the rest of the border, with Deadwood Swamp in the eastern interior
 - **South**: Borders Eoga, where the Misty Marsh begins
 - **West**: The Hills of Anaotki and Hekat Valley mark the transition to the western highlands
 
