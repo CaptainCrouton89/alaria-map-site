@@ -60,7 +60,7 @@ You can read this to the players when you propose the campaign:
 There is a coast where people are counted every evening and shipped in the morning. There is also a way out of it, and nobody who works on it knows the whole route. You are about to be hired for one part: nine people, six nights, one mountain pass. You will each play someone who takes that job. You will also each speak for one of the nine.
 ```
 
-It runs for twelve evenings of three to four hours, or [eight](#in-eight-evenings). It uses no particular rules. Where a chapter says something is difficult, use whatever your game uses for a difficult task.
+It runs for twelve evenings of three to four hours, or for eight with the cuts listed at the end of this chapter. It uses no particular rules. Where a chapter says something is difficult, use whatever your game uses for a difficult task.
 
 ## Agree limits first
 
