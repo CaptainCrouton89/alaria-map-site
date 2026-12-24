@@ -186,7 +186,7 @@ An order to Livio works, and it can win a bout. Every other fighter who sees a p
 
 ### The crowd's name
 
-The audience gives the party a name in evening 1, based on how they fought. From then on everybody uses it, in all four cities.
+The audience gives the party a name in evening 1, based on how they fought. If they refused that bout, they get it after the next one. From then on everybody uses it, in all four cities.
 
 ### Red's voices
 
