@@ -17,7 +17,7 @@ Orders placed with the bowyers of Vykus are usually collected by somebody else. 
 
 ### The city below the peak
 
-Vykus is built on high terraces in the [[2912|Myjornis Mountains]], just under a bare summit. The way up is a footpath, with steps cut in the steeper parts. The nearest neighbors are the jungle settlements of [[3125|Tel Askati]] and [[3124|Dy]], each more than forty miles off, and their traders bring rice and cloth in the dry months and take home wool and goat cheese. The city rules nothing beyond its own pastures and belongs to none of the states around it.
+Vykus is built on high terraces in the [[2912|Myjornis Mountains]], just under a bare summit. The way up is a footpath, with steps cut in the steeper parts. The nearest neighbors are the Ulvsjael packs that camp at [[3125|Tel Askati]] and [[3124|Dy]] during the rains, each more than forty miles off. Now and then a few of them climb up with furs and take home beads, which apprentice bowyers turn from scraps of yew and dye. The city rules nothing beyond its own pastures and belongs to none of the states around it.
 
 The [[race-elf-vyko|Vyko]] have deep indigo skin flecked with white, and a stranger who walks into a room full of them tends to stop talking. They do not notice that they have this effect. They also do not hurry. A visitor's question may be answered at breakfast the following day, with care, by someone who has been thinking about it.
 
@@ -36,3 +36,5 @@ Skevaji, the youngest of the twelve, would have the whole of them copied and sen
 <!-- author-notes -->
 - The belief about Yegnoth and Raric Bay, the name Stillness and the three thousand years come from raric-bay and yegnoth. That the dead of the bay add to the thing's strength is also stated there.
 - The Vyko here know nothing of the star-forges, which race-elf-vyko says they have forgotten.
+- Settled from Silas's old notes: Qet Yemani is about 3,000 Ulvsjael in nomadic packs that rarely trade. It has no government, towns, farms or timber trade. Do not give it any.
+- Tel Askati and Dy used to be settlements that traded rice and cloth.

@@ -3,7 +3,7 @@ id: "race-dwarf-trakkozur"
 name: "Trakkozur"
 entityType: race
 entityCategory: race
-blurb: "Weathered deep-cavern dwarves of Eoga who seem primitive but are the ancient wardens who chained the titan Hykravones beneath the Cascades of Ygg."
+blurb: "Weathered deep-cavern dwarves at Eoga's southern edge who seem primitive but are the ancient wardens who chained the titan Hykravones beneath the Cascades of Ygg."
 tags: ["playable"]
 relations:
   - { rel: culture, kind: subraceOf, target: "race-dwarf" }
@@ -14,6 +14,8 @@ review:
   action: keep
 ---
 The Trakkozur look like a people the world left behind. They keep to the wet caverns under Eoga's southern reaches, dress in undyed leather and bone, and raise none of the glittering halls other dwarves are known for. Travelers who pass them on the Dylania toll-roads take them for a poor digging-clan, meaner than the meanest surface dwarf. The truth runs the other way. When the dwarven peoples were young the Trakkozur were the strongest of them all, and in the one thing that has ever mattered they still are. Their masterwork is just invisible. It is a prison, and it lies far below the Cascades of Ygg.
+
+On the surface the Trakkozur hold [[3051|Dylania]], a toll town at the southern edge of [[3046|Eoga]]. Travelers take them for the people of Eoga. The Eogans are Caerene elves who live hidden in the jungle to the north, and they are glad of the mistake, because it keeps anyone from looking for them. The Trakkozur do not correct it. They have also never told the elves that Hykravones, who defeated the elves at the Last Line, is bound under the Cascades of Ygg, 18 miles from the nearest Eogan village.
 
 ### The making
 
@@ -28,6 +30,7 @@ That sentence is not eternal, and the whole shape of Trakkozur life bends around
 - We speak the enemy's word to keep him still
 
 <!-- author-notes -->
+- Suggested answer, not yet confirmed by Silas: the Trakkozur are not the Eogans, who are hidden Caerene elves. The dwarves hold Dylania, and outsiders confuse the two. That the dwarves have kept their prisoner secret from the elves was made up here.
 Geography reconciliation: the Cascades of Ygg (3022) sit on the surface at the Da Trang/Qet Yemani border in the north of the Godahi basin, while Eoga (3046) is the southern nation hemmed by the Cloud Mountains. The Trakkozur are framed as a deep-cavern people whose holds lie beneath Eoga/Dylania and whose delve-network runs north under the basin to the binding-chamber far below the Cascades — so the surface anchor (Eoga, Dylania) and the prison-site (under the Cascades) are reconciled by the underground network, not by surface adjacency.
 
 Canon reframe (safe per task brief): Hykravones' canonical "dormant by choice" (creature-hykravones, entity-level lore, NOT a locked invariant) is reframed — the world believes he sleeps; in truth the Trakkozur bindings hold him. The canonical dread "one day he will wake once more" is preserved as the wards' failure condition.

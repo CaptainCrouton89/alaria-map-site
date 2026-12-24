@@ -24,9 +24,10 @@ Vystrilik has been at war with the empire of [[71|Chimea]] since the empire inva
 
 Vystrilik still trades with the colony. It taxes the force crystals that New Chimea sends to Vystril, and it buys some of them to make barriers against the imperial army. Its leaders also hope that the colony will break with the empire, which would leave the army on the coast without a port behind it.
 
-Vystrilik is older than the Shattering. In those days it was one nation with [[3046|Eoga]], its neighbor to the west, and its elves stood with Gaea's children at the Last Line against the Gray Prince, Hykravones. He destroyed nearly every civilization on Alaria, but some of the elves lived through it and rebuilt their country. Others were ashamed to have survived when so many humans and people of other races had died. They broke away from Vystrilik and became the Eoga, and the two have been separate nations ever since.
+Vystrilik is older than the Shattering. In those days it was one nation with [[3046|Eoga]], its neighbor to the west, and its elves stood with Gaea's children at the Last Line against the Gray Prince, Hykravones. He destroyed nearly every civilization on Alaria, but some of the elves lived through it and rebuilt their country. Others were ashamed to have survived when so many humans and people of other races had died. They broke away from Vystrilik and became the Eoga, and the two have been separate nations ever since. Nobody in Vystrilik has knowingly met one of them in living memory, and most people there believe that they died out.
 
 <!-- author-notes -->
+- Settled from Silas's old notes: the Eoga are a hidden nation of Caerene elves with no trade or conflicts. That Vystrilik believes they died out was made up to fit.
 - Settled from Silas's old notes: the people of Vystrilik are elves, not humans. Vystrilik and Eoga were one nation before Hykravones destroyed the world, and the Eoga left afterward in shame at having survived. The page used to call the people human and say that only the name connected them to the old Vystrilik. Which elven heritage they belong to is not decided.
 - Position corrected from the central-western to the eastern jungle, following the map.
 - The note about a Federal Council was removed, because that council governs the United Free Nations.

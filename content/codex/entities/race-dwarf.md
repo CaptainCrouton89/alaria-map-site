@@ -50,7 +50,7 @@ The plague still circulates in the deepest tunnels, down among the Kackles. Hear
 - **Zwaeron** (Tundra Dwarf) — Gray-blue, frizzy orange-haired tundra dwarves who abandoned mines for the open snow; nomadic dire wolf riders who scorn underground life and prize freedom. See [[race-dwarf-zwaeron]].
 - **Dernish** — Mountain dwarves of the central Widebarrow who have fought the Lyzine for generations. They built their capital in rings so they could seal off the outer districts during a siege. Every family owes a "deep-debt," a turn providing fighters to guard the tunnels below. See [[race-dwarf-dern]].
 - **Carillon** — Artisan-academic dwarves of southwestern Urok whose twin city-states, Maun and Wisgarrd, devoted themselves to music, theater, gem-craft, and magical enchantment with dwarven rigor. See [[race-dwarf-carillon]].
-- **Trakkozur** — Travelers often take these weathered cave dwarves of Eoga for a poor mining clan. Their ancestors bound the titan Hykravones beneath the Cascades of Ygg with a command in Deoric. The Trakkozur still guard him. See [[race-dwarf-trakkozur]].
+- **Trakkozur** — Travelers often take these weathered cave dwarves at the southern edge of Eoga for a poor mining clan. Their ancestors bound the titan Hykravones beneath the Cascades of Ygg with a command in Deoric. The Trakkozur still guard him. See [[race-dwarf-trakkozur]].
 
 <!-- mechanics -->
 
@@ -153,6 +153,7 @@ You know fragments of the language of truth. As an action, you may spend 5 HP to
 You gain the Beast Companion talent as a racial ability (it does not count towards the number of talents you have). Your companion is a dire wolf with the statistics of a warhorse but with a bite attack (1d8 damage) instead of hooves. If your wolf dies, you may spend a month in the tundra to bond with a new one. You have A2 on all checks related to wolves, canines, and tracking in snow. You are immune to the effects of extreme cold and suffer no penalties from snow, ice, or blizzard conditions.
 
 <!-- author-notes -->
+- Proposed in dylania: the Trakkozur hold the town at the southern edge of Eoga. The Eogans are Caerene elves. The binding beneath the Cascades of Ygg is settled independently.
 - The Aureum heritage line used to describe a living underground civilization. It now matches race-dwarf-aureum, where the sun-works are ruins and only scattered communities remain.
 - The Cendelle heritage line used to credit "millennia of planar exposure" for their traits. It now matches race-dwarf-cendelle, where a single tearing of a Celesté threshold made them.
 - The detail that the plague spreads through its laughter comes from era-lost-ages.

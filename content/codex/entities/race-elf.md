@@ -29,7 +29,7 @@ Elves cannot have children with humans, beastmen, giants, or trolls. Gaea grew t
 
 ### Heritages
 - **Amverela** (High Elf) — The most prolific and longest-lived heritage, known across Alaria for their wisdom, their skill, and the magnificent, near-utopian cities they build. See [[race-elf-amverela]].
-- **Caerene** (Wood Elf) — Olive-skinned forest dwellers who keep away from outsiders. They value balance and fate, and they punish a wrong at once, with no second chances. See [[race-elf-caerene]].
+- **Caerene** (Wood Elf) — Olive-skinned forest dwellers who keep away from outsiders and value balance and fate. Most live in the hidden nation of [[3046|Eoga]], which forgives wrongdoers. The rest wander in camps that punish a wrong at once, with no second chances. See [[race-elf-caerene]].
 - **Vyko** (Astral Elf) — Elves with deep indigo, star-speckled skin. Their journeys beyond the Material Plane have given them a commanding presence and a patience that frustrates shorter-lived races. See [[race-elf-vyko]].
 - **Eloweir** (Sea Elf) — Proud coastal elves with sophisticated democratic governments and skilled soldiers. Their natural gift for water magic works only in salt water. They are known for their mastery of poisons. See [[race-elf-eloweir]].
 - **Teflin** (Crimson Elf) — Reddish-skinned elves of Hik under a Deoric curse. It keeps them from aging, but its power builds up and burns them until they release it through ritual bloodletting. See [[race-elf-teflin]].
@@ -189,6 +189,7 @@ You have a giant bat companion that serves as your mount. The bat has the statis
 Like your bat mount, you can navigate by sound. By making small clicking sounds, you gain blindsight out to 30 feet, allowing you to detect invisible creatures and navigate in total darkness. You have A2 on perception checks that rely on hearing.
 
 <!-- author-notes -->
+- Most Caerene live in Eoga, a hidden, peaceful nation of 10,000 (Silas's notes). Eoga forgives wrongs. The wandering camps keep the older law.
 - The page used to say the druids made elves "before they were gone." faction-druids.md has a few druids still living, so the page no longer implies they died out.
 - The Starborn summary used to call them mountain observatory elves. race-elf-starborn.md has them living inside the stars and only visiting the observatories, so the summary now follows that page.
 - Spelling corrected from "Aboyuinzu" to "Aboyinzu", following aboyinzu.md, whose author notes call the other form a typo.

@@ -2,7 +2,7 @@
 id: "2857"
 name: "Innerrim"
 entityType: region
-blurb: "The interior of Rimihuica, where five rival states divide a jungle basin walled by mountains and the ruins of Old Tolaria lie to the northwest."
+blurb: "The interior of Rimihuica, where five states divide a jungle basin walled by mountains and the ruins of Old Tolaria lie to the northwest."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2857/banner.webp
 coordinates: [276, 270]
 zoomLevel: 1
@@ -24,7 +24,7 @@ review:
 ---
 ### Geography
 
-The Innerrim is the interior of Rimihuica. Its eastern part is the Godahi basin, a lowland of dense, dark green forest with mountains on several sides, where five states compete for territory under the canopy. What is left of Old Tolaria, a nation destroyed by its own magic, lies about four hundred miles northwest of the middle of the jungle.
+The Innerrim is the interior of Rimihuica. Its eastern part is the Godahi basin, a lowland of dense, dark green forest with mountains on several sides, which is divided among five states. What is left of Old Tolaria, a nation destroyed by its own magic, lies about four hundred miles northwest of the middle of the jungle.
 
 #### Boundaries and position
 
@@ -38,9 +38,9 @@ The Thunder Plains are open country between the Ishnit Jungles to the west and t
 
 #### States of the Innerrim
 
-Qet Yemani holds the west of the basin and is the largest of the five. The Tora Mazîl forest and the western swamps are in its territory. It is home to the Ulvsjael, a wolf-people who have adapted to life deep in the jungle. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
+Qet Yemani holds the west of the basin and is the largest of the five. The Tora Mazîl forest and the western swamps are in its territory. About 3,000 Ulvsjael, a wolf-people, live there in nomadic packs. Each pack has its own leader, and they have no common government. Da Trang, in the north, is the territory of the Ix'Tyrann, lizard-people known as ferocious killers.
 
-New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. The empire is at war with Vystrilik, but the colony has given up on that war and is trying to take land from Da Trang instead. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
+New Chimea, in the northeast, is a colony of the empire of Chimea. It holds land on both sides of the Seawatch Mountains, in the jungle and on the Emerald Coast. The empire is at war with Vystrilik, but the colony has given up on that war and is trying to take land from Da Trang instead. Vystrilik lies south of New Chimea on the eastern side of the basin and extends across the Tambrielle Mountains to the coast. Eoga is the southernmost of the five and borders the Cloud Mountains. Its people are Caerene elves who live hidden in the trees, and most of their neighbors do not know that they are there. Misty Marsh is in Eoga, and so is the Drift, where floating mats of plants shift from hour to hour and paths disappear.
 
 ### Koilos Mountains and Mighty Mountains
 
@@ -101,6 +101,7 @@ Old Tolaria took its name from this peak, the highest point in the region. The m
 Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and stored reagents on the climb to the citadel. Most of it has collapsed. One wing imploded when the Apparatus failed, and its entrance is pinched shut by warped stone. That wing gives off a harmonic that Faesong practitioners call "a voice trying to get out."
 
 <!-- author-notes -->
+- Most Caerene live in Eoga, a hidden, peaceful nation of 10,000 (Silas's notes). Eoga forgives wrongs. The wandering camps keep the older law.
 - The page used to carry empty TODO sections titled Political Climate, What Makes It Interesting, and What Will Go Wrong. They were removed and are still unwritten. The Koilos Mountains section was also a TODO.
 - Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. For a time this page said that Tamadrez was only the northern half. Do not cut it back to the northern half.
 - Vesimar's escape is stated as fact to match person-vesimar.
@@ -114,3 +115,4 @@ Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and 
 - The Green Mountains border the region on the north, not the east.
 - The Innerrim was described as the Godahi basin itself. The basin is its eastern part, and Old Tolaria lies about 400 miles to the northwest (old-tolaria, jungles-of-godahi).
 - The leylines under Mount Tolaria are minor local ones, separate from the great painted lines (mount-tolaria).
+- Settled from Silas's old notes: Qet Yemani is about 3,000 Ulvsjael in nomadic packs that rarely trade. It has no government, towns, farms or timber trade. Do not give it any.
