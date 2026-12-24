@@ -15,7 +15,7 @@ Put the cards of everyone who is travelling in a row. When a household stays som
 
 **Each household can help once in the campaign.** The help is written on the card. The players say when they want it, and somebody from the household does it. It works, without a roll. Turn the card sideways afterward. A household that has left cannot help.
 
-**A child or a cook is never "the household".** When a card matters, bring in one person with a name. The leader will do if you have nobody else.
+**Show a household through one person.** When a card matters, bring in somebody with a name. The leader will do if you have nobody else.
 
 ## The three tracks
 
@@ -23,7 +23,7 @@ Each track runs from 0 to 5.
 
 | Track | Starts at | What it looks like in the camp |
 |---|---|---|
-| **Food** | 2 | At 5 there are seconds. At 1 the soup is hot water with a memory of turnip. At 0 the adults say they have already eaten |
+| **Food** | 2 | At 5 there are seconds. At 1 the soup is mostly hot water. At 0 the adults say they have already eaten |
 | **Health** | 3 | At 5 people sing on the road. At 2 there is coughing in every wagon. At 0 a whole household cannot stand |
 | **Trust** | 2 | At 5 people ask the players to settle family quarrels. At 2 they are polite. At 0 they pack at night |
 
@@ -52,7 +52,7 @@ The camp turn closes each of evenings 1 to 9 and takes about ten minutes.
 
 The tracks never kill anybody. They change who is still travelling.
 
-Ask each player to say what their character is doing during one of the jobs. One sentence each is plenty. That is how the camp becomes a place instead of three numbers.
+Ask each player to say what their character is doing during one of the jobs. One sentence each is plenty.
 
 Once the players have won the grain at Hovi in evening 5, Food goes to 5. Stop tracking it, and skip the first step from then on.
 

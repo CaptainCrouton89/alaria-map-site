@@ -25,7 +25,7 @@ All eight households are [[race-dwarf-uline|Uline]] dwarves. Each person has a g
 - "Spell it for me. No, properly. It has to last."
 
 ```gm
-- **If Trust reaches 0 and they leave:** they do not leave. Stigga moves another household's fire away from the players' tents instead, and that household is the one that goes.
+- **If Trust reaches 0:** Rundgar never leaves the camp. Choose another household to go in its place.
 - **What she knows:** the survey hall never registered a sale of the deed to the Dnyrrak Cut, and Vekka is the warden's daughter. She will say so if the players ask her about the northern mines, or about Vekka.
 - **Also of this household:** Tovrik Rundgar, a copyist, walked away toward Goza in Goldreap to look for work. His name matters in evening 3.
 ```
@@ -133,6 +133,8 @@ His brother **Bekkar** has two silver fillings, a large laugh and a supply of te
 ```gm
 - **The nail test** is Embrik's, and he shows it to anyone who will look. He wants it to be known everywhere more than he wants credit for it.
 - **If Trust reaches 0 and they leave:** they go to Hovi, where the refugees on the shore need a doctor. The players can find them there from evening 5.
+- **What he has told nobody:** he once put a filling in a lower back tooth of Hodrak, the guard captain at Gruvhak whose men kill people for silver in their mouths. He says so if the players ask him about Hodrak, and it matters in evening 6.
+- **Also of this household:** Runa Uldrak, a barber who did the children's hair, left the camp on 22 Highsun.
 - **Bekkar** goes missing at the end of evening 2. If he dies in evening 3, the household still travels, and Embrik votes against Bestacia unless the bounty has ended.
 ```
 
@@ -192,8 +194,8 @@ This is where each leader starts if the players say nothing. The chapter for the
 | **Torgak** | No, unless there is money in it | Yes | Yes | No | Yes |
 | **Skardak** | Yes, there is a road to fortify | Yes, for the workshops | No, unless there is building to do | Yes | No |
 | **Strundak** | Yes, there is land | No, unless ground is promised | No, unless ground is promised | Yes, if there is a gallery for her beds | No |
-| **Uldrak** | Only if the bounty has ended | Only if the garrison accepts the nail test | Yes | Only if the nail test is law there | No |
+| **Uldrak** | Only if the bounty has ended | Only if the garrison accepts the nail test | Only if the town accepts the nail test | Only if the nail test is law there | No |
 | **Kolvar** | Yes | No, while the children are on the list | Yes | Only if the killings have stopped | No |
-| **Nornak** | Yes, armed | Only if they stay armed | Only if they stay armed | Yes | No |
+| **Nornak** | Yes, armed | Only if they stay armed | Yes, as the town's guards | Yes | No |
 
-A promise kept to a household can turn a No into a Yes. So can a broken promise turn a Yes into a No. The player who made it should do the talking.
+A promise kept to a household can turn a No into a Yes, and a broken one can turn a Yes into a No. The player who made the promise should do the talking.

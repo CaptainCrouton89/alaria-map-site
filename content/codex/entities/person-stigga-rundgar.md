@@ -19,4 +19,4 @@ She has sent six letters to the council in [[458|Petra]] asking for somewhere to
 <!-- author-notes -->
 Provisional: the name, her forty years at Rusala, the six letters.
 
-Campaign role (Four Hundred at Low Ford): leader of the Rundgar household and the camp's speaker. She reads out the number of names at the start of each evening. She knows from the survey hall's registers that the deed to the Dnyrrak Cut was never reported sold or lost, and that the warden's daughter is in the camp, so she is one way for the players to learn about Vekka's deed. A word from her also opens the survey hall's drawing of the Cut to the players in evening 7.
+Campaign role (Four Hundred at Low Ford): leader of the Rundgar household and the camp's speaker. She reads out the number of names at the start of each evening. She knows from the survey hall's registers that the deed to the Dnyrrak Cut was never reported sold or lost, and that the warden's daughter is in the camp, so she is one way for the players to learn about Vekka's deed.

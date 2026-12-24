@@ -32,7 +32,7 @@ The first answer gives the character a reason to stay when the flour is delivere
 
 Most of the time the players are talking to someone who can say yes or no: a gate-captain, a warden, a frightened crowd, a cook who has been asked to leave her stove behind. Every evening has a bargain or an argument, one danger, and a scene of ordinary life in the camp. Every danger can be met in at least two ways besides fighting.
 
-Each evening also has one good thing that happens whatever the players do. Each evening chapter marks it **Always happens**. Do not make the players earn it.
+Each evening also has one good thing that happens whatever the players do. Look for the words **always happens** in each evening's chapter. Do not make the players earn it.
 
 The camp is eight cards on the table, and nobody counts single refugees. [Running the camp](/adventures/four-hundred-at-low-ford/running-the-camp) has the few rules there are. [Evening 1](/adventures/four-hundred-at-low-ford/one-night-to-pack) teaches them as you play it, so you can read that chapter first and come back to the rules afterward.
 

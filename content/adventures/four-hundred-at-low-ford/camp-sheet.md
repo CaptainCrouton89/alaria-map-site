@@ -58,7 +58,15 @@ Three of these five fit on the carts.
 
 ## The child born on the road
 
-Name: ______________________ Household: ______________________
+Name: ______________________ Household: Nornak
+
+## What Stigga wrote beside our names
+
+She put the players down as visitors. If she changed that at the end of evening 1, write each character's name and the new word here.
+
+## Tykk Nornak
+
+How his day ended, and who was with him:
 
 ## Promises we have made
 
@@ -79,4 +87,4 @@ Keep this part on your own copy. The later chapters ask for these answers.
 | The Wardens' Table sits again | Evening 6 | |
 | The Cut is closed | Evening 7 | |
 
-If you skip an evening, mark its results No, except that Bekkar is alive and Vekka still has the deed.
+If you leave out evening 3, Bekkar is alive, the bounty has ended, and evening 2 settles whether the killings are public. If you leave out evening 7, the Cut is open.

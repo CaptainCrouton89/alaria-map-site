@@ -20,3 +20,5 @@ His brother Bekkar has two silver fillings, will not part with either of them, a
 Provisional: the name and age, his years in Rotkola, and that he made the filling of one of the two people with fillings whom Hodrak killed at Gruvhak.
 
 SECRET, campaign only: Embrik knows the nail test. An iron nail leaves a scratch on a tooth filling and none on slick silver, which closes over the mark. It is always right. He worked it out from the strike record, which says the pick would not bite, and he shows it to the players on the first night. Nobody outside the camp has heard of it.
+
+SECRET, campaign only: while he practised in Rotkola he also put a filling in a lower back tooth of Hodrak, the guard captain at the Gruvhak shaft-head. Hodrak has never mentioned it, and Embrik has told nobody.
