@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Goshwen naturalists bring animals home from all over the world to release in the Mossy Mountains, and the animals land at Lepti, where the mountain road from Kisoy meets the sea. They rest in pens behind the customs house until they are fit for the climb. The Broad Obol, a ship from Krsov, is chained to the customs quay over Watar's anchorage fee. Her crew may walk about the town, and they have been helping to feed the animals.
+Goshwen naturalists bring animals home from all over the world to release in the Mossy Mountains, and the animals land at Lepti, where the mountain road from Kissoi meets the sea. They rest in pens behind the customs house until they are fit for the climb. The Broad Obol, a ship from Krsov, is chained to the customs quay over Watar's anchorage fee. Her crew may walk about the town, and they have been helping to feed the animals.
