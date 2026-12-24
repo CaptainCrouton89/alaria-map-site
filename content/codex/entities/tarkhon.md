@@ -3,7 +3,7 @@ id: "2455"
 name: "Tarkhon Empire"
 aliases: ["Tarkhon"]
 entityType: region
-blurb: "The Tarkhon Empire straddles the critical strait between Clueanda and Rimihuica, controlling territory on both continents and dominating the only sea passage between the Middle…"
+blurb: "The Tarkhon Empire holds both shores of the only strait between the Middle Sea and the western ocean, and lives on the toll it charges there."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2455/banner.webp
 coordinates: [127, 211]
 zoomLevel: 1
@@ -21,81 +21,80 @@ review:
 ---
 ### Geography
 
-The Tarkhon Empire straddles the critical strait between Clueanda and Rimihuica, controlling territory on both continents and dominating the only sea passage between the Middle Sea and the open western ocean. This strategic position has made Tarkhon one of the most powerful—and most resented—political entities in the region. The Middle Sea opens to the strait at Kazül, the desert glass-kingdom that pays the toll most directly of all the inner-sea coast and skims what trade it can around the edge of the imperial count. The toll at the strait is only the first gate of a longer corridor: a hull that has paid Tarkhon still faces Sheîr's pilots across the Sea of Merchants and Tollgate's fee at the mouth of Phyndarr Sound, two Western Isles powers that tax the same trade the empire would rather tax alone.
+The Tarkhon Empire holds land on two continents, Clueanda to the north and Rimihuica to the south, and the strait that runs between them. That strait is the only sea passage from the Middle Sea to the open western ocean. Every ship that uses it pays Tarkhon, which has made the empire one of the most powerful states in the region and one of the most resented.
 
-##### On Clueanda (Northern Holdings)
-- **Nektuna**: The imperial heartland, controlling the northern shore of the strait
-- **Enymu**: Agricultural state east of Nektuna
-- **Kerwin**: Halfling kingdom in the far northeast, nominally tributary
-- **Astrelle**: Vassal state of Nektuna
-- **Vogenfeld**: Uline dwarf settlements in the northern mountains, guarding the passes against Hedroscobb
-- **Murth**: Dual-capital state of Rhea scholars and human merchants
+The Middle Sea opens into the strait at Kazül, a desert kingdom of glassmakers. Kazül feels the toll more directly than any other state on the inner-sea coast, and it skims what trade it can before the empire counts it. Ships bound for the Shattered Sea pay twice more after Tarkhon. Sheîr charges for pilots across the Sea of Merchants, and Tollgate takes a fee at the mouth of Phyndarr Sound. Both are Western Isles powers, and the empire would rather have that trade to itself.
 
-##### On Rimihuica (Southern Holdings)
-- Extends from the strait southward to the northern shoreline of the Eronia Range
-- Controls the coastal lands north of the great mountains that separate it from Westrim and the Dunes of Kunagi
+#### The northern holdings on Clueanda
 
-##### Southwestern Holdings (Kingdoms of Fire)
-- **Kabir**: Northeastern Neferati kingdom facing the Sea of Merchants
-- **Gissemari**: South of Kabir
-- **Wadiyah**: Southernmost of the western holdings
-- **Yaif**: Western Neferati kingdom
+Nektuna is the imperial heartland and controls the northern shore of the strait. Enymu, to the east of Nektuna, is the farming state that feeds the empire. Beyond it in the far northeast is Kerwin, a halfling kingdom that pays tribute and otherwise governs itself.
+
+Two states sit in the northern mountains. The Uline dwarves of Vogenfeld guard the passes against the orcs of Hedroscobb. Murth has two capitals, one for its Rhea scholars and one for its human merchants.
+
+#### The southern holdings on Rimihuica
+
+Tarkhon holds the coastal lands from the strait down to the northern edge of the Eronia Range. Astrelle, a vassal state of Nektuna, lies on this shore directly across from Tarkhetan. The mountains separate these lands from Westrim and the Dunes of Kunagi.
+
+The Kingdoms of Fire, four Neferati monarchies, make up the southwestern holdings. Kabir is the northeastern kingdom and faces the Sea of Merchants. Gissemari lies south of Kabir, Wadiyah is the southernmost of the four, and Yaif is the westernmost.
 
 #### Terrain
 
-The Tarkhon heartlands are temperate and green—rolling hills and fertile plains with easy access to the ocean. This is hospitable land that supports both civilization and agriculture, a stark contrast to the desert and jungle that lies south of the Eronia Range.
+The heartlands are temperate and green, with rolling hills, fertile plains and easy access to the ocean. The land grows drier to the northeast, toward Kerwin and the volcanic Fireknife Mountains. South of the Eronia Range it turns to desert and jungle.
 
-To the north, the land grows drier as it approaches Kerwin and the volcanic Fireknife Mountains. To the south, the Eronia Range marks the boundary between Tarkhon territory and the lands beyond—mountains that were cleared of hostile inhabitants two centuries ago by Klor the Blood Lord.
+### How the empire holds together
 
-### Political Climate
+Tarkhon's subject states stay because it pays them to. Each one offers fealty, tribute and cooperation, and receives preferential trade terms in return. The arrangement works while Tarkhon is rich and strong, and every member keeps checking whether the terms are still worth the tribute. One bad trade deal could make any of them reconsider.
 
-Tarkhon is an empire held together by profit rather than loyalty. Subsidiary states receive preferential trade terms in exchange for fealty, tribute, and cooperation. This arrangement works as long as Tarkhon remains wealthy and powerful—but it means every member is constantly calculating whether the benefits still outweigh the costs.
+King Selron II governs from Tarkhetan. His authority is absolute in the core territories and weakens quickly with distance. The Kingdoms of Fire negotiate as a bloc. The dwarven city-states answer to the First Brotherhood as much as to Tarkhon. Even Enymu, the most loyal of the subject states, could be turned with the right pressure.
 
-The current ruler, **King Selron II**, governs from Tarkhetan. His authority is absolute in the core territories but fades rapidly with distance. The Kingdoms of Fire act as a bloc. The dwarven city-states answer to the First Brotherhood as much as to Tarkhon. And Kerwin's immortal king has outlived every emperor for five centuries.
+Kerwin is the most awkward case. Its immortal halfling king, Ulyas, was already ancient when Tarkhon was founded, and he has outlived every emperor in the five centuries since Kerwin joined. He remembers the Neferati emperors, the founding families and the bargains that first bound the empire together. Some of what he knows contradicts the history the current dynasty tells, and he has no reason to keep its secrets.
 
-The empire's great symbol is the **Evertorch**—an eternally burning flame in Tarkhetan's cathedral. The torch was lit when the Neferati founders established the city six centuries ago, kindled from sacred fire they brought north from Yaif. It has burned there ever since, symbol of an empire that has changed hands but never broken.
+### The Neferati founding and the Severance
 
-### What Makes It Interesting
+The Neferati founded Tarkhon six centuries ago. They understood that whoever controlled the strait would control the trade through it, so they built Tarkhetan on the Needle and set out to grow by commerce. For nearly three centuries Neferati emperors ruled there, though their line thinned with each generation. They expanded through trade agreements and tribute, and brought in states like Kerwin by negotiation.
 
-- **The Chokepoint Empire**: Tarkhon's entire economy depends on controlling the strait. If an alternative route opened—overland, magical, or otherwise—the empire would collapse. This makes Tarkhon both desperate to maintain control and paranoid about anything that might threaten it.
-
-- **The Immortal Witness**: King Ulyas of Kerwin remembers the Neferati emperors, the founding families, the old bargains that bound the empire together. He was ancient when Tarkhon was young. His existence is an embarrassment to imperial narratives—he knows things the current dynasty would prefer forgotten, and he has no reason to keep their secrets.
-
-- **The Necessary Monster**: Klor the Blood Lord cleared the southern mountains through systematic genocide. Tarkhon honors him as a hero. The descendants of those he killed—scattered across neighboring lands—remember differently.
-
-- **The Conditional Loyalty**: Every subsidiary state is one bad trade deal away from reconsidering membership. The Kingdoms of Fire negotiate as a bloc. The dwarven cities have their own allegiances. Even loyal Enymu could be turned with the right pressure.
-
-### What Will Go Wrong
-
-- **The Kingdoms of Fire Departure**: If the four Neferati monarchies decided to leave together, Tarkhon would struggle to stop them. Something might push them over the edge—a new trade deal, an insult from Tarkhetan, a better offer from elsewhere. Queen Khalira of Wadiyah is already preparing for something.
-
-- **The Alternative Route**: Someone could discover (or create) a way around the strait. A canal, a portal, a mountain pass, a magical transport network. The moment trade can bypass Tarkhon, the empire dies.
-
-- **Ulyas's Choice**: The immortal king has been playing along for five centuries because it was convenient. If he decided to stop—if he actively opposed the empire—Kerwin's strategic position and his personal power could cause real problems.
-
-- **The Northern Collapse**: Vogenfeld's dwarves have held the northern passes for centuries, but Tarkhon has forgotten to pay them. If the dwarves withdraw—or worse, help the orcs through their secret tunnels—six orcish tribal states from Hedroscobb could sweep south. The orcs have been fighting each other for generations, but if they ever unite, nothing stands between them and Tarkhon except increasingly resentful dwarves.
+The throne then passed to human rulers, in the change of dynasty called the Severance. The new dynasty kept the founders' symbols, traditions and institutions, and gradually forgot where they came from. The founding families withdrew to the Kingdoms of Fire. They are still there, waiting for a chance to take back what they built.
 
 ### The Evertorch
 
-In Tarkhetan's great cathedral burns the **Evertorch**—an eternally burning flame that has never been extinguished since its lighting centuries ago. The torch is Tarkhon's most sacred symbol, representing the empire's eternal dominion and unbroken continuity.
+The Evertorch is a flame in Tarkhetan's great cathedral. The Neferati founders lit it when they established the city, using sacred fire they had carried north from Yaif, and it has never gone out. It is Tarkhon's most sacred symbol. The human dynasty presents it as proof that the empire has continued unbroken, even though the throne has changed hands.
 
-The flame burns without fuel, without maintenance, without apparent source. Scholars have studied it for generations without understanding how it works. Some believe it's fed by a leyline. Others think it's a divine gift. A few whisper that something was sacrificed to light it, and that sacrifice is what keeps it burning.
+The flame burns without fuel or tending. The empire's geologists hold that a leyline feeds it, and the cathedral's clergy call it a divine gift. There is a third account, which the cathedral avoids discussing: something was sacrificed to light the flame, and that sacrifice keeps it burning.
 
 ### Leylines
 
-Tarkhon's territory contains several important leylines:
+The Fire leyline, Yolus, runs through Nektuna and under Tarkhetan. The firemages trained on it are the empire's elite soldiers. The same leyline surfaces again beneath the Fleimrut Mountains, where it is unstable and dangerous, and where it caused the Fleimrut Awakening.
 
-- **Yolus (Fire) Leyline**: Runs through Nektuna and Tarkhetan, where it produces the firemages who serve as the empire's elite military asset; the same leyline surfaces again beneath the Fleimrut Mountains, where it is unstable and dangerous and responsible for the Fleimrut Awakening
-- **Time Leyline**: Surfaces at Besnoumeru in Nektuna, where the Oracle Merchants buy a stretched moment of local time to read and close a deal a step ahead of any rival
+The Time leyline surfaces at Besnoumeru in Nektuna. The Oracle Merchants there pay for a stretched moment of local time, which lets them read a deal and close it a step ahead of any rival.
 
-### The Imperial Legacy
+### Klor and the southern mountains
 
-The Neferati founders understood from the beginning that controlling the strait meant controlling trade. They built Tarkhetan on the Needle, lit the Evertorch, and established an empire based on commerce rather than conquest.
-
-For nearly three centuries, Neferati emperors—or their increasingly diluted descendants—ruled from Tarkhetan. They expanded through trade agreements and tributary arrangements, absorbing states like Kerwin through negotiation rather than war.
-
-Then came the Severance, and human hands took the throne. The new rulers maintained the symbols and traditions of their predecessors while slowly forgetting their origins. The Evertorch still burns. The institutions still function. But the fire that founded them has withdrawn to the Kingdoms of Fire, waiting.
+Two centuries ago the general Klor the Blood Lord secured the empire's southern border by systematically exterminating the peoples who held the Eronia passes. Tarkhon honors him as a hero. The descendants of the survivors live scattered across neighboring lands, and they remember him as the man who murdered their people.
 
 ### The orcs beyond the passes
 
-Tarkhon's maps end the empire at the Wurmspine, and the court rarely looks past them. Beyond the Vogenfeld passes lies Hedroscobb and five more orc states, and when Tarkhetan speaks of the orcs at all it speaks of them as vermin: a northern infestation penned behind the dwarves, not a power to be reckoned with or bargained with. The contempt is policy as much as prejudice. An empire that grew by buying its neighbors has no language for a people who cannot be bought, so it has decided they are beasts and left the matter there. This suits the orcs well enough. They are not massing for conquest and want nothing Tarkhon could sell them; they are simply watching to see how long the dwarves keep standing on the wall.
+Tarkhon's maps show the empire ending at the Wurmspine, and the court rarely looks past it. Beyond the Vogenfeld passes are six orc tribal states, of which Hedroscobb is the nearest. Tarkhetan speaks of the orcs as vermin penned behind the dwarves and will not bargain with them. This is policy as well as prejudice. The empire grew by buying its neighbors, and when it found a people it could not buy, it decided they were beasts.
+
+The contempt suits the orcs well enough. They are not massing for conquest, and they want nothing Tarkhon could sell them. They are watching to see how long the dwarves will go on guarding the passes.
+
+### What could break the empire
+
+#### A way around the strait
+
+Tarkhon's whole economy depends on the strait, so any other route for the trade would ruin it. The route could be a canal, a mountain pass, a portal or some larger network of magical transport, and someone could discover it or build it. The court is desperate to keep its control and treats anything that might threaten it with suspicion bordering on paranoia.
+
+#### The Kingdoms of Fire leave
+
+If the four Neferati monarchies left together, Tarkhon would struggle to stop them. An insult from Tarkhetan could push them to it, and so could a new trade deal or a better offer from elsewhere. Queen Khalira of Wadiyah is already preparing for a break.
+
+#### Ulyas turns against the empire
+
+Ulyas has gone along with the empire for five centuries because it was convenient. If he began to oppose it openly, his personal power and his hold over Kerwin would make him a serious problem.
+
+#### The dwarves abandon the passes
+
+Vogenfeld's dwarves have held the northern passes for centuries in return for tribute. Tarkhon has let the payments shrink to a fraction of what it promised, and the dwarves' resentment is growing. They could withdraw. They could also go further and let the orcs through their secret tunnels. The six orc states have fought one another for generations, but if they ever united, nothing except the dwarves would stand between them and Tarkhon.
+
+<!-- author-notes -->
+- Prose pass, facts changed to match member pages. (1) Vogenfeld's tribute is now "a fraction of what it promised"; the page used to say Tarkhon had "forgotten to pay" (vogenfeld.md, event-vogenfeld-pact.md and middle-sea.md all have it still paid, late and short). (2) The six orc states include Hedroscobb; one line had all six coming "from Hedroscobb". (3) Dropped "Kerwin's strategic position": kerwin.md calls Kerwin strategically unimportant. (4) The drier land toward Kerwin and the Fireknife is northeast, not north, per the map coordinates. (5) Astrelle moved from the Clueanda holdings to the Rimihuica holdings, matching astrelle.md and its pin.
+- The three accounts of the Evertorch follow evertorch.md, magic-fire.md and person-vaznik.md. The Labyrinth's effect on the flame is on artifact-the-labyrinth.md and is left off this page.

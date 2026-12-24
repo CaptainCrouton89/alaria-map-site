@@ -2,7 +2,7 @@
 id: "3476"
 name: "Farlands"
 entityType: region
-blurb: "The Farlands occupy the western coastal region of Upoceax—a vast stretch of land running nearly 600 miles from north to south."
+blurb: "The western coast of Upoceax, nearly 600 miles from north to south. Three elven kingdoms share the south, and most of the north is empty."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3476/banner.webp
 coordinates: [51, 436]
 zoomLevel: 1
@@ -22,88 +22,82 @@ review:
   action: keep
   notes: "Dropped What Makes It Interesting and What Will Go Wrong GM filler sections; dropped Elven States and Iylac Hills TODO stubs; trimmed Kilren's Palace full article (already summarized in Sacred Sites); condensed Kro Shiik, Rivers of Rakite, Sunset Mountains full articles to summary paragraphs."
 ---
-The Farlands occupy the western coastal region of Upoceax—a vast stretch of land running nearly 600 miles from north to south. Despite its size, civilization clings only to the southern reaches. The northern two-thirds of the region is empty wilderness: uninhabited mountains, trackless forests, and lonely coastline.
+The Farlands are the western coastal region of Upoceax, a stretch of land nearly 600 miles long from north to south. Almost everyone who lives in a town or on a farm here lives in the south, in one of three elven kingdoms. The northern two-thirds is wilderness, made up of mountains, trackless forest, and empty coastline, with a single city in it. The Rakiten, nomadic elves who follow the buffalo, range the plains between that wilderness and the kingdoms.
 
-#### Boundaries and Position
+The Ocean of Elorinia lies to the west. In the north, the Troikan Strait separates the Farlands from the islands of the Seacleft Coast. The Kelder Mountains wall off the east and continue south into the Mathavia Mountains, and the southern end of the region passes into Wycendeula.
 
-- **North**: The Troikan Strait separates the Farlands from the Seacliff Coast islands
-- **East**: The Kelder Mountains, continuing south into the Mathavia range
-- **South**: Transitions into Wycendeula
-- **West**: Ocean of Elorinia
+### The empty north
 
-#### The Empty North
+The Sunset Mountains run down the western coast of the northern Farlands. They are a young range, with sharp peaks and unstable volcanic slopes. Nobody farms there, ships find no harbor along the shore, and no pass is good enough to be worth holding. To the east, the Butterfly Forest covers the lowlands, and nobody lives there permanently either.
 
-The northern Farlands are wilderness. The Sunset Mountains run along the western coast—a jagged, uninhabited range with no passes worth using and no settlements worth supplying. East of the mountains, the Butterfly Forest covers the lowlands, equally empty of permanent habitation.
+Older people did build in these mountains. The interior holds ruins from before the elves, including square foundations, carved channels, and a roofless complex. No expedition that set out to explore the complex has come back.
 
-The only exception is **Jeh Bli**, a Xi'ivrach orc city-state built on the shores of Lake Kro Nymos. It sits in complete isolation, hundreds of miles from the nearest civilization. Why the orcs settled here, and how they sustain themselves so far from anyone else, are questions the elves to the south have never bothered to answer.
+The one city in the north is Jeh Bli, a city-state of Xi'ivrach orcs on the shore of Lake Kro Nymos, hundreds of miles from its nearest neighbors. The orcs fish the lake and make offerings to it. They hunt in the foothills of the Sunset Mountains but avoid the high peaks, which they call *keth-vorai*, "stone that remembers." The elves to the south do not know why the orcs settled so far from anyone else or how they feed themselves, and have never tried to find out.
 
-The Troikan Strait to the north is unremarkable—just water separating the Farlands from Ios and the other Seacliff states. There's no meaningful trade through the strait; it's simply not on the way to anywhere.
+The Troikan Strait carries almost no trade. The island of Ios is on the far side, with the other Seacleft states beyond it, but the strait is not on the way to anywhere merchants want to go.
 
-#### The Three Elven Kingdoms
+### The three elven kingdoms
 
-Civilization begins south of the Vokas Pendl mountains. Here, three elven polities share the more hospitable terrain, bound together by the Three Kingdoms Treaty signed at Laeroth Esori approximately 4,000 years ago:
+The settled country begins south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari share it, and they have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
 
-**Lenora**: The agricultural heartland, occupying the fertile lowlands and coastal forests. A Landsmeet council of landholders governs; the kingdom serves as breadbasket for the confederation. Three great rivers—Kilgre Kevi, Kilgre Apnuk, and Kilgre Thovrys—water the territory. Largest population of the three kingdoms (~400,000).
+#### Lenora
 
-**Illron**: The southernmost kingdom, following the old ways. Most of Illron's territory is Iyaklomori Grera—a vast forest that belongs to the fae under an ancient treaty. The elves live only on the edges: coastal settlements (A'valenor, Olymethemar, Hassera) connected by road, and eastern settlements (capital Ishla'Anore, E'lethelas) on the forest's margin. Smallest active territory despite considerable nominal borders.
+Lenora occupies the fertile lowlands and coastal forests, and its farms feed the whole confederation. It has the largest population of the three kingdoms, about 400,000, and is governed by the Landsmeet, a council of landholders.
 
-**Deo Esari**: The mountain kingdom, occupying the Kelder range. Governed by the Titanic Priesthood, keepers of the titan bones buried throughout the peaks. Source of ~95% of the world's titan bone—material so sacred it never leaves the confederation except through defectors. The southern harvesting grounds were abandoned 200 years ago after a contamination disaster.
+Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendi and runs to the coast through Elorshianod, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
 
-A fourth elven group, **Rakite**, occupies the plains northwest of the Kelder Mountains. They follow the buffalo herds, practice a gift-economy distinct from the settled kingdoms, and do not participate in the confederation. Trade with Rakite is formal but friendly.
+Imyena Edhil is called the City of the Grieving. Elves who let a true name be forgotten are exiled there, and the city is walled to keep them from leaving. No road reaches it, so visitors come by river or by sea.
 
-#### Key Geographic Features
+#### Illron
 
-**Forests**:
-- **Elorshianod**: Coastal forest of Lenora, settled and worked for timber and river-town life
-- **Iyaklomori Grera**: Sacred forest of Illron, fae territory, no elven settlement permitted
-- **Amholia Greras**: Central forest between all three kingdoms, home to the fae court at Enera Savaci
-- **Drakwald Forest**: Western forest of the Rakite plains, where the grass stops at the treeline and nothing that enters returns
+Illron is the southernmost kingdom and the most traditional. Its borders are wide, but most of the land inside them is Iyaklomori Grera, a vast forest that belongs to the fae under an ancient treaty. No elven settlement is permitted there. The Illronese live around its edges, which leaves them the least usable land of the three kingdoms and the smallest population. A road joins the coastal settlements of A'valenor, Olymethemar, and Hassera. The capital, Ishla'Anore, and the town of E'lethelas stand on the forest's eastern margin.
 
-**Mountains**:
-- **Vokas Pendl**: Northern spur, source of the Kilgre Kevi
-- **Kelder Mountains**: Bracket-shaped range along the eastern edge, titan bone territory
-- **Mathavia Mountains**: Southern extension of the Kelder, including contaminated zones
+Three rivers cross the forest: the Kilgre Venora in the north, the Ver Ta'Eres in the center, and the Ver Suterela in the south. The road along the Kilgre Venora is one of only two routes the fae allow elves to use.
 
-**Rivers** (Lenora):
-- **Kilgre Kevi**: Northern river, from Vokas Pendl through Elorshianod to coast
-- **Kilgre Apnuk**: Central river with many tributaries, feeds capital Jien Asari
-- **Kilgre Thovrys**: Southern river, feeds isolated port of Imyena Edhil
+The ruins of Kilren's Palace stand on the Ver Ta'Eres. King Kilren built this fortress 3,000 years ago in defiance of the fae treaty. His ten thousand soldiers vanished overnight, and he came home mute, wanting nothing. The finest titan-bone armory ever assembled is still inside. Nobody has managed to take it, because anyone who enters the ruin vanishes like the soldiers or comes back like the king.
 
-**Rivers** (Illron):
-- **Kilgre Venora**: Northern river, one of two legal travel routes through fae territory
-- **Ver Ta'Eres**: Central river, site of Kilren's Palace
-- **Ver Suterela**: Southern river
+#### Deo Esari
 
-#### The Confederation
+Deo Esari is the mountain kingdom. It occupies the Kelder Mountains, a bracket-shaped range along the eastern edge of the Farlands with the bones of titans buried throughout its peaks. About 95% of the world's titan bone comes from here. The Titanic Priesthood governs the kingdom and holds the bones sacred. It decides how much leaves the mountains, and it hunts defectors who carry bone out without its permission.
 
-The three kingdoms maintain a loose confederation, meeting at Laeroth Esori to coordinate on matters affecting all. The site is neutral ground—geometrically centered between the kingdoms—and has been enchanted over millennia to serve as one of the safest places in the world for diplomatic negotiation.
+Deo Esari abandoned its southern harvesting grounds 200 years ago, when contamination from the titan bone spread through the villages there. The empty country covers four districts in the southern Kelder foothills: Eshbya Hills, Tomgryir Eror, Carya Nairn, and Kirthdron Soytas. The villages are still standing, intact, behind warning markers that the priesthood maintains. In public, the priesthood says it does not know the cause and that the ground might someday be safe. In fact, a harvest crew cut into a titan that had not finished dying, and the contamination will never fade.
 
-The confederation operates on a one-kingdom-one-voice principle: each polity sends four representatives (two men, two women) to deliberations. This arrangement favors Illron, which has the smallest population, and frustrates Lenora, which has the largest. Deo Esari typically sides with Illron on matters of tradition.
+### The confederation
 
-Rakite exists outside this system entirely. Jeh Bli, to the north, is simply too far away to matter.
+The three kingdoms govern themselves and meet at Laeroth Esori to settle matters that affect them all. Each sends four representatives, two men and two women, and each kingdom has one voice regardless of its size. The rule favors Illron, which has the fewest people, and frustrates Lenora, which has the most. Deo Esari usually sides with Illron on matters of tradition.
 
-#### Sacred and Dangerous Sites
+Lenora's patience is running out. The Landsmeet wants to renegotiate the grain, timber, and labor it owes the confederation, which have not changed since the treaty was signed. The head of its largest landholding house, Myrelin Aelvanor, has privately drafted a plan for Lenora to leave.
 
-**Laeroth Esori**: The confederation meeting ground in Amholia Greras. Enchanted over 4,000 years—truth-binding, memory preservation, violence dampening, weather control. Treaties made here are witnessed by the ancestors. One of the safest places in the world.
+### Amholia Greras
 
-**Enera Savaci**: Heart of Amholia Greras. Home to the fae court and queen of the forest. No trails lead here—70 miles through trackless woods from the nearest settlement. Elves do not visit uninvited.
+Amholia Greras is the forest between the three kingdoms. Laeroth Esori stands inside it, on neutral ground at the geometric center of the three. Elven enchanters have added to the site for 4,000 years, and it is now one of the safest places in the world to negotiate. Lying there is physically uncomfortable, and anger fades quickly. The weather is always mild. The treaty stones preserve every word spoken in the clearing, and the elves hold that their ancestors witness each agreement made there.
 
-**Kilren's Palace**: Ruined fortress in Iyaklomori Grera. Built 3,000 years ago by King Kilren in defiance of the fae treaty. Ten thousand soldiers vanished overnight; the king returned mute and hollow. Contains the finest titan-bone armory ever assembled—untouched, because anyone who enters suffers Kilren's fate or worse.
+The heart of the forest is Enera Savaci, seat of the fae court and of the queen of the forest. It lies 70 miles from the nearest settlement through woods with no trails. Elves do not go there uninvited.
 
-**Imyena Edhil**: The City of the Grieving. Southern Lenora, accessible only by river or sea—no roads. Home to elves exiled for forgetting true names. Walled to keep inhabitants in, not enemies out.
+### Rakite
 
-#### The Abandoned Lands
+Rakite is the plains country northwest of the Kelder Mountains. The Rakiten who live there exchange goods as gifts and have no permanent settlements. They do not belong to the confederation, but their trade with it is friendly and formal. In the southwestern corner of the plains is the Drakwald Forest. The grass stops dead at its treeline, and nothing that goes in comes out.
 
-The southern foothills of the Kelder Mountains—Eshbya Hills, Tomgryir Eror, Carya Nairn, Kirthdron Soytas—were abandoned 200 years ago after titan-bone contamination spread through the harvesting villages. The settlements still stand, empty and intact. The priesthood maintains warning markers. No one knows if the contamination has faded.
+#### The rivers
 
-### Kro Shiik
+Three rivers cross the plains from the western mountains, the Vokas Enrisikna, toward the Bejeweled Sea in the east. They are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
 
-The central lake of Rakite—a long, shallow body of water ("gathering water" in Rakiten) fed by the Ver Pes river and drained toward the eastern coast. Once a year at the autumn equinox, every Rakiten tribe converges here for the convocation: five days of negotiation, marriage-brokering, and dispute resolution by consensus. The Bone Shore on the southeastern bank is considered sacred—a marshy stretch where buffalo have died in winter crossings for generations, their spirits believed to linger. The Roule colonial villages to the east have begun to strain this ancient rhythm; smoke on the horizon at each convocation sharpens the debate between those who would withdraw and those who would fight.
+#### Kro Shiik
 
-### Rivers of Rakite
+Kro Shiik is a long, shallow lake in the center of Rakite. Its name means "gathering water" in Rakiten. The Ver Pes river feeds it, and it drains toward the eastern coast. Every Rakiten tribe meets here once a year, at the autumn equinox, for a five-day convocation where they arrange marriages, negotiate, and settle disputes by consensus.
 
-Three rivers drain the Rakiten plains eastward from the Vokas Enrisikna mountains to the Bejeweled Sea, serving as the closest thing to roads in a land without permanent settlements. Rakiten tradition holds these waterways as open commons: anyone may drink, anyone may cross, but fouling a river is the gravest crime a Rakiten can commit. The Roule colonists' dams and farm runoff violate these laws daily, and the tribes have not yet decided whether to explain or retaliate.
+The marshy southeastern bank is called the Bone Shore. Buffalo have died there in winter crossings for generations, and the Rakiten hold the place sacred because they believe the animals' spirits stay.
 
-### Sunset Mountains
+At each convocation the tribes can see smoke from the Roule villages on the eastern horizon, and they argue about what to do. Some want to move away from the colonists and some want to fight them. They have not reached a decision.
 
-A coastal range running the full western length of the Farlands, separating the interior from the Ocean of Elorinia. Young and vicious—sharp peaks, unstable volcanic slopes, no harbors, no farmland, no passes worth defending. The Jeh Bli orcs hunt the foothills but call the high peaks *keth-vorai* ("stone that remembers") and avoid them. Pre-elven ruins dot the range's interior—square foundations, carved channels, a roofless complex no expedition has explored and returned from.
+<!-- author-notes -->
+Changes made in the prose pass:
+
+- "Seacliff" is now "Seacleft," the name on the region's own page (seacleft-coast.md). "Vokas Pendl" is now "Vokas Pendi," per vokas-pendi.md.
+- The page said titan bone "never leaves the confederation except through defectors." That contradicts the supply of about 95% of the world's titan bone. Per deo-esari.md and kelder-mountains.md, the priesthood releases bone by its own measure and hunts defectors.
+- The page said no one knows whether the southern contamination has faded. The cause and its permanence now follow deo-esari.md, kelder-mountains.md and event-titan-contamination.md.
+- The page put contaminated zones in the Mathavia Mountains. They are in the southern Kelder foothills, per deo-esari.md and the four district pages.
+- The page ran the Sunset Mountains down the full western length of the Farlands. They are now on the northern coast only, because Lenora and Illron have forested coasts with ports.
+- The Drakwald is in the southwestern corner of Rakite, per drakwald-forest.md and rakite.md. The page had said "western."
+- Lenora's demand to renegotiate and the secession draft are summarized from lenora.md.
+- The makers of the Sunset Mountains ruins are identified in the author notes of drakwald-forest.md and jeh-bli.md.

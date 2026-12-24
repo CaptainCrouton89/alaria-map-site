@@ -2,7 +2,7 @@
 id: "274"
 name: "Phriorys"
 entityType: region
-blurb: "The northwestern edge of the Dygon Beastlands, where the jungle breaks against a landscape of rolling hills, scattered groves, and open grassland."
+blurb: "A belt of rolling hills, scattered groves and open grassland on the northwestern edge of the Dygon Beastlands, ruled by the green dragon Pyaganos."
 coordinates: [534, 284]
 zoomLevel: 4
 tags: ["region", "hills", "geography", "ve", "dragon-territory"]
@@ -18,58 +18,70 @@ review:
   action: keep
   notes: "Phriorys transitional hills region between Dygon Beastlands and Suki/Chimea. Home to dragon Pyaganos. Geo consistent with SW Ve position."
 ---
-The northwestern edge of the Dygon Beastlands, where the jungle breaks against a landscape of rolling hills, scattered groves, and open grassland. Phriorys marks the transition between the primordial wilderness to the south and the Suki Jungle of Chimea to the north—and serves as the domain of the green dragon Pyaganos.
+Phriorys is a belt of rolling hills, scattered groves, and open grassland on the northwestern edge of the Dygon Beastlands. The Beastlands jungle lies to the south, and the Suki Jungle of Chimea lies to the north. The green dragon Pyaganos rules the hills. Chimea has tried three times to take them from him.
 
-The region covers roughly eight thousand square miles, a crescent of elevated terrain that curves from the Gulf of Chimea in the west to the central Beastlands in the east. The hills rise several hundred feet above the jungle floor, high enough that the canopy breaks, allowing sunlight to reach the ground. This makes Phriorys the most accessible part of the Beastlands—and therefore the most contested.
+The region covers roughly eight thousand square miles in a crescent that curves from the Gulf of Chimea in the west to the central Beastlands in the east. Its hills rise several hundred feet above the jungle floor, where the canopy breaks and sunlight reaches the ground. Travel is easier here than anywhere else in the Beastlands, so more people fight over it.
 
-### Character of the Land
+### The land
 
-Phriorys doesn't look like the rest of the Beastlands. The endless jungle gives way to something more varied: hills crowned with wind-bent trees, valleys filled with tall grass, groves of ancient hardwoods separated by open savannah. The change feels sudden, like crossing a threshold.
+A traveler coming north out of the jungle notices the change at once. Wind-bent trees grow on the hilltops and tall grass fills the valleys. Groves of ancient hardwoods stand apart from each other with open savannah between them.
 
-**The Hills:** Dozens of named hills dot the region, their slopes covered in grass that turns gold in the dry season. The Ix'Meglyakuk call them *Thyrak-Kesh*—"the bones of the land"—and believe they're the exposed spine of the primordial lizard-god that sleeps beneath the Beastlands. Geologists would note the hills are limestone formations, remnants of an ancient seabed uplifted by tectonic forces. Both explanations can be true.
+#### The hills
 
-**The Groves:** Scattered across Phriorys are stands of massive trees—some single specimens, others clusters covering several acres. These groves are old, their root systems extending deep into the limestone, their canopies providing the only shade in the open grassland. Wildlife concentrates around them, making them prime hunting grounds—and prime ambush sites.
+Dozens of the hills have names. The grass on their slopes turns gold in the dry season. The Ix'Meglyakuk, the raptor-riding lizardfolk who live here, call the hills *Thyrak-Kesh*, "the bones of the land." They believe a primordial lizard-god sleeps beneath the Beastlands and that the hills are its exposed spine. The rock is limestone, laid down on an ancient seabed and later pushed up above the jungle.
 
-**The Edge Zone:** Where Phriorys meets the jungle proper, the transition creates a unique ecosystem. Jungle creatures that hunt in open ground compete with savannah species that shelter in the forest edge. This zone sees some of the most intense predator activity in the Beastlands, as different hunting strategies collide.
+#### The groves
 
-### Pyaganos's Domain
+Some groves are a single massive tree, and others cover several acres. The trees are old, with roots that run deep into the limestone, and they cast the only shade in the grassland. Wildlife gathers under them. Hunters go there for the game, and anyone who stops to rest may walk into an ambush.
 
-The dragon Pyaganos has claimed Phriorys for over eight centuries, making it the longest continuously held dragon territory in Ve. His approach to rulership differs markedly from his sibling Draphilir's.
+#### The jungle's edge
 
-**Visibility:** Where Draphilir hides in her jungle, Pyaganos is often seen. He hunts in the open, sometimes circling for hours before striking, letting everyone in the region know he's present. He roosts on hilltops in plain view. He conducts tribute collections personally rather than through intermediaries. The Ix'Meglyakuk of Phriorys live under constant awareness that the dragon is watching.
+Along the border with the jungle, forest predators come out to hunt in the open and savannah predators shelter among the trees. They compete for the same prey, and few places in the Beastlands see more predator attacks.
 
-**Selectivity:** Pyaganos doesn't demand tribute from every tribe. Instead, he's chosen three "favored" groups—tribes that provide him with whatever he requests in exchange for protection from all threats, including other Ix'Meglyakuk. These favored tribes have grown powerful, expanding their territories under draconic patronage, while unfavored groups struggle to survive.
+### Pyaganos's rule
 
-**The Hunts:** Once each season, Pyaganos conducts a ceremonial hunt across Phriorys. He doesn't hunt to eat—he hunts to demonstrate. For three days, he ranges across the hills, killing whatever catches his attention: megafauna, Ix'Meglyakuk who've displeased him, occasionally Chimean travelers who've strayed too far south. The hunts are terrifying, unpredictable, and apparently recreational. The dragon enjoys the fear.
+Pyaganos has held Phriorys for over eight centuries, longer than any other dragon in Ve has held a territory without a break. His sister Draphilir, who rules Blyss to the east, stays hidden in her jungle. Pyaganos wants to be seen. He roosts on hilltops in plain view and sometimes circles for hours before he strikes. He also collects his tribute in person. The Ix'Meglyakuk of Phriorys go about their days knowing that he may be watching.
 
-**The Lair:** Pyaganos's primary lair occupies a hill called *Thyrak-Vor* in the central region—a limestone formation riddled with caves, its summit cleared of vegetation by centuries of dragon landing. The caves extend deep into the earth, connecting to underground rivers and eventually to an air pocket where the dragon stores his hoard. Unlike Draphilir, Pyaganos doesn't hide his lair's location. Everyone knows where he lives. The knowledge doesn't help; the caves are trapped, patrolled, and visited frequently by the dragon himself.
+#### The favored tribes
+
+Pyaganos does not demand tribute from every tribe. He has chosen three to favor: the *Thyrak-Uli*, the *Kesh-Morru*, and the *Vorrikan*. They give him whatever he asks for, and he protects them from every threat, including other Ix'Meglyakuk. Under his patronage they have expanded their territories and now control the best hunting grounds and water sources. The other tribes survive on what is left. Their stronger neighbors keep pushing them back, and the dragon may decide to hunt them at any time.
+
+#### The seasonal hunts
+
+Once each season, Pyaganos holds a ceremonial hunt that lasts three days. He ranges across the hills and kills whatever catches his attention. He takes megafauna and any Ix'Meglyakuk who have displeased him, and occasionally a Chimean traveler who has strayed too far south. He has no need of the food. He hunts to show what he can do, and he enjoys the fear it causes. Nobody can predict where he will go next.
+
+### Thyrak-Vor, the dragon's hill
+
+Pyaganos lairs in *Thyrak-Vor*, a limestone hill in the central region that rises three hundred feet above the grassland. Its slopes are steep and mostly bare, because he has burned them so often that plants no longer grow back. Dark cave mouths in the pale stone can be seen from a distance. Everyone in Phriorys knows he lives here.
+
+Anyone who wants to reach the caves has to cross open ground, and Pyaganos can see them coming from miles away. Sometimes he lets them arrive. The caves are trapped and patrolled, and he visits them often.
+
+The upper caves are trophy galleries, where he has carefully arranged the skulls and bones of his most notable kills. The chambers below hold eight centuries of treasure: gold, gems, artifacts, and a few keepsakes whose importance to him he refuses to explain. The caves run down to underground rivers, which periodically flood the deepest chambers. The main hoard lies past the rivers in an air pocket.
+
+Pyaganos rests on the summit more often than in the caves, because he wants everyone to see that he fears nothing. Centuries of his landings have worn it clear of vegetation. He sometimes makes visitors climb up to him for an audience. The climb is exhausting, and he watches them the whole way.
 
 ### The Ix'Meglyakuk of Phriorys
 
-The tribes of Phriorys have adapted to life under a visible, capricious dragon. They're different from their jungle cousins in several ways:
+Jungle Ix'Meglyakuk hunt by stealth and ambush. The Phriorys tribes chase their prey across the grassland on raptors, sometimes for miles, until it is too exhausted to run. The practice has made them the most mobile of all the Ix'Meglyakuk, able to cover great distances quickly.
 
-**Open-Ground Hunting:** Where jungle Ix'Meglyakuk use stealth and ambush, Phriorys tribes have developed pursuit predation—running down prey across the grasslands on their raptors, exhausting animals over miles rather than striking from concealment. This makes them the most mobile Ix'Meglyakuk, capable of covering vast distances quickly.
+They also meet more outsiders than any other tribes in the Beastlands. Chimean traders and explorers come in from the north, and occasionally soldiers do too. Pyaganos tolerates the visitors and even seems to encourage them. He likes having an audience that will carry word of his power home to Chimea.
 
-**The Favored and Unfavored:** Social hierarchy in Phriorys revolves around relationship to Pyaganos. The three favored tribes—the *Thyrak-Uli*, the *Kesh-Morru*, and the *Vorrikan*—dominate the region, controlling the best hunting grounds and water sources. Unfavored tribes survive in the margins, constantly pressed by both their more powerful neighbors and the dragon who might decide to hunt them at any moment.
+### Current conflicts
 
-**Chimean Contact:** Phriorys sees more interaction with the outside world than any other part of the Beastlands. Chimean traders, explorers, and occasionally soldiers enter the region from the north, and Pyaganos tolerates this—even seems to encourage it. The dragon appears to enjoy having an audience beyond the Ix'Meglyakuk, observers who can carry word of his power back to "civilized" lands.
+#### A place among the favored
 
-#### Thyrak-Vor (The Dragon's Hill)
+Pyaganos has grown bored with his three favored tribes. He is considering a change, and he may replace one of them or add a fourth to see how the others react. Favored tribes are looking for outsiders who can help them keep their place. Unfavored tribes want help taking one.
 
-The limestone hill that serves as Pyaganos's primary lair, rising three hundred feet above the surrounding grassland. The hill's slopes are steep and largely bare—the dragon has burned away the vegetation enough times that nothing grows there anymore. The caves that riddle the interior are visible from a distance, dark openings in pale stone.
+#### The fourth march
 
-**The Approach:** Anyone attempting to reach the caves must cross open ground under Pyaganos's gaze. The dragon can see approaching visitors from miles away. Sometimes he lets them come. Sometimes he doesn't.
+Chimea has marched on these hills three times in the last century. Each time Pyaganos made a season's entertainment of the assault, then sent survivors home so that the empire would try again. The ground on the northern slopes where the first column died is still burned. See the Three Repulsions.
 
-**The Caves:** The upper caves are trophy galleries—skulls and bones of the dragon's most notable kills, arranged with care. Deeper chambers hold treasure accumulated over eight centuries: gold, gems, artifacts, and items of sentimental value the dragon refuses to explain. The deepest chambers flood periodically, filled by underground rivers that connect to the water table.
+A fourth march is being argued in Chimus now. Chimea's generals have studied Phriorys for decades, and they believe they can map the dragon's territory, predict his hunts, and eventually assault his lair. They are almost certainly wrong. They may hire outsiders to scout for them before they find that out.
 
-**The Summit:** Pyaganos rests on the hilltop more often than in the caves—a display of confidence that says he fears nothing. Visitors granted audience are sometimes required to climb the hill to meet him at the summit, an exhausting ascent under the dragon's constant observation.
+#### The Gathering Stones
 
-### Threats and Opportunities
+The Gathering Stones are a formation of standing stones on a hilltop in eastern Phriorys, carved with symbols no one can read. The tribes hold councils there and treat it as neutral ground. A team from Shyona wants to document and translate the symbols, which its members believe are older than any known writing system. The Ix'Meglyakuk will allow the work if the team can convince Pyaganos to permit it. He has never formally acknowledged that the site is neutral.
 
-**Pyaganos's Favor:** The dragon has grown bored with his current favored tribes. Rumors suggest he's considering replacing one of them—or adding a fourth to create new dynamics. Outside parties might be drawn into the resulting competition, hired by tribes seeking to win or keep favor, or by unfavored groups hoping to seize opportunity from the chaos.
+#### The truce with Draphilir
 
-**The Chimean Problem:** Chimea's generals have been studying Phriorys for decades, looking for weakness. They believe Pyaganos is predictable—that his territorial patterns could be mapped, his hunting schedule anticipated, his lair eventually assaulted. They're almost certainly wrong, but they might hire outsiders to gather intelligence before discovering how wrong they are. They have learned nothing from trying. Three times in the last century the empire has marched on these hills, and three times Pyaganos has turned the assault into a season's entertainment and sent the survivors home to ensure a fourth; the burned legion-ground on the northern slopes still marks where the first column died. A fourth attempt is being argued in Chimus now. See the Three Repulsions.
-
-**The Gathering Stones:** The symbols on the stones have attracted scholarly interest. A team from Shyona wants to document and translate them, believing they predate all known writing systems. The Ix'Meglyakuk are willing to allow research—but only if the scholars can convince Pyaganos, who's never formally acknowledged the stones' neutral status.
-
-**Sibling Tensions:** Pyaganos and Draphilir haven't fought in forty years, but tensions are rising. Both dragons have been ranging closer to their territorial boundaries. Both have been demanding more tribute. War between them would devastate Phriorys and Blyss alike—but it might also create opportunities for those willing to exploit divided draconic attention.
+Pyaganos and Draphilir have not fought in forty years, but both are now ranging closer to their borders and demanding more tribute. A war would devastate Phriorys and Blyss alike. It would also keep both dragons busy, and anyone who wants something from either territory would have a better chance of taking it.

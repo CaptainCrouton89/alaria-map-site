@@ -2,7 +2,7 @@
 id: "4242"
 name: "Islands of Gold"
 entityType: region
-blurb: "The southernmost archipelago of the Western Isles—fantastically rich in gold and utterly deadly to reach."
+blurb: "The southernmost archipelago of the Western Isles, rich in gold and surrounded by giant stone creatures that walk the seafloor and wreck ships."
 coordinates: [57, 246]
 zoomLevel: 3
 tags: ["island", "geography"]
@@ -16,94 +16,56 @@ review:
   action: keep
   notes: "Islands of Gold is well-developed with distinctive Walking Reefs conceit. Identifies itself as 'southernmost archipelago of the Western Isles' which matches map position [57,246]. Pre-human ruins add depth."
 ---
-The southernmost archipelago of the Western Isles—fantastically rich in gold and utterly deadly to reach. The waters here are prowled by colossal stone creatures that walk the seafloor, using the rocky spires on their backs to snare ships before devouring the crews.
+The Islands of Gold are the southernmost archipelago of the Western Isles. They hold an enormous amount of gold, and very few of the people who sail for it come back. Colossal stone creatures called Seafloor Giants walk the seabed around the islands. They catch ships on the rocky spires that grow from their backs, then eat the crews.
 
 ### Position
 
-The Islands of Gold occupy the southwestern extreme of the Western Isles:
-- **North**: The Sea of Sharks and Teku's territory
-- **East**: Distant view of Mueras and the Rimihuica coast
-- **South**: The Seacleft Coast (Rimihuica)
-- **West**: The open Solemn Sea
+The islands lie at the southwestern extreme of the Western Isles. The Sea of Sharks is to the north, and the city-state of Teku stands in it to the northeast. Mueras, on the coast of Rimihuica, is a distant sight to the east. To the south the Starfish Isles mark the northern end of the Seacleft Coast, and to the west is the open Solemn Sea.
 
-The islands sit at a convergence of warm and cold currents, creating waters that are rich in sea life—which feeds the creatures that make the Islands of Gold so deadly.
+Warm and cold currents meet here, so the water is full of sea life, which helps feed the Giants.
 
-### The Walking Reefs
+### The walking reefs
 
-The true danger of the Islands of Gold isn't the islands themselves—it's what lives in the waters around them.
+A Seafloor Giant is a predator made of living stone. The smallest stand about 60 feet tall and the largest over 200. Giants cannot swim, so they walk along the bottom, and the spires on their backs break the surface. Barnacles and coral cover the rest of the body. From the deck of a ship, a Giant looks exactly like a reef or a small island.
 
-**The Seafloor Giants** are colossal creatures of living stone. They walk on the ocean bottom, unable to swim but tall enough that the rocky spires growing from their backs break the surface. From above, these spires look like small islands, reefs, or rocky outcroppings.
+A hunting Giant stands in a shipping lane and waits for a vessel to come close. When the ship runs aground on its back, the Giant rises and tilts the hull, then drags it under to feed. The crew has a few seconds to cut free. Giants walk at perhaps a mile per hour, which is enough for a hunter whose prey comes to it.
 
-They're not.
+The spires take decades to grow. Giants choose their positions well, but sailors who have watched them disagree about whether they think.
 
-The Giants are predators. They position themselves in shipping lanes, wait for vessels to approach what looks like a reef or island, and then move. Ships that run aground on a Giant's back find themselves lifted, tilted, and dragged underwater as the creature dives to feed.
+### Hunting grounds
 
-**Characteristics:**
-- Heights ranging from 60 to over 200 feet
-- Stone bodies covered in barnacles, coral, and other sea growth that makes them indistinguishable from natural rock
-- Rocky spires on their backs that grow over decades
-- Movement speed of perhaps a mile per hour—slow, but they don't need to chase their prey
-- Intelligence unclear—they hunt, they position themselves strategically, but whether they think is debated
+Each Giant holds a territory, usually near a shipping lane or the approach to one of the real islands. Together the territories form a maze. Some routes through it are safe for a time, until the Giants move and the pattern changes.
 
-### The Gold
+Three of the hunting grounds have names. The Graveyard is the most crowded, with at least a dozen Giants, and its wrecks can be seen in the shallow water. Golden Approach is the most direct route to the richest islands and the most heavily hunted. The Shallows draw Giants that prefer smaller prey. A ship sometimes comes through the Shallows intact, but its crew rarely survives.
 
-The islands and surrounding seabed are phenomenally rich in gold. Veins run through every significant landmass. Gold dust settles in the sand. The creatures themselves sometimes have gold deposits visible in their stone flesh.
+### The gold
 
-The gold exists because of ancient volcanic activity that pushed mineral-rich magma up through the seafloor. The same geological forces that created the gold may have created—or attracted—the Giants.
+Veins of gold run through every sizable island and the seabed around it, and gold dust settles in the sand. Some Giants have gold showing in their stone flesh. Ancient volcanic activity put it there by pushing mineral-rich magma up through the seafloor. The same upheaval may have created the Giants, or drawn them here.
 
-### Hunting Grounds
+### The treasure hunters
 
-The Giants don't roam randomly. They stake out territories, usually near shipping lanes or the approaches to actual islands. Their hunting grounds create a maze—some routes are patrolled by Giants, others are temporarily safe, and the pattern shifts as the creatures move.
+Expeditions set out regularly from Teku, from Mueras, and from any other port where someone can assemble a ship and crew. The danger keeps the competition down, which is part of the appeal. Most expeditions fail. One that succeeds brings back enough gold to pay for ten more attempts, so there is always another crew preparing to leave.
 
-**Known Hunting Grounds:**
-- **The Graveyard**: The densest concentration of Giants, named for the wrecks visible in the shallows. At least a dozen Giants patrol this area.
-- **Golden Approach**: The most direct route to the richest islands—and the most heavily hunted.
-- **The Shallows**: Where Giants that prefer smaller prey congregate. Ships sometimes survive here; crews rarely do.
+Crews have several ways of getting past the Giants, and each of them works some of the time. A fast ship can sprint through a territory before the Giant reacts. Some captains coat the hull with substances that make it "taste" like stone to a Giant. Others sail in a group and accept that some of the ships will be lost. A few hunters leave their ship behind and swim or dive to the islands. There are also specialists for hire who claim they can predict where the Giants will move.
 
-### The Treasure Hunters
+The few who have returned agree on some practical advice. Giants sense vibration, so a quiet ship lasts longer. They ignore things that do not move, and playing dead sometimes works. They hunt more actively at certain times, possibly because of the tides or their feeding cycles. They do not come ashore, so anyone who reaches an island is safe from them until it is time to leave.
 
-Despite the danger—or because the danger keeps competition down—treasure hunters attempt the Islands of Gold regularly. They launch from Teku, from Mueras, from anywhere a ship and crew can be assembled.
+### On the islands
 
-**Strategies That Sometimes Work:**
-- **Speed runs**: Fast ships sprinting through Giant territory before the creatures can react
-- **Disguise**: Coating hulls with substances that make ships "taste" like stone to Giant senses
-- **Sacrificial escorts**: Multiple ships traveling together, accepting that some will be lost
-- **Underwater approach**: Swimming or diving to the islands, avoiding ships entirely
-- **Giant-reading**: Hiring specialists who claim to predict Giant movements
+The real islands are volcanic rock, and most have only sparse vegetation. Gold lies on the surface in places and can be gathered without mining. Earlier expeditions left camps behind. Some still hold supplies, and others hold bones. The caves may contain richer deposits, but one that opens underwater may also be a Giant's lair.
 
-Most expeditions fail. The successful ones bring back enough gold to fund ten more attempts—which perpetuates the cycle.
+### The ruins
 
-### The Islands Themselves
+The largest island has enough soil for jungle, and ruins stand among the trees: carved stone buildings, broken statues, and inscriptions in a language no one can identify. A civilization older than humanity built them. Its people lived here before the Giants arrived, and possibly before the gold formed.
 
-The actual islands—the ones that don't move—are volcanic rock covered in sparse vegetation. They're accessible only by evading the Giants long enough to reach shore.
+The buildings were not made for human bodies. The doorways are too tall and the stairs are the wrong proportions, which suggests a race of giants unrelated to the stone creatures offshore. The carvings show animals that match nothing alive. No one has learned what happened to the builders. They may have created the Seafloor Giants, or been destroyed by them.
 
-**What's There:**
-- Surface gold deposits that can be gathered without mining
-- Abandoned camps from previous expeditions—some with supplies, others with bones
-- Caves that might contain richer deposits, or Giant lairs, or both
-- The remains of a pre-human civilization that apparently lived here before the Giants arrived
+### Who comes here
 
-### The Ruins
+Most people come for the gold, since one good haul is enough to retire on. Many of them are desperate and have nothing left to lose. Others want to prove they can survive a place that kills almost everyone else. Scholars come to study the ruins. A few hunters are after the Giants themselves, because their stone has unusual properties, but killing one is nearly impossible.
 
-On the largest island, ruins of unknown origin emerge from the jungle. Carved stone buildings, broken statues, inscriptions in no known language. Whoever built this was here before the Giants—or possibly before the gold.
-
-The ruins are architecturally impossible for humans—doorways too tall, stairs at wrong proportions, carvings depicting creatures that don't exist. Some scholars believe a giant race (not the walking reefs, something else) lived here in ancient times.
-
-What happened to them is unclear. Whether they created the Seafloor Giants, or the Giants destroyed them, or something else happened entirely—no one knows.
-
-### Survival Tips
-
-From the few who've returned:
-- The Giants sense vibration. Quiet ships survive longer.
-- They hunt more actively at certain times—possibly related to tides or feeding cycles.
-- A ship caught on a Giant's back has seconds to cut free before going under.
-- The Giants ignore things that don't move. Playing dead sometimes works.
-- If you reach an island, the Giants don't come ashore. You're safe on land—until you try to leave.
-
-### What Brings People Here
-
-- **Gold**: Enough wealth to retire on, if you survive
-- **The Ruins**: Scholars seeking knowledge of the pre-human civilization
-- **Giant Materials**: Stone from the Giants has unusual properties—but killing one is nearly impossible
-- **Challenge**: Some people need to prove they can survive what kills everyone else
-- **Desperation**: Those who have nothing to lose and everything to gain
+<!-- author-notes -->
+- The original text placed the Seacleft Coast in Rimihuica. It is in Upoceax (`seacleft-coast` is within 3341), and the map shows the Starfish Isles as the nearest land to the south, so the position section now says that. Teku is northeast on the map.
+- The original described sparse vegetation on the islands and jungle on the largest one. The page now gives the jungle to the largest island only.
+- The original said Giants never come ashore and also that caves might be Giant lairs. The page now limits lairs to caves that open underwater.
+- Still open: who built the ruins, what happened to them, and whether they made the Seafloor Giants. The style guide requires a GM answer here.

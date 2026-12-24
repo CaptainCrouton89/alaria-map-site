@@ -17,11 +17,13 @@ Dwarves are a short but hearty people, and are generally more pragmatic than the
 
 ### Origin
 
-Dwarves are the youngest of the old peoples, and they were made by a disease. About thirty thousand years ago the Laughing Plague came to Alaria out of the plane of Glyssen and drove nearly everyone it touched into a fevered, murderous, laughing madness. A few in every population proved naturally resistant. They did not go mad, but the sickness still worked on them, and the ones who lived sealed themselves away from the laughter in the deep stone while the surface tore itself apart above.
+Dwarves are the youngest of the old peoples, and a disease made them. About thirty thousand years ago the Laughing Plague came to Alaria from the plane of Glyssen. It drove nearly everyone it touched into a fevered, murderous madness, laughing as they killed. A few people in every population were naturally resistant. They kept their sanity, though the sickness still worked on their bodies, and the ones who lived sealed themselves in the deep stone to get away from the laughter while the surface tore itself apart.
 
-What happened in the deep was more than survival. Down in the old places the rock is threaded with titan-bone, and titan-bone holds Deoric, the command-language that costs life to speak. Pressed against the living stone of the Stone Elemental Plane and its Kethic current, that buried Deoric woke and spent itself on the survivors all at once. It burned the plague out of them, and the cure took the life-price Deoric always takes, paid by the Deoric itself as it consumed away in the working. In the same stroke it wrote the stone into the survivors and fixed it there. They came up shorter, harder, slower to age, set against the world the way rock is set against everything, and their children were born the same. It was a single event, not a slow adaptation to life underground, that ended with a new species where the plague-survivors had gone in. It is why the Uline and the Hestrube run so close to earth and stone in their blood; the alignment is older than either culture, struck into the whole race at its making.
+The rock down there is threaded with titan-bone, which holds Deoric, the titans' language of command. It also lies against the living stone of the Stone Elemental Plane, where a current of Kethic, the magic of the elements, runs through it. That current woke the Deoric in the bone, and all of it discharged into the survivors at once. It burned the plague out of them. Deoric always costs life, usually the speaker's, but this time the Deoric in the bone paid the price itself and was used up.
 
-The plague never ended. It still circulates in the deepest tunnels, down among the Kackles, and the Uline hold the line against it the way their ancestors first did, by keeping to the deep stone and not letting the laughter back up into the light.
+The same discharge fixed the nature of stone in the survivors' bodies. They came up shorter, harder, and slower to age, with a stubbornness to match, and their children were born the same way. The change happened in a single event, and it made a new species. It is also why the Uline and the Hestrube have such a strong affinity for earth and stone. The whole race has carried that affinity since it was made, long before either culture existed.
+
+The plague still circulates in the deepest tunnels, down among the Kackles. It spreads through the sound of the laughter, so the Uline stay in the deep stone, as their ancestors did, and keep that laughter from reaching the surface.
 
 ### Vitals
 - **Size:** Medium
@@ -31,7 +33,7 @@ The plague never ended. It still circulates in the deepest tunnels, down among t
 ### Heritages
 - **Drasnian** (Stout Dwarf) — Eldest and most populous heritage, dispersed across Alaria through trade, war, and enslavement; value education, money, and cultural legacy. See [[race-dwarf-drasnian]].
 - **Uline** (Chain Dwarf) — Industrious underground dwarves who adapted to mine life over generations; pragmatic and stubborn, masters of iron combat and air-circulation engineering. See [[race-dwarf-uline]].
-- **Aureum** (Sun Dwarf) — Sun-worshipping underground dwarves who harness liquid sunlight to ward off darkness; law, honor, and the sanctity of one's word define their culture. See [[race-dwarf-aureum]].
+- **Aureum** (Sun Dwarf) — Sun-worshipping dwarves who once lit halls a mile underground with liquid sunlight to ward off darkness; those works are now ruins, but the scattered communities that remain still live by law, honor, and the sanctity of one's word. See [[race-dwarf-aureum]].
 - **Glorindian** (Gold Eyes) — Golden-eyed dwarves from eastern mountain gold mines with supernatural metal-sensing; secretive and nomadic due to a long history of exploitation. See [[race-dwarf-glorindian]].
 - **Hestrube** (Graylings, Stone Dwarves) — Living-stone dwarves from deep caverns where elemental magic merged earth and flesh; patient as mountains, they move through solid rock at will. See [[race-dwarf-hestrube]].
 - **Grendel** (Chord Dwarves) — Wandering caravan dwarves whose culture centers on music, storytelling, and fierce clan loyalty; their harmonies can influence emotions and inspire extraordinary feats. See [[race-dwarf-grendel]].
@@ -43,7 +45,7 @@ The plague never ended. It still circulates in the deepest tunnels, down among t
 - **Surry** (White Dwarves) — Translucent-skinned deep-cave dwarves adapted to total darkness; pragmatic cannibals who view all flesh as sustenance in their resource-scarce fungal kingdom. See [[race-dwarf-surry]].
 - **Gruynmar** — Bronze-skinned seafaring dwarves who live on iron clan-ships; sole keepers of gunpowder secrets, feared naval warriors with deep clan loyalty. See [[race-dwarf-gruynmar]].
 - **Fengruk** (Forgewardens) — Sacred smiths of Gondurak who treat the forge as a life metaphor; patient teachers shaped by the belief that hardship and discipline temper true potential. See [[race-dwarf-fengruk]].
-- **Cendelle** (Celestial Draugr) — Ancient guardians of portals to Celesté beneath Dnykuul; millennia of planar exposure grants silvery-flecked eyes and awareness of otherworldly presences; true-name exposure makes them vulnerable to mental attack. See [[race-dwarf-cendelle]].
+- **Cendelle** (Celestial Draugr) — Ancient guardians of portals to Celesté beneath Dnykuul; the first tearing of a portal gave them silver-flecked eyes and awareness of otherworldly presences, and left their true names partly exposed, which makes them vulnerable to mental attack. See [[race-dwarf-cendelle]].
 - **Sennites** (Lake Dwarf) — Slimy green-skinned lake-adapted dwarves of Sennos who traded forbidden Deoric secrets with deep entities to survive a flooding catastrophe; reviled for valuing survival over honor. See [[race-dwarf-sennites]].
 - **Zwaeron** (Tundra Dwarf) — Gray-blue, frizzy orange-haired tundra dwarves who abandoned mines for the open snow; nomadic dire wolf riders who scorn underground life and prize freedom. See [[race-dwarf-zwaeron]].
 - **Dernish** — Siege-adapted mountain dwarves of the central Widebarrow whose concentric capital and deep-debt service rotations are built around the generational Lyzine threat from below. See [[race-dwarf-dern]].
@@ -149,3 +151,8 @@ You know fragments of the language of truth. As an action, you may spend 5 HP to
 ### Zwaeron (Tundra Dwarf) — Wolf Rider
 **Passive ability.**
 You gain the Beast Companion talent as a racial ability (it does not count towards the number of talents you have). Your companion is a dire wolf with the statistics of a warhorse but with a bite attack (1d8 damage) instead of hooves. If your wolf dies, you may spend a month in the tundra to bond with a new one. You have A2 on all checks related to wolves, canines, and tracking in snow. You are immune to the effects of extreme cold and suffer no penalties from snow, ice, or blizzard conditions.
+
+<!-- author-notes -->
+- The Aureum heritage line used to describe a living underground civilization. It now matches race-dwarf-aureum, where the sun-works are ruins and only scattered communities remain.
+- The Cendelle heritage line used to credit "millennia of planar exposure" for their traits. It now matches race-dwarf-cendelle, where a single tearing of a Celesté threshold made them.
+- The detail that the plague spreads through its laughter comes from era-lost-ages.
