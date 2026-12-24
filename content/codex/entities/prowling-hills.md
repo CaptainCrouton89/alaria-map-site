@@ -13,4 +13,5 @@ relations:
 The Prowling Hills are rocky highlands in southern Chaal Nazzerox, along the northern foot of the Crystal Mountains. Refugees cross them to reach the south, and something stalks them there that is faster and more deliberate than the undead.
 
 <!-- author-notes -->
-- The page used to put the hills in the Satyr Lands, about 85 miles to the south. The map paints them in southern Chaal Nazzerox, as on chaal-nazzerox.md, which also covers what hunts there.
+- The page used to put the hills in the Satyr Lands, about 85 miles to the south. The map paints them in southern Chaal Nazzerox, as on chaal-nazzerox.md.
+- What hunts there: mountain cats that came down from the Crystal Mountains because the refugees were easy prey. They range as far north as Myrth. This is the first explanation on chaal-nazzerox.md. The others are rumors.

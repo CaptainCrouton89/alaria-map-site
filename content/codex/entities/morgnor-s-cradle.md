@@ -28,7 +28,7 @@ The central mountain region where the dragon makes his home. The peaks here are 
 
 #### Goblin Settlements
 
-Mining and crafting towns scattered through the mountains: [[kilkoos|Kilkoos]], [[lyzuras|Lyzuras]], Shegwat, [[dir|Dir]], Addis, [[tefferi|Tefferi]], Notwurst, Scundl, [[ioket|Ioket]] and [[gobon|Gobon]]. Each serves the dragon, mining or enchanting as their skills dictate.
+Goblin towns scattered through the mountains: [[kilkoos|Kilkoos]], [[lyzuras|Lyzuras]], Shegwat, [[dir|Dir]], Addis, [[tefferi|Tefferi]], Notwurst, Scundl, [[ioket|Ioket]] and [[gobon|Gobon]]. Most mine or enchant metal for Morgnor. The goblins of Dir grow mushrooms in the old workings, and the women of Kilkoos keep inns and graze goats.
 
 #### The Etherweaver Crafters
 

@@ -2,7 +2,7 @@
 id: "4462"
 name: "Anemone Sound"
 entityType: water
-blurb: "A shallow sound southeast of Chitin Wood, named for the giant sea anemones that cover its floor and seize ships that stray from the safe channels."
+blurb: "A shallow sound southeast of Chitin Wood, named for the giant anemones that cover its floor and seize ships that stray from the safe channels."
 coordinates: [89, 336]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L913"]

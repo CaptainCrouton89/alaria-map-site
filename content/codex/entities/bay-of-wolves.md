@@ -2,7 +2,7 @@
 id: "3921"
 name: "Bay of Wolves"
 entityType: water
-blurb: "A deep inlet in the western coast of Wycendeula, framed by the wooded Wolfmaw peninsula to the south and open grassland to the north."
+blurb: "A deep inlet cutting into the western coast of Wycendeula, framed by the wooded Wolfmaw peninsula to the south and open grassland to the north."
 coordinates: [53, 503]
 zoomLevel: 3
 tags: ["bay", "coast", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L4409"]
 relations:
   - { rel: spatial, kind: within, target: "3902" }
 ---
-A deep inlet in the western coast of Wycendeula, framed by the wooded Wolfmaw peninsula to the south and open grassland to the north. The bay takes its name from the ulvsjael who dominate the surrounding forest—their howls carry across the water on still nights, audible to ships anchored miles offshore.
+A deep inlet cutting into the western coast of Wycendeula, framed by the wooded Wolfmaw peninsula to the south and open grassland to the north. The bay takes its name from the ulvsjael who dominate the surrounding forest—their howls carry across the water on still nights, audible to ships anchored miles offshore.
 
 #### Geography
 

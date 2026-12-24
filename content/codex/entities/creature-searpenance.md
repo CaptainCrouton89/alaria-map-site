@@ -27,7 +27,7 @@ A searpenance still has the rough shape of the person who died. It is half-blind
 
 It can never carry that instruction out. The seam accepts only a vow that a living person spends freely, and the searpenance is dead. It feels the unpaid vow as a shortage of light, so it takes more from pilgrims who still have some.
 
-Rites for the dead do nothing to a searpenance, because no part of the dead pilgrim is left in it. The soul went to the Astral, the shadow to Malstaris and the spirit to Celestia, as they do after any death. A traveler who mistakes it for a ghost and stops to pray over it can die of the mistake. The Glarebound, who also haunt the high seam, are people whose soul, shadow and spirit were caught in the light as they died and are still held there. A searpenance is an empty body moved by oath-light.
+Rites for the dead do nothing to a searpenance, because no part of the dead pilgrim is left in it. The soul went to the Astral, the shadow to Malstaris and the spirit to Celestia, as they do after any death. A traveler who mistakes it for a ghost and stops to pray over it can die of the mistake. The Glarebound, who also haunt the high seam, are people who died in a flood of light that kept hold of the soul, and sometimes of the spirit too. A searpenance is an empty body moved by oath-light.
 
 ### How it collects
 

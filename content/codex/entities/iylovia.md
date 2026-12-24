@@ -18,7 +18,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Region body coherent and strongly map-consistent: W=Silwyn war front, N=Eros, E=coast/Gray Isles, S=Howlwood/Graymist all confirmed by drawn borders. Lengthy 'rules for outsiders' section is padded but on-theme. References capital Theochori + Krania/Balastaiika/Malesi (Theochori & Balastaiika lack pins)."
+  notes: "Region body coherent and strongly map-consistent: W=Silwyn war front, N=Eros, E=coast/Gray Isles, S=Howlwood/Graymist all confirmed by drawn borders. Lengthy 'rules for outsiders' section is padded but on-theme. Major settlements: Theochori (the capital), Krania, Balastaiika, Malesi and Varvares."
 ---
 Iylovia is the forest homeland of the Gyv, a people who can plant a thought in someone's mind by talking to them. Outsiders call it the forests of lies, because almost every Gyv they meet there wants something and will not say what it is. The Gyv treat each other the same way.
 

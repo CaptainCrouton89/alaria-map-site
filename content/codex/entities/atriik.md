@@ -19,25 +19,25 @@ review:
   action: keep
   notes: "Confederation of 4 city-states; geography (forests N, Kunagi/desert E, Bloodlands S, Shark Bay W) matches map placement of members. Coherent, on-theme."
 ---
-A confederation of four city-states in southwestern Westrim, wedged between the Milras Forest to the north, the Dunes of Kunagi to the east, the Bloodlands and Ishnit Jungles to the south, and Shark Bay to the west. Atriik is not a unified nation but a loose alliance of Kor and Sharabha monarchies bound by shared culture, mutual defense, and elaborate courtesy that masks constant low-grade political maneuvering.
+A confederation of four city-states in southwestern Westrim, wedged between the Milras Forest to the north, the Dunes of Kunagi to the east, the Bloodlands and Ishnit Jungles to the south, and Shark Bay and the Agreben Sea to the west. Atriik is not a unified nation but a loose alliance of Kor and Sharabha monarchies bound by shared culture, mutual defense, and elaborate courtesy that masks constant low-grade political maneuvering.
 
-The land here transitions from the deep forests of the north through savanna and scrubland into the contested Bloodlands bordering Naruaghin territory. Four major rivers—the Sha Puniki, Sha Ulukoni, Sha Kariki, and Sha Sonissi—drain from the forests toward the desert's edge, providing the water that makes settlement possible.
+The land here transitions from the deep forests of the north through savanna and scrubland into the contested Bloodlands bordering Naruaghin territory. Four major rivers flow west to the sea: the Sha Puniki, Sha Ulukoni, Sha Kariki, and Sha Sonissi. A fifth, the Sha Monoka, waters Shinii in the east. These rivers make settlement possible.
 
 #### Geography
 
 **Northern Boundary**: The Milras Forest, a dense old-growth woodland extending to the Wyrm Teeth hills. The forest contains the ruins of Milreun Palace.
 
-**Eastern Boundary**: The Kunagi Hills, a transitional zone of scrub-covered ridges that give way to the Dunes of Kunagi proper. This is desert-margin territory—dry but not yet lifeless.
+**Eastern Boundary**: The Shyalaviin hills, a transitional zone of scrub-covered ridges that give way to the Dunes of Kunagi proper. This is desert-margin territory—dry but not yet lifeless.
 
 **Southern Boundary**: The Bloodlands, a scarred buffer zone where Atriik's settled lands give way to Naruaghin raiding territory. Beyond lies the Ishnit Jungles.
 
-**Western Boundary**: Shark Bay and the coastal forests (Sprenwood). The bay provides Atriik's only maritime access, though the Kendor sea-people of Watalina control the deeper waters.
+**Western Boundary**: Shark Bay and the coastal forests (Sprenwood). The bay is Atriik's only sheltered harbor for seagoing ships, though the Kendor sea-people of Watalina control the deeper waters. South of the bay, about 170 miles of open coast face the Agreben Sea.
 
 **Central Terrain**: Savanna-woodland mosaic, with scattered trees and tall grasses between the major forests. Good hunting territory; the source of Atriik's fur trade.
 
 ##### Lupuno
 
-The northwestern city-state, built where the Sha Puniki emerges from the Milras Forest. Lupuno controls the timber trade from the forest edge and the river traffic heading south. The Kor monarchy here has the closest ties to Kura and the northern states.
+The northwestern city-state, built where the Milras Forest opens onto the savanna. A seasonal stream runs west from here through the trees to Shark Bay. Lupuno controls the timber trade from the forest edge and floats its logs down to the bay while the stream is running. The Kor monarchy here has the closest ties to Kura and the northern states.
 
 **Population**: ~18,000
 
@@ -51,7 +51,7 @@ The Sharabha royal family chafes at being the odd kingdom out—three Kor monarc
 
 ##### Shinii
 
-The eastern city-state, positioned on the Kunagi Hills' western edge as the gateway to desert trade. Shinii handles the caravans coming west from the Dunes of Kunagi, exchanging Atriik's furs and timber for glass, spices, and goods from across the desert.
+The eastern city-state, built on the Sha Monoka southwest of the Shyalaviin hills, as the gateway to desert trade. Shinii handles the caravans coming west from the Dunes of Kunagi, exchanging Atriik's furs and timber for glass, spices, and goods from across the desert.
 
 **Population**: ~15,000
 
@@ -63,12 +63,13 @@ The southernmost city-state, built on the Sha Sonissi as Atriik's first line of 
 
 #### The Rivers
 
-Atriik's four rivers all bear the prefix "Sha" (meaning "river" or "waters" in the local tongue):
+Atriik's five rivers all bear the prefix "Sha" (meaning "river" or "waters" in the local tongue):
 
-- **Sha Puniki**: Flows from Milras Forest past Lupuno toward the eastern scrublands
-- **Sha Ulukoni**: Flows through Sprenwood past Byonowidi
-- **Sha Kariki**: Central river through Fatiik Forest
-- **Sha Sonissi**: Southern river through Wykakas, reaching the Bloodlands
+- **Sha Puniki**: Rises in the savanna north of Byonowidi and flows northwest through Sprenwood into Shark Bay
+- **Sha Ulukoni**: Rises east of Byonowidi and flows west past the city to the sea
+- **Sha Kariki**: Rises in Fatiik Forest and flows southwest to the sea
+- **Sha Sonissi**: Rises at the jungle's edge in the east and flows west past Wykakas, then southwest along the Bloodlands to the sea
+- **Sha Monoka**: Rises in the woods southeast of Shinii and flows northwest to the city. Beyond Shinii it runs only in season, and it dries up in the savanna
 
 #### Sandskull
 
@@ -87,3 +88,8 @@ Outsiders find this exhausting. Atriik nobles consider directness barbaric.
 <!-- author-notes -->
 - Milreun Palace was called time-distorting. `milreun-palace.md` says it shows no time distortion.
 - The map spells the rivers Sha Sonissi and Sha Ulukoni. The page used to have Sonisst and Ulokoni.
+- The Sha Puniki, Sha Ulukoni, Sha Kariki and Sha Sonissi reach the sea in the west, as painted. The page used to drain them toward the desert.
+- The Sha Monoka is lettered at Shinii. Its two painted branches join southeast of the city, so it is read as flowing northwest.
+- Lupuno is on an unlettered seasonal stream. The painted Sha Puniki comes no nearer than about 40 miles. The page used to put the city on it.
+- The hills between Atriik and the desert are lettered Shyalaviin. The page used to call them the Kunagi Hills, which are lettered about 150 miles southeast of Shinii.
+- Atriik has an open coast south of Shark Bay, measured in a straight line from the base of the peninsula at [118.5, 268] to the mouth of the Sha Sonissi. The page used to call the bay its only access to the sea.

@@ -22,7 +22,7 @@ The Palace sits where the Light and Void leylines cross, the seams of Kunus and 
 
 #### The Structure
 
-The Palace is unmistakably not of this world. White marble walls rise sixty feet from the grassland, polished smooth as glass and carved with geometric patterns that hurt to look at too long. The architecture makes no concessions to the local environment: no windows facing the prevailing winds, no consideration for rain or snow, no practical features at all. It was built by beings who expected to fly again.
+The Palace is unmistakably not of this world. White marble walls rise sixty feet from the grassland, polished smooth as glass and carved with geometric patterns that hurt to look at too long. The architecture makes no concessions to the local environment: no windows facing the prevailing winds, no consideration for rain or snow, no practical features at all. It was built by beings who expected to fly.
 
 The walls glow. Faintly during the day, more noticeably at dusk and dawn, brilliantly on moonless nights. The light flickers, hence the name, in patterns that might be random or might be communication. The Rakiten don't know. They don't watch long enough to find out.
 
@@ -44,7 +44,7 @@ The prohibition became absolute. No one leaves. No one enters. The Palace is the
 
 #### The Faith
 
-The Sarakiel of the Palace practice a degraded form of celestial religion: rituals whose original meanings have been lost, purifications performed by rote, prayers to a heaven that stopped answering long ago.
+The Sarakiel of the Palace practice a degraded form of celestial religion: rituals whose original meanings have been lost, purifications performed by rote, prayers to a heaven that stopped answering centuries ago.
 
 They believe they're in exile. They believe obedience will restore them. They believe the flickering light of their walls is a sign that the stars haven't forgotten them.
 

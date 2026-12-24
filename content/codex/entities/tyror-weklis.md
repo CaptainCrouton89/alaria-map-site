@@ -27,7 +27,7 @@ But the mountains also provide shelter. When winter storms howl across Tyror Mii
 
 The tribes converge in Tyror Weklis as autumn ends, gathering in the river valleys and mountain foothills. Winter camps are larger and more stable than summer camps—the same families return to the same sites each year, and the ground is marked by generations of fire pits and worn paths.
 
-**Kro Shiik Shore**: The central lake where the annual convocation is held. During winter, tribes camp around its shores in an uneasy proximity, close enough to trade and negotiate but far enough to maintain independence.
+**Kro Shiik Shore**: Some tribes winter farther northwest, on the shores of the lake where the autumn convocation is held. They camp in an uneasy proximity, close enough to trade and negotiate but far enough to maintain independence.
 
 **The Bone Fields**: A stretch of plains south of Kro Shiik littered with buffalo skeletons—the remains of generations of winter kills. The Rakiten consider it sacred ground. The bones are never disturbed; the spirits of the dead buffalo are believed to guide the living herds.
 
@@ -41,7 +41,7 @@ Rakiten oral tradition speaks of a time when hunters chased game into the Drakwa
 
 #### The Roule Frontier
 
-The northeastern edge of Tyror Weklis includes the peninsula where Roule colonists have established their villages. This was always marginal territory—the grass thinner, the game sparser, the land less valuable than the central plains.
+The three villages of the Roule colonists stand on a cape to the north, and their farms reach the eastern edge of Tyror Weklis. This was always marginal territory—the grass thinner, the game sparser, the land less valuable than the central plains.
 
 Now it's the front line.
 
@@ -52,4 +52,4 @@ They've been counseling patience for twenty years.
 <!-- author-notes -->
 - The Drakwald used to border Tyror Weklis on the southwest. The painted map puts it 179 miles west.
 - Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
-- The peninsula with the Roule villages is at the northeastern edge, as painted. The page used to say eastern.
+- The three Roule villages are on a cape about 70 miles north of the pin, as painted. The farms are on the lower Ver Neles, per ver-neles.md and rakite.md. The page used to put the villages on its eastern edge.

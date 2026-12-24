@@ -15,7 +15,7 @@ King Kilren's army gathered at Hassera three thousand years ago and left by the 
 
 Three people in different households learn each name and recite their share aloud. The town cannot check on someone who has left, so nobody may move away until another person has learned their names. Hassera is a shrinking fishing harbor with little work for the young. An adult now carries about seventy-five names, where their grandparents carried fifty. People who want to leave offer boats and even houses to anyone who will take over their share.
 
-Once a year, after the spring high water, barges from the giant city of [[3884|Vog Dridril]] come down the [[manual-mpihb2cl-27ncu|Xcraya]] to the sea, about 40 miles south of the town. Hassera's boats go down the coast a few at a time to meet them, and exchange sea salt, dried fish and seashells for grain, hides and dried fruit.
+Once a year, when the spring water is high, barges leave the giant city of [[3884|Vog Dridril]] for the mouth of the [[manual-mpihb2cl-27ncu|Xcraya]], about 40 miles south of Hassera. They reach the sea a few weeks later. Hassera's boats go down the coast a few at a time to meet them. The elves trade sea salt and dried fish for grain and hides. They also bring seashells for the giants' children and take home dried fruit.
 
 <!-- author-notes -->
 - The salt trade with the giants' barges follows vog-dridril.md.

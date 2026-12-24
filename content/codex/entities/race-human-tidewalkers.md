@@ -5,7 +5,7 @@ entityType: race
 entityCategory: culture
 tags: ["playable"]
 blurb: "Human islanders of the Alkron shallows whose lives follow the twice-daily tide, governed by the Tide-Counters who call the safe windows."
-aliases: ["Alkron", "Alkron people", "Aikon"]
+aliases: ["Alkron", "Alkron people", "Aikon", "Aikon people"]
 relations:
   - { rel: culture, kind: subraceOf, target: "race-human" }
 sources:

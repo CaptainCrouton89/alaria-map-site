@@ -2,7 +2,7 @@
 id: "3107"
 name: "Mud Run"
 entityType: water
-blurb: "A sluggish, turbid waterway in western Phirexes that joins the river to the Gulf of Tears, the dark twin of the Sweet Water River."
+blurb: "Mud Run is a sluggish, turbid stream in western Phirexes. It joins the river that flows north to the Gulf of Tears."
 coordinates: [325, 286]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L5389"]
@@ -14,7 +14,7 @@ review:
   action: keep
   notes: "Mud Run, fog-infused tributary of the river to the Gulf of Tears [325,286]; hallucination theme coherent, geo consistent."
 ---
-A sluggish, turbid waterway in western Phirexes that joins the river running north to the Gulf of Tears, the dark twin of the Sweet Water River. Where the Sweet Water runs too fast for the fog to settle in it, Mud Run barely moves at all, and the mist has soaked all the way through. The color is not sediment alone; the same fog that blankets the swamp hangs suspended in the water itself, so that a jar drawn at noon still glows faintly at its bottom.
+Mud Run is a sluggish, turbid waterway in western Phirexes, the dark twin of the Sweet Water River. It joins the river that flows north to the Gulf of Tears. Where the Sweet Water runs too fast for the fog to settle in it, Mud Run barely moves at all, and the mist has soaked all the way through. The color is not sediment alone; the same fog that blankets the swamp hangs suspended in the water itself, so that a jar drawn at noon still glows faintly at its bottom.
 
 Drink it and you see things. The swamp as it was before the queen came, or as it might be after she falls, or as it runs in some other Phirexes where the choices went differently. Some of the visions are beautiful. Most are not. A few have come true.
 

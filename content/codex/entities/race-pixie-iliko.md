@@ -4,7 +4,7 @@ name: "Iliko"
 entityType: race
 entityCategory: culture
 tags: ["playable"]
-blurb: "Jungle pixies of southern Ve who navigate by truth-lines, invisible currents of meaning only they perceive, and pity the half-blind world."
+blurb: "Jungle pixies of eastern Ve who navigate by truth-lines, invisible currents of meaning only they perceive, and pity the half-blind world."
 aliases: ["Truth-line Pixies", "Locquine Pixies"]
 relations:
   - { rel: culture, kind: subraceOf, target: "race-pixie" }
@@ -14,7 +14,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Iliko are the pixies of the southern Ve jungles, the people of the city outsiders call Locquine. They can see meaning and intention moving through the world, as currents they call truth-lines. They are of the same stock as every other pixie. What sets them apart is where they come into being and how they are raised.
+The Iliko are the pixies of the eastern Ve jungles, the people of the city outsiders call Locquine. They can see meaning and intention moving through the world, as currents they call truth-lines. They are of the same stock as every other pixie. What sets them apart is where they come into being and how they are raised.
 
 ### Truth-lines
 
@@ -51,3 +51,4 @@ Truth-lines grounding (now stated in-body per the fae rectification): the percep
 "Ascension" (referenced in the Locquine entry, where a member of the Five Who Speak "ascends" and is replaced): an Iliko whose truth-line sight grows total stops perceiving the material world as separate from the lines. They cease acting as an individual and effectively dissolve into the pattern the others read. The body is left behind or simply not found. The pixies celebrate it as completion, not death. Withheld from player-facing text by design; this is the GM-side answer.
 
 - The Iliko have two separate gifts: the truth-lines, from where they condense, and a deeper hearing of Faesong, from the Misery River (the-weeping-wood). What lies at the river's source is Melera's sheared-off sorrow (person-melera).
+- Locquine's jungle is in eastern Ve on the painted map. The page used to say southern.

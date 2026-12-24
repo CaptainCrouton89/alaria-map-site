@@ -35,7 +35,7 @@ What a pixie is for is to tend the current it came out of, and almost every pixi
 - **Ianovko** — Wandering illusionists who negotiate a city's Faesong into a brighter remembered copy of itself; the people walk out happy and the streets empty behind them.
 - **Ikriel** (Icehearts) — Pixies who take up the worship of Kryviel, daemon of winter-as-entropy, and feed on the emotional warmth they were made to tend.
 - **Luma** (Grove Keepers) — Grove-bonded living libraries of Nykotheryx Amberylika; translucent wings carry captured tree memories stretching back millennia.
-- **Iliko** (Truth-line Pixies) — Jungle pixies of southern Ve who navigate by truth-lines, invisible currents of meaning only they perceive, and pity the half-blind world around them.
+- **Iliko** (Truth-line Pixies) — Jungle pixies of eastern Ve who navigate by truth-lines, invisible currents of meaning only they perceive, and pity the half-blind world around them.
 
 <!-- mechanics -->
 
@@ -66,3 +66,4 @@ You can use this ability once per day, but if you spend an hour in meditation wi
 
 <!-- author-notes -->
 - Grove Memory used to be accurate everywhere. race-pixie-luma has each Luma edit what its own grove remembers, so Grove Memory now returns another Luma's edits wherever they remain in the rings.
+- The Iliko live in eastern Ve on the painted map. The page used to say southern.

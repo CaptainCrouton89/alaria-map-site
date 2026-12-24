@@ -61,7 +61,7 @@ Iypos exists because of geography. Every ship traveling between the Iron Sea and
 
 ### The Fishing Shore
 
-Peri Selir and Toilir are on the mainland, on the northern shore of the Iron Sea, about 110 and 80 miles west of the city. Peri Selir is at the head of a long inlet, and Toilir is beside a headland. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. After each spell of bad weather, Iypos agrees on a price for salt fish with the first boat to arrive and pays every later boat the same. It asks for nothing else. The settlements answer to their own tides; Iypos is the only buyer who can move volume.
+Peri Selir and Toilir are on the mainland, on the northern shore of the Iron Sea, about 110 and 80 miles west of the city. Peri Selir is at the head of a long inlet, and Toilir is beside a headland. They dry and salt their catch and send what they can spare across to Iypos's markets by boat. After each spell of bad weather, Iypos agrees on a price for salt fish with the first boat to arrive from the mainland and pays every later boat the same. It asks for nothing else. The settlements answer to their own tides; Iypos is the only buyer who can move volume.
 
 ### Military
 

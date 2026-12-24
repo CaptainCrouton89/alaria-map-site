@@ -8,7 +8,7 @@ defense:
   acSource: "hard shell"
   hp: 7
   hitDice: "2d4 + 2"
-  speed: { walk: 30, climb: 20 }
+  speed: { walk: 30, climb: 20, swim: 30 }
 abilities: { str: 8, dex: 17, con: 12, int: 2, wis: 10, cha: 5 }
 senses: { passivePerception: 10 }
 languages: ["—"]

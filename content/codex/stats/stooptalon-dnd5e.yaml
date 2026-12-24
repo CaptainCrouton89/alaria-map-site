@@ -19,7 +19,7 @@ traits:
   - name: "Keen Sight"
     text: "The stooptalon has advantage on Wisdom (Perception) checks that rely on sight, and can pick out a moving target on the open sand from a height a creature below cannot see it against the glare."
   - name: "Diving Stoop"
-    text: "If the stooptalon flies at least 30 feet in a straight line toward a target and then hits it with a Talons attack on the same turn, the target takes an extra 13 (3d8) damage from the speed of the dive. If the target is Large or smaller it must also succeed on a DC 14 Strength saving throw or be knocked prone."
+    text: "Once per turn, if the stooptalon flies at least 30 feet in a straight line toward a target and then hits it with a Talons attack, the target takes an extra 13 (3d8) damage from the speed of the dive. If the target is Large or smaller it must also succeed on a DC 14 Strength saving throw or be knocked prone."
   - name: "Flyby"
     text: "The stooptalon doesn't provoke opportunity attacks when it flies out of an enemy's reach."
 actions:

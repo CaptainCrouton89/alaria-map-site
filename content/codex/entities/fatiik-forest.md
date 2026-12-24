@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Central-south Atriik forest, Sha Kariki through center, contested with Bloodlands south — consistent with coords (131,278) and member placement."
 ---
-A transitional forest in central-southern Atriik, straddling the border between settled Kor lands and the contested Bloodlands to the south. The Sha Kariki flows through its center.
+A transitional forest in central-southern Atriik, straddling the border between settled Kor lands and the contested Bloodlands to the south. The Sha Kariki rises in the forest and flows southwest to the sea.
 
 #### Character
 

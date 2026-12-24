@@ -2,7 +2,7 @@
 id: "2811"
 name: "Shark Bay"
 entityType: water
-blurb: "A broad, shallow bay on Westrim's southwestern coast, providing Atriik's only maritime access."
+blurb: "A broad, shallow bay on Westrim's southwestern coast, Atriik's only sheltered harbor for seagoing ships."
 coordinates: [119, 263]
 zoomLevel: 5
 tags: ["water", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Rimihuica.md#L3123"]
 relations:
   - { rel: spatial, kind: within, target: "2620" }
 ---
-A broad, shallow bay on Westrim's southwestern coast, providing Atriik's only maritime access. The bay takes its name from the shark populations that patrol its waters, a hazard for swimmers and small boats but manageable for proper vessels.
+A broad, shallow bay on Westrim's southwestern coast, Atriik's only sheltered harbor for seagoing ships. The bay takes its name from the shark populations that patrol its waters, a hazard for swimmers and small boats but manageable for proper vessels.
 
 #### Character
 
@@ -20,7 +20,7 @@ The water is warm, clear, and productive. Fishing villages dot the eastern shore
 
 #### Watalina
 
-Watalina is a Kendor town of Flurin, in the open sea about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. This outpost serves as their trading interface with the land-based nations of Atriik.
+Watalina is a Kendor town of Flurin, in the open sea about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. At the outpost they trade with all four city-states of Atriik.
 
 Watalina controls:
 - **Pilotage**: No ship enters or leaves the bay without a Kendor pilot, by longstanding agreement
@@ -28,7 +28,7 @@ Watalina controls:
 - **Offshore fishing**: The deeper waters beyond the bay are Kendor territory
 - **Pearl cultivation**: The bay's mollusk beds produce modest but consistent pearl harvests
 
-The Kendor remain neutral in Atriik's internal politics. They trade with all four city-states equally and refuse to take sides in disputes. This neutrality is enforced by their ability to simply withdraw from trade, and no one in Atriik wants to lose access to the sea.
+The Kendor remain neutral in Atriik's internal politics. They trade with all four city-states equally and refuse to take sides in disputes. This neutrality is enforced by their ability to simply withdraw from trade, and no one in Atriik wants the bay closed to ships.
 
 #### Notable Features
 
@@ -42,3 +42,4 @@ The Kendor remain neutral in Atriik's internal politics. They trade with all fou
 
 <!-- author-notes -->
 - The map paints Watalina in Flurin, about 195 miles south of the bay. The page used to put the town itself in the bay; the platforms are now its outpost.
+- Atriik also has about 170 miles of open coast south of the bay. The page used to call the bay its only access to the sea.

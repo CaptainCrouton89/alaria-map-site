@@ -13,7 +13,7 @@ The **Honor River** rises in the eastern highlands and flows westward through Av
 
 **Honor Creek** joins the main river from the northeast, draining the hills east of Shorolyn Forest. Certain pools along the creek give glimpses of the future to those who drink from them, though the priests warn that unguided visions bring madness more often than wisdom.
 
-**Hana Mosa** is the wet woodland north of the river near Maral, about 75 miles northeast of Tarolin, where the current slows and water spreads between the trees. Reeds and waterfowl fill the flooded ground, and the wood produces medicinal herbs used in time-magic rituals.
+**Hana Mosa** is a wet woodland about 75 miles northeast of Tarolin. Near Maral the Honor River slows and spreads north between its trees. Reeds and waterfowl fill the flooded ground, and the wood produces medicinal herbs used in time-magic rituals.
 
 **Pale Run** flows north through Promisewood and joins the Honor River at Tarolin.
 

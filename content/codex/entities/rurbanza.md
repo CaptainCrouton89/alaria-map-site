@@ -1,6 +1,7 @@
 ---
 id: "1942"
-name: "Rurbanza"
+name: "Rurabanza"
+aliases: ["Rurbanza"]
 entityType: city
 tags: ["citystate"]
 blurb: "A city-state in Dalizi."

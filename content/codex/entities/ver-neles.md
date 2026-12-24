@@ -30,7 +30,7 @@ The lower Ver Neles flows through the southern part of Roule's Rakite holdings. 
 
 **Ilyasca** lies 18 miles east of Kilik, on the cape's north shore. It is the most nervous of the three villages, its inhabitants convinced that something watches them from the grass.
 
-**Golyayla**, the easternmost settlement, is the colony's harbor, farther along the same shore. Fishing boats work the coastal waters from here, and supply ships from Roule proper land here. The colonists here spend more time looking seaward than inland.
+**Golyayla**, the easternmost settlement, is the colony's harbor, farther along the same shore. Most of its people fish the coastal waters, and supply ships from Roule proper tie up at its small dock. The colonists here spend more time looking seaward than inland.
 
 #### The Problem
 

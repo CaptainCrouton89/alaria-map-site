@@ -16,7 +16,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme underwater-archipelago worldbuilding consistent with the map (ocean tiles between Flurin N and Pelaria S, no land border). Lists settlements (Delphran capital, Aquicada, Telune, Licuivia, Thautias, Neptusia) that have NO map pins — prose-only, does not contradict map. Keep."
+  notes: "Coherent, on-theme underwater-archipelago worldbuilding consistent with the map (ocean tiles between Flurin N and Pelaria S, no land border). Delphran, Telune, Thautias and Neptusia have pins; Aquicada and Licuivia are painted and have no page. Keep."
 ---
 The heart of the Kendrel Kingdoms—oldest, largest, and most stubbornly traditional. Glador occupies the central archipelago of the eastern Agreben Sea, a maze of reef-fortresses and coral palaces where the ancient customs of Kendrel society are preserved in amber-like perfection.
 

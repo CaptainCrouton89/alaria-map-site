@@ -35,7 +35,7 @@ A roused stonebellow drives a wall of dense air down the gallery, hard enough to
 
 It can spend its pressure in a great blast or in shorter, narrower bursts. When cornered it alternates, using bursts to drive attackers back and then crushing whoever it has pinned. It is bound to its cavity and cannot pursue far. After its second great blast the pressure is spent, and it can only wait.
 
-Crews that have to clear a pocket provoke the stonebellow from behind cover until it has blasted twice, because after the first blast it still has another. Then they go in and finish the slack elemental.
+Crews that have to clear a pocket stay behind cover and provoke the stonebellow until it has fired both great blasts. Then they go in and finish the slack elemental.
 
 ### Getting past one
 

@@ -72,7 +72,7 @@ The massive range that runs north to south through Wycendeula, separating the fo
 
 ### Rivers of Wycendeula
 
-The Mydruli and the Lygrone cross the plains to God's Bathtub. In the west, the largest is the Twilight River, which flows west through ulvsjael-patrolled Fylvrae Sylvrym to the Bay of Wolves. The Buzagi Wempu and Mydruli drain the northern and central Kilbyurns respectively; the Lilsau and its tributary the Voules drain the Carcasse Hills southward toward the Eceraen foothills.
+The Mydruli and the Lygrone cross the plains to God's Bathtub. In the west, the largest is the Twilight River, which flows west through ulvsjael-patrolled Fylvrae Sylvrym to the Bay of Wolves. The Buzagi Wempu and Mydruli drain the northern and central Kilbyurns respectively; the Lilsau and its tributary the Voules drain the Carcasse Hills southward toward the Eceraen foothills. The Vanjas, the largest river in those hills, drains them to the northwest.
 
 <!-- author-notes -->
 - The Kilbyurn Mountains stand inside Wycendeula, with Fylvrae Sylvrym on their western side and the plains on their eastern side, as painted.
@@ -81,3 +81,4 @@ The Mydruli and the Lygrone cross the plains to God's Bathtub. In the west, the 
 - Eyendra's southern edge is north of East Whitewall, as painted. The Eceraen Mountains are far to the west of it.
 - Tormluk Lake is painted near the western coast. The lakes line used to put it on the plains.
 - Tormluk Lake, Fylvrae Sylvrym and the Carcasse Hills are spelled as painted.
+- The Vanjas is painted running northwest from the Carcasse Hills (carcass-hills).

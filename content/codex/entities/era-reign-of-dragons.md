@@ -2,7 +2,7 @@
 id: "era-reign-of-dragons"
 name: "The Reign of Dragons"
 entityType: era
-blurb: "10M–2.5M years ago. Nagatayora's children dominate all six planes; elves are made by the druids; Eyachria challenges Gaea and falls."
+blurb: "10M–2.5M years ago. Nagatayora's children dominate all six planes; elves are made by the druids. Long after the reign ends, Eyachria challenges Gaea and falls."
 tags: ["history", "era", "ancient"]
 weight: standard
 atmosphere: ancient
@@ -26,6 +26,6 @@ The elves were skilled at everything they did, and quickly covered Alaria. They 
 
 ### Eyachria the Dragon Goddess: 600,000 years ago
 
-One dragon, Eyachria, was Nagatayora's favorite — the most noble, honorable, and trustworthy of the dragons, holding the respect of all of Alaria. Yet as she grew in eminence, she grew secretly jealous of Gaea's position as caretaker of the world. Over thousands of years she grew and grew, her wingspan nearly stretching the planes. Cities grew upon her back.
+Long after the reign had ended, one dragon, Eyachria, was Nagatayora's favorite — the most noble, honorable, and trustworthy of the dragons, holding the respect of all of Alaria. Yet as she grew in eminence, she grew secretly jealous of Gaea's position as caretaker of the world. Over thousands of years she grew and grew, her wingspan nearly stretching the planes. Cities grew upon her back.
 
 When she finally challenged Gaea as caretaker of Alaria, Nagatayora saw what she had done. Just as he had given life to all other dragons, he could take it away, and with crushing despair he ended Eyachria's life. She crashed to the ground, deceased. Her spine is still visible today as the collossal mountain range in the south of Aboyinzu.
