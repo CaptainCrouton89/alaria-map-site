@@ -12,7 +12,7 @@ review:
   action: keep
 relations:
   - { rel: cosmology, kind: channels, target: "2561", note: "Izzus thread surfaces in Besnoumeru's time-strangeness" }
-bannerPosition: "50% 42.0%"
+bannerPosition: "50.0% 51.1%"
 ---
 Time is the element that should not be possible, and the one that has made the most people rich. A shaper channels emotion through Izzus, the time layer of the Elemental Planes, and bends the rate at which things happen inside a small space: a moment stretched until a heartbeat's thought has ten heartbeats to finish in, a span hastened until rot races or a wound bleeds faster than the body can answer. The pocket is always local and always small. Step a foot outside it and the world keeps its ordinary pace, entirely unbothered.
 
