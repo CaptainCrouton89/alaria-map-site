@@ -6,13 +6,13 @@ blurb: "A mountainous peninsula where a slave revolt has destroyed Syvlius, the 
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/3206/banner.webp
 coordinates: [367, 355]
 zoomLevel: 2
-tags: ["island", "state", "nation"]
+tags: ["state", "nation"]
 sources: ["all_sections_formatted/Rimihuica.md#L6123"]
 review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Region overview; map-consistent island w/ 4 city-states, interior Aktarvkus range. Rich, on-theme."
+  notes: "Region overview; map-consistent peninsula w/ 4 city-states, interior Aktarvkus range. Rich, on-theme."
 relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human-sylthik" }
 ---

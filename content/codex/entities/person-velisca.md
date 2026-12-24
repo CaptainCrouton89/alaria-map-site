@@ -10,7 +10,7 @@ relations:
 ---
 Velisca is the legate Veramus trusts with the work he cannot give the army. She built the emperor's intelligence and she runs it, and when the reports out of the Slaver's Coast grew too consistent to keep ignoring, she is the one he sent south under a false name to find out how far Slavewatch had rotted. The garrison there knows an investigator passed through. They do not know it was her, and they do not know she is still listening.
 
-What she carried back was worse than corruption, which Veramus had already assumed. Tribune Volso takes bribes. That is the least of it. He has made himself the hinge the whole western trade turns on, selling passage to escaping slaves with one hand and selling the slavers warning of the inspections with the other, and the empire cannot be rid of him because every officer competent enough to replace him dies of mountain fever inside his first year. Velisca set this out for the emperor in plain words. Then she watched him understand that there was nothing he could do with it.
+What she carried back was worse than corruption, which Veramus had already assumed. Tribune Volso takes bribes. That is the least of it. He has made himself the hinge the whole western trade turns on, selling smugglers an empty pass with one hand and selling the slavers warning of the inspections with the other, and the empire cannot be rid of him because every officer competent enough to replace him dies of mountain fever inside his first year. Velisca set this out for the emperor in plain words. Then she watched him understand that there was nothing he could do with it.
 
 > I gave him the truth and he thanked me for it. That is the part nobody believes. The danger was never that I would lie to him.
 > — Velisca, recorded by an unknown hand
@@ -27,3 +27,5 @@ RECONCILIATION (plan §2/§4): Velisca IS the existing "Emperor's Spy" hook of s
 INVERT per plan §2: rule "the loyal servant is safe" → she keeps secrets that could destroy the master she's loyal to. Tension left unresolved (an election changes the math). No mystery-without-answer: the secret's content is stated in-text (the trade is looted, the emperor is powerless, Volso is unreplaceable per slavewatch.md canon).
 
 Canon: slavewatch.md (3306) — Volso sells both sides, mountain-fever replacements, the Emperor's-Spy hook; rimihuica.md:58 (Drasnian slave trade, succession crisis coming).
+
+Fact changed: Volso sells the empty passes to smugglers and does not know that escaped slaves use them too (person-kishuntar).

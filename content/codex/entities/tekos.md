@@ -9,7 +9,7 @@ zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6297"]
 relations:
   - { rel: spatial, kind: within, target: "3206" }
-  - { rel: culture, kind: inhabitedBy, target: "race-sylthik" }
+  - { rel: culture, kind: inhabitedBy, target: "race-human-sylthik" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-drasnian" }
 review:
   aiWritten: true
@@ -28,3 +28,6 @@ The city has adopted a fortress mentality. Walls are being strengthened. Slave p
 This is probably making things worse. The Drasnian slaves of Tekos have heard what happened in the north. They've heard that their kin now control the mines they once worked as property. Every execution, every public punishment, every reminder of their status feeds resentment that the Tekosi seem determined to ignore.
 
 The city-state is also dealing with increased Kuru activity from the Killing Hills. The beast-warriors have noticed Kyagos's instability and are testing boundaries. Tekos can't afford to fight a two-front conflict—slaves within, Kuru without—but they may not have a choice.
+
+<!-- author-notes -->
+- The Sylthik of Kyagos are the human ruling caste (race-human-sylthik), not the serpent-folk (race-sylthik).

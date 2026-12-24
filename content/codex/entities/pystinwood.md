@@ -14,7 +14,7 @@ The northernmost of the three eastern forests, Pystinwood marks where the Westwi
 
 #### Geography
 
-Pystinwood stretches roughly 40 miles east to west and 30 miles north to south, bounded by the West Tolkarsus river to the north, the Homdrum Hills to the west, the Steppe of Aziirn to the east, and the clearing containing the settlement of Koshasya to the south. Together with Milrar Forest and Telwood to the south, it forms a woodland belt along the steppe's western edge.
+Pystinwood stretches roughly 40 miles east to west and 30 miles north to south, bounded by the West Tolkarsus river to the north, the Homdrum Hills to the west, and the Steppe of Aziirn to the east. A wood joined to its southeastern edge holds the clearing and settlement of Koshasya. Together with Milrar Forest and Telwood to the south, it forms a woodland belt along the steppe's western edge.
 
 **The Pale Groves**: Dense stands of pystin trees, their white bark giving the forest an eerie, luminous quality even on overcast days. The undergrowth is thin (the pystins produce chemicals that inhibit competing plants), making travel through the groves surprisingly easy.
 
@@ -43,3 +43,6 @@ Continental temperate, moderated slightly by the forest cover. The Pale Groves m
 #### Why It Matters
 
 Pystinwood is a transition zone—between the Westwilds and the steppe, between forest and grassland, between the orc states to the south and the unclaimed territories to the north. Control of the forest isn't disputed because no one particularly wants to control it, but the sap trade creates connections across the region.
+
+<!-- author-notes -->
+- The map puts Koshasya east-southeast of Pystinwood, not south, in a wood joined to the forest's southeastern edge.

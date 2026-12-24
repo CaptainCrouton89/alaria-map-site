@@ -2,7 +2,7 @@
 id: "3260"
 name: "Lyoki Ingi Ingi"
 entityType: region
-blurb: "A rainforest peninsula stretching south from the Shacklands interior, where Mudzwiti goblins ride utahraptors and their long-lived kings compete to build the grandest tomb."
+blurb: "A rainforest peninsula joined to southwestern Kyagos, where Mudzwiti goblins ride utahraptors and their long-lived kings compete to build the grandest tomb."
 coordinates: [336, 384]
 zoomLevel: 3
 tags: ["jungle", "geography", "mudzwiti", "shacklands"]
@@ -15,9 +15,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent, on-theme worldbuilding (Mudzwiti goblins, utahraptor symbiosis, tomb-legacy culture). Geography matches map: isolated jungle peninsula in the South Sea, Shykasas archipelago to the west. The 8 named villages (Chikowe, Gondowe, Chriunda, Mpakati, Kadivivire, Nanda, Baswi, Matsikiti) have map text labels but no entity pins — flagged for reconciliation."
+  notes: "Coherent, on-theme worldbuilding (Mudzwiti goblins, utahraptor symbiosis, tomb-legacy culture). Geography matches map: isolated jungle peninsula in the South Sea, Shykasas archipelago to the west. The 8 named villages (Chikowe, Gondowe, Chriunda, Mpakati, Kadivivire, Nanda, Baswi, Matsikiti) are labeled on the map."
 ---
-Lyoki Ingi Ingi is a dense rainforest peninsula stretching south from the Shacklands interior. It is home to the Mudzwiti, tribal goblins who ride utahraptors and spend much of their lives preparing their own tombs. The peninsula runs approximately 150 miles from its northern end to its southern tip and averages 40-50 miles wide.
+Lyoki Ingi Ingi is a dense rainforest peninsula in the Shacklands. A neck of land about fourteen miles wide joins its northeastern corner to southwestern Kyagos. It is home to the Mudzwiti, tribal goblins who ride utahraptors and spend much of their lives preparing their own tombs. The peninsula runs about 300 miles from north to south and is about 130 miles wide across the middle.
 
 Eight major villages share it, each ruled by a tribal king. The kings live for centuries because they eat rare jungle plants, and they use the extra time to gather followers and treasure for their burials. Their tribes compete for territory and hunting grounds. The kings care more about which of them will have the grandest tomb and be remembered longest.
 
@@ -39,13 +39,13 @@ Kings can prepare for longer than anyone else. Some have ruled for three or four
 
 ### Villages
 
-Chikowe is the northernmost village and the closest to the mainland Shacklands. It deals, reluctantly, with the few outsiders who come seeking trade or passage. They are met on neutral ground at the village's northern edge and are not allowed into the village itself.
+Chikowe is the northernmost village and the closest to the neck of land that leads to Kyagos. It deals, reluctantly, with the few outsiders who come seeking trade or passage. They are met on neutral ground at the village's northern edge and are not allowed into the village itself.
 
 Gondowe is built around an ancient stone structure that was there before the Mudzwiti arrived. The villagers use it as a communal tomb for their kings, and each generation adds chambers and decorations. Nobody enters the oldest sections anymore.
 
 Chriunda is known for its raptor breeders, whose utahraptors are the most aggressive and intelligent on the peninsula. Warriors come from across Lyoki Ingi Ingi to get a Chriunda-bred mount.
 
-Mpakati, near the center of the peninsula, controls access to one of the groves where the life-extending plants grow. The king of Mpakati may be over 400 years old. He sets strict rules about who may harvest the grove and how much they may take.
+Mpakati, on the eastern side of the peninsula about halfway down, controls access to one of the groves where the life-extending plants grow. The king of Mpakati may be over 400 years old. He sets strict rules about who may harvest the grove and how much they may take.
 
 Kadivivire stands on high ground above the flood line and has never been submerged in the seasonal floods. Its people take this as a sign of divine favor. Their religious practice is unusually elaborate for the Mudzwiti and centers on height and ascension.
 
@@ -65,3 +65,16 @@ Other visitors are deeply unwelcome, because the Mudzwiti want nothing from the 
 
 <!-- author-notes -->
 The map shows forest between Baswi and the east coast. Matsikiti is the southernmost of the eight villages but stands inland, not at the tip of the peninsula.
+
+Facts changed to agree with the map: the peninsula joins southwestern Kyagos in the northeast; it is about 300 by 130 miles, where the page gave 150 by 40-50; Chikowe is about 50 miles from the neck; Mpakati is on the eastern side, and Kadivivire is the village nearest the center.
+
+Possible answers: who built the ruins in the deep jungle
+
+- The Alekroin of Shykasas. The halls are low and wide, with channels for standing water, and they suit alligator-folk four to five feet tall. The builders left when the rivers moved. The Alekroin will not admit it, because leaving was a change and they are ashamed of it.
+- Serpent-folk Sylthik (race-sylthik). The ruins have winding passages and circular chambers that follow the line a snake takes. A Sylthik priest who saw a sketch of the plan would recognize it and want the Mudzwiti removed.
+
+Possible answers: what lives past the range of the hunting parties
+
+- Early kings who ate the life-extending plants for too long. They have grown to twice a goblin's height, with bark-like skin and no speech, and they still wear their burial jewelry and the scars of the raptor bond. They attack anyone who carries grave goods. Their tombs are empty. The present kings know it, which is why nobody discusses the subject or enters the oldest part of Gondowe.
+- Stone beasts left by the builders of the ruins, carved as alligators if the Alekroin built them and as serpents if the Sylthik did. They lie around the largest building and look like ornament until someone crosses its main doorway. Then they hunt that person as far as the edge of the ruins. Each has a Deoric command written inside its mouth in titan blood, and destroying the writing stops it.
+- A great cat that copies the call of a raptor in distress and takes the riders who come to help. It learns new calls by listening, and the Mudzwiti think it learns names the same way, so they admit it exists and say no more.

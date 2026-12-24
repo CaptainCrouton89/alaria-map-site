@@ -24,7 +24,7 @@ The Jungles occupy a natural basin bounded by mountain ranges on three sides:
 - **Southeast**: The Tambrielle Mountains mark the boundary with the coastal territories
 - **Southwest**: The Cloud Mountains and Mylornir Mountains define the southern and western edges
 
-The basin drains through several river systems: the **Nuodyak River** flowing through Da Trang, the **Vorlek River** and **Siber River** running through Vystrilik and New Chimea toward the coast, the **Hekat River** draining western Qet Yemani, and the **Ellis Cozwa** winding through Eoga.
+The basin drains through several river systems: the **Nuodyak River** flowing through Da Trang, the **Vorlek River** and **Siber River** running through Vystrilik and New Chimea toward the coast, the **Hekat River** draining western Qet Yemani, and the **Ellis Gozwa** winding through Eoga.
 
 #### Climate and Terrain
 
@@ -51,3 +51,6 @@ The most sacred site in the Jungles—a series of massive waterfalls where the S
 Overland travel through the Jungles is arduous—thick undergrowth, dangerous fauna, and hostile terrain slow even experienced jungle travelers to 10-15 miles per day. The rivers serve as the primary highways, with canoe and barge traffic carrying most goods between the nations.
 
 The jungle produces valuable exports: rare hardwoods, exotic spices, medicinal plants, dyes, and jungle animal products (feathers, pelts, venoms). These flow down the rivers to coastal ports and onward to markets across Alaria.
+
+<!-- author-notes -->
+- The map spells the river Ellis Gozwa, not Ellis Cozwa.

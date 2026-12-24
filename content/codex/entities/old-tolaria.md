@@ -19,7 +19,7 @@ relations:
 ---
 Old Tolaria was the magical heart of Alaria, an empire whose people studied every tradition that existed and whose capital, Elderran, held the deepest practitioners of all of them. It is a haunted wilderness now. The Faesong bleeds through the land unchecked, the dead empire's leylines still pulse beneath ground that no longer keeps a fixed shape, and almost nothing here is what it appears to be. The whole of it came apart in a single catastrophe, and the centuries since have not begun to heal it.
 
-The catastrophe had a cause, and it was no accident of fate. The Tolarian mage-kings built the Apparatus of Severance beneath Elderran, a machine meant to pull the world's tangled magics apart into pure, separately governable forms. When they switched it on, it half succeeded, which proved worse than failing outright. What it did to the capital is told in Elderran's own account. What concerns the region is what spilled past the capital's walls and never stopped.
+The catastrophe had a cause, and it was no accident of fate. The Tolarian mage-kings built the Apparatus of Severance at the center of Elderran, a machine meant to pull the world's tangled magics apart into pure, separately governable forms. When they switched it on, it half succeeded, which proved worse than failing outright. What it did to the capital is told in Elderran's own account. What concerns the region is what spilled past the capital's walls and never stopped.
 
 Four failures shaped the land that remains. The elemental planes, partly severed from the world, left rifts where fire burns without fuel and water runs uphill. Divine channels crossed and tangled, so that clerics within a long ride of Elderran find their prayers answered by something almost, but not quite, their god. Time fractured, and pockets of the region now keep their own hour. And the Faesong, which the Apparatus had tried to compress and lock away, tore loose instead.
 
@@ -86,3 +86,5 @@ Old Tolaria is not a finished disaster. The Apparatus is still running, and the 
 Wave 5 (the leak): added "The leak and the cordon" present-state hook per decision C — dead zone does not expand; the perpetual danger is what seeps out, and the Innerrim cordon exists to catch it. Three-way tension (states/quarantine vs. scholars/study vs. smugglers/black market) is the live GM lever; funding dispute (border holds pay, interior free-rides) is unresolved by design.
 Prose backlinks (no edges authored from this file — none required this wave): Vesimar the Unsevered (`person-vesimar`), Apparatus of Severance (`artifact-apparatus-of-severance`), Tolarian mage-kings (`faction-tolarian-mage-kings`).
 Name "Vesimar" is PROVISIONAL (no Tolarian onomastics sheet exists; matched to the Tolarian register — soft liquids, -ar/-or/-ran endings). Silas may rename.
+
+Fact changed: the Apparatus stands at the center of Elderran, not beneath it (artifact-apparatus-of-severance).

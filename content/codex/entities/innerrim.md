@@ -2,7 +2,7 @@
 id: "2857"
 name: "Innerrim"
 entityType: region
-blurb: "A jungle basin in the interior of Rimihuica, walled by mountains and divided among five rival states. It also holds the ruins of Old Tolaria."
+blurb: "The interior of Rimihuica, where five rival states divide a jungle basin walled by mountains and the ruins of Old Tolaria lie to the northwest."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/2857/banner.webp
 coordinates: [276, 270]
 zoomLevel: 1
@@ -12,7 +12,7 @@ relations:
   - { rel: spatial, kind: within, target: "2453" }
   - { rel: spatial, kind: borders, target: "3014", note: "east" }
   - { rel: spatial, kind: borders, target: "2870", note: "S" }
-  - { rel: spatial, kind: borders, target: "3038", note: "E" }
+  - { rel: spatial, kind: borders, target: "3038", note: "N" }
   - { rel: spatial, kind: borders, target: "2712", note: "W" }
   - { rel: culture, kind: inhabitedBy, target: "race-lizardfolk-ixtyrann" }
   - { rel: culture, kind: inhabitedBy, target: "race-ulvsjael-ulvskyn" }
@@ -24,7 +24,7 @@ review:
 ---
 ### Geography
 
-The Innerrim is the jungle basin that fills the interior of Rimihuica. It is a lowland of dense, dark green forest with mountains on several sides, and it is also called the Godahi basin. Five states compete for territory under the canopy. The basin also holds what is left of Old Tolaria, a nation destroyed by its own magic.
+The Innerrim is the interior of Rimihuica. Its eastern part is the Godahi basin, a lowland of dense, dark green forest with mountains on several sides, where five states compete for territory under the canopy. What is left of Old Tolaria, a nation destroyed by its own magic, lies about four hundred miles northwest of the middle of the jungle.
 
 #### Boundaries and position
 
@@ -74,11 +74,11 @@ The Lodrian Hills are rolling country in the west of Old Tolaria, and few people
 
 #### Grailwood Forest
 
-The Grailwood is a smaller forest south of the Gnarwood. Before the fall it was known for the quality of its timber. The backlash joined its trees, undergrowth, and animals into a single slow mind. The trees now grow in geometric patterns, the undergrowth arranges itself in spirals, and the animals move together with uncanny coordination. People have gone in to find out whether the forest is dangerous, and none of them have come back.
+The Grailwood lies just north of Elderran, and treasure hunters pass through it on their way to the interior. Its trees are older than the fall. Many are partly awake and angry about what happened to the forest. They move their roots into footpaths overnight and close their branches on people who linger. Stone markers from before the fall still show a route toward the summit of Mount Tolaria.
 
-#### Elaphant Groves
+#### Elephant Groves
 
-These orchards once supplied fruit to the Tolarian elite, and the trees still flower and bear. Eating the fruit is unwise. People who do so report strange dreams and prophetic visions, and some have had their perception of time permanently altered. Certain mages and mystics pay high prices for it, some of them because of these effects.
+The Elephant Groves are the largest forest in the region, and the birthplace and homeland of the loxodon. An ancient elephant spirit guards them. It opens the paths for loxodon pilgrims and turns uninvited visitors around until they leave. Deep inside is the Pool of Knowledge, whose water permanently deepens a drinker's wisdom.
 
 #### Faewoods
 
@@ -94,11 +94,11 @@ See: Sakatia
 
 #### Mount Tolaria
 
-Old Tolaria took its name from this peak, which is visible from most of the region on clear days. The nation's founders held it sacred and believed that the first Tolarian mages received their gifts here. Wards older than the mage-kings protect the mountain and keep its magic fairly stable. A few hermits and refugees live in caves on its slopes to stay clear of the chaos below.
+Old Tolaria took its name from this peak, the highest point in the region. The mage-kings built their observatory and ritual citadel on the summit, where several leylines converge. The citadel was sheared away when the Apparatus failed. The summit is now a flat expanse of fused stone that throws off arcs of wild magic, and climbers hear fragments of old incantations in the air.
 
 #### Ekadriel
 
-Ekadriel is a fortified monastery built into a cliff on the eastern slope of Mount Tolaria. Its monks practiced a form of magical meditation meant to bring different magical traditions into harmony, while the mage-kings were working to separate them. When the Apparatus was switched on, the monastery's wards and the monks' practice protected it. Descendants of the original monks still live there and keep up the meditation. They occasionally offer shelter to travelers who manage to find them.
+Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and stored reagents on the climb to the citadel. Most of it has collapsed. One wing imploded when the Apparatus failed, and its entrance is pinched shut by warped stone. That wing gives off a harmonic that Faesong practitioners call "a voice trying to get out."
 
 <!-- author-notes -->
 - The page used to carry empty TODO sections titled Political Climate, What Makes It Interesting, and What Will Go Wrong. They were removed and are still unwritten. The Koilos Mountains section was also a TODO.
@@ -108,3 +108,8 @@ Ekadriel is a fortified monastery built into a cliff on the eastern slope of Mou
 - The map puts Swampdeep northwest of the Godahi basin. The Green Mountains run along its north, not east (green-mountains-3038, da-trang). The Ishnit lies farther west in Westrim. South of the Thunder Plains, Raric Bay opens onto the Sea of Selagos, formerly spelled Selegos here.
 - The map and jungles-of-godahi put New Chimea in the northeast and Vystrilik to its south on the east side of the basin. Chimea still holds the colony (chimea and rimihuica).
 - Not everyone died or fled. Some are still dying or were remade (elderran and old-tolaria), and the operators caught at the controls remain conscious (artifact-apparatus-of-severance).
+
+- The Grailwood, Elephant Groves, Mount Tolaria and Ekadriel sections described different places from their own pages. They now summarize grailwood-forest, elephant-groves, mount-tolaria and ekadriel.
+- The map puts the Grailwood north of Elderran, about 70 miles north of Mount Tolaria. It was described as northeast of the mountain.
+- The Green Mountains border the region on the north, not the east.
+- The Innerrim was described as the Godahi basin itself. The basin is its eastern part, and Old Tolaria lies about 400 miles to the northwest (old-tolaria, jungles-of-godahi).
