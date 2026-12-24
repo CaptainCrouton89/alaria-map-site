@@ -2,7 +2,7 @@
 id: "creature-pryscribe"
 name: "Pryscribe"
 entityType: creature
-blurb: "A corridor hunter that follows the stacks' vermin blooms — cracking scroll-hives, lapping ink-swarms, scavenging the dead it finds, then skittering out of reach."
+blurb: "A dog-sized silverfish that hunts the archive vermin of Zylogmus Eternus, cracking scroll-hives and lapping up ink-swarms. It scavenges the dead, then skitters away."
 tags: ["creature", "zylogmus", "scavenger", "skirmisher", "predator"]
 weight: standard
 atmosphere: dangerous
@@ -15,23 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-A pryscribe is a silverfish grown to the size of a hunting dog — flat, pale, fast, too many legs, and a flat wedge of a head it drives under things to lever them open. It runs the corridors of Zylogmus Eternus where the vermin breed, and it eats the vermin: blotcreel swarms it laps off the page, marginscroll garrisons it pries out of their hollowed rolls, and the stacks' dead it takes as it finds them, people included. It does not nest. It moves with the blooms, and a gallery that has just acquired a pryscribe is a gallery whose vermin were already out of hand.
+A pryscribe is a silverfish grown to the size of a hunting dog. It is flat, pale and fast, with too many legs and a wedge-shaped head that it drives under things to lever them open. It runs the corridors of Zylogmus Eternus where the vermin breed, and it eats the vermin. It laps blotcreel, the ink-drinking swarms, straight off the page. It pries out marginscroll, the armored mites that hollow a roll and garrison it. It also eats any dead it comes across in the stacks, people included. A pryscribe has no nest. It moves from one vermin bloom to the next, so by the time one appears in a gallery, the vermin there are already out of hand.
 
-### what it cracks
+### What it cracks
 
-The wedge-head is the whole animal's purpose. A marginscroll's fortress is built to be held against fingers and pry-bars; it is not built against a thing that slides its own skull into the seam and walks its legs apart. The pryscribe peels the roll, drinks the colony out of it, and is three galleries away before anyone smells the broken parchment. Blotcreel it simply runs through, mouth open. Foliox it leaves alone as a rule — a horned phalanx is more trouble than a meal — but a calf strayed from the herd, or an old beast gone down, it will take. And where gallowstride has dropped something off the underside into the dark, the pryscribe is content to arrive afterward and clean the floor. What it kills it leaves as an ordinary carcass, gnawed and abandoned; there is nothing strange in its wake but the wreckage of whatever it opened.
+A marginscroll colony can hold its roll against fingers and pry-bars, but the pryscribe slides its skull into the seam and walks its legs apart until the roll peels open. Then it drinks the colony out. It is three galleries away before anyone smells the broken parchment. Blotcreel are easier, and it runs through a swarm with its mouth open.
 
-### following the bloom
+It usually leaves foliox alone, because the herd closes into a ring of horns that is more trouble than the meal is worth. It will take a calf that has strayed or an old beast that has gone down. It also trails the gallowstride, a ceiling-hunter that kills by dropping its prey, and eats whatever remains it can reach. The pryscribe's own kills are left where they fell, as ordinary gnawed carcasses beside the wreckage of whatever it opened.
 
-The pryscribe is a sign before it is a threat. It tracks vermin the way a vulture tracks the dying, and its presence in a gallery means the swarms there have crossed some line. Corridors that pay attention have learned to read it: follow a hunting pryscribe and it will take you to the bloom it is working — or to the body no one reported, the carrion someone in the corridor wanted left unfound. The animal does not care which. It only knows the smell of too much small life and of fresh death, and it goes to both.
+### Following the bloom
+
+The pryscribe finds food by smell. Swarming vermin draw it, and so does fresh death. Corridors that pay attention treat a sighting as a warning that the swarms nearby have grown too large, and some send people to follow the animal while it hunts. It will lead them to the bloom it is feeding on, or to a body no one has reported. Sometimes that is a body someone in the corridor wanted left unfound.
 
 ### Hooks
 
-*Read the runner.* A corridor has gone quiet and no one will say why. A pryscribe has been seen working its galleries for a tenday — which means the vermin are winning somewhere upstream, and the thing the party was hired to find may already be in the bloom the hunter is eating its way toward.
+*Read the runner.* A corridor has gone quiet and no one will say why. A pryscribe has been seen working its galleries for a tenday, which means the vermin are winning somewhere upstream. The thing the party was hired to find may already be inside the bloom that the pryscribe is eating its way toward.
 
-*The carrion it found.* A pryscribe keeps returning to one sealed gallery no swarm has any business in. It is not the bloom drawing it back. It is a body — and the party will reach it first only if they get there before the runner finishes.
+*The carrion it found.* A pryscribe keeps returning to one sealed gallery where no swarm has any reason to be. There is a body inside, and the pryscribe is prying its way in to eat it. The party has to get there first.
 
-*Crack the lock for us.* A faction wants a marginscroll-sealed roll opened and would rather not lose fingers doing it. They propose luring a pryscribe to the roll and harvesting whatever survives the peeling. The plan works. Controlling where the hunter goes next does not.
+*Crack the lock for us.* A faction wants a roll opened that a marginscroll colony has sealed, and would rather not lose fingers doing it. They propose luring a pryscribe to the roll and collecting whatever survives the peeling. The plan works, but nobody has a way to control where the pryscribe goes next.
 
 <!-- author-notes -->
 GM answers / build log:
@@ -51,3 +53,5 @@ EDGE — culture/originatedIn → region-zylogmus-eternus (verified id; mandated
 NAME — "Pryscribe": pry (the wedge-head levering rolls open) + -scribe (the archive register; the head assigned to this creature). Head -scribe: ledger-appended in both naming-head ledgers (Batch 4 block). Slug + name grep-clean.
 
 STATBLOCK (pryscribe-dnd5e, CR 5, PB +3): Medium monstrosity, AC 15, HP 98 (13d10+26), Multiattack (Prying Bite 2d8+4 + Raking Legs 2d6+4), Bloom-Sense + Shell-Cracker traits, Skitter bonus action. Statlint target: clean.
+
+PROSE REWRITE, one detail changed: the page had the pryscribe "clean the floor" under a gallowstride's drop. creature-gallowstride says dropped prey falls away from the slab toward Malstaris, so there is no floor below to clean. It now eats whatever remains it can reach.
