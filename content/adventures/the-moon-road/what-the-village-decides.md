@@ -38,7 +38,7 @@ It is one of the players' first escapees who comes out with the bowl. Choose one
 
 ### What is true
 
-- The village has to decide what it is. In the spring that was an argument about food. Now there may be more than five hundred people here, and some of them know the names of generals.
+- The village has to decide what it is. On evening 6 that was an argument about food. Now there may be more than five hundred people here, and some of them know the names of generals.
 - [[person-mireth-aurevan|Mireth]] is coming. Salu has found the gap in the reef a mile south of the creek. She sailed from [[cold-landing]] on the night of day 122 with Mireth aboard, and she takes the boat through at first light on day 124, whatever has happened to the queen. Mireth has told a boat's crew where the village is. That breaks her own rule.
 - If the queen is dead, nobody will be living here next week who doesn't mean to fight for it every night. There is one way out, and it is open for three days.
 
@@ -135,9 +135,9 @@ It begins with Wenna. She reads what was decided last time and then, after each 
 
 ### The questions
 
-Put the first and the last to every table. Put the others if somebody raises them. If the queen is dead, there is time for the last one and one more, and each speaker gets a single sentence.
+Put the second and the last to every table. Put the first if the village had set a limit or refused newcomers, and the others if somebody raises them. If the queen is dead, there is time for the last one and one more, and each speaker gets a single sentence.
 
-1. **Do these people stay?** Ask it only if the village had set a limit. Korvath puts it, and then does what he has never done before and stands on a side himself. If the fish trap was built, or if someone has told him about Mattum, he stands on the side of yes.
+1. **Do these people stay?** Korvath puts it, and then does what he has never done before and stands on a side himself. If the fish trap was built, or if someone has told him about Mattum, he stands on the side of yes.
 2. **What do we do about Mireth?** She says what she has to say. Then the assembly decides who speaks for the village from now on. It may keep her, or send somebody with her who can say no, or take the whole matter out of her hands. She votes. She has been told that she may. She stands with whichever side is smaller.
 3. **Who may leave?** If Marrun was let go, she has written. The letter came with [[person-achtomo|Achtomo]], and it is mostly about how loud [[3278|Yava]] is. If she was not let go, there are now a dozen people asking.
 4. **Do we take up arms?** Hallum puts this if he is alive and here, or Orlum. What they say depends on evening 9. If a rising was started on the false news, there are people in this room who were in it.

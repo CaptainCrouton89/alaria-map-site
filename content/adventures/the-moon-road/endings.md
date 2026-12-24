@@ -43,7 +43,7 @@ There is no single good ending. Answer the six questions with the Road sheet in 
 - There are still slaves on the coast, and ships are still coming for them.
 - Nobody has learned how the [[creature-vexlings|Vexlings]] get a new queen.
 
-If the players ask whether they won, give them the number of names in the last column of the Road sheet and then read the names.
+If the players ask whether they won, read them the names of the people who got out.
 
 ## Six questions
 
@@ -62,7 +62,7 @@ If the players ask whether they won, give them the number of names in the last c
 | Look at | Result |
 |---|---|
 | It started on the false news | It opened the pens at [[manual-mphdxfo1-jx9ha|Paktala]] and [[manual-mphdxasg-s6po8|Penlang]] and was put down when the garrison came. Hundreds got away into the forest. The rest are back behind a higher fence. Both things are true, and the people who were there do not agree on whether it was worth it |
-| The port was warned in time and people left by boat | The dwarves of Paktala held a town for three days, and it is all that anyone on the coast is talking about |
+| The port was warned in time and people left by boat | The dwarves of Paktala held a town for most of a week, and it is all that anyone on the coast is talking about |
 | It waited | [[person-ixchanil|Ixchanil]] still has her people, and [[person-sigvar-dnyhak|Sigvar]] has his crates. The emperor fell down once. They all saw how close it was |
 | The camps refused | [[person-torven-vorekan|Torven]] and the others will choose their own day. Trømgar pays and is no longer asked. Sigvar has written to Trømgar to explain this, and he has not ruled any sheets |
 

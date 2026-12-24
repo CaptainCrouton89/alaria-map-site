@@ -252,7 +252,7 @@ Then somebody at the back says, "What small camps?"
 
 **If anyone asked Korvath about it beforehand,** he answers. Mireth told Trømgar that they live in camps, because if Trømgar knew of a village it would send sergeants. She told him so six years ago. He agreed with her, and he should have said so in this shed, and he didn't.
 
-**If nobody did,** he says nothing for too long, and Wenna asks him in front of everyone, "Did you know?" He says yes. About thirty of the people who have followed him for twenty years sit down where they are and do not vote again tonight.
+**If nobody did,** he says nothing for too long, and Wenna asks him in front of everyone, "Did you know?" He says yes. About thirty of the people who have followed him for twenty years sit down where they are and do not vote tonight.
 
 Some people are grateful to Mireth, and some are very angry. She has been making promises in their name to people with an army. Orsa Pennekan proposes that she come here herself and say it to their faces. There is no argument about that. Somebody has to carry the message, and they look at the party.
 
@@ -319,7 +319,7 @@ End on one of these, whichever your table has earned:
 
 On day 56 the party goes east. Haldir wants to know who left the boot-prints beside the dead Vexling. [Evening 7](/adventures/the-moon-road/the-hunters) begins there.
 
-The escapees may come or stay. Those who are leaving the village (Hallum and any other volunteers, Marrun, and Rissa if she was given leave) walk to Cold Landing with Ilva, if she has been trained and has not gone east with the party. Otherwise Haldir takes them. He can still keep up with a few people who know the rules. Achtomo picks them up on the night of day 66, and the party finds them in his boat, or in Wasoo.
+The escapees may come or stay. Those who are leaving the village (Hallum and any other volunteers, Marrun, and Rissa if she was given leave) walk to Cold Landing with Ilva, if she has been trained and has not gone east with the party. Otherwise Haldir takes them. He can still keep up with a few people who know the rules. Achtomo picks them up on the night of day 66, and the party finds them in his boat, or in Wasoo. If the assembly met late and they set out on day 58, he picks them up on the night of day 70.
 
 Hallum goes to Sigvar with the assembly's leave or without it. If it was without, he goes at night, and the peg he took out of the boat shed wall is in his pocket. Somebody has already put a new one in the hole.
 
