@@ -3,7 +3,7 @@ title: "Evening 5: Bread and paper"
 position: 50
 summary: "In the harbor at Hovi, a polite man on the quay trades bread for the deeds to lost mines."
 playtime: "3–4 hours, or two shorter evenings"
-visits: ["manual-mph6lst7-r196z", "manual-mph6lqvi-4a1k2", "manual-mphr471a-m34fc", "manual-mph6l3k1-799a4", "manual-mph6l6f4-zc701", "864", "884", "887", "529", "886", loc-gruvhak, person-zadrik-gradmar, person-drazvik-strugmar, person-vendmar, person-vekka-gromgar, person-orrik-torgak, person-stigga-rundgar, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar, person-aldina-corveri]
+visits: ["manual-mph6lst7-r196z", "manual-mph6lqvi-4a1k2", "manual-mphr471a-m34fc", "manual-mph6l3k1-799a4", "manual-mph6l6f4-zc701", "864", "884", "887", "886", loc-gruvhak, person-zadrik-gradmar, person-drazvik-strugmar, person-vendmar, person-vekka-gromgar, person-orrik-torgak, person-stigga-rundgar, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar, person-aldina-corveri]
 ---
 
 The camp reaches the sea and finds 2,000 other refugees already there. A polite man on the quay is buying their mine deeds with bread. The bread is baked from grain that was stolen from Ubrik's refugees in the first place, and the players can find that out.
@@ -13,7 +13,7 @@ The camp reaches the sea and finds 2,000 other refugees already there. A polite 
 | **Date** | 4 to 7 Lowlight, 3376 SD |
 | **Place** | [[manual-mph6lst7-r196z|Hovi]], the western harbor of [[864|Ubrik]] |
 | **Present** | The whole camp, [[person-zadrik-gradmar|Zadrik Gradmar]], his twelve guards, and the people of Hovi listed below |
-| **If the players remember the relief cart** | Its sacks carried the mark of [[manual-mphr471a-m34fc|Adnar]]: a black sheaf over three waves. If nobody remembers, Stigga has kept the cart's waybill, and the same mark is stamped on it |
+| **If the players remember the relief cart** | Its sacks carried the mark of [[manual-mphr471a-m34fc|Adnar]]: a black sheaf over three waves. If nobody remembers, [[person-stigga-rundgar|Stigga]] has kept the cart's waybill, and the same mark is stamped on it |
 | **If Vekka has told them about the deed** | They know why Zadrik wants "the Grømgar paper". If not, she tells them this evening |
 | **If Food is 0 or 1** | Orrik is close to selling. See his scene |
 | **If the killings are public** | People here have heard that dwarves' names were read out at Petra, and who arranged it. They are readier to listen to the players |
@@ -31,7 +31,7 @@ He is not cruel, and he does not lie. He believes that a question nobody asks do
 
 - **[[person-zadrik-gradmar|Zadrik Gradmar]]**, Strugmar's agent, is a dwarblin of about fifty, neat and quiet. He stands up when a seller sits down. He wants the deed to the Dnyrrak Cut and the council seat at home that it would earn him. "Was any word of that unclear?" "I have never paid less than the paper says. You may ask anyone." "I would rather not say. I would like you to notice that I have not said no."
 - **Ragna Skelgar**, the harbormaster, is broad and gray and walks her quay twice a day. She hates the table and cannot replace the bread. She will act the moment someone gives her a lawful reason. "I can't bake a principle. Bring me something I can write down."
-- **Strenna Ovnar**, the master baker, has flour in her eyebrows and is always angry about something small, because the large thing is too large. "I asked him where it came from. Politely. Twice. Who gets asked that and says he'd rather not?"
+- **Asla Ovnar**, the master baker, has flour in her eyebrows and is always angry about something small, because the large thing is too large. "I asked him where it came from. Politely. Twice. Who gets asked that and says he'd rather not?"
 - **Jekkra**, a harbor pilot, is a dwarblin who works for the [[887|Madero]] family. She keeps to her boat at the fishers' end of the quay. "I take ships where I'm told. I've got very good at not looking at them."
 - **Kobrik** is captain of Zadrik's guards, also a dwarblin. He is paid to look after a warehouse and has begun to dislike what he sees from its windows. "Twelve of us. I can count. So can they."
 
@@ -48,7 +48,9 @@ Hovi has a stone wall on its landward side, with one gate that is shut at dusk. 
 
 **Stigga reads the roll** in the doorway of the shed. When she has finished, an old man from under one of the boats asks whether she would mind writing down his family as well. By dark there is a line. Nobody has counted these people before.
 
-**How the harbor eats.** Zadrik owns the only flour in Hovi. People who have sold him a deed get a loaf a day for each member of the family until spring. Everyone else lives on fish, and on flatbread that Strenna makes from fish meal and sells for what it costs her. There are nine bread ovens in the town, and four are cold.
+Later that night Stigga writes to every harbor she can think of. She says that four hundred people need a home before midwinter, and she asks for an answer at Hovi. Two of these letters are answered in evening 8.
+
+**How the harbor eats.** Zadrik owns the only flour in Hovi. The wheat is ground inside his warehouse. People who have sold him a deed get a loaf a day for each member of the family until spring. Everyone else lives on fish, and on flatbread that Asla makes from fish meal and sells for what it costs her. There are nine bread ovens in the town, and four are cold.
 
 **Zadrik comes to bid them welcome.** He takes his hat off to Stigga. He says that he is sorry for their loss at Bustorp, and seems to mean it. Then he looks past her and says, "Master Torgak. I am glad you arrived safely." Orrik nods and becomes busy with a wheel. A player who looks down will see that all four of Orrik's children are wearing new boots.
 
@@ -65,7 +67,7 @@ A couple called the Stengars are selling a gallery near [[manual-mph6l6f4-zc701|
 
 He writes for some time in the book afterward. If a player asks what, he turns it around and shows them: the date, the price, the names of the children. "I write down everything I buy," he says. That is worth remembering.
 
-**His offer to the camp.** He asks the players to sit, and stands up himself. For the Grømgar paper he will pay two crowns, which is 20,000 iron, and a ship to carry the whole camp to any one harbor it chooses. He has written the contract already, and gives them a copy to take away. It is the handout at the end of this chapter.
+**His offer to the camp.** He asks the players to sit, and stands up himself. For the Grømgar paper he will pay two crowns, which is 20,000 iron or about 2,000 days' wages, and a ship to carry the whole camp to any one harbor it chooses. He has written the contract already, and gives them a copy to take away. It is the handout at the end of this chapter.
 
 He will answer these questions, if they are put to him:
 
@@ -100,7 +102,7 @@ She looks at them for a while, and does it that same day. She does not argue, an
 
 - The camp has a ship, once, to one harbor. Stigga holds the two crowns for the whole camp.
 - Vekka keeps the pin. The contract does not mention it, and Zadrik does not know that it exists. She will still lend it to anyone who goes to close the Cut.
-- Her household will not sail on that ship. It goes up to [[loc-gruvhak|Gruvhak]] with the players in evening 6 and stays there, because Vendmar has work for people who know timber. Move its card to Gruvhak then.
+- Her household will not sail on that ship. It goes up to [[loc-gruvhak|Gruvhak]] with the players in evening 6 and stays there, because [[person-vendmar|Vendmar]] has work for people who know timber. Move its card to Gruvhak then.
 - The Wardens' Table cannot be restored in this campaign.
 - Mark the deed as sold on the camp sheet.
 
@@ -115,11 +117,11 @@ The players have two days in Hovi, the 5th and the 6th. Let them go where they l
 
 **The mark.** The grain hall at Adnar paints each sack with a black sheaf over three waves. Zadrik's men scraped the paint off the outside. It had already soaked through. **On the inside of every sack the mark is still there.**
 
-**A child sees it first.** Cloth is short on the quay, and flour sacks make good coats. A small boy from the boats is wearing his inside out, because the rough side itches. One of Gruda's children stops in front of him and stares at his back. "You've got Orrik's apron on," she says. In the play on the first night, whoever was Orrik wore a flour sack from the relief cart, with the sheaf and the waves on the front. Use this on the morning of the 5th, whatever the players are doing. They can take it from there.
+**A child sees it first.** Cloth is short on the quay, and flour sacks make good coats. A small boy from the boats is wearing his inside out, because the rough side itches. One of [[person-gruda-kolvar|Gruda]]'s children stops in front of him and stares at his back. "You've got Orrik's apron on," she says. In the play on the first night, whoever was Orrik wore a flour sack from the relief cart, with the sheaf and the waves on the front. Use this on the morning of the 5th, whatever the players are doing. They can take it from there.
 
 If they do not follow it up, use any of these:
 
-- **Strenna's bakehouse.** She has kept every empty sack since she was told that he would rather not say. There are about 900 of them, folded, in the loft over the cold ovens. She has never turned one inside out, and when a player does it, she sits down on the floor. She will testify to anything they like.
+- **Asla's bakehouse.** About 900 sacks have been emptied so far, and some of them have become coats. She has kept the rest since Zadrik told her that he would rather not say where the wheat came from. There are about 700, folded, in the loft over the cold ovens. She has never turned one inside out, and when a player does it, she sits down on the floor. She will testify to anything they like.
 - **The scraping.** Any sack held up to the light has a thin patch on one side, about two hands wide. Somebody went over it with a knife.
 - **Jekkra.** Fishers say that the Madero pilot bought drinks for everybody one night last winter and cried. A year ago, on 17 Greysky, she brought a Myornic ship called the *Grey Heron* to an anchorage off the mouth of the strait. It was so full that it steered like a barn. She watched sacks go across to a Strugmar ship until morning. She saw the sheaf on them.
 
@@ -149,7 +151,7 @@ There are three ways to get the book, and players will think of others.
 **By asking him.** A player who sits down at the table, lays a turned sack on it and says nothing at all will get further than one who accuses him. He sends the guard away. He says: "I can give you three hundred sacks tonight. That would keep your people until spring. In return I would ask you not to discuss this." He is not threatening them. It is the only thing he has that he thinks they would want. The players can take the bargain, refuse it, or keep him talking until he has said too much, which will not take long. He has had nobody to tell for a year.
 
 ```gm
-If the players want the grain itself and not the proof, a night raid can take about 200 sacks. They need boats or carts, twenty or more strong backs from the camp, and something to keep the guards busy. That is enough to feed the camp to the end of the campaign. Remind them that they are standing next to the stair to the counting room.
+If the players want the grain itself and not the proof, a night raid can take about 200 sacks. They need boats or carts, twenty or more strong backs from the camp, and something to keep the guards busy. That feeds the camp for about fifty days, which is well past midwinter. Remind them that they are standing next to the stair to the counting room.
 ```
 
 ## Two thousand hungry people
@@ -168,17 +170,17 @@ This is the evening's danger. It comes at dusk on the 6th. What sets it off depe
 They fill the quay from the boats to the harbor wall. There isn't much shouting. Most of them have brought something to carry flour in, a pot or a pillowcase or a hat. In front of the warehouse six men are standing with crossbows, and there are more in the windows above. The doors behind them are open a hand's width. Every time someone moves in there, white dust drifts out through the lamplight.
 ```
 
-**What makes it dangerous.** The guards have wound their crossbows, and they are frightened. The air in the warehouse is full of flour dust, and two lamps are burning in it. Strenna sees it before anybody. Bakers know what flour does in the air when it meets a flame. "If one of those lamps goes over," she says to the nearest player, "we'll be picking up that building in Lepti."
+**What makes it dangerous.** The guards have wound their crossbows, and they are frightened. The air in the warehouse is full of flour dust from the mills, and two lamps are burning in it. Asla sees it before anybody. Bakers know what flour does in the air when it meets a flame. "If one of those lamps goes over," she says to the nearest player, "we'll be picking up that building in Lepti."
 
 **Name three people in it:** the boy in the sack coat, who is at the very front; the old man who asked to be put on Stigga's roll; and Kobrik, whose hands are shaking.
 
 Let the players act. **Two good measures are enough to stop it.** Here are some, and they will have more:
 
 - **Get the lamps out.** Somebody inside has to do it. Kobrik will, if a player tells him why. Someone small could go in by the hoist.
-- **Give the crowd somewhere else to go.** Strenna throws open the bakehouse and bangs a tray. She has enough for a mouthful each, and she calls people up by boat and by street. This happens without being asked if the players ever listened to her complain.
+- **Give the crowd somewhere else to go.** Asla throws open the bakehouse and bangs a tray. She has enough for a mouthful each, and she calls people up by boat and by street. This happens without being asked if the players ever listened to her complain.
 - **Get the bows down.** Kobrik wants to. He needs an order, or someone to stand in front of him so that he can say he had no clear shot. "Twelve men can't hold it. Twelve men can open it," works well.
 - **Count them.** Stigga walks along the front of the crowd with her pen, dividing it into tens, and asks each ten to choose a person to speak for it. It is surprisingly hard to riot after that.
-- **A line of people.** Sigrak's household links arms between the crowd and the doors, facing the crowd, without weapons. That counts as the household's help for the campaign, and as two measures.
+- **A line of people.** [[person-sigrak-nornak|Sigrak]]'s household links arms between the crowd and the doors, facing the crowd, without weapons. That counts as the household's help for the campaign, and as two measures.
 - **Zadrik opens the doors.** He will do it himself if someone he believes promises that each sack will be written down as it leaves. Stigga is someone he believes.
 - **Tell them the truth.** A player with a good voice climbs on the table, holds up the sack and reads the mark out. The crowd goes quiet. That is one measure, and it starts the reckoning. It also makes the crowd angrier, so the second measure had better be ready.
 
@@ -224,7 +226,7 @@ He answers every one. He gives the ship, the date and the price. When she asks w
 
 Zadrik has 300 sacks carried to the shed that night. He gives the players a paper, because he gives everyone a paper. He will not write a false description, so it says: *300 sacks of wheat, marked for Adnar, in return for which the receivers will not speak of the mark.* **That paper is proof.** Showing it at Adnar breaks the promise written on it, and Strugmar may then ask to be paid for the 300 sacks, which is one and a half crowns.
 
-The rest of the harbor can smell the camp's bread. If the players give some of it away, nobody asks where it came from, and everybody knows. The fishers will not lend this camp their boats. Embrik eats his share and says nothing for a day.
+The rest of the harbor can smell the camp's bread. If the players give some of it away, nobody asks where it came from, and everybody knows. The fishers will not lend this camp their boats. [[person-embrik-uldrak|Embrik]] eats his share and says nothing for a day.
 
 ### Grain stolen
 
@@ -232,29 +234,29 @@ Zadrik writes down exactly what is missing. His guards know who did it, and will
 
 ### Missed
 
-Life on the quay goes on. Zadrik still sits at his table. The sacks, the book and Jekkra will all still be here in evening 8, and so will the boy in the coat.
+Life on the quay goes on. Zadrik still sits at his table. The sacks, the book and Jekkra will all still be here in evening 8, and so will the boy in the coat. If the theft is still not proved when the camp sails for Adnar, Jekkra follows in her own boat, and the players can meet her there.
 
 ## Orrik's paper
 <!-- scene id=bread-and-paper-orrik type=social place=manual-mph6lst7-r196z tag=core must-reach=false -->
 <!-- lead to=bread-and-paper-the-ovens type=trail via="whatever he decides, he wants to eat with everyone tonight" -->
-<!-- lead to=bread-and-paper-the-sacks type=clue via="his advance was paid in flour, and his wife kept the sack" -->
+<!-- lead to=bread-and-paper-the-sacks type=clue via="part of his advance was a sack of flour, and he still has the sack" -->
 
 Play this whenever the players take an interest in the boots, or on the 7th at the latest. If the Torgaks left the camp earlier, this is where the players find them.
 
-[[person-orrik-torgak|Orrik]] promised his family's gallery at Bjerno to one of Zadrik's buyers in the summer. The boots were part of the payment. He is to sign the deed itself here, and get passage to [[886|Gravo]] in Watar for his fifty people, with work in a shipyard. He has told nobody, because he knew how they would look at him.
+[[person-orrik-torgak|Orrik]] promised his family's gallery at Bjerno to one of Zadrik's buyers in the summer. The boots were part of the payment. The rest was a sack of flour, which he gave to [[person-grenna-strundak|Grenna]] for the pot and said he had found. The empty sack is still in his cart, and the mark is on the inside. He is to sign the deed itself here, and get passage to [[886|Gravo]] in Watar for his fifty people, with work in a shipyard. He has told nobody, because he knew how they would look at him.
 
 If the players ask him kindly, he is relieved. If they shout, he shouts back. "Four pairs of boots. You want to know what I sold? I sold a hole with my dead uncle in it, and my girls have dry feet. Write *that* down." He has harmed no one. The deed is his, and it has no seat at the Table.
 
 **What could change his mind:**
 
 - **He is fed,** and so is everybody. If Food has gone to 5, half of his reason has gone.
-- **He is shown a turned sack.** He does the arithmetic aloud. "So they took our bread. Then they sold it to us. For the mine. So I've paid for my own dinner with my own..." He does not finish. He tears the promise in half, then asks whether anyone has any glue, because it might be evidence.
-- **He is offered real work.** Strenna has five iron oven doors that will not close. Ragna has cranes. A smith who is needed is a different man.
+- **He is shown a turned sack,** his own or any other. He does the arithmetic aloud. "So they took our bread. Then they sold it to us. For the mine. So I've paid for my own dinner with my own..." He does not finish. He tears the promise in half, then asks whether anyone has any glue, because it might be evidence.
+- **He is offered real work.** Asla has five iron oven doors that will not close. Ragna has cranes. A smith who is needed is a different man.
 - **He is asked to stay,** by someone who has listened to him first.
 
 One of these is enough if Food is at 2 or more when the players talk to him. Otherwise it takes two.
 
-**If he sells,** his household sails for Gravo on the 7th. It is a friendly parting. He gives the players an iron hinge he made for them and tells them that it is a bad one, he was in a hurry. Move the card to Gravo. His household is safe there. If the theft has been proved, Zadrik cannot buy anything, and Orrik stays, complaining about the price of principles.
+**If he sells,** his household sails for Gravo on the 7th. It is a friendly parting. He gives the players an iron hinge he made for them and tells them that it is a bad one, he was in a hurry. Move the card to Gravo. His household is safe there. If the theft has been proved, Zadrik cannot buy anything, and Orrik stays, and complains about the money he has lost.
 
 ## Every oven lit
 <!-- scene id=bread-and-paper-the-ovens type=social place=manual-mph6lst7-r196z tag=core must-reach=false -->
@@ -264,7 +266,7 @@ One of these is enough if Food is at 2 or more when the players talk to him. Oth
 
 - **Proved:** it is everyone's.
 - **Silence, or stolen:** some of the camp's sacks have found their way to the bakehouse. Nobody says whose idea it was. It was Grenna's.
-- **Missed:** Zadrik owes Strenna a year's wages. She has been to see him and taken all of it, in flour.
+- **Missed:** Zadrik owes Asla a year's wages. She has been to see him and taken all of it, in flour.
 
 ```read-aloud
 The cold ovens smoke at first, and everyone in the lane coughs and nobody leaves. Then the first door opens. The light falls out across the snow, and the loaves come after it, on a long wooden shovel, and somebody begins to clap.
@@ -272,7 +274,7 @@ The cold ovens smoke at first, and everyone in the lane coughs and nobody leaves
 
 There are no trays, so Gruda's children run the bread to the boats inside their coats. All 31 are in it. They have worked out a system with chalk marks on the hulls, and an argument about whether the runner is allowed to eat the crust. They have ruled that the runner is. The boy in the sack coat is running with them by the end.
 
-Give each player somebody to sit with: Strenna, who is asleep upright; Brannek, who has mended two of the oven doors and would like them admired; the old man from the boats, who asks to see his name on the roll again; or Jekkra, on the edge of the light, who can be asked to come closer.
+Give each player somebody to sit with: Asla, who is asleep upright; [[person-brannek-skardak|Brannek]], who has mended two of the oven doors and would like them admired; the old man from the boats, who asks to see his name on the roll again; or Jekkra, on the edge of the light, who can be asked to come closer.
 
 **The message.** While they are eating, an ore cart comes in from [[manual-mph6lqvi-4a1k2|Rotkola]]. The driver has a note for "Grømgar's girl". It is written in pencil on the back of a shift list.
 

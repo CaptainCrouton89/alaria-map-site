@@ -12,19 +12,21 @@ Play this chapter if most of the camp chose [[loc-gruvhak|Gruvhak]] in [evening 
 
 [[person-vendmar|Vendmar]] has 300 people, houses for 1,400 and a wall that he can barely man. He wants the camp badly, and he will not hide what is wrong with the place.
 
-The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is about ninety strong, and Bustorp is 36 miles from here. It is moving toward the largest group of people it can get at. [[manual-mph6lst7-r196z|Hovi]] has more people, all behind one stone wall. Gruvhak has a wall too, but it also has a hole in it.
+The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is about ninety strong, and Bustorp is 36 miles from here. It is coming over the mountains from the north, toward the largest group of people it can get at. [[manual-mph6lst7-r196z|Hovi]] has more people, all behind one stone wall. Gruvhak has a wall too, but it also has a hole in it.
+
+**The ground.** The front gate is at the bottom of the street. Two ways meet outside it: the road south to Rotkola, and a cart track that climbs north to a pass over the mountain. The pack comes by the track and leaves by it, so the Rotkola road stays clear on midwinter night.
 
 **The Long Drift** is an old gallery that runs north out of the mine and opens on the far side of the mountain. Vendmar's grandfather had it boarded up at this end, behind the lower stables. The houses the camp will be living in are next to those stables.
 
-**The people here** are the ones from [evening 6](/adventures/four-hundred-at-low-ford/the-shaft-head): Vendmar; Hodrak, captain of 24 guards, who has a silver filling and is afraid of it; Brekka the miner; and Ulla Dulmar the lamp-keeper, whose husband was killed over a filling.
+**The people here** are the ones from [evening 6](/adventures/four-hundred-at-low-ford/the-shaft-head): Vendmar; Hodrak, captain of 24 guards, who has a silver filling and is afraid of it; Yrsa the miner; and Ulla Dulmar the lamp-keeper, whose husband was killed over a filling.
 
 ## Evening 9: The empty houses
 
 | | |
 |---|---|
-| **Date** | 8 to 12 Deepcold, 3376 SD. The walk from Hovi takes four days in snow |
+| **Date** | 7 to 12 Deepcold, 3376 SD. The walk from Hovi takes four days in snow. A camp with handcart runners arrives on the 6th |
 | **Place** | Gruvhak |
-| **Present** | The households that came, Vendmar, Hodrak, Brekka, Ulla |
+| **Present** | The households that came, Vendmar, Hodrak, Yrsa, Ulla |
 | **If the nail test is law here** | A nail hangs on a string at the gate. Everyone who comes in is tested, and the guards take it first |
 | **If it is not** | Hodrak still looks into every mouth. The camp will not agree to live here until this is settled. See the bargain |
 | **If the Table sits again** | Vekka is met at the gate as warden of the Cut. The bargain can be written down as law |
@@ -40,12 +42,12 @@ The pack that took [[manual-mph6lkdy-1aurb|Bustorp]] has left the town. It is ab
 The street goes up the hill in the snow, with forty stone houses on each side. Every door is shut and there is no smoke. Somebody has swept all the steps. Miners are standing about by the wall with brooms in their hands, looking as if they had just happened to be there.
 ```
 
-**Choosing houses.** Vendmar hands Stigga a ring of 200 keys, and tells her that he does not know which is which. Let every household choose, and ask each player to choose one house too. Give them one detail each to find inside: a height chart on a doorpost that stops at a child of nine; a table laid for five; a very good stove; a cat, which is not leaving.
+**Choosing houses.** Vendmar hands [[person-stigga-rundgar|Stigga]] a ring of 200 keys, and tells her that he does not know which is which. Let every household choose, and ask each player to choose one house too. Give them one detail each to find inside: a height chart on a doorpost that stops at a child of nine; a table laid for five; a very good stove; a cat, which is not leaving.
 
-- **Brannek** ignores the houses and goes to look at the wall. He is back in ten minutes. "Who built this?" Vendmar says that he did. "Right," says Brannek. "Well. It's a start."
-- **Gruda** wants the old lamp-house, because it has one large room, two doors and a stove. "Thirty-one. Good." The miners keep finding reasons to walk past the window. Most of them have not heard children for years.
+- **[[person-brannek-skardak|Brannek]]** ignores the houses and goes to look at the wall. He is back in ten minutes. "Who built this?" Vendmar says that he did. "Right," says Brannek. "Well. It's a start."
+- **[[person-gruda-kolvar|Gruda]]** wants the old lamp-house, because it has one large room, two doors and a stove. "Thirty-one. Good." The miners keep finding reasons to walk past the window. Most of them have not heard children for years.
 - **Ketta** will not go near the lower stables. She says that the wall there is breathing. It is only cold air coming through old boards, but she is right that it should not be. She feels no silver there, not yet.
-- **Embrik** goes to the lamp-house store, and asks Ulla whether he may see Eydis Varnak's box. He stays a long time.
+- **[[person-embrik-uldrak|Embrik]]** goes to the lamp-house store, and asks Ulla whether he may see Eydis Varnak's box. He stays a long time.
 
 ### The bargain
 <!-- scene id=gruvhak-the-bargain type=social place=loc-gruvhak tag=core must-reach=false -->
@@ -55,12 +57,12 @@ They meet in the washhouse, with all the leaders and as many miners as can get i
 
 | Question | Vendmar begins with | What he can be brought to |
 |---|---|---|
-| **Who stands on the wall?** | Every adult, one night in four | One night in six, if Sigrak's household takes the gate. Sigrak wants somebody other than Hodrak giving orders there |
+| **Who stands on the wall?** | Every adult, one night in four | One night in six, if [[person-sigrak-nornak|Sigrak]]'s household takes the gate. Sigrak wants somebody other than Hodrak giving orders there |
 | **Who goes underground?** | Anyone over twelve, as he did | Nobody under sixteen. Gruda will not discuss a lower number. She just waits |
 | **Who may ask for the nail?** | If it is law already, anyone. If not, "that's Hodrak's business" | Anyone, at any time, and whoever asks takes it first |
-| **What do they own?** | The houses, for as long as they work | The houses, outright. For Grenna, a worked-out gallery that is warm all year, with a deed of its own |
+| **What do they own?** | The houses, for as long as they work | The houses, outright. For [[person-grenna-strundak|Grenna]], a worked-out gallery that is warm all year, with a deed of its own |
 
-**If the nail test is not law,** the camp will not stay without it. Everything needed to win it is still here: the nine boxes, two of which rattle; Embrik; Brekka, if she is alive and came back with the players; and Ulla, who has been waiting for somebody to start. Use the scenes from evening 6. Vendmar is readier now, because 300 people are not enough and he knows it.
+**If the nail test is not law,** the camp will not stay without it. Everything needed to win it is still here: the nine boxes, two of which rattle; Embrik; Yrsa, if she is alive and came back with the players; and Ulla, who has been waiting for somebody to start. Use the scenes from evening 6. Vendmar is readier now, because 300 people are not enough and he knows it.
 
 **If the Table does not sit** and Vekka still has the deed, they can settle it tonight. She asks him for the same thing as before, that he should read out the nine names in public. He may do it, now that some of the people in the room are going to be his neighbors.
 
@@ -85,7 +87,7 @@ Play the camp turn, the last of the campaign. If the players choose Scout, tell 
 | **When** | The vote is at noon, the pack comes at dusk, and it draws off at dawn |
 | **If the Cut is closed** | The pack has one full flask. It comes to eat |
 | **If the Cut is open** | It has about a dozen. It tries to take people alive, and it will come back in spring |
-| **If Aldina serves the camp** | She can hold one place by herself with fire. That counts as one more preparation |
+| **If [[person-aldina-corveri|Aldina]] serves the camp** | She can hold one place by herself with fire. That counts as one more preparation |
 | **If the camp has a signal horn** | The pack is seen an hour earlier. The players get one more preparation |
 
 ### The vote
@@ -97,8 +99,8 @@ Each household still travelling has one vote, and more than half carries it. If 
 | Leader | Leans | What moves them |
 |---|---|---|
 | **Stigga** (Rundgar) | Yes | Everyone in one street. She has already numbered the houses |
-| **Vekka** (Grømgar) | Yes | It is Ubrik, and it is on the way home |
-| **Orrik** (Torgak) | No | He did not walk all this way to live beside a mine. Yes, if the smithy is his and his share in the vein is written down |
+| **Vekka** (Grømgar) | Yes | It is [[864|Ubrik]], and it is on the way home |
+| **[[person-orrik-torgak|Orrik]]** (Torgak) | No | He did not walk all this way to live beside a mine. Yes, if the smithy is his and his share in the vein is written down |
 | **Brannek** (Skardak) | Yes | Have you *seen* that wall? |
 | **Grenna** (Strundak) | Yes, if she has the deed to her gallery | No, without it |
 | **Embrik** (Uldrak) | Only if the nail test is law | It helps if Vendmar has said the two names to his face |
@@ -109,7 +111,7 @@ Orrik votes no if the camp left Hovi hungry, unless a player has made it up to h
 
 **If the vote fails,** any household that voted yes may still accept for itself. The rest will leave when the weather allows. Nobody is leaving today.
 
-While Stigga is turning over the last cards, a guard comes in from the wall. There are people on the road below, he says, a lot of them, standing still. They are in work clothes. They are waiting for it to get dark.
+While Stigga is turning over the last cards, a guard comes in from the wall. There are people up on the pass, he says, a lot of them, standing still in the snow. They are in work clothes. They are waiting for it to get dark.
 
 ### Three hours of light
 <!-- scene id=gruvhak-the-preparations type=encounter place=loc-gruvhak tag=core must-reach=false -->
@@ -129,7 +131,7 @@ Vendmar looks at Vekka, and Vekka looks at the players. Tell them what the pack 
 | **Nobody stands alone.** Everyone on the wall is in pairs, and each pair can see another | They pull single guards off the wall |
 | **A light on the far hillside.** Lamps, a bell, and two fast people with a sledge | It draws off a third of them for half the night |
 
-**Finding the Long Drift.** The players may not know about it. Any of these will tell them: Ketta, who says that the wall is worse now, and it is a different kind of cold; the draft through the boards; a very old miner named Dvalmar, who used to court somebody by way of it; or the drawing from Rusala. **If they have the drawing,** it shows the one place where three props hold up the whole roof. Blocking the drift then takes ten minutes, and does not use up a preparation. Without it they can still do it. It takes longer and is noisier.
+**Finding the Long Drift.** The players may not know about it. Any of these will tell them: Ketta, who says that the wall is worse now, and it is a different kind of cold; the draft through the boards; a very old miner named Rolvik, who used to court somebody by way of it; or the drawing from Rusala. **If they have the drawing,** it shows the one place where three props hold up the whole roof. Blocking the drift then takes ten minutes, and does not use up a preparation. Without it they can still do it. It takes longer and is noisier.
 
 If nobody finds it, that is all right. It gets found tonight.
 
@@ -141,12 +143,12 @@ If nobody finds it, that is all right. It gets found tonight.
 <!-- lead to=gruvhak-the-lamps type=temporal via="toward morning they stop, all at once" -->
 
 ```read-aloud
-They come up the road without hurrying. You can hear their boots. Some of them are carrying picks over their shoulders, the way people do at the end of a shift. When they are close enough for the light to reach them, every face has the same bright mouth.
+They come down the track from the pass without hurrying. You can hear their boots. Some of them are carrying picks over their shoulders, the way people do at the end of a shift. When they are close enough for the light to reach them, every face has the same bright mouth.
 ```
 
 Play three moments. At each, ask whether the players prepared for it. **If they did, let the preparation work, and ask who is there to see it. If they did not, describe the trouble and ask what they do now.**
 
-**1. The gate and the wall.** Forty of them set a pit prop against the front gate and swing it, in time, like a crew. Others throw ropes over the ore carts. With slag, the ropes burn. Without it, a dozen are over the wall, and the fight is in the street. People can fall back uphill, one house at a time. Barred stone doors hold for a while.
+**1. The gate and the wall.** Forty of them set a pit prop against the front gate and swing it, all together, as a mine crew would. Others throw ropes over the ore carts. With slag, the ropes burn. Without it, a dozen are over the wall, and the fight is in the street. People can fall back uphill, one house at a time. Barred stone doors hold for a while.
 
 **2. The yard.** With two gates, the front one is allowed to give way.
 
@@ -172,11 +174,11 @@ In the morning the warden's chain is in the ashes. If she wants it, it is hers. 
 
 ### Hodrak at the low gate
 <!-- scene id=gruvhak-hodrak type=encounter place=loc-gruvhak tag=core must-reach=false -->
-<!-- lead to=gruvhak-the-lamps type=trail via="what happens to him decides what kind of place this will be" -->
+<!-- lead to=gruvhak-the-lamps type=trail via="everyone in the street has seen what the nail showed" -->
 
 **Before dark,** make sure that the players see this. Hodrak has set the watches in pairs, all but one. He has taken the low gate alone. He always does. If they ask, he says that he can't spare anybody. The truth is that he does not want anyone standing close to him if there is trouble, because they might see his mouth.
 
-The players can prevent what comes next. They can stay with him, send somebody, order him into a pair, or tell him that they know. If the watch was set in pairs as a preparation, Brekka is with him, over his protests.
+The players can prevent what comes next. They can stay with him, send somebody, order him into a pair, or tell him that they know. If the watch was set in pairs as a preparation, Yrsa is with him, over his protests. If she is not at Gruvhak, it is another miner.
 
 **During the night** the lamp at the low gate goes out.
 
@@ -201,7 +203,7 @@ If the players once used his secret as a threat, he does not call for them. He t
 <!-- scene id=gruvhak-the-lamps type=social place=loc-gruvhak tag=core must-reach=false -->
 <!-- lead to=newlight type=trail via="the snow stops, and the year is nearly over" -->
 
-A little before dawn the silvertongues that are left stop what they are doing. They turn around, all together, and walk down the road. Nobody cheers. Everyone listens to the boots until they cannot hear them any longer.
+A little before dawn the silvertongues that are left stop what they are doing. They turn around, all together, and walk back up the track. They go over the pass to the north, the way they came. Nobody cheers. Everyone listens to the boots until they cannot hear them any longer.
 
 **The ashes.** The silver does not burn. Before anyone goes to bed it must be raked into iron boxes, by people who take turns and do not look at it for long. Vendmar takes the first turn. These boxes have no names on them. Vekka thinks that they ought to, and she and Stigga sit down to work out who was from Lohva.
 
@@ -216,7 +218,7 @@ Settle these before you stop:
 - **The vote.** If it failed at noon, any leader may change their mind. If it passed, somebody asks Stigga whether she would like to alter the heading of the roll. It still says *Low Ford*.
 - **The low gate.** Somebody has to be captain of it now. If Hodrak lived, he asks to be an ordinary guard. Vendmar asks Sigrak. Sigrak says that he once shut a gate on fourteen people, and Vendmar ought to know that first. Vendmar says, "I know about nine. Sit down."
 - **Embrik and Vendmar.** If Vendmar has not told him about Eydis Varnak yet, he does it now. Embrik does not forgive him. He does ask who looks after people's teeth here.
-- **The Long Drift.** If it is still open, Brannek would like a word with the roof.
+- **The Long Drift.** If it is still open, Brannek wants to bring the roof down today.
 - **What the pack will do.** If the Cut is closed, it can never be larger than it was tonight. If the Cut is open, it will fill its flasks and come back, to a wall that will be a good deal better by then.
 
 If the street burned, the camp has lost its houses on the day it was given them. There are 200 keys on the ring, and the other side of the hill was not touched.
@@ -224,4 +226,4 @@ If the street burned, the camp has lost its houses on the day it was given them.
 Mark where the eight cards lie and go on to [Newlight](/adventures/four-hundred-at-low-ford/newlight).
 
 <!-- author-notes -->
-Made up here and provisional: Dvalmar, the eighty houses on the street and 200 keys, the terms of the bargain, the brass pin (from evening 1), Vendmar's nine years at the Table with Vekka's father, and what becomes of Hodrak.
+Made up here and provisional: Rolvik, the eighty houses on the street and 200 keys, the terms of the bargain, the brass pin (from evening 1), Vendmar's nine years at the Table with Vekka's father, and what becomes of Hodrak.
