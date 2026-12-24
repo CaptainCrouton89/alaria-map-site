@@ -12,7 +12,7 @@ relations:
   - { rel: polity, kind: rivalOf, target: "3733", note: "wants the western approach, which the Marrovini control" }
   - { rel: possession, kind: guards, target: "3767", note: "controls the approaches to the Spire" }
 ---
-The Valdrossi rule Kokotintin, the wealthiest city in the Free Isles, and they are the strongest of the four families that swore the Blood Pact. They collect a tariff from every ship that docks in the city and a percentage of every bet at its Grand Coliseum. They license the expeditions into Sunshine Meadows and guard the approaches to the Spire of Ascension. They also own the debts of many of the people who row, carry and fight in Kokotintin. Don Emilio Valdrossi is their patrón, the head of the family.
+The Valdrossi rule Kokotintin, the wealthiest city in the Free Isles, and they are the strongest of the four families that swore the Blood Pact. They collect a tariff from every ship that docks in the city and a percentage of every bet at its Grand Coliseum. They license the expeditions into [[3768|Sunshine Meadows]] and guard the approaches to the Spire of Ascension. They also own the debts of many of the people who row, carry and fight in Kokotintin. Don Emilio Valdrossi is their patrón, the head of the family.
 
 ### How they took the city
 
