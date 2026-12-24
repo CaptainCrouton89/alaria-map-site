@@ -3,7 +3,7 @@ title: "Evening 3: Gray skin"
 position: 30
 summary: "A man goes missing at the edge of the forest, and the players follow him to a pay-house and a hearing."
 playtime: "One evening of 3–4 hours"
-visits: ["goza", "loc-the-cleared-mile", "457", "458", "477", "864", "loc-low-ford", person-oxwen-amberyskos, person-aldina-corveri, person-nekwen-tavoryx, person-zephryx-sandelyx, person-stigga-rundgar, person-embrik-uldrak, person-brannek-skardak, person-sigrak-nornak, person-grenna-strundak, person-orrik-torgak, person-gruda-kolvar, race-ghoul, race-dwarf-uline]
+visits: ["goza", "loc-the-cleared-mile", "457", "458", "864", "loc-low-ford", person-oxwen-amberyskos, person-aldina-corveri, person-nekwen-tavoryx, person-zephryx-sandelyx, person-embrik-uldrak, person-brannek-skardak, person-orrik-torgak, person-gruda-kolvar, race-ghoul]
 ---
 
 Somebody has been killing refugees and selling their skin to the republic as proof of dead ghouls. This evening the players get a witness back, find the evidence, and ask the government that paid for it what it will do.
@@ -48,7 +48,7 @@ Embrik has already solved the next part. He walks the players to the trees and p
 
 The trail of teeth leads south into the woods for about four miles. Three people walked beside him.
 
-**The choice.** While they are looking at the tooth, [[person-nekwen-tavoryx|Nekwen]] comes with news he thought would be good. The committees on roads and on health are both sitting in Petra on the 17th, together, for the first time since the spring. A petitioner has to be there in person, and he will write any of them a pass. A timber raft leaves in an hour. By road it is two days on foot.
+**The choice.** While they are looking at the tooth, [[person-nekwen-tavoryx|Nekwen]] comes with news he thought would be good. The committees on roads and on health are both sitting in Petra on the 17th, together, for the first time since the spring. A petitioner has to be there in person. Nekwen reasons that the council cannot decide anything if it never hears from them, so he will write a pass for any dwarf who goes. A timber raft leaves in an hour. By road it is two days on foot.
 
 There is time to look for Bekkar first and still walk to Petra. Say so if the players ask Nekwen, who has done the sum. They may also split up. If they all take the raft, Sigrak goes after Bekkar with a dozen of Nornak and does the best he can.
 
@@ -260,7 +260,7 @@ Then there is supper. Start it with [[person-gruda-kolvar|Gruda's]] children. Th
 
 Now play the camp turn.
 
-If the players choose Scout, answer truthfully about the woods. There are ghouls along the stream at night. There are none on the ridge. Something in there buries people.
+If the players choose Scout, answer truthfully about the woods. There are ghouls along the stream at night, and few on the ridge. Something in there buries people.
 
 ## Handout: a page from the pay-book
 

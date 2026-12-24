@@ -3,7 +3,7 @@ title: "Evening 2: The gate at Goza"
 position: 20
 summary: "The whole camp reaches a border gate that is closed to it."
 playtime: "One evening of 3–4 hours"
-visits: ["goza", "loc-the-cleared-mile", "457", "458", "460", "864", "529", loc-low-ford, person-nekwen-tavoryx, person-zephryx-sandelyx, person-aldina-corveri, person-stigga-rundgar, person-brannek-skardak, person-embrik-uldrak, person-sigrak-nornak, person-orrik-torgak, person-gruda-kolvar, person-grenna-strundak, faction-aldriktch-trade-alliance, race-dwarf-uline, race-ghoul]
+visits: ["goza", "loc-the-cleared-mile", "457", "458", "460", "864", "529", loc-low-ford, person-nekwen-tavoryx, person-zephryx-sandelyx, person-aldina-corveri, person-stigga-rundgar, person-brannek-skardak, person-embrik-uldrak, person-sigrak-nornak, person-orrik-torgak, person-gruda-kolvar, person-grenna-strundak, faction-aldriktch-trade-alliance, race-ghoul]
 ---
 
 The camp has walked thirteen miles from [[loc-low-ford|Low Ford]], with a night in the empty huts on [[loc-the-cleared-mile|the Cleared Mile]], and [[goza|Goza]] will not let it in. The players have to find a way through the border, or a place to sleep in front of it.

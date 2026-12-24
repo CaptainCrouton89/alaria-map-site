@@ -3,7 +3,7 @@ title: "Evenings 9 and 10: Midwinter at Goza"
 position: 90
 summary: "The camp asks Bestacia for land of its own beside the forest road."
 playtime: "Two evenings of 3–4 hours"
-visits: ["loc-the-cleared-mile", "goza", "457", "458", "864", "manual-mph6lkdy-1aurb", person-nekwen-tavoryx, person-oxwen-amberyskos, person-stigga-rundgar, person-vekka-gromgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-embrik-uldrak, person-sigrak-nornak, person-gruda-kolvar, creature-silvertongue, race-ghoul]
+visits: ["loc-the-cleared-mile", "goza", "457", "458", "864", "manual-mph6lkdy-1aurb", person-nekwen-tavoryx, person-oxwen-amberyskos, person-stigga-rundgar, person-vekka-gromgar, person-orrik-torgak, person-brannek-skardak, person-grenna-strundak, person-sigrak-nornak, person-gruda-kolvar, creature-silvertongue, race-ghoul]
 ---
 
 Play this chapter if most of the camp chose [[loc-the-cleared-mile|the Cleared Mile]] in [evening 8](/adventures/four-hundred-at-low-ford/where-to). Evening 9 is the arrival and the bargain. Evening 10 is the vote, the attack that night, and the midwinter feast. Only the households that came are here. If a scene names someone who stayed elsewhere, give the part to anyone who is present.
@@ -27,7 +27,7 @@ People who matter here:
 
 | | |
 |---|---|
-| **Date** | 8 Deepcold, 3376 SD. If snow held the camp up, 9 Deepcold |
+| **Date** | 9 Deepcold, 3376 SD. If the camp has handcart runners, 8 Deepcold |
 | **Place** | The Cleared Mile |
 | **Present** | The households that came, those that waited at Goza, Nekwen, a secretary from [[458|Petra]], Sweeper, and Zephryx if she came with the camp |
 | **If the killings are public** | The clause about silence is not in the grant |

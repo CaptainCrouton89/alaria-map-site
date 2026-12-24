@@ -3,7 +3,7 @@ title: "Evening 4: The southern woods"
 position: 40
 summary: "The camp crosses thirty-seven miles of wooded hills without a road, in the first cold of the year."
 playtime: "One evening of 3–4 hours"
-visits: ["goza", "loc-the-cleared-mile", "457", "864", "manual-mph6lst7-r196z", "loc-low-ford", race-ghoul, race-dwarf-uline, event-the-ghoul-forge, person-stigga-rundgar, person-grenna-strundak, person-brannek-skardak, person-orrik-torgak, person-embrik-uldrak, person-sigrak-nornak, person-vekka-gromgar, person-gruda-kolvar, person-aldina-corveri, person-nekwen-tavoryx]
+visits: ["goza", "864", "manual-mph6lst7-r196z", race-ghoul, event-the-ghoul-forge, person-stigga-rundgar, person-grenna-strundak, person-brannek-skardak, person-orrik-torgak, person-sigrak-nornak, person-vekka-gromgar, person-gruda-kolvar, person-aldina-corveri, person-nekwen-tavoryx]
 ---
 
 Bread and ships are at [[manual-mph6lst7-r196z|Hovi]], on the far side of the hills. The camp walks there through woods where [[race-ghoul|ghouls]] live, and one of the ghouls comes to talk.
