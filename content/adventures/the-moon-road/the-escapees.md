@@ -181,3 +181,27 @@ She is in this group only if the party went to Penlang for her.
 - **Skill:** Ship's caulker. He knows the ships of the slave trade from the inside.
 - **Wants:** To know why [[person-torven-vorekan|Torven]] asked him twice before and both times sent someone else.
 - **Will not:** Be the last one out.
+
+### Hedda Correkan, 70, fourth group
+
+- **Skill:** Laundress. She knows everybody's business and remembers it kindly.
+- **Wants:** To be useful to the last.
+- **Will not:** Be carried while somebody younger is limping.
+
+### Tollum Fennekan, 38, fourth group
+
+- **Skill:** Cane-cutter. He can keep walking after everyone else has stopped.
+- **Wants:** To find out what he likes.
+- **Will not:** Hurry a child.
+
+### Belda Ostrekan, 26, fourth group
+
+- **Skill:** Cook's help. She lies beautifully to people in uniform.
+- **Wants:** To run a kitchen with a door she can close.
+- **Will not:** Apologize.
+
+### Stennum Kellekan, 51, fourth group
+
+- **Skill:** Cooper. He is strong and patient, and good with a lever.
+- **Wants:** To see his two sons, who went out with the third group.
+- **Will not:** Speak about his wife.
