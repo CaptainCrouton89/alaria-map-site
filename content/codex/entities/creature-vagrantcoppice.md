@@ -60,3 +60,9 @@ NAME: "vagrantcoppice" = vagrant (wandering, no fixed ground) + coppice (a worke
 Changed fact: the highland it climbs is the Wurn Mountains, on the same continent as Plenjorn. The page used to name the Steadfast Mountains, which are 3,374.8 miles away on another continent.
 
 Changed fact: the wood is a strip a quarter-mile wide and four miles long that moves lengthwise, which is a square mile and leaves a wake a quarter-mile wide. The page gave a square mile in one place and a quarter-mile across in another.
+
+Possible answers: What does the bard get from two days inside the wood?
+
+The bard learns to hear where the roots have found water, and so can tell which way the wood will turn next. That gives the people in its path time to move their herds, or to choose where to burn it.
+
+A phrase of the chord lodges in the bard's own song. When the bard sings on the road out, the phrase slips loose and becomes a wayrefrain, which follows the party.

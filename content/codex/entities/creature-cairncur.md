@@ -25,7 +25,7 @@ They are not undead and they raise nothing; they only clean. A lone cairncur is 
 
 *Read the curs.* A relief column climbing to reinforce a held pass crests a ridge to find the slope below boiling with cairncurs and no living thing standing. The garrison they came to save is already the offering. Whether anyone up there is wounded rather than dead is a question the curs are answering as the column watches, and the captain has minutes to decide whether to charge in or fall back and report.
 
-*The field that should be clean.* Cairncurs have gathered and will not disperse on a stretch of empty upland where no battle was fought and no body lies, waiting on dead that have not yet been made. Someone means to make them there, and the beasts smell the plan before the killers have arrived.
+*The field that should be clean.* Cairncurs have gathered and will not disperse on a stretch of empty upland where no battle was fought and no body lies in sight. They keep going back to a heap of loose stone that someone piled there in the last few days. A relief column is due to cross the upland before dark, and it will have to stop there or go around.
 
 <!-- author-notes -->
 GM answers:
@@ -43,3 +43,10 @@ STATBLOCK — cairncur-dnd5e-standard, CR 2, skirmisher. SRD analog: a jackal/hy
 NAME — "Cairncur" = cairn (the highland stone grave-marker / the stone it crunches the dead to) + cur (a lean scavenging mongrel — keeps the jackal-like register of the original beast while dropping the now-saturated "-jack" head). RENAMED from "Cairnjack" in Wave-1 rework (concept, CR 2, skirmisher role, and createdBy daemon-tareki edge all unchanged — name only). grep-collision-checked clean on name AND concept; plain compound in house register; no reserved naming head.
 
 - Cairncurs prefer the battle-dead and also eat any large carcass (creature-quernmaw). The page had them coming only to battle-dead.
+- Changed fact: the curs on the empty upland smell something under a heap of stone. The page had them smelling a plan, but Carrion Sense finds only the dead and dying.
+
+Possible answers: What is under the stones?
+
+Slaughtered pack oxen. The killers buried them there to draw the curs, because the captain of a relief column will stop to look for bodies where cairncurs gather. They are waiting above the slope to attack the column when it does.
+
+A wounded scout from the relief column. The enemy left him for dead and piled stones over him. He knows who is waiting for the column and where, and the party has to get him out before the curs dig through to him.

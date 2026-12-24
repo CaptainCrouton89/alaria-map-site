@@ -55,7 +55,7 @@ In exchange, Zor survives. Whether the dragon actively protects them or merely r
 ### Moral Complexity
 Ezra Olkanis defies simple categorization.
 
-She allowed the Riin to destroy themselves, or become something else, depending on interpretation, and now guards the territory they became. She maintains a pact with Zor that costs the city little but binds them absolutely. She kills those who disturb the interior, but she has never attacked Zor itself, not once in eight hundred years.
+She allowed the Riin to destroy themselves, or become something else, depending on interpretation, and now guards the territory they became. She maintains a pact with Zor that costs the city little but binds them absolutely. Those who disturb the interior tend to vanish, but she has never attacked Zor itself, not once in eight hundred years.
 
 Those who have spoken with her describe contradictions. She expresses something like grief when discussing the Riin, but refuses to say she could have stopped them. She hoards knowledge about them that she will not share. She treats mortals with indifference bordering on contempt, but has maintained a relationship with Zor longer than most nations have existed.
 
@@ -68,7 +68,7 @@ Ezra Olkanis dwells somewhere in the deep Eyendra, roughly ninety miles west of 
 
 What is known: the lair is not a cave or a ruin but a section of forest so old and tangled that the canopy blocks all light. The trees there are massive, impossibly ancient, and they grow in patterns that suggest intention. The dragon rests among them, or beneath them, or possibly as them; reports vary. The Riin built nothing there, which is strange given how thoroughly they settled everywhere else. Either they respected it as the dragon's domain, or the dragon ensured nothing permanent rose near her.
 
-Treasure, if it exists, is not gold or gems. Ezra Olkanis collects Riin artifacts: objects, documents, things the forest hasn't absorbed. Whether she hoards them possessively or preserves them deliberately, the effect is the same: if you want to understand the Riin, you would need to reach her lair. No one has.
+Treasure, if it exists, is not gold or gems. Ezra Olkanis collects Riin artifacts: objects, documents, things the forest hasn't absorbed. Whether she hoards them possessively or preserves them deliberately, the effect is the same: if you want to study what she has kept, you would need to reach her lair. No one is known to have done it.
 
 ### Hooks
 - **The boundary moved.** Zor's foresters report that the safe extraction zone has shrunk—trees they've harvested for generations are now responding badly to approach. The dragon has sent no word explaining the change. Is she tightening control, or is something else happening in the interior that requires a larger buffer?
@@ -83,3 +83,11 @@ Treasure, if it exists, is not gold or gems. Ezra Olkanis collects Riin artifact
 
 <!-- author-notes -->
 One Riin, Ekri, still lives as an individual. Zor's people may visit Wer Azenzi for up to three days, but not the forbidden lake.
+- Changed fact: people who disturb the interior vanish, and nobody knows whether the dragon kills them (zor, wer-azenzi). The page said once that she does.
+- Changed fact: only the dragon's own collection is out of reach. Riin texts and Ekri's journals are in the open eastern tower (ekri-towers), and Zor's Archive has a collection.
+
+Possible answers: What is moving in Wer Azenzi?
+
+Riin stones. A storm washed out a cache of them, and they are now in the forbidden lake. The trader's humming stone came from the same cache. Flooded streams carried it to the coast, where he found it. The faces it shows are the keepers who hid the cache. The trees the hunter saw are drawing in around the lake because the merged Riin sense the stones. The dragon wants the stones brought to her. Zor's people are forbidden to approach that lake, so she asks for outsiders, and she has pulled the foresters' boundary back to keep them from feeling the pull and walking into the water.
+
+An image of Ekri. She is trying to speak from her tower, and the lake shows her making the same gestures again and again. The merged Riin are crowding toward the image, and the trees on the shore move with them. The dragon wants someone outside the pact to copy the gestures down and bring them to her. She has pulled the boundary back because a forester who follows the pull to that lake could be absorbed.
