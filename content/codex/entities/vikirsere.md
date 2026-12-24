@@ -15,4 +15,4 @@ Most of the men of Vikirsere crew the cargo boats on the [[manual-mphbpa2x-cdeg3
 
 Only a person who has slept in Vikirsere for the last thirty nights may vote at the meeting. The rule was made to keep out passing traders. It also keeps out the boatmen, so their wives, mothers and sisters decide nearly everything. A tax on boat wages, which each household pays out of what its men bring home, has bought the town a good well, a paved landing and a school.
 
-The men think the tax is too high. To lower it, enough of them would have to stay ashore for a month without pay. The women refuse to lower it.
+The men think the tax is too high. To lower it, enough of them would have to stay ashore for thirty nights without pay. The women refuse to lower it.

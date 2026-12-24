@@ -12,4 +12,4 @@ relations:
 review:
   aiWritten: true
 ---
-Travelers who come into Jibatana from the dry country to the southeast are met with a bucket of river water, thrown over them by whoever is nearest. It is meant as a welcome. Regular visitors hold their packs above their heads and say thank you. The town is a landing on the [[jiba-river|Jiba River]] where the road to [[kayongugu|Kayongugu]] leaves the bank, and it lives by moving goods between boats and carts. A steward sent by the king of [[1942|Rurabanza]] runs it.
+Jibatana is a landing on the [[jiba-river|Jiba River]] where the road to [[kayongugu|Kayongugu]] leaves the bank. A steward sent by the king of [[1942|Rurabanza]] runs it, and it lives by moving goods between boats and carts. Travelers who come in from the dry country to the southeast are met with a bucket of river water, thrown over them by whoever is nearest. It is meant as a welcome. Regular visitors hold their packs above their heads and say thank you.

@@ -11,4 +11,4 @@ relations:
 review:
   aiWritten: true
 ---
-A gray boulder the size of an ox stands beside the last house in Kimpaja. When it is struck with a stone it rings like a bell, and people can hear it two miles off. Slow strokes mean supper. Fast ones mean fire or strangers. The road ends here, below the [[manual-mph5za60-6rodt|Starbreak Hills]], and the town grows beans and millet along the young [[jiba-river|Jiba]]. The farmers choose a headman every spring.
+A gray boulder the size of an ox stands beside the last house in Kimpaja. When it is struck with a stone it rings like a bell, and people can hear it two miles off. Slow strokes mean supper, and only the headman, whom the farmers choose every spring, may give them. Fast ones mean fire or strangers, and anybody may. The road ends here, below the [[manual-mph5za60-6rodt|Starbreak Hills]], and the town grows beans and millet along the young [[jiba-river|Jiba]].

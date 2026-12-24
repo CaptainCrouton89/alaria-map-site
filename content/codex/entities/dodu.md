@@ -2,7 +2,7 @@
 id: "dodu"
 name: "Dodu"
 entityType: town
-blurb: "A town where people who are going blind come to have their sight restored. The only woman who can do it wants to leave."
+blurb: "A town where people who are going blind come to have their sight restored. The only healer who can do it wants to leave, and her pupil has succeeded once in two attempts."
 coordinates: [323.78, 499.4]
 zoomLevel: 5
 relations:
@@ -14,4 +14,4 @@ About half the strangers on the road to Dodu are being led by the hand. The town
 
 Queen Tindyera of Kababatia has offered Kobusinge a house, two assistants and four times what she earns now. Kobusinge wants to accept. More people could reach her in the city, and she is tired of working in a borrowed room.
 
-Headman Kagimu says that she cannot go. The town paid for her six years of training on the understanding that she would come back and work here. She has done so for eight years. Nobody ever said how long it was for, and both of them admit it. She will not go without his release, because she gave the town her word. Her pupil has treated two people, one of whom can see. She has offered to stay until he is ready, but Kagimu wants to decide when that is. The queen's boat is waiting at the landing for her answer.
+Headman Kagimu says that she cannot go. The town paid for her six years of training on the understanding that she would come back and work here. She has done so for eight years. Nobody said how long it was for, and both of them admit it. She will not go without his release, because she gave the town her word. Her pupil has treated two people, one of whom can see. She has offered to stay until he is ready. Kagimu insists on judging that himself, and the town keeps her for as long as the pupil fails.

@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-Seven rulers of [[manual-mph5rxdg-fne8f|Kagarobya]] are buried at Kambanda, a farming town on a bend of the [[mpika|Mpika]] about fifteen miles downriver. Each was tried after death and condemned, and the city struck their true names from its list so that they would be forgotten. A spirit ends once nobody living remembers its true name.
+Seven rulers of [[manual-mph5rxdg-fne8f|Kagarobya]] are buried at Kambanda, a farming town on a bend of the [[mpika|Mpika]] about fifteen miles downriver. Each was tried after death and condemned, and the city left their true names off its list so that they would be forgotten. A spirit ends once nobody living remembers its true name.
 
 People from Kambanda go to every trial to hear the name spoken, and the town recites all seven every evening. The people here know what those rulers did, and the recital includes it. One of them burned this town. They hold that no spirit should be ended by a vote.
 

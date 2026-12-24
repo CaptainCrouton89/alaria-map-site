@@ -2,7 +2,7 @@
 id: "bwaruzi"
 name: "Bwaruzi"
 entityType: town
-blurb: "A forest clearing where lightning strikes so often that nobody carries iron after midday in the storm months."
+blurb: "A forest town that feeds anyone struck by lightning for a year. The burns that prove it fade before a claim can be heard."
 coordinates: [328.44, 502.19]
 zoomLevel: 5
 relations:
@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-Bwaruzi stands in a clearing at the end of a track, on ground so full of iron that the puddles are red. Lightning strikes here more often than anywhere else in the forest. People stay because it is the largest piece of open farmland within reach of [[1957|Magayi]], and it feeds the city. In the storm months everyone puts their hoes, knives and pots into a stone hut at midday, and no iron is touched until morning. Supper is cooked in clay.
+Bwaruzi stands in a clearing at the end of a track, on ground so full of iron that the puddles are red. Lightning strikes here more often than anywhere else in the forest. People stay because it is the largest piece of open farmland within reach of [[1957|Magayi]], and it feeds the city.
 
 Two or three people are struck each year, and about half of them live. The town feeds a survivor for a year. Many need it, because their hands shake or they cannot remember words.
 

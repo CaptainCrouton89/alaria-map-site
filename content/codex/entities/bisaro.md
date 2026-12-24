@@ -28,11 +28,11 @@ The nine heads of the market choose a new King's Mother. The king may refuse two
 
 King Mutara's mother died twenty-four days ago. The heads of the market first named Kankindi, who owns more pack oxen than anyone else in the city. She says that the water rule is too strict. Gourds fill a third of every load, and she would cut the number. Mutara refused her, because he remembers what happened two years ago. A young caravan leader slipped out at night with half the required water and a forged token, and sixteen people died on the trail. Mutara had him hanged.
 
-The second name is that young man's mother, Mukarwego. She has promised to keep the rule exactly as it is. She has also said that her son deserved prison, that she has not forgiven the king, and that she will tell him so from the chair beside his. The families of the sixteen dead support her, because she visited every one of them.
+The second name is that young man's mother, Mukabutera. She has promised to keep the rule exactly as it is. She has also said that her son deserved prison, that she has not forgiven the king, and that she will tell him so from the chair beside his. The families of the sixteen dead support her, because she visited every one of them.
 
-Mutara wants Iribagiza, the nurse who brought him up. She is willing. The heads of the market answer that she has never contradicted him in her life, and that choosing her is not his business. If he refuses Mukarwego, he must take the third name, and they will not tell him whose it is. He has until the next Marketday to answer.
+Mutara wants Iribagiza, the nurse who brought him up. She is willing. The heads of the market answer that she has never contradicted him in her life, and that choosing her is not his business. If he refuses Mukabutera, he must take the third name, and they will not tell him whose it is. He has until the next Marketday to answer.
 
-Nobody can give out tokens in the meantime. Fourteen caravans are waiting by the lake, and their oxen have eaten the shore bare. Some of Kankindi's drivers want to leave at night with forged ones, as Mukarwego's son did. If they are caught, Mutara will have to decide whether to hang them too.
+Nobody can give out tokens in the meantime. Fourteen caravans are waiting by the lake, and their oxen have eaten the shore bare. Some of Kankindi's drivers want to leave at night with forged ones, as Mukabutera's son did. If they are caught, Mutara will have to decide whether to hang them too.
 
 <!-- author-notes -->
 The heads keep quiet about the third name because they have not agreed on one. Four want a cousin of Kankindi who shares her view of the water rule, three want a well-digger's widow whom the king has never met, and two would give him his nurse.
