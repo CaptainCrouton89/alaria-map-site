@@ -14,13 +14,27 @@ review:
   aiWritten: false
   action: keep
 ---
-The Iliko are a people of the pixie, not a separate bloodline — jungle truth-seers of southern Ve whose native attunement to meaning is a defining way of being, not a heritable departure from pixie stock.
+The Iliko are the pixies of the southern Ve jungles, the people of the city outsiders call Locquine. They can see meaning and intention moving through the world, as currents they call truth-lines. They are of the same stock as every other pixie. What sets them apart is where they come into being and how they are raised.
 
-The Iliko are the pixies of the southern Ve jungles, the people of the city outsiders call Locquine. Every pixie is condensed Faesong, the world's feeling gathered thick enough to make a self, and so reads the emotional weather of everything around it. The Iliko read something else. They condense where the feeling-current runs hard against its twin — the thought-face of the same Ezz, the Psywinds — and from that confluence they take a sense no other pixie has: the currents of meaning and intention they call truth-lines, threads that run through the world the way rivers run through the jungle. Where another pixie feels what a thing feels, an Iliko reads what a thing means. Their children are raised inside the lines from the first breath, taught to read them as plainly as another people teaches a child to read a face, and for a grown Iliko the reading is constant and effortless and shapes everything they do, from how they raise a wall of woven vine to how they meet a predator in the dark. It cannot be handed to an outsider come late; the reading takes a whole Iliko childhood, and there is no shortcut into it. Their wings are the pale translucent green of new leaves, and the light moves across them in slow bands, as though something were always passing.
+### Truth-lines
 
-To anyone who cannot see the lines, an Iliko looks deranged. They answer questions before those questions are asked, break off mid-sentence to watch a patch of empty air, and strike at threats that have not yet arrived. None of it is madness to them. They are acting on information the world around them simply lacks, and they regard other races with the mild pity owed to the half-blind. Outsiders argue over whether the Iliko are prophets or lunatics. The Iliko find the question itself confused, and will not settle it for you.
+Every pixie is condensed Faesong, the world's emotion gathered thickly enough in one place to become a person, and every pixie can feel the emotions of whatever is nearby. Faesong is one half of Ezz. The other half is the Psywinds, which carry thought. The Iliko condense where the two run hard against each other, and that gives them a sense no other pixie has. Another pixie feels what a creature feels. An Iliko reads what it means and what it intends.
 
-What the Iliko make, they make from the lines. Their weavers tie a knot of vine and dyed thread that holds a glimpse of a thing that has not happened yet, and their gardeners distill an elixir that buys an outsider a few hours of truth-sight along with the few hours of madness that come bundled with it. They draw maps of places that do not exist yet. These goods are the only reason anyone braves the jungle to deal with them, and any dealing runs through the handful of Iliko called the Five Who Speak, who alone will turn their perception into words an outsider can carry away. The surest way to be received kindly is to arrive with a song, a sad one. The Iliko gather to hear sorrowful music, swaying in time, and for a while afterward they are gentler than at any other hour.
+Iliko children live among the truth-lines from their first breath and are taught to read them the way other children learn to read faces. By adulthood the reading is constant and takes no effort. They use it when they raise a wall of woven vine and when they meet a predator in the dark. Learning it takes a whole Iliko childhood, so an outsider who comes to it late cannot be taught.
+
+Their wings are the pale, translucent green of new leaves, and light is always moving across them in slow bands.
+
+### Meeting an Iliko
+
+To anyone who cannot see the truth-lines, an Iliko looks deranged. They answer questions before anyone asks them, break off mid-sentence to watch a patch of empty air, and strike at threats that have not yet arrived. In each case they are acting on something they have read in the lines. They think of other races as half-blind and treat them with mild pity. Outsiders argue over whether the Iliko are prophets or lunatics, and the Iliko find the question confused.
+
+The surest way to be received kindly is to arrive with a sad song. The Iliko gather to hear sorrowful music, swaying in time, and for a while afterward they are gentler than at any other hour.
+
+### Trade
+
+The Iliko use the truth-lines to make things found nowhere else, and these goods are the only reason anyone braves the jungle to deal with them. Their weavers knot vine and dyed thread into pieces that hold a glimpse of something that has not happened yet. Their gardeners distill an elixir that gives an outsider a few hours of truth-sight and, for the same few hours, madness. They also draw maps of places that do not exist yet.
+
+All dealing goes through five Iliko called the Five Who Speak. They alone will put what they perceive into words an outsider can use.
 
 > The river never asks the sea for directions. You are upstream of your own question, and it is already wet. Wait. It will reach you, or it will not.
 > — Thornlace, one of the Five Who Speak
