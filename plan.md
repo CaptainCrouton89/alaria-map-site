@@ -1,0 +1,14 @@
+# Plan for thorum-shyona
+- pelican-island (50 words): uninhabited; pelicans nest around the inlets in spring
+- resolution-bay (55): the west wind brings ships in and holds them there; captains leave on the breeze before dawn
+- tugachi (55): lacquer trees; smoke from a tapped tree blisters eyes and throat
+- gray-river (55): stone dust from Kasuga; Boseura lets its water settle in jars
+- hills-of-gray-stone (65): whetstones on one side, garden boulders on the other; moss raises the price
+- goataya (60): Kiyuso's student surveyors practice on hills whose measurements are known
+- shurinato (125): course and towns; snowmelt; boats go no higher than Ohama
+- churup-lake, file chirup-lake (45): ice fishing for char at Winiza
+- starlight-sound (100): wide whaling water in the west, narrow tidal end in the east
+- bloodwood-forest, Shyona (105): red-barked pines in the west, hardwoods in the east; mirethaws on wet ground
+- krentsch (50): stone down in one day, grain hauled up in three
+- einazawa (130): course and towns; cargo each way; silt moved the seaport from Taira to Susakino
+- hashigama (55): old oaks by the Tokuchinoura road are gone, crews now cut the northern half
