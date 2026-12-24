@@ -18,7 +18,7 @@ He left before the end. While his kin still held the world, Hykravones withdrew 
 
 What he came back to was Gaea's world. Her life, her children, and the order she had laid over everything his kind had once known. The Gray Prince's answer was the Shattering. In a single year he took apart most of the civilization of the Gaeaic Eon and killed nearly every daemon by killing the people who prayed to them. Gaea's three children died fighting him. The course of that war has its own history; what matters here is that no army of the age is recorded as stopping him.
 
-When there was little left worth breaking, the Gray Prince went down into the earth, and he has not risen since. The surface histories say that he was neither killed nor driven off, that he chose to rest, and that he means to wake and finish the work. They place him somewhere under Alaria in rock no one has found. The deep-cavern dwarves of Eoga, the Trakkozur, tell it differently. They say their ancestors bound him and that they hold him still.
+When there was little left worth breaking, the Gray Prince went down into the earth, and he has not risen since. The surface histories say that he was neither killed nor driven off, that he chose to rest, and that he means to wake and finish the work. They place him somewhere under Alaria in rock no one has found. The Trakkozur, deep-cavern dwarves at the southern edge of Eoga, tell it differently. They say their ancestors bound him and that they hold him still.
 
 > Somewhere under Alaria, in rock that no map shows, the Gray Prince lies asleep. He was not buried there. He lay down. Whatever the histories make of his rage, this is the part we hold to: he is whole, he is patient, and he is not finished.
 >

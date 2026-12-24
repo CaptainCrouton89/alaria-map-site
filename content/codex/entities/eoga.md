@@ -88,7 +88,16 @@ Nobody on the council has spoken of refusing him. Its twelve members are tied, s
 
 Tobren could settle the argument by saying which plan he prefers. He does not know that, and the council is ashamed to tell him, because it would put the danger on him. Any other human who found them could settle it in the same way. Eoga would also welcome help from strangers who can travel the rivers openly.
 
+#### The dwarves of Dylania
+
+[[3051|Dylania]], a town in the foothills at the southern edge of Eoga, belongs to the [[race-dwarf-trakkozur|Trakkozur]], a people of cave dwarves. They collect tolls on the road to the passes toward Gorath. Travelers who have heard of a nation called Eoga believe that these dwarves are its people and that Dylania is its capital, and maps mark the town with a capital's star. In Vystrilik, people think that the dwarves moved in after the elves died out. Eoga has no capital. Its council meets in a different village each time.
+
+The elves know about the mistake and leave it alone, because nobody searches the jungle for a people they think they have already met. The dwarves know that the elves are there and never mention it.
+
+The mistake has given Eoga a name for treachery. Foreign envoys make agreements at Dylania and think that they have dealt with the government of Eoga. The dwarves can speak only for their road. The council does not hear of the other promises, and nobody keeps them.
+
 <!-- author-notes -->
+- Suggested answer, not yet confirmed by Silas: the Trakkozur hold Dylania, outsiders take them for the Eogans, and the elves let the mistake stand. His other possible answer is that Eoga has no dwarves and Dylania is a hidden Caerene city. If he chooses that, take out the section on Dylania.
 - Settled from Silas's old notes: Eoga is a hidden, peaceful and very stable nation of 10,000 Caerene elves. It has a council elected once every twenty years, no imports, no exports and no conflicts. It broke away from Vystrilik in shame at having survived the Shattering, and its people would gladly give a child of Gaea anything. The page used to describe a trading nation with a name for treachery. Do not change it back.
 - Also from his notes: animals do anything they are asked, houses are built into the trees, tools repair themselves, nearly every adult is a capable archer, and a small elite force serves as fighters, envoys and healers. No elf can hear the Faesong (race-elf-caerene), so here the animals are raised to help and the tools are living wood.
 - His notes say both that Caerene culture gives no second chances and that Eoga values forgiveness. The answer is that Eoga forgives and the camps of the Green Wilds keep the older law.

@@ -50,7 +50,7 @@ The plague still circulates in the deepest tunnels, down among the Kackles. Hear
 - **Zwaeron** (Tundra Dwarf) — Gray-blue, frizzy orange-haired tundra dwarves who abandoned mines for the open snow; nomadic dire wolf riders who scorn underground life and prize freedom. See [[race-dwarf-zwaeron]].
 - **Dernish** — Mountain dwarves of the central Widebarrow who have fought the Lyzine for generations. They built their capital in rings so they could seal off the outer districts during a siege. Every family owes a "deep-debt," a turn providing fighters to guard the tunnels below. See [[race-dwarf-dern]].
 - **Carillon** — Artisan-academic dwarves of southwestern Urok whose twin city-states, Maun and Wisgarrd, devoted themselves to music, theater, gem-craft, and magical enchantment with dwarven rigor. See [[race-dwarf-carillon]].
-- **Trakkozur** — Travelers often take these weathered cave dwarves of Eoga for a poor mining clan. Their ancestors bound the titan Hykravones beneath the Cascades of Ygg with a command in Deoric. The Trakkozur still guard him. See [[race-dwarf-trakkozur]].
+- **Trakkozur** — Travelers often take these weathered cave dwarves at the southern edge of Eoga for a poor mining clan. Their ancestors bound the titan Hykravones beneath the Cascades of Ygg with a command in Deoric. The Trakkozur still guard him. See [[race-dwarf-trakkozur]].
 
 <!-- mechanics -->
 
