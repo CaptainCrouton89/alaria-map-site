@@ -19,7 +19,7 @@ A bloodglut is a swarm of tiny, pale ovoids that never moves like a hunter. It i
 
 A fresh bloodglut forms overnight in the dead seams of a corridor when the offering basin overflows, then spreads across the stone and into the cloth that carried the victim there. It does not hunt. It follows. The only thing that slows it is distance from blood and the heat of a still-warm brazier. It can cross a corridor in a day, then collapse back into a damp, dead film the hour after it dries. It begins only after the offering has passed the lip and the floor is still warm.
 
-Its value in the blood-economy is that it is one of the first cleaners. When a bloodglut finds a spill, the nearby spirits of pain-thick cloth and raw gore are gone by dawn. The next creatures to feed there are the goreflenses, because the bloodglut has broken the edge and made the same blood easy to skim.
+Its value in the blood-economy is that it is one of the first cleaners. When a bloodglut finds a spill, the nearby spirits of pain-thick cloth and raw gore are gone by dawn. Where goreflenses tear the cut open before the burning, enough blood can run into the drains to feed several swarms.
 
 ### Hooks
 

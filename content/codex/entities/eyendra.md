@@ -2,7 +2,7 @@
 id: "3961"
 name: "Eyendra"
 entityType: wilderness
-blurb: "The Eyendra is one of Alaria's great forests—a vast expanse of boreal woodland stretching across southeastern Wycendeula, from the Eceraen Mountains in the south to…"
+blurb: "The Eyendra is one of Alaria's great forests—a vast expanse of boreal woodland stretching across southeastern Wycendeula."
 coordinates: [120, 562]
 zoomLevel: 3
 tags: ["forest", "geography", "riin", "dangerous"]
@@ -12,7 +12,7 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-ezra-olkanis" }
   - { rel: culture, kind: inhabitedBy, target: "race-elnir" }
 ---
-The Eyendra is one of Alaria's great forests, a vast expanse of boreal woodland stretching across southeastern Wycendeula, from the Eceraen Mountains in the south to the Neurian Hills in the northwest, bounded by the coast and Moornik Bay to the east. At over 200 miles north to south and 300 miles east to west, it rivals the Filvrae Sylvrym in scale, though the two forests could not be more different in character.
+The Eyendra is one of Alaria's great forests, a vast expanse of boreal woodland stretching across southeastern Wycendeula, from the open ground north of East Whitewall to the Neurian Hills in the northwest, bounded by the coast and Moornik Bay to the east. At over 200 miles north to south and 300 miles east to west, it rivals the Filvrae Sylvrym in scale, though the two forests could not be more different in character.
 
 Where Filvrae Sylvrym is wild but living, Eyendra is something else. The forest is inhabited, though not by people. What people became inhabits it instead, and that presence makes it dangerous.
 
@@ -85,7 +85,7 @@ Zor's foresters know exactly where the safe zone ends. They mark the boundary wi
 
 #### The Dragon's Domain
 
-Ezra Olkanis dwells somewhere in the deep Lean D'Riin, roughly 120 miles west of Zor. The exact location has never been mapped. People have tried; those who get close enough don't come back to report.
+Ezra Olkanis dwells in the deep forest roughly ninety miles west of Zor, southwest of the heart of Lean D'Riin. The exact location has never been mapped. People have tried; those who get close enough don't come back to report.
 
 The dragon and the forest have merged in their own way over the millennia. Some believe she is the forest's guardian. Others believe the forest is her extension. The truth may be simpler: after thousands of years in the same place, the distinction between the two has blurred.
 
@@ -107,7 +107,7 @@ What is certain is that nothing happens in Eyendra that the dragon doesn't event
 
 Don't go.
 
-If you must go, stay in the coastal fringe. Hire a guide from Zor; they know the safe areas and the extraction rules. Do not take more than you need. Do not dig. Do not disturb ruins, even the small ones. Do not drink from lakes you don't recognize. Do not spend more than three days in the forest at a time.
+If you must go, stay in the coastal fringe. Hire a guide from Zor; they know the safe areas and the extraction rules. Do not take more than you need. Do not dig. Do not disturb ruins, even the small ones. Do not drink from lakes you don't recognize. Do not stay in the fringe for more than three days at a time. That is advice for visitors. The dragon's pact also lets Zor's people go inland with a guide to the permitted lakes of Wer Azenzi, and gives them three days there, counted from arrival.
 
 If you go deeper despite all warning, leave something behind. A token, a name, a drop of blood. The forest notices those who enter without offering anything. Whether this actually helps is debated, but Zor's hunters swear by it.
 
@@ -120,3 +120,5 @@ Probably.
 <!-- author-notes -->
 - The merged Riin are dimly aware and call only to Ekri (ekri-towers, wer-azenzi), so travelers no longer hear their own names spoken.
 - The Riin built the ruins in the Lygrone valley. Humans built the cities under the plains (plains-of-wycendeula).
+- Three days in the fringe is advice for visitors. The pact's three days at Wer Azenzi apply to Zor's people and start on arrival (wer-azenzi, zor).
+- The southern edge of the forest is north of East Whitewall, as painted. The page used to start it at the Eceraen Mountains, which are far to the west.

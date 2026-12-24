@@ -31,7 +31,7 @@ Two predators made the ring necessary. The pryscribe, a silverfish the size of a
 
 In a poor corridor, a foliox herd may be the only wealth anyone has. The keepers know what the beasts are worth. A herd that crops the mold thins the vermin swarms, and a corridor with fewer swarms can keep the blight further off. People will pay to live in a corridor like that, and the whole local economy depends on the herd.
 
-The herd is also tied up in the labyrinth's sacrifices. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a brazier to spare that square. Corridors treat that sacrifice as a monthly debt, and a herd is collateral against it. In a lean month the people eat the beasts down to nothing. In a worse one the herders go to the brazier themselves to spare the square, and the foliox are left to wander the corridor with no one to keep them. When a herd turns up grazing untended in the deep stacks, its owners have usually been burned.
+The herd is also tied up in the labyrinth's sacrifices. An invisible grid divides Zylogmus, and every month one random person in each square dies in their sleep unless someone has been burned alive in a brazier to spare that square. Some corridors buy people to burn in another's place. A herder can borrow the price of a victim by pledging the herd. In a lean month the people eat the beasts down to nothing. In a worse one the herders go to the brazier themselves to spare the square, and the foliox are left to wander the corridor with no one to keep them. When a herd turns up grazing untended in the deep stacks, its owners have usually been burned.
 
 ### Hooks
 

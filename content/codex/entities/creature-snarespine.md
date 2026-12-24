@@ -23,7 +23,7 @@ The snarespine senses tremors through its roots. Darkness, cover and holding you
 
 A snarespine can hold two victims at once and prefers to, dragging one against the other to keep both within reach. More vines cover the ground beneath the hedge, and they cut anyone who tries to pick a way across. The plant pins its captives against the hedge and constricts them slowly until they stop struggling. Then it feeds at its leisure.
 
-The Bone Hills lie between the salt pan and the true Luquihn desert, and their defiles force caravans and raider bands alike into single file. One snarespine can close a route as completely as a rockfall would, and it attacks the people who come to clear it. Other hunters also make use of the plant. They drive prey into the gap and wait beyond the vines while the snarespine holds it. A flintdrouth, a desert courser that usually runs one beast until the heat drops it, will turn a straggler into a snarespine hedge and wait for it to founder.
+The Bone Hills lie between the salt pan and the true Luquihn desert, and their defiles force caravans and raider bands alike into single file. One snarespine can close a route as completely as a rockfall would, and it attacks the people who come to clear it. A flintdrouth usually gives up when its quarry reaches broken ground. If a snarespine blocks the gap, the lizard can drive a straggler into it from the open sand. It waits beyond the reach of the vines and tears at whatever part of the carcass hangs clear.
 
 ### Burning it out
 

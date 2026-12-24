@@ -10,7 +10,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The dragon called Ezra Olkanis has dwelt in the Eyendra forest for longer than any human civilization on Upoceax has existed. The name itself is Riin and translates roughly to "the one who remained." The Riin gave up their separate selves to the forest about two thousand years ago, and only one of them, Ekri, still lives as an individual. Whether the dragon chose this name or the Riin gave it to her is a question no one alive can answer.
+The dragon called Ezra Olkanis has dwelt in the Eyendra forest for longer than any human civilization on Upoceax has existed. The name itself is Riin and translates roughly to "the one who remained." The Riin gave up their separate selves to the forest about two thousand years ago, and only one of them, Ekri, still lives as an individual. Whether the dragon chose this name or the Riin gave it to her is a question only she can answer.
 
 ### Appearance
 Ezra Olkanis is vast even by dragon standards, though she moves with a stillness that makes her seem smaller until she chooses otherwise. Her scales have taken on the colors of the forest over millennia: deep greens and browns, bark-textured in places, with patches of moss and lichen that grow on her undisturbed. Her eyes are the amber of old sap, and they move slowly, tracking things mortals cannot see.
@@ -42,7 +42,7 @@ The city-state of Zor exists because Ezra Olkanis permits it.
 
 The arrangement predates Zor's current form. The original agreement was made with a fishing village that eventually grew into a city. Every generation, Zor's rulers reaffirm the pact, though the dragon has not appeared in person for over two centuries. The terms are straightforward:
 
-Zor must not disturb the interior. Certain ruins are forbidden. Certain lakes must never be approached. The boundaries shift over decades, the dragon sends word through channels no one discusses publicly, and Zor obeys. Those who don't tend to vanish.
+Zor must not disturb the interior. Certain ruins are forbidden. Certain lakes must never be approached. Zor's people may visit the others for up to three days at a time. The boundaries shift over decades, the dragon sends word through channels no one discusses publicly, and Zor obeys. Those who don't tend to vanish.
 
 Zor must report what it observes. Changes in the forest, unusual activity, strangers asking questions. The dragon wants eyes on her borders.
 
@@ -64,7 +64,7 @@ What drives her is unknown. Dragons are territorial; perhaps she simply claimed 
 The common theory: she is waiting. For what, no one knows.
 
 ### Lair
-Ezra Olkanis dwells somewhere in the deep Eyendra, roughly 120 miles west of Zor. The exact location has never been established. Those who get close enough to find it don't come back, and scrying fails within the forest's interior.
+Ezra Olkanis dwells somewhere in the deep Eyendra, roughly ninety miles west of Zor. The exact location has never been established. Those who get close enough to find it don't come back, and scrying fails within the forest's interior.
 
 What is known: the lair is not a cave or a ruin but a section of forest so old and tangled that the canopy blocks all light. The trees there are massive, impossibly ancient, and they grow in patterns that suggest intention. The dragon rests among them, or beneath them, or possibly as them; reports vary. The Riin built nothing there, which is strange given how thoroughly they settled everywhere else. Either they respected it as the dragon's domain, or the dragon ensured nothing permanent rose near her.
 
@@ -73,13 +73,13 @@ Treasure, if it exists, is not gold or gems. Ezra Olkanis collects Riin artifact
 ### Hooks
 - **The boundary moved.** Zor's foresters report that the safe extraction zone has shrunk—trees they've harvested for generations are now responding badly to approach. The dragon has sent no word explaining the change. Is she tightening control, or is something else happening in the interior that requires a larger buffer?
 
-- **The dragon spoke.** For the first time in two centuries, Ezra Olkanis sent word to Zor's ruling council. A single sentence: "Something is moving in Wer Azenzi." No one knows what this means. Zor's Watchers have traced the disturbance to a lake the pact forbids the city's people to approach, so the council is seeking outsiders to investigate.
+- **The dragon spoke.** Ezra Olkanis sent word to Zor's ruling council. A single sentence: "Something is moving in Wer Azenzi." No one knows what this means. A hunter returning from a permitted lake told the Watchers he had seen trees moving on the shore of a forbidden one. The council wants outsiders to go there.
 
 - **A Riin artifact surfaced.** A trader arrived in Zor with an object clearly of Riin make—a small stone that hums when touched and shows images of faces no one recognizes. He claims he found it on the coast, washed up after a storm. If true, the interior is reaching outward. If false, someone has been where they shouldn't.
 
 - **The dragon wants to talk.** Word reaches the party that Ezra Olkanis has requested a meeting—specifically with outsiders, specifically those with no connection to Zor. She has never done this before. What she wants, and why now, is unknown. Getting to her lair alive is the first challenge.
 
-- **Zor is pushing boundaries.** A faction within Zor's government believes the dragon is dead, gone, or exaggerated. They've begun planning expeditions into the interior to test the pact's enforcement. The traditionalist faction is horrified and seeking help—either to stop the expeditions or to warn the dragon before she demonstrates exactly how present she still is.
+- **Zor is pushing boundaries.** The Rationalists among Zor's merchants believe the dragon is dead, gone, or exaggerated. They've begun planning expeditions into the interior to test the pact's enforcement. The traditionalist faction is horrified and seeking help—either to stop the expeditions or to warn the dragon before she demonstrates exactly how present she still is.
 
 <!-- author-notes -->
 One Riin, Ekri, still lives as an individual. Zor's people may visit Wer Azenzi for up to three days, but not the forbidden lake.

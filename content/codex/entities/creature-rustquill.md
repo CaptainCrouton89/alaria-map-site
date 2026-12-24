@@ -7,7 +7,7 @@ tags: ["creature", "desert", "parasite", "vermin"]
 weight: minor
 atmosphere: dangerous
 relations:
-  - { rel: culture, kind: originatedIn, target: "manual-mpkmfw20-zmzyd", note: "breeds in the poisoned dunes around the tomb-cities of Al G'hesh, where the slow-rotting dead let its broods mature undisturbed in the hosts it infects" }
+  - { rel: culture, kind: originatedIn, target: "manual-mpkmfw20-zmzyd", note: "breeds in the poisoned dunes around the tomb-cities of Al G'hesh, where its larvae feed along the edges of sores on living caravan animals" }
 role: artillery
 statblocks:
   - { id: rustquill-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
@@ -36,7 +36,7 @@ GM answers (mysteries-must-have-answers):
 
 WHAT IT IS / concept. CR1 artillery parasite (B6 #1), the bottom-of-the-curve ranged parasite. A knuckle-sized armored vermin of Al G'hesh whose whole strategy is ONE ranged act: it flicks a barbed, brood-and-rot-laden quill into a passing warm body, then disperses. The live lever is the BLIGHT, not the bite — a quilled host becomes a walking contagion ("rust," a dry scaling crust) that spreads beast-to-beast through shed flakes and shared quarters. It is a disease/infestation VECTOR. Resolution beat: NONE (it is simple ecology; killing the parasite does nothing about the rust already set — but this is stated as fact, not framed as a futility-beat). NO residue section (forbidden on minor weight, and unneeded). Weight minor, deliberately short: definitional opener, one mechanism section, two hooks.
 
-WHY HERE. originatedIn manual-mpkmfw20-zmzyd (Al G'hesh, a surface desert with tomb-cities in its dunes). The ground there is fouled by poisoned groundwater that the sun draws up (`creature-barrowtusk`), and the slow-rotting necropolis register is the reason its broods can mature: the dead there don't rot fast, so larvae in a sore are undisturbed. Canon consumed: the poisoned groundwater and necropolis dunes of Al G'hesh. No daemon, no strand, no planar claim.
+WHY HERE. originatedIn manual-mpkmfw20-zmzyd (Al G'hesh, a surface desert with tomb-cities in its dunes). The ground there is fouled by poisoned groundwater that the sun draws up (`creature-barrowtusk`), and the single caravan track brings fresh hosts past the same patch of hardpan. Larvae feed in the sores while the host lives. Canon consumed: the poisoned groundwater and necropolis dunes of Al G'hesh. No daemon, no strand, no planar claim.
 
 DEDUP / WHAT IT IS NOT (acute cross-batch convergence risk — checked live against the shared tree):
 - NOT creature-clotspit / creature-wanspit (W10-1 Malstaris pillar, both CR3 artillery parasites that SPIT a cold shade-CLOT to MARK prey for a predator pack). Sharp differences stated in body ("not a marker and it serves no hunter"): different biome (Al G'hesh desert vs Malstaris bloom); different projectile (a SOLID barbed quill vs a spat fluid clot); different payload/purpose (a self-serving INFESTATION + spreading blight vs a target-mark relaying prey to a pack); nothing trails it to a kill. Re-designed this creature off an earlier "blight-clot spitter" concept precisely to clear Clotspit/Wanspit.

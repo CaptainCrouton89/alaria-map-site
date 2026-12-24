@@ -55,7 +55,7 @@ legendary:
     text: "The Distraint moves up to its speed toward the debtor, ignoring difficult terrain and provoking no opportunity attacks."
   - name: "Strike the Account (Costs 2 Actions)"
     text: "The Distraint makes one Ledger-Maul attack against a creature other than the debtor."
-lairIntro: "On initiative count 20 (losing initiative ties), The Distraint takes one of the following lair actions; it can't use the same effect two rounds in a row:"
+lairIntro: "Near Vellum's records hall, on initiative count 20 (losing initiative ties), the Distraint takes one of the following lair actions; it can't use the same effect two rounds in a row:"
 lair:
   - name: "Call the Roll"
     text: "The Distraint calls out names. Each enrolled creature in the lair that can hear it must succeed on a DC 18 Wisdom saving throw or be frightened of The Distraint until initiative count 20 on the next round."
@@ -65,7 +65,7 @@ lair:
     text: "The corridors move. The Distraint and the debtor are each moved up to 30 feet to a position The Distraint chooses, and the debtor must succeed on a DC 18 Strength saving throw or be knocked prone on arrival."
 regionalEffects:
   - name: "The Books Will Not Close"
-    text: "Within 1 mile of The Distraint, an enrolled creature can't hide from Vellum, and Vellum learns at once of any entry that is forged or struck out."
+    text: "These regional effects apply only while the Distraint is near Vellum's records hall. Within 1 mile of the Distraint, an enrolled creature can't hide from Vellum. Vellum learns at once if someone forges or strikes out an entry within that mile while the effect is active."
   - name: "Bright Braziers"
     text: "The braziers within 1 mile of The Distraint flare up as it passes, and their light can be seen from twice as far away."
   - name: "Moving Corridors"

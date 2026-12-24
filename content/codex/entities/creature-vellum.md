@@ -18,7 +18,7 @@ review:
   aiWritten: false
   action: keep
 ---
-In the settlements around Vellum, parents carry a new baby down to the records hall to be enrolled. Something the size of a wagon turns around to look at it. Its body is ledgers and dripped wax, bound up with knotted cord, and the finger-bones of dead clerks stick out of the casing like pen-nibs. It says the child's name aloud and one of the bones writes it down. The baby is feverish for a week afterward. From then on, Vellum always knows where that person is.
+In the settlements around Vellum, parents carry a new baby down to the records hall to be enrolled. Something the size of a wagon turns around to look at it. Its body is ledgers and dripped wax, bound up with knotted cord, and the finger-bones of dead clerks stick out of the casing like pen-nibs. It says the child's name aloud and one of the bones writes it down. The baby is feverish for one to six days afterward. From then on, Vellum knows the direction and rough distance to that person while the two are on the same plane.
 
 Vellum keeps the register for its part of Zylogmus Eternus: who lives in each square of the grid, who has died there, and who owes a life to the braziers. It has a will, but it wants only one thing, which is for the register to be right.
 
@@ -26,7 +26,7 @@ Vellum keeps the register for its part of Zylogmus Eternus: who lives in each sq
 
 Enrolling a living person takes a command in Deoric, the language the world itself obeys. Deoric always costs life, and here the cost comes out of the person being enrolled. Most recover in a few days. The old and the sick sometimes don't. Vellum has to be in front of someone to do it, and it doesn't need them to agree.
 
-It can then find that person anywhere, and hiding does not help. When somebody dies nearby, it simply writes down the death.
+Hiding from Vellum does no good, even with magic. It records every death within a mile of it.
 
 ### Who gets burned
 
@@ -56,7 +56,7 @@ A tellchart can tell at a glance whether a person is enrolled. Travelers buy a s
 
 ### What lives in the paper
 
-[[creature-gnawroll|Gnawroll]] swarms nest in the loose rolls around Vellum and lick the ink off them. The [[creature-hushseal|Hushseal]] hunts the swarms and seals the records shut with wax as it goes. The [[creature-dregtally|Dregtally]] steals whatever is thrown away. Vellum puts up with all of them. When somebody who owes a life doesn't pay it, or forges an entry, or scrapes one off without an order, the register calls up [[creature-the-distraint|The Distraint]] to collect from them, as long as they are enrolled.
+[[creature-gnawroll|Gnawroll]] swarms nest in the loose rolls around Vellum and lick the ink off them. The [[creature-hushseal|Hushseal]] hunts the swarms and seals the records shut with wax as it goes. The [[creature-dregtally|Dregtally]] steals whatever is thrown away. Vellum puts up with all of them. When someone misses a summons to burn, scrapes off an entry without a signed order or is caught by Vellum forging an entry, the register calls up [[creature-the-distraint|The Distraint]] to collect from them, as long as they are enrolled.
 
 ### Hooks
 
@@ -66,7 +66,7 @@ A tellchart can tell at a glance whether a person is enrolled. Travelers buy a s
 
 *The copied tally.* A magistrate thinks the wardens have been selling visitors' tokens to people who have lived here all their lives. Visitors don't count toward the forty, so crowded squares stay under it. The wardens keep the token money and never have to arrange a burning. The gate book says that nine visitors are in the settlement, and a tellchart cuts a short notch for every visitor it passes. Someone has to follow one around its whole circuit, write down who gets a short notch, and find a person among them who lives here and will say which warden sold them the token. The wardens mustn't find out.
 
-*The buyer for the books.* A syndicate means to disable Vellum and carry the casing away whole, so that it can sell people their places on the list. As long as the register survives, its walking clerks go on killing anyone who isn't on it, so a place would be worth buying. A second group is paying to have the register burned first, which would stop them. Both want to hire the same crew.
+*The buyer for the books.* A syndicate means to disable Vellum and carry the casing away whole, so that it can sell people their places on the list. As long as the register survives, its walking clerks go on killing anyone without an entry or a valid visitor's token. Only an entry saves a family the cost of a new token every ten days. A second group is paying to have the register burned first, which would stop them. Both want to hire the same crew.
 
 <!-- author-notes -->
 Vellum's register holds ordinary names. It has no true names in it, and it has no effect on the grid. Vellum has no say in whom the grid takes. Most of the harm is done by officials who treat the register as if it decided who can be saved.
@@ -75,7 +75,7 @@ The rule of forty belongs to the wardens around Vellum. Other governments in Zyl
 
 This entry takes in Tellchart, which used to be separate. Its statblock is the second one here.
 
-*Thirty-nine:* the next square has fifty-two names. If one family moves over from there, both squares are above forty, the wardens have to burn for both, and the boy can stay off the register. It doesn't save a life, and it helps for a few months only, because both squares go on losing somebody every month. Each month somebody the wardens choose will burn in place of a sleeper. The wardens know this and haven't mentioned it, because one burning fewer each month suits them.
+*Thirty-nine:* the next square has fifty-two names. Even if the dead neighbor was enrolled, the boy's square still has thirty-eight names. A family of four enrolled people could move over and bring it to at least forty-two. That would leave forty-eight next door. The wardens would burn for both, and the boy could stay off the register. It doesn't save a life, and it helps for a few months only, because both squares go on losing somebody every month. Each month somebody the wardens choose will burn in place of a sleeper. The wardens know this and haven't mentioned it, because one burning fewer each month suits them.
 
 *The man under the floor:* the tellchart has heard him cough. It can't see him yet, but the board it stops on is cracking under its weight. When the board goes, it will see him and attack. The dye-works owner has a visitor's token with six days left on it, and is afraid to say so.
 

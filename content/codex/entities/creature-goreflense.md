@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A goreflense is a six-legged parasite that lives in the altars of Zylogmus Eternus and drinks the blood of sacrifices. It has silvered hooks on its forelegs and a rasping belly, and it hides in the seam of an altar until the blade comes down. Then it leaps through the spray, fastens on the wound and drinks until the victim is dead.
+A goreflense is a six-legged parasite that lives in the altars of Zylogmus Eternus and drinks the blood of sacrifices. It has silvered hooks on its forelegs and a rasping belly, and it hides in the seam of an altar until the blade comes down. The priests make the cut on the underside of the arm, over a drain. From inside the drain the goreflense hooks the wound open and drinks. By the time the guards lift the victim it has slipped back into the stone.
 
 The labyrinth's people make these sacrifices to stay alive. Zylogmus is divided by an invisible grid, and every month one person in each square dies in their sleep unless somebody has been burned alive there in a brazier. At many altars the victim is cut first, as a blood offering to a daemon such as [[daemon-sainu|Sainu]], and then carried to the fire. The cut is meant to be shallow. When a goreflense has fed, the victim is dead before they reach the brazier. The people at the altar think the victim has fainted, and they burn the body. Burning a corpse spares nobody, so someone in the square still dies that month, and nobody at the altar can say what went wrong.
 
@@ -31,7 +31,7 @@ A goreflense strikes in the moment between the cut and the burning, and it is go
 
 ### Hooks
 
-*The ledger that should balance.* A temple steward insists that every victim is tallied and every seal is unbroken. The altar burned a victim for each of three squares this month, and a sleeper died in each square anyway. The guards who carried the victims say that all three went cold and limp on the way to the brazier. A goreflense is hiding in the altar seam, where it cannot be seen from above, and it feeds at the first cut of every rite.
+*The ledger that should balance.* A temple steward insists that every victim is tallied and every seal is unbroken. The guards carried three victims from the same altar to braziers in what the wardens reckon are three separate squares. A sleeper died near each brazier that month. The guards who carried the victims say that all three went cold and limp on the way to the brazier. A goreflense is hiding in the altar seam, where it cannot be seen from above, and it feeds at the first cut of every rite.
 
 *The wrong cut.* A guard unit uses a living runner to test the first cut of the rite. The runner steps up and lifts the knife, and a goreflense strikes the instant the steel draws blood. The party can kill it, but as long as the cut comes at a predictable moment, another goreflense can learn to wait for it. Burning victims without cutting them would end the problem. The altar's priests will not give up the blood.
 

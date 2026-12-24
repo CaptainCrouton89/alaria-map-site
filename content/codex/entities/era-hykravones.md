@@ -47,11 +47,11 @@ Some of these former daemons had children, and their families lasted. A few of t
 
 #### Daemons who took root
 
-A smaller number of daemons survived without taking anyone's body. They bound themselves to something the elves would keep alive for its own sake. Aelwennar went into the Long-Song, the memory the elves recite to stay themselves. Eluvarin Aelweir went into the First Grove, where the elves lay their dead. Both lay dormant in their new forms but remained daemons, and they are patrons of the Druids. They founded no bloodlines. Almost every other daemon who looked for a way to do the same failed to find one.
+A smaller number of daemons survived without taking anyone's body. They bound themselves to something the elves would keep alive for its own sake. Aelwennar went into the Long-Song, the memory the elves recite to stay themselves. Eluvarin Aelweir went into the First Grove, where the elves lay their dead. Living elves still knew both true names and prayed to them as they sang and tended the grove. The two daemons lay dormant and survived. Both are patrons of the Druids. They founded no bloodlines. Almost every other daemon who looked for a way to do the same failed to find one.
 
 #### The peoples of the Last Line
 
-Three new peoples came from the blood that Gaea's children shed on the battlefield and the soil it soaked into: the Sharabha from the lion, the Ulvsjael from the wolf, and the Naga from the dragon. Each people has its own account of how it began, and all three accounts start at the Last Line.
+The Naga descend from the mortals struck by Nagatayora's burning blood at the Last Line. The warriors who drank Ulvma's blood in the hope of gaining her strength became the ancestors of the Ulvsjael. Shara Bolasi's blood soaked into the ground where he fell. Generations later it changed the people who settled there, the first Sharabha.
 
 ### The dormancy
 

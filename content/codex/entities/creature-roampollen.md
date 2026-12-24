@@ -23,19 +23,19 @@ Roampollen is a low-drifting cloud of gold spore that infects the people and ani
 
 The cloud is thin. From a distance it looks like pollen haze or marsh-light, and a traveler is usually inside it before he knows it is there.
 
-The spore does not poison him outright. It lodges in his body and works on him over several days. When Gaea made living things she sang, and a faint echo of that song remains in every creature she made. The swamp's plants carry the song too, and roampollen carries a spoiled version of it. As the spore takes hold, the echo in the host's own flesh spoils to match. His body gives off a low hum, and the flesh begins to rot.
+A burst of spore can poison him at once. If the spore takes hold in his lungs, the sickness that follows can last for days. When Gaea made living things she sang, and a faint echo of that song remains in every creature she made. The swamp's plants carry the song too, and roampollen carries a spoiled version of it. As the spore takes hold, the echo in the host's own flesh spoils to match. His body gives off a low hum, and the flesh begins to rot.
 
 An infected host runs a fever and weeps gold from the eyes. Then he starts to shed a thin cloud of his own. If he walks up out of the swamp, the spore goes with him, and wherever he falls dead it blooms again from his body.
 
-Roampollen has reached the high meadows of the Wurn Mountains this way, about 300 miles southeast of its home on the margins of Plenjorn Swamp. Herders fleeing the swamp carried it there in their lungs, and the stock they drove with them carried it in their hides.
+Roampollen has reached the high meadows of the Wurn Mountains this way, about 300 miles southeast of its home on the margins of Plenjorn Swamp. Herders fleeing the swamp drove infected stock with them. Along the way the sickness passed from beast to beast, even as the first carriers recovered.
 
 Wherever a host dies, gold dust can lie thick for weeks afterward. In other highlands it has coated a flock gathered by a belwether, and the loose rock where a scarpfall had settled.
 
-Fire ends an outbreak. Once the body the spore is blooming from has been burned, the loose cloud thins to nothing within a day if the air is still. The hard part is finding the right body, which may be a feverish herder still on his feet, miles uphill from the nearest bog.
+Burning a dead carrier stops the bloom. In still air the loose cloud thins to nothing within a day. A living carrier sheds spore until the fever passes or someone cures it. A single sick herder can start another outbreak miles uphill from the nearest bog.
 
 ### Hooks
 
-*The gold fever.* A highland steading is losing people to a wasting sickness. The sick weep gold, and the well catch it from them. The hedge-healers cannot identify it, because it is a swamp fever and the steading is three days' climb above any swamp. The carrier is a herder who fled the Plenjorn margin a month ago and has been shedding spore in the byre ever since. The party has to find him before the whole valley is breathing it. Then they have to decide what to do with a sick man who never meant to infect anyone.
+*The gold fever.* A highland steading is losing people to a wasting sickness. The sick weep gold, and the well catch it from them. The hedge-healers cannot identify it, because it is a swamp fever and the steading is three days' climb above any swamp. A party of herders left the Plenjorn margin a month ago. One caught the sickness from the last of the sick animals a few nights ago and now sleeps in the byre, shedding spore among the cattle. The party has to find him before the whole valley is breathing it. Then they have to decide what to do with a sick man who never meant to infect anyone.
 
 *Downwind of the bloom.* A drover refuses to graze a stretch of good meadow in the Wurn Mountains that looks faintly gold at dawn. He swears that stock sicken when they feed there and that the dogs behave strangely. He is right. A dead carrier lies somewhere up the slope, and the spore has taken root in his body and bloomed. The meadow will stay infected until the body is burned. That means lighting a fire in dry highland grass, with the flock that depends on the meadow penned close by.
 

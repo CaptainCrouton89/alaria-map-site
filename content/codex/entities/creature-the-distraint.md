@@ -28,7 +28,7 @@ It can only be sent after a person who is enrolled. Travelers from outside the l
 
 ### Being hunted
 
-It always knows where the person is. It walks on walls and ceilings as easily as floors, so the places where the labyrinth's gravity turns over do not slow it down. It pays no attention to anyone else unless they stand in its way, and then it goes through them.
+It always knows where the person is while they are in the labyrinth. It walks on walls and ceilings as easily as floors, so the places where the labyrinth's gravity turns over do not slow it down. It pays no attention to anyone else unless they stand in its way, and then it goes through them.
 
 It doesn't try to kill the person it has come for. It grabs them and drags them, and it isn't careful about it. Many arrive at the brazier with broken bones. Burning them there spares the square where that brazier stands, just as any other burning would. If it is the debtor's own square, some of the neighbors may be hoping the Distraint succeeds. If it is another one, the wardens at home still have to find somebody to burn. If the debtor dies on the way, the debt is paid but no square is spared.
 
@@ -46,7 +46,7 @@ Striking out an entry may do harm to the debtor's neighbors. The wardens don't p
 
 *The wrong name.* Tavin Orelli was never called to the fire. The wardens called his cousin, who has money, and the register now says the one who failed to come was Tavin. The Distraint is two days away. The wardens know what happened and would like him to stop asking about it.
 
-*The forger.* The party is hired to bring a man home from the deep corridors and isn't told why he left. Being enrolled costs a person some of their life. Three babies in his square were so weak that their parents didn't dare to have them enrolled. That left the square with thirty-nine names, one too few for a burning, so he wrote the babies into the register himself. The false lines fool the wardens, who only count. They don't fool a tellchart, one of the walking clerks that kill anyone who isn't enrolled, so the whole square puts in money to buy the babies visitors' tokens. Vellum has noticed one of the false lines. The Distraint is after him, and it will follow him the whole way back. If Vellum finds the other two, the square loses its burnings again.
+*The forger.* The party is hired to bring a man home from the deep corridors and isn't told why he left. Being enrolled costs a person some of their life. Three babies in his square were so weak that their parents didn't dare to have them enrolled. That left the square with thirty-nine names, one too few for a burning, so he wrote the babies into the register himself. The false lines fool the wardens, who only count. They don't fool a tellchart, one of the walking clerks that kill anyone who has neither an entry nor a valid visitor's token, so the whole square puts in money to buy the babies visitors' tokens. Vellum has noticed one of the false lines. The Distraint is after him, and it will follow him the whole way back. If Vellum finds the other two, the square loses its burnings again.
 
 *A rival's debt.* A magistrate has been altering the register so that his rivals appear to owe lives. The Distraint has collected two of them, and everyone thinks it was lawful. The third has asked for help. The magistrate will do the same to anyone enrolled who answers her. He can't do it to outsiders, so he has hired men with knives for those.
 
