@@ -17,7 +17,7 @@ The sun elves maintain strict isolation as a sacred duty. They believe their lig
 
 Trade with the outside world occurs at designated boundary markets along the Flejdeaako Yni river, never within the city itself. Merchants leave goods at appointed places; the elves collect what interests them and leave payment. No haggling. No conversation. Merchants accept these terms because Kryaaji work commands high prices. The golden eagles called Wysynnbre never come to market.
 
-Since last Goldreap one trader, Odalia Cardeni, has been leaving something new among the cloth and copper: written copies of the decisions the council at Cañas has made in the Kryaaji's name. The elves have bought every one. At the last market they returned a page with the claim of their consent cut out of it.
+Since last Stillturn one trader, Odalia Cardeni, has been leaving something new among the cloth and copper: written copies of the decisions the council at Cañas has made in the Kryaaji's name. The elves have bought every one. At the last market they returned a page with the claim of their consent cut out of it.
 
 #### The Wysynnbre
 

@@ -13,4 +13,4 @@ Opela Sopona is a lakeside town on Sopona Strempele, the lake that ordinary peop
 
 In winter the guests are merchants. The town lies between Cañas and the fair ground below Belén, and wagons going either way stop for the night. Giant clan-speakers stop too, on their way to the council. No inn can hold them, so they sleep on the beach beside a fire the town builds for them. Anyone who wants a private word with a speaker before a vote comes down to the shore after supper.
 
-There is usually no fire after Newlight. This spring there has been one every few nights for Mairn Longwait, and the merchant Fermin Astolo has rented a house with a view of it. The innkeepers sell news of who walks down to the beach, and to be fair they sell it to both sides.
+There is usually no fire once Greysky has begun. This spring there has been one every few nights for Mairn Longwait, and the merchant Fermin Astolo has rented a house with a view of it. The innkeepers sell news of who walks down to the beach, and to be fair they sell it to both sides.
