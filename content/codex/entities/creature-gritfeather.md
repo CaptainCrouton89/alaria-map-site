@@ -15,11 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A gritfeather is a small desert raptor that hunts the way no single hawk would dare: in a screaming flock, by weight of numbers. One of them is a sparrow-sized killer with a hooked bill and a temper. A flock of forty is a brown squall that comes off a dune-crest and does not break until something is on the ground bleeding. They ride the towering Kalamesh dunes for the rising air the storms leave behind, and they follow the storms because the storms do their hunting for them.
+A gritfeather is a sparrow-sized desert raptor with a hooked bill and a bad temper. It hunts in screaming flocks, which lets it attack animals no single hawk would try. A flock of forty comes off a dune-crest like a brown squall and keeps attacking until something is on the ground bleeding. The birds live over the towering Kalamesh dunes, where they ride the rising air that storms leave behind.
 
-Where a sirocco or a great dust-front passes, it flushes the small life of the sand — lizards, hares, the burrowing things — out into the open and half-blinded, and the gritfeathers work the trailing edge of that wind like gulls behind a plow. They are quick to a bigger animal's kill, too. A flock will mob a lone predator off a fresh carcass by sheer harassment, raking and screaming until the thing decides the meal is not worth the eyes, and they are bold enough to try it on a cisternback calf cut from the herd or a man who has stopped moving. They take the eyes and the soft places first. A traveler who falls on the open sand and cannot keep swatting is a traveler the gritfeathers will start on before he is dead.
+They follow the storms for food. When a sirocco or a great dust-front passes, it drives lizards, hares and burrowing animals into the open, half-blinded by the sand. The gritfeathers hunt along the trailing edge of the wind, the way gulls follow a plow.
 
-The dune-nomads spend no arrows on a flock. They read it. A column of gritfeathers wheeling and dropping in the middle distance marks a kill, a carcass, or a person down, and a flock holding low over one spot means something there has stopped moving. More than one caravan has read that brown spiral on the horizon and known a rival train met something on the crossing, and gone to look — for the salvage, or for the warning.
+A flock will also steal a kill. The birds rake and scream at a lone predator until it leaves its fresh carcass to save its eyes. They are bold enough to attack a [[creature-cisternback|cisternback]] calf cut off from the herd, or a man who has stopped moving. They go for the eyes and the soft parts of the body first. If a traveler collapses on the open sand and can't keep swatting them away, they will start eating him while he is still alive.
+
+The dune-nomads don't waste arrows on a flock. They use it to see what has happened farther out on the sand. Gritfeathers wheeling and dropping in the middle distance mark a kill, a carcass or a fallen person. A flock that stays low over one spot has found something that is no longer moving. More than one caravan has seen that brown spiral on the horizon and known that a rival train was in trouble on the crossing. Some went to look for salvage, and others went to find out what danger lay ahead.
 
 <!-- author-notes -->
 GM answers / canon-coherence:
