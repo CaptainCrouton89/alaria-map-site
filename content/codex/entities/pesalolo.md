@@ -12,7 +12,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Island region body coherent & map-consistent: thousand-mile NE-SW island, Freedom Mtns spine dividing the country of Tamadrez, which covers the whole island, into an independent north + Gorath-occupied Slaver's Coast (south). Subheads (Scream Strait/Torgan Passage/Divinity Passage) describe adjacent water entities, not duplicate regions. Keep."
+  notes: "Island region body coherent & map-consistent: thousand-mile NE-SW island, Freedom Mtns spine dividing the country of Tamadrez, which covers the whole island, into an independent north + Gorath-occupied Slaver's Coast (south). Subheads (Screamstrait/Torgan Passage/Divinity Passage) describe adjacent water entities, not duplicate regions. Keep."
 relations:
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-drasnian", note: "Drasnian dwarves enslaved as the native population of the Slaver's Coast" }
 ---
@@ -44,7 +44,7 @@ The first starts overland. Rivers draining from the central peaks cut the only p
 
 The second is by sea, and it belongs to a dragon. Small boats slipping off the northwestern coast can reach the islands north of Tamadrez through waters that imperial captains enter only on the emperor's orders, because Agtakkeri sinks Gorathi ships in the channels around Shanori. The dragon does not spare the enslaved; it drowns cargo and crew alike and ignores only those who jump and swim. But its grudge has sealed the northern sea against the slavers, and a freed dwarf in a fishing skiff can cross water that would kill the captain who shipped him. The slavers curse the dragon. The freed bless it. It is indifferent to both.
 
-#### Scream Strait
+#### Screamstrait
 
 The waters off Pesalolo's southwestern tip, between the island and Shir to the south. Named for the winds that howl through during storm season, Screamstrait is notoriously dangerous for navigation. The currents are treacherous, the weather unpredictable, and the rocky approaches to Yava have claimed dozens of ships over the centuries.
 
@@ -68,3 +68,4 @@ See Divinity Passage for full details.
 - Tamadrez (3337) is one country covering the whole island of Pesalolo, with a free creole north and the Slaver's Coast in the south under Gorath. This is Silas's ruling, from his old notes and the painted map. The page used to give the name to the north only. Do not cut it back to the northern half.
 
 - The treaty, the sale of the southern Drasnians by their own people, the burned northern town and the reasons why Gorath has not invaded come from Silas's own notes (`Tamadrez`). The page used to say that Gorath simply took the dwarves and that there was no treaty. Do not change it back.
+- The strait is lettered Screamstrait. The heading used to have Scream Strait.

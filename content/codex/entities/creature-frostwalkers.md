@@ -35,7 +35,7 @@ They don't communicate, don't negotiate, and don't retreat. Frostwalkers that en
 Frostwalkers can sense heat at significant distances, at least several miles by Frostwatch reckoning. They navigate unerringly toward the warmest targets available, which makes settlements particularly vulnerable. A single frostwalker that reaches a village will systematically work through every building until nothing warm remains.
 
 ### Origin
-The Fengruk believe frostwalkers are corpses animated by whatever force rules the polar waste beyond the Pale Peaks, the bodies of explorers, animals, and possibly indigenous peoples who died in the south and were somehow preserved and set moving. This theory is unproven but widely accepted.
+The Fengruk believe frostwalkers are corpses animated by whatever force rules the Pale Peaks, the bodies of explorers, animals, and possibly indigenous peoples who died in the south and were somehow preserved and set moving. This theory is unproven but widely accepted.
 
 Its support is real enough. Frostwalker equipment spans many historical periods. New frostwalkers sometimes appear wearing gear from recent expeditions. And there are no frostwalkers anywhere except on the approach to the Pale Peaks. Whatever makes them works only in the far south.
 
@@ -100,6 +100,8 @@ The Fengruk have never determined what triggers mass incursions. They don't corr
 *The Early Crossing.* Frostwalkers have appeared before the strait froze. They walked across the water, and it froze beneath their feet as they moved. This has never happened before. Something has changed in the Pale Peaks.
 
 <!-- author-notes -->
+- The map has open sea south of the Pale Peaks, so the Fengruk theory no longer speaks of a polar waste beyond them.
+
 The cold takes hold at the moment of death. A corpse brought there from somewhere else never gets up, so there can only be as many frostwalkers as there have been deaths in the Pale Peaks. Old bodies carried out by the glaciers make up the numbers. Whether any of them built the Bleached Ruins is left open, as in the Pale Peaks entry.
 
 Silas's notes tag this creature "undead". The tag was removed because the text of the same notes says it is not one.

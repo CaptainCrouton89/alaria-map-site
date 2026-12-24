@@ -29,6 +29,7 @@ Trømgar occupies the Thunderdark Peaks in the eastern Inner Rim, a compact but 
 - **Southwest**: Nashua and the toxic marshlands of the Ix'Vasyla
 - **East**: The Croaking Briars, a living thorn-barrier separating Trømgar from Phirexes
 - **Southeast**: The Duskwood Forest and Whispering Mangroves, both claimed by Trømgar but held by Phirexes
+- **Coast**: About 35 miles of marshy shore on the [[manual-mphcf46l-3ua62|Sea of Seven Snakes]], between Nashua and Phirexes, where the Strømgodden have no town
 - **North**: Highland wilderness stretching toward colder regions
 
 The terrain is predominantly mountainous, with steep peaks, deep valleys, and the carved fortress-settlements that make Trømgar nearly impossible to conquer. The eastern slopes descend into forested foothills before meeting the supernatural barriers of the Croaking Briars.
@@ -47,7 +48,7 @@ Every Strømgodden settlement is a fortress first and a city second. Architectur
 
 #### The Eastern Territories
 
-East of the mountains, Trømgar claims a forest and a stretch of coast that lie across the border in Phirexes. It controls neither.
+East of the mountains, Trømgar claims a forest and a second stretch of coast that lie across the border in Phirexes. It controls neither.
 
 ##### Duskwood Forest
 
@@ -77,7 +78,7 @@ The lower elevations toward the coast are warmer and wetter, transitioning from 
 
 For three hundred years Gorath has worked Drasnian dwarves to death on the Slaver's Coast, and for three hundred years Trømgar has done nothing about it that an outsider would call a war. This is not indifference. The Strømgodden count the Drasnians as kin in the most exact way their religion allows: both peoples recite their dead to Grømnuul at the long-table fire on the night the year turns, and a Drasnian sold into bondage is a name that will never reach the roll. To the Strømgodden, three centuries of slavery is three centuries of dwarves dying unrecorded, ancestors going unspoken because the halls that would speak them are broken. There is no deeper wound in their faith.
 
-The trouble is the map. To march on Gorath, a Strømgodden host would first have to break through Nashua, and Trømgar has been losing dwarves to the Ix'Vasyla on that front for longer than anyone counts a clean campaign. The same mountains that make Trømgar impossible to conquer make it impossible to leave in force. The Warcouncil cannot send the army its creed demands, because that army is already pinned in a war it can neither win nor abandon.
+The trouble is the map. To march on Gorath, a Strømgodden host would first have to break through Nashua, and Trømgar has been losing dwarves to the Ix'Vasyla on that front for longer than anyone counts a clean campaign. The same mountains that make Trømgar impossible to conquer make it impossible to leave in force, and there is no port on its short coast from which an army could sail. The Warcouncil cannot send the army its creed demands, because that army is already pinned in a war it can neither win nor abandon.
 
 So Levke fights the war it can reach, which is a cold one. The handler Grøndar Kaldmar runs a covert program out of a counting-room beneath the Warcouncil: gold moved quietly into the Moon Road, the Drasnian escape network that walks slaves out through the Moon Wilds, and a single operative, Sigvar Dnyhak, planted in Tamadrez to feed the coin in through the slavers' own paperwork. It is patient, unglorious, and effective in a way the open war never was. It is also a scandal at home. The hawks of the Warcouncil, led by Brynja Vornmar, call it a disgrace and want a charge instead, and the argument between gold and steel is the live fracture in Trømgar's leadership. Both sides are watching the same horizon: Emperor Veramus is old and cannot name an heir, and a contested Gorathi succession is the opening they mean to take.
 
@@ -96,4 +97,5 @@ Grøndar Kaldmar's people pay well for quiet work that moves slaves north along 
 The Strømgodden don't trust outsiders easily. But they respect courage, honor combat prowess, and remember those who fight beside them. Prove yourself in battle, and doors open. Fail, and you're simply another soft lowlander who couldn't handle the mountains.
 
 <!-- author-notes -->
+- The map gives Trømgar about 35 miles of coast between Nashua and Phirexes, with no town on it. The page used to name only the coast that it claims in Phirexes.
 - The Duskwood Forest and the Whispering Mangroves used to lie within Trømgar's borders. The painted border runs down the eastern side of the Thunderdark Peaks, west of both, so they lie in Phirexes and Trømgar only claims them.

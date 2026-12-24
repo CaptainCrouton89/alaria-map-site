@@ -48,7 +48,7 @@ The elves of Aboyinzu live in three conditions at once. The Gamori of the Elder 
 The Kendor are the continent's quiet presence, aquatic and almost never seen on land. The deep-water Cendoriln hold the cold reaches off Terrenia, down in the trenches and around the thermal vents where the water stays warm enough to live in. They have no dealings with the surface states and often turn away even the Kendor of other seas. What little the surface knows of them comes from rare encounters with the Pelaendor. What they keep instead is secrets, and they have decided the surface holds nothing worth coming up for. A secret large enough might prove them wrong.
 
 > You'll see the lights some nights, way down, green and moving. Throw a line, drop a lamp, shout yourself hoarse. Nothing comes up. Forty years I've fished the Riptear and not once has one of them broke the surface. They watch the boats. I'd stake my hull on it.
-> — a Riptear fisher, harbor at Aal Salma
+> — a Riptear fisher, harbor at Gorstraat
 
 The third people are the reason the southern regions count their neighbors carefully. The Rokunuri look human at rest and live among ordinary communities for months, sometimes years, before they strike. A Rokunuri at rest passes for a person. When it feeds, the neck unspools to fifteen feet and a second row of incisors comes forward from behind the human teeth. They are fast and they are clever, and they choose the south on purpose: cold country and small settlements, where few eyes are watching. The horror of them is not the teeth. It is that one of the three named peoples of the continent is an ambush predator you cannot pick out of a crowd, and the south has learned to live with that knowledge rather than solve it.
 
@@ -101,3 +101,4 @@ Crimson Coast's local name for the southern ocean. "Slumbering Abyss"
 (Elder Wilds member) deliberately NOT elevated to a cross-continent sea name.
 
 - The Wanderlands are painted north of the Thundering Mountains, with the South Sea on their northern coast. The sealed passage is Dragon's Gate, inland in the Sonagrevi hills. The page used to call the region a southern peninsula with the passage at its southern tip, and to put the South Sea along the continent's south.
+- The fisher's harbor is Gorstraat, in Windor. It used to be in Aal Salma, whose coast is on the other side of Terrenia from the Riptear Sea.

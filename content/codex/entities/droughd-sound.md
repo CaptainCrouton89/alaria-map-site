@@ -8,7 +8,7 @@ zoomLevel: 4
 tags: ["sound", "geography", "water"]
 sources: ["all_sections_formatted/Ve.md#L929"]
 relations:
-  - { rel: spatial, kind: within, target: "373" }
+  - { rel: spatial, kind: within, target: "1" }
 ---
 The gateway to Gnotobi's empire.
 
@@ -40,3 +40,4 @@ See Orangeport for full details.
 
 <!-- author-notes -->
 - Measured on the map: about 48 miles from the narrows to the mouth of the Golden River (it was fifteen), and about 18 miles across the narrows.
+- Its region was Turquish Bay, which is water. It is Ve now.

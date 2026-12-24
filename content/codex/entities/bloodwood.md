@@ -8,7 +8,6 @@ zoomLevel: 4
 sources: ["all_sections_formatted/Aboyinzu.md#L3642"]
 relations:
   - { rel: spatial, kind: within, target: "1806" }
-  - { rel: culture, kind: inhabitedBy, target: "race-orc-bloodreavers" }
 ---
 Bloodwood is a forest south of the Apelands, across Farthing Inlet, and north of the Seyiy highlands. It takes its name from its dominant tree, the bloodwood, a hardwood with deep red heartwood that bleeds crimson sap when cut.
 
@@ -18,3 +17,4 @@ Harvesting it here is dangerous. Great apes come south out of the Apelands, beas
 
 <!-- author-notes -->
 The older text put the forest west of the Apelands. The map paints it to the south, across Farthing Inlet, which also matches the older text's later statement that the Apelands lie to the north.
+- The Bloodreaver orcs live in another forest, bloodwood-manual-mph5q68t-nc169, south of Misanda Mulu. This page used to list them.

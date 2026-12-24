@@ -16,7 +16,7 @@ review:
 ---
 A Force dragon who lost her eyes three centuries ago and replaced them with something better.
 
-Findra lairs in the northeastern Pindolin Islands, where the Force leyline runs strongest. She sees nothing: no light, no color, no detail. Instead, she feels the world move. Every footfall within two miles registers through the crystalline resonance spheres that sit in her empty sockets. Every heartbeat. Every breath. The rhythm of waves, the settling of stone, the minute tremors of a mouse crossing rock a thousand feet below.
+Findra lairs at the northwestern end of the Pindolin Islands and holds the northern islands, where the Force leyline runs strongest. She sees nothing: no light, no color, no detail. Instead, she feels the world move. Every footfall within two miles registers through the crystalline resonance spheres that sit in her empty sockets. Every heartbeat. Every breath. The rhythm of waves, the settling of stone, the minute tremors of a mouse crossing rock a thousand feet below.
 
 She cannot be surprised. She cannot be hidden from. Illusions have no weight, no vibration; she ignores them entirely.
 
@@ -93,3 +93,6 @@ The leyline: Near Force convergences, her power amplifies. In her territory, the
 - The Better Eyes: Rumors surface of a crystalline formation that would give Findra perfect perception: through stone, across miles, perhaps across planes. She would do almost anything to acquire it. So would others who want to control or destroy her.
 
 - The Pen: Findra is collecting again. Ships have gone missing near her territory. Someone wants to know why, or wants their crew back, or wants to stop whatever she's planning.
+
+<!-- author-notes -->
+- Her island is painted at the northwestern end of the archipelago. The page used to say northeastern.

@@ -14,7 +14,7 @@ Bluesong Bay is a large inlet on the western coast of Central Aboyinzu, notable 
 
 #### Geography
 
-The bay extends roughly 80 miles inland from the Untouched Sea, with a width of about 90 miles at its mouth, narrowing toward the northeast, where it ends in small inlets. The waters are calm compared to the open sea, protected by the Sokorgül peninsula to the north.
+The bay extends roughly 80 miles inland from the open sea, with a width of about 90 miles at its mouth, narrowing toward the northeast, where it ends in small inlets. The waters are calm, protected by the Sokorgül peninsula to the north.
 
 ##### Coastline features
 
@@ -66,13 +66,15 @@ Whether these are real phenomena, tricks of the "singing" water, or sailor's tal
 
 #### Approaching by Sea
 
-For those arriving from the Untouched Sea, Bluesong Bay presents a deceptively welcoming appearance: calm waters, a protected anchorage, apparent emptiness. The dangers are not immediately visible.
+For those arriving from the open sea, Bluesong Bay presents a deceptively welcoming appearance: calm waters, a protected anchorage, apparent emptiness. The dangers are not immediately visible.
 
 Ships that land are unlikely to be attacked at the waterline, since the Tytheri avoid the coast itself, but any party moving inland will quickly encounter orc patrols. The orcs may not use the sea, but they watch it, and strangers are not welcome.
 
 The Mumbling Forest shore is technically safer from orcs but presents its own uncertainties. The forest does not welcome visitors.
 
 <!-- author-notes -->
+- The bay opens on the open sea. The page used to call that water the Untouched Sea, which is painted in the gulf to the north.
+
 Measured on the painted map: the width at the mouth, the place of the island, and the rivers. The Royko does not reach this bay. It is painted crossing the Mumbling Forest to the open sea, about ninety miles east-southeast of the bay's southern cape.
 
 The mountains are spelled Remakemizi, as painted. The page used to say Ramakemizi.

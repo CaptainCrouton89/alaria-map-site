@@ -2,13 +2,13 @@
 id: "2332"
 name: "Shrapnel Strait"
 entityType: water
-blurb: "A rock-strewn strait between the central Dragon's Spine and the Pale Peaks. In the coldest winters, creatures from the peaks cross the ice northward."
+blurb: "A rock-strewn strait between the central Dragon's Spine and a low peninsula. In the coldest winters, creatures from the Pale Peaks cross the ice northward."
 coordinates: [375, 572]
 zoomLevel: 4
 tags: ["strait", "geography"]
 sources: ["all_sections_formatted/Aboyinzu.md#L7974"]
 ---
-The Shrapnel Strait runs between the central Dragon's Spine and the Pale Peaks to the south, and the two are joined by land beyond its eastern end. It is named for the thousands of rock fragments that litter the water. Some are the size of houses, and others are large enough to support small fishing villages. The Fengruk dwarves say the rocks are debris from an explosion that broke the mountains here.
+The Shrapnel Strait runs between the central Dragon's Spine and a low peninsula to the south. Beyond its eastern end the two are joined by land, and the Pale Peaks stand on the mainland to the northeast. It is named for the thousands of rock fragments that litter the water. Some are the size of houses, and others are large enough to support small fishing villages. The Fengruk dwarves say the rocks are debris from an explosion that broke the mountains here.
 
 ### The Sundering
 
@@ -37,6 +37,7 @@ At its deepest point the strait drops straight down for more than a thousand fee
 The Fengruk believe Vorukar's remains lie at the bottom. They have chosen to leave them undisturbed and send no expeditions to look.
 
 <!-- author-notes -->
+- The land south of the strait is a low peninsula, and the Pale Peaks are on the mainland northeast of the eastern end, as painted. The page used to put the peaks on the southern shore.
 - The killing blow and the release of Force coincide. The surviving Fengruk account in creature-the-cold-that-hungers says Vorukar released all his Force himself. The winter crossing and the garrison's efforts to prevent it follow pale-peaks, `The Ice Bridge`. On the painted map, the Slickrun and Sunbeam reach opposite ends of the main strait. The River of Blades reaches a separate channel north of the Shargon Hills. The three mouths support different trades (slickrun, sunbeam-river, river-of-blades); Blackmouth is seasonal.
 - Azanfrain guards the land route east of the strait and sends crews west to break the ice, as painted. The page used to have the fortress watching the ice itself.
 
@@ -46,4 +47,4 @@ Vorukar's bones make them. Titan bone does not decay, and his skeleton still hol
 
 A piece of the Cold That Hungers is trapped there. The blast that opened the strait buried it under the seabed, and the pulse is the creature drawing in heat. The water around it is colder than it should be, and the pulses grow stronger in the winters when the strait freezes.
 
-The tide makes them. It surges through flooded caves that run south under the Pale Peaks, and the caves breathe with it. Ice wyrms use the same caves to reach the northern shore in years when there is no ice bridge, which would explain sightings the garrison at Azanfrain has been unable to account for.
+The tide makes them. It surges through flooded caves that run east under the Pale Peaks, and the caves breathe with it. Ice wyrms use the same caves to reach the northern shore in years when there is no ice bridge, which would explain sightings the garrison at Azanfrain has been unable to account for.

@@ -33,7 +33,7 @@ Elorshin Grera, the coastal forest, runs north to south along the western shore.
 
 The Starluck Hills stand in the southern farmland, between the Kilgre Apnuk and the Kilgre Thovrys, with towns on both sides of them. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendl mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
 
-Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendl and flows through Elorshin Grera to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
+Three rivers cross the kingdom. The Kilgre Kevi, in the north, begins at Wlelenora, where the Ver Rhon meets the river from Wiserin, and flows through Elorshin Grera to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
 
 ### Major settlements
 
@@ -77,3 +77,4 @@ Changes made in the prose pass:
 - Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
 - Only Imsegroth is on the coast, as painted. The page used to call Ufa Caelora and Galaena Ancalen coastal too.
 - The Starluck Hills are painted between the Kilgre Apnuk and the Kilgre Thovrys, with seven towns south of them. The page used to have them divide the farmland from Amholia Greras.
+- The Kilgre Kevi begins at Wlelenora, as painted and as on `kigre-kevi`. The page used to have it rise in the Vokas Pendl.

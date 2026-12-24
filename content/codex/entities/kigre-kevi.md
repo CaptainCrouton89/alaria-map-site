@@ -11,4 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-The [[manual-mpihk22v-15t8s|Ver Rhon]] and a stream from the north meet at [[manual-mpihorjk-g7lyh|Wlelenora]] to make the Kilgre Kevi. It flows west through the forest of [[3512|Elorshin Grera]], in northern [[3573|Lenora]], to the harbor at [[manual-mpihkv1d-htg8h|Imsegroth]]. Loggers float whole trunks down as far as the sawmills of [[manual-mpihlgct-hg2xf|Galaena Ancalen]], and below the mills the river carries planks.
+The [[manual-mpihk22v-15t8s|Ver Rhon]] and the river from [[manual-mpihnpxw-fvsn4|Wiserin]] meet at [[manual-mpihorjk-g7lyh|Wlelenora]] to make the Kilgre Kevi. It flows west through the forest of [[3512|Elorshin Grera]], in northern [[3573|Lenora]], to the harbor at [[manual-mpihkv1d-htg8h|Imsegroth]]. Loggers float whole trunks down as far as the sawmills of [[manual-mpihlgct-hg2xf|Galaena Ancalen]], and below the mills the river carries planks.
+
+<!-- author-notes -->
+- The second river comes down from Wiserin, as painted. The page used to call it a stream from the north.

@@ -7,6 +7,8 @@ coordinates: [45, 340]
 zoomLevel: 4
 tags: ["sea", "geography"]
 sources: ["all_sections_formatted/Upoceax.md#L185"]
+relations:
+  - { rel: spatial, kind: within, target: "3346" }
 ---
 Fernius Sound is a broad, deep inlet on the east coast of Petrona Septia Island, opening eastward into the Chykos Strait. The forested Surkelm Coast forms its northern shore and Pumawood its southern one, and the Urun Mountains of Moigos rise to the west. The water is relatively calm. Sailors have an easier time here than among the hazards around the Tyvern Isles to the north, or in the shallows of Phylos Bay on the island's west coast.
 
@@ -34,3 +36,4 @@ Ships from distant lands do occasionally cross the open water and appear in Fern
 - Geography corrected to the painted map. This page used to describe the sound as open water east of Petrona Septia, separating the island from scattered archipelagos, with the Agreben Sea to the south and east. The map draws the sound as an inlet in the island's east coast, opening into the Chykos Strait, with the Surkelm on its north shore and Pumawood on its south. The Agreben Sea is to the northeast, the Bejeweled Sea is to the south, and Urok lies across the strait.
 - Because the sound is an inlet, ships cannot pass through it to get around the island. The detour that avoids Scatter Sound and the Moigos approaches now ends in the sound. The Fernius Gap comes from the Urun Mountains page.
 - Pumawood is the painted spelling. The page used to have Puma Wood.
+- Within Petrona Septia Island, because the sound is an inlet in its coast.

@@ -39,7 +39,8 @@ Hedroscobb occupies the southern third of the Wildwood—roughly 260 miles east 
 - **North:** Glivornax (hostile; the War of the Marshes over Yugurbas Dyos)
 - **Northeast:** Tarn (neutral)
 - **East:** Shazuihn (hostile; constant raiding)
-- **West:** Plains of Oblivion (no one goes there)
+- **West:** About forty-five miles of open grassland, then [[4294|Phyndarr Sound]]. Foreign traders row up the Skelrog from the sound as far as [[gor-rogril|Gor Rogril]]
+- **Southwest:** [[994|Plains of Oblivion]], beyond the [[disinia-river|Disinia River]] (no one goes there)
 
 #### Climate
 
@@ -65,3 +66,4 @@ The loathing runs both ways, and both sides are at peace with it. Tarkhon names 
 <!-- author-notes -->
 - The size is measured between the painted towns, which span 262 miles by 127. The page used to say 150 miles north to south and 100 east to west.
 - Derkroshnu above the Slag Halls comes from `derkroshnu`.
+- The Plains of Oblivion are painted to the southwest, beyond the Disinia. The page used to put them on the whole western border.

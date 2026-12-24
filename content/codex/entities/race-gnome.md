@@ -38,7 +38,7 @@ Gnomes make use of the command in everyday life. When a tattooist inks a sleeve 
 - **Qovryx** (Prophet Gnome) — Rare, alabaster-skinned oracles who can read the future when the unfinished command surfaces in their flesh. People hunt them because their magic can kill bystanders by accident. See [[race-gnome-whiteling]].
 - **Ansari** (Sea Gnome) — Blue-green skinned gnomes of the Pelican Isles; wary of strangers but superb navigators, warm once trust is earned. See [[race-gnome-ansari]].
 - **Shyoka Saseidi** (Forest Gnome) — Hidden forest gnomes of Nykotheryx Amberylika who tend the fauna, wearing badger pelts and befriending all burrowing creatures. See [[race-gnome-shyoka-saseidi]].
-- **Seyiki** (Pillar Gnomes) — Dragonfly riders of the Chakatann pillars who give directions by height first. They always wear robes that open into wingsuits if they fall. See [[race-gnome-seyiki]].
+- **Seyiki** (Pillar Gnomes) — Dragonfly riders of the Chakatana pillars who give directions by height first. They always wear robes that open into wingsuits if they fall. See [[race-gnome-seyiki]].
 - **Lacirean** (Silent Gnomes) — Descendants of refugees from the fallen Postronamas Empire. In the Walking Forest they raise their children to make no sound and teach them Stillspeech, a sign language, before they can walk. See [[race-gnome-lacirean]].
 - **Echi** — University-raised elemental war-casters of the Echean magocracy who would sooner win an argument over a citation than win a duel. See [[race-gnome-echi]].
 
@@ -115,3 +115,4 @@ You can vanish into the undergrowth with preternatural ease. You can hide even w
 The content of the original unfinished command — what the inscriber was trying to make — is deliberately left open for future authoring. The load-bearing fact is that the working was interrupted and bred true incomplete, not what it was for. Do not pin its purpose without coordinating, since it would touch every gnome heritage at once.
 - The first Ohblex were born from gems, as in Silas's notes and race-gnome-ohblex.md. Their monopoly is on the finest clockwork, since the guilds of Camaran make less precise instruments. The mechwurm, the Qipi clicks, the Seyiki robes and the age at which Lacirean children learn Stillspeech follow the respective heritage pages.
 - The height in the opening paragraph now matches the Vitals, 2.5-3.5 feet.
+- Chakatana is spelled as on the painted map (was Chakatann).

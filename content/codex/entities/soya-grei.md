@@ -16,4 +16,4 @@ Soya Grei is the open, rolling country east of the [[manual-mph6orew-sd2g5|Gorth
 Wind in the cliffs above Soothesong Sound makes a noise like singing, which the Neth believe is the voices of their dead. Neth traders from [[1290|Sennos]] cross the country to reach the coast. On the last night before the sea they camp within hearing of the cliffs, and nobody talks until morning.
 
 <!-- author-notes -->
-The meaning of the name and the singing cliffs come from the Konai Mora and Soothesong Sound pages. Konai Mora calls Soya Grei a peninsula of rocky highlands. The painted map shows low, rolling ground without mountains, joined to the plains on the west, so this page describes that.
+The meaning of the name and the singing cliffs come from the Konai Mora and Soothesong Sound pages. The painted map shows low, rolling ground without mountains, joined to the plains on the west.

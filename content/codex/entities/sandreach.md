@@ -15,7 +15,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Good Sandreach overview. Correctly identifies two deserts (Mendari/Luquihn), Salt Flats, Forever Beach, Belu Jenari volcano. Lightning Passage section solid. Has TODO political sections."
+  notes: "Good Sandreach overview. Correctly identifies two deserts (Mendari/Luquihn), Salt Flats, Belu Jenari volcano. Lightning Passage section solid. Has TODO political sections."
 ---
 ### Geography
 
@@ -23,7 +23,7 @@ Sand Reach is the massive desert that stretches across the entire northern porti
 
 #### Boundaries and Position
 
-- **North**: The desert extends to the northern coast—there is no land north of Sand Reach
+- **North**: The desert extends to the northern coast, with the islands of Roule, Phenol and Shir across the water
 - **East**: Transitions to Sequestria (barren plains) and the Free Isles offshore
 - **South**: The Sand Reach Mountains form the southern boundary
 - **West**: Reaches toward the Seacleft Coast and Greenwater Sea
@@ -47,18 +47,10 @@ Located at the northeastern tip of Luquihn Desert, where the desert meets the co
 
 - **Greenwater Sea**: To the west, containing the island of Urok
 - **Roule Channel**: The strait separating Roule from the mainland
-- **Roule**: A halfling state north of Urok and north of Sand Reach
-- **Lightning Passage**: Treacherous strait between the Sunshine Coast and the Free Isles, prone to violent electrical storms
+- **Roule**: A halfling state south of Urok and north of Sand Reach
+- **Lightning Passage**: Treacherous strait between the Sunshine Coast and the islands of Shir and Phenol, prone to violent electrical storms
 - **Free Isles**: Island cluster to the east
 - **Sequestria (Siquestrya)**: Barren plains to the southeast, between Sand Reach and the coast
-
-#### Eastern Coastline
-
-The eastern edge of the Sandreach and Siquestrya regions meets the sea along several distinct coastal zones:
-
-#### Forever Beach
-
-Sand makes perfect hourglass sand. Magical sand with all sorts of time-related properties. The beach causes you to age much faster though, and non-living things age even faster.
 
 #### Breia
 
@@ -66,11 +58,14 @@ A state within the Drystone Mountains (part of the Sandreach Mountains system), 
 
 ### Lightning Passage
 
-A treacherous strait separating the Sunshine Coast from the Free Isles to the northeast. The passage takes its name from the violent electrical storms that sweep through with alarming frequency—sailors attribute this to the convergence of hot desert air from the Sandreach with cooler maritime winds from the open sea.
+A treacherous strait separating the Sunshine Coast from the island of Shir to the north and Phenol to the west. The passage takes its name from the violent electrical storms that sweep through with alarming frequency—sailors attribute this to the convergence of hot desert air from the Sandreach with cooler maritime winds from the open sea.
 
 The strait is navigable but dangerous. Experienced captains time their crossings carefully, watching for the telltale cloud formations that precede the lightning storms. Ships caught mid-passage during a storm face not only the lightning itself but the choppy, unpredictable waves the storms generate.
 
-Despite the danger, Lightning Passage sees regular traffic—it's the most direct route between the Free Isles and the Sunshine Coast's salt-harvesting settlements. Some merchants consider the crossing a worthwhile gamble; others prefer the longer but calmer route around the northern tip of the Free Isles.
+Despite the danger, Lightning Passage sees regular traffic, because ships have to enter it to load salt at the settlements of the Sunshine Coast. Ships with no salt to load go through Screamstrait, on the northern side of Shir.
 
 <!-- author-notes -->
 - The border relation with the Giant Lands (3844) is removed. The painted map puts the Hills of Gezzeri and the Sandreach Mountains between them.
+- The Lightning Passage is south of Shir and east of Phenol, as painted, and the painted shipping lane runs through Screamstrait. The page used to put the passage between the Sunshine Coast and the Free Isles, and to have no land north of the desert.
+- Roule is south of Urok. The page used to say north.
+- Forever Beach is painted in the Middle Sea, on a tiny island off Porizzon Island, and has its own page. This page used to have a section on it.

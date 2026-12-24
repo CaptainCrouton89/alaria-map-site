@@ -46,6 +46,7 @@ A goblin lineage ends abruptly. If a brood-father dies before he has chosen a qu
 - **Xibli** — Blue-skinned goblins of the islands around Melrox who live both on land and in the sea. They prize freedom and pleasure, sleep on the beach, and hold parties in the surf. See [[race-goblin-xibli]].
 - **Aether-tapper** — Goblins who draw Aether out of the air and fix it with water into the liquid fuel that sky-ships burn. No one else can do it. Much of Ve keeps them as livestock, but in Yuki they are citizens with a seat on the council. See [[race-goblin-aether-tapper]].
 - **Moon Goblin** — Pale, huge-eyed goblins of the southern Foggy Mountains, rarely more than three feet tall. They hunt through the fog by sound and scent, raid the lowlands about twice a year, and have killed the emissaries sent into their hills. See [[2034|Hills of the Moon Goblins]].
+- **Red Devils** — Goblins with red skin who live in broods of half-siblings, as most goblins do. See [[creature-red-devils]].
 
 <!-- mechanics -->
 
@@ -136,3 +137,4 @@ The origin substrate is deliberately left ungeographic ("low, wet country") rath
 - Aether-tapper and Moon Goblin added to the heritages, from race-goblin-aether-tapper and hills-of-the-moon-goblins. Neither has a racial ability yet.
 - An Etherweaver has one attunement at birth. Those who leave the brood learn a second, which is why a player character has two.
 - The Mudzwiti live in separate families (race-goblin-mudzwiti).
+- Red Devils added to the heritages, from creature-red-devils. They have no racial ability yet.

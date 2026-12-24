@@ -38,7 +38,7 @@ Near leyline convergences the fog turns unnatural. It becomes almost solid, the 
 
 ### The three dragons
 
-Findra, the Glassy Eyed, holds the northeastern islands, where the Force leyline runs strongest. She is blind, and perceives motion and vibration through crystalline resonance spheres. She has been here for three centuries and uses the region as a laboratory for experiments on her own senses.
+Findra, the Glassy Eyed, holds the northern islands, where the Force leyline runs strongest, and lairs at their northwestern end. She is blind, and perceives motion and vibration through crystalline resonance spheres. She has been here for three centuries and uses the region as a laboratory for experiments on her own senses.
 
 Oboros, the Cunning, is a blue-scaled Water dragon who lairs in the central islands along the Water leyline. He commands the currents and the depths. He is the oldest and most patient of the three, and the most likely to bargain with intruders before attacking them. His bargains tend to favor him heavily.
 
@@ -48,7 +48,7 @@ The three keep an informal truce because they have nothing to fight over. Their 
 
 ### The leylines
 
-The Force leyline comes from the Dragon's Spine mainland, crosses open sea, and runs through the northeastern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Objects can store kinetic energy and stay suspended when they ought to fall. Loose objects occasionally shoot off on their own.
+The Force leyline comes from the Dragon's Spine mainland, crosses open sea, and runs through the northern islands before it dissipates into the Abyssal Ocean. Along it, objects weigh more or less than they should. Objects can store kinetic energy and stay suspended when they ought to fall. Loose objects occasionally shoot off on their own.
 
 The Water leyline runs roughly north to south through the central islands. Water near it can flow against both wind and tide, freeze in patches in a warm sea, or boil in a cold one. Water magic is stronger here. Oboros rides the leyline to travel quickly through his territory.
 
@@ -113,6 +113,7 @@ The three dragons arrived between about 500 and 300 years ago. Elebria was first
 No surface nation claims the islands today. The tritons of Vetral hold sovereignty over the central waters on paper, under a treaty that leaves Oboros in actual control.
 
 <!-- author-notes -->
+- Findra's island is painted at the northwestern end of the archipelago. The page used to call her territory and the Force leyline northeastern.
 - This page used to say that no nation claims the Pindolins. `creature-oboros-the-cunning` and `oboros-the-cunning` both describe the Vetralian Treaty, which gives Vetral theoretical sovereignty and Oboros actual control, so the History section now says so.
 - Korvo's surname, the wooden platform, and the three visitors who never stood up come from `dragon-s-spine-coast`.
 - Oboros arrived about 400 years ago, a century after Elebria. Both Oboros pages now agree.

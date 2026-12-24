@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-Wild grapevines grow along the upper Pelinn, from seeds washed down out of the ruined vineyards of [[930|Mordon Basin]] in [[918|Argysis]]. The river leaves the mountains there and flows southwest to join the [[manual-mph6s6fv-6xibr|Mahandri]] in the [[486|Desert of One Million Shards]]. The grapes are small and sour, and birds eat most of them.
+Wild grapevines grow along the upper Pelinn, from seeds washed down out of the ruined vineyards of [[930|Mardon Basin]] in [[918|Argysis]]. The river leaves the mountains there and flows southwest to join the [[manual-mph6s6fv-6xibr|Mahandri]] in the [[486|Desert of One Million Shards]]. The grapes are small and sour, and birds eat most of them.

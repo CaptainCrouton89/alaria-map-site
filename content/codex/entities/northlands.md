@@ -47,7 +47,7 @@ Scattered throughout the Northlands are several Titanwurm mountain ranges—isol
 
 #### The Northern Plains
 
-The vast frozen grasslands that stretch between the Titanwurm mountain ranges, on both sides of the Wurmling Mountains and south and east of the Gwyndolsong Mountains. The Beathamuir River cuts horizontally through the entire Northern Plains, one of the few sources of unfrozen water in this frozen realm. The river is massive—wide enough that in some stretches the far bank is barely visible—and fed by glacial melt from the Nysanna Range.
+The vast frozen grasslands that stretch between the Titanwurm mountain ranges, on both sides of the Wurmling Mountains and south and east of the Gwyndolsong Mountains. The [[beathamuir|Beathamuir]] bends far south around the Gwyndolsong Mountains, comes north again to the [[widow-river|Widow River]], and then runs east across the plains. It is one of the few sources of unfrozen water in this frozen realm. The river is massive—wide enough that in some stretches the far bank is barely visible—and fed by glacial melt from the Nysanna Range and by streams from the Anderegnons and the Senaveer Mountains.
 
 #### Nysanna Range
 
@@ -64,3 +64,4 @@ The Plumes are a small region with frequent, intense geysers of fire and steam. 
 <!-- author-notes -->
 - The Northern Plains lie on both sides of the Wurmling Mountains, as the painted label does. The page used to put them only to the west.
 - The North Sea coast runs along the north side of the Nysanna Range. The page used to put polar wastes there.
+- The course and sources of the Beathamuir follow the painted map and `beathamuir`. The page used to run it straight across the plains and feed it from the Nysanna alone.

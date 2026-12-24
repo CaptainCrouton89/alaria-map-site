@@ -32,7 +32,7 @@ The Crystal Mountains are a major range running southwest to northeast across Ce
 
 #### The Morygun Mountains
 
-The Morygun Mountains run northwest to southeast, from the southern tip of the Crystal Mountains to the northwestern edge of Dragon's Spine. The land west of them is uncharted grassland and forest, including Korgül, where the satyr live.
+The Morygun Mountains run northwest to southeast, from the southern tip of the Crystal Mountains to the northwestern edge of Dragon's Spine. The land west of them is uncharted grassland and forest, including Korgül, where some of the satyrs live.
 
 #### Frogsong River
 
@@ -40,7 +40,7 @@ The Frogsong River flows through Kidwood, farther east in the Elder Wilds. Its f
 
 ### States and territories
 
-Chaal Nazzerox, the massive state in the north, is also counted as part of Terrenia. Grustos and Qintas lie to the north near the northeastern end of the Crystal Mountains. Kadroka holds territory in the south, where a paralyzed dragon named Melekas rules it. In southeastern Central Aboyinzu, Chechol extends west and south of the Deadloop and lies northwest of Dalizi. The forest of Korgül in the west is home to satyr.
+Chaal Nazzerox, the massive state in the north, is also counted as part of Terrenia. Grustos and Qintas lie to the north near the northeastern end of the Crystal Mountains. Kadroka holds territory in the south, where a paralyzed dragon named Melekas rules it. In southeastern Central Aboyinzu, Chechol extends west and south of the Deadloop and lies northwest of Dalizi. The satyrs live in the west, in the forest of Korgül and in [[1707|Satyr Wood]] to the north of it.
 
 ### Cowardly Mountains
 
@@ -126,6 +126,7 @@ Melekas hates the Tytheri as much as it hates the Agony Stones. The orcs harvest
 In the ancient Mikisapi Forest on the island at the center of the Deadloop, shifting paths lead travelers in circles if they take too much. Tenches is a neutral city-state at the heart of the forest, and its Grove Council controls all timber exports from Mikisapi Island.
 
 <!-- author-notes -->
+- Satyr Wood was added as a home of the satyrs. The page used to name only Korgül.
 - "Political Climate," "What Makes It Interesting," and "What Will Go Wrong" were empty TODO sections and were removed. They still need to be written.
 - Spellings matched to the map and the states' own pages: Chaal Nazzerox (was Nazaerox) and Qintas (was Quintas). Elder Wilds (was Elderwilds) matches the rest of the codex.
 

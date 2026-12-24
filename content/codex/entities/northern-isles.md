@@ -9,7 +9,7 @@ zoomLevel: 0
 sources: ["all_sections_formatted/Clueanda.md#L6401"]
 relations:
   - { rel: spatial, kind: within, target: "388" }
-  - { rel: spatial, kind: borders, target: "1214", note: "W" }
+  - { rel: spatial, kind: borders, target: "1214", note: "S" }
 review:
   aiWritten: true
   archetype: ai-ok
@@ -23,8 +23,8 @@ The Northern Isles are a broad, fragmented archipelago occupying the northeaster
 
 #### Position and Extent
 
-- **West**: The Frostmarch Peninsula forms the mainland anchor, transitioning from continental land into the island chain
-- **South**: The Ocean of Azuros separates the isles from the Celedrim Plains coastline
+- **West**: Konai Mora and the Celedrim Plains, across the Passage of Hagül. Farther south, a broad neck of land joins the hills of Talcanaeniak to the mainland
+- **South**: The Frostmarch Peninsula, across the Iron Strait
 - **North**: The Ocean of Azuros extends beyond the islands toward the polar ice
 - **East**: Open ocean
 
@@ -39,9 +39,9 @@ The islands are uniformly icy, though conditions worsen progressively toward the
 - **Pherezi Imnuttut**: The massive eastern landmass, roughly 1000 miles long, containing Blizrynthine, Giantfell, the Hills of Insanity, and the Timeless Wastes
 - **Aknimchuk**: Northwestern volcanic island with the Ashy Mountains, Scheyolonae, and the only ice-free harbor in the archipelago; its eastern arm is called Friursus
 - **Potalaptuk**: Central island where Bzulakar's Keep dominates the landscape
-- **Soki**: Island south of Potalaptuk
+- **Soki**: Island southeast of Potalaptuk
 - **Zemkachi**: Eastern island near Lightning Strait
-- **Moon Dog**: Small island cluster in the central archipelago
+- **Moon Dog**: Empty island about 200 miles long, west of Potalaptuk
 
 #### Seas and Straits
 
@@ -111,3 +111,5 @@ Friursus is the eastern arm of Aknimchuk. The Iceberg Isles lie across the water
 - Friursus was listed as an island in the Iceberg Isles. The map paints it as the eastern arm of Aknimchuk.
 - The map prints Passage of Hagül (the page had Hagol) and Peyolean Peninsula (the page had Peyleten).
 - The Iceberg Isles used to be floating mountains of ice with rocky cores. The map paints them as islands.
+- The Frostmarch Peninsula was placed to the west and the Celedrim Plains to the south. The map has Frostmarch to the south, and Konai Mora and the Celedrim Plains to the west.
+- Moon Dog was called a small island cluster, and Soki was placed south of Potalaptuk. The map paints one island about 200 miles long, and Soki to the southeast.

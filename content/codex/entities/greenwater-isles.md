@@ -76,10 +76,13 @@ Chykos Strait (Northwest): Connects the Bejeweled Sea to the Agreben Sea, passin
 
 *South.* Sandreach (Upoceax) across the Roule Channel.
 
-*Southeast.* The Sea of Spiders, then open ocean.
+*Southeast.* The desert coast of the Sandreach (Upoceax), across the Sea of Spiders. The islands of Phenol and Pesalolo are on that sea's eastern side.
 
 #### Prophecy Island
 
 Located north of Crab Island and west of Smokestack Island, Prophecy Island was once heralded as a miracle—a volcanic island that rose directly from the sea, seemingly as a gift from the gods to the people. Colonists arrived with hope and built a thriving civilization, believing they had found their promised land.
 
 For two years, the settlement flourished. Then the volcano erupted a second time, burying the entire population in ash and lava. The ruins of Zyquirk village remain visible among the hardened lava flows, a haunting reminder of false prophecy and divine cruelty. Sailors claim the island continues to whisper false promises to sailors who pass too close, luring them to their doom.
+
+<!-- author-notes -->
+- The Sea of Spiders ends at the coast of the Sandreach, as painted. The page used to have open ocean beyond it.

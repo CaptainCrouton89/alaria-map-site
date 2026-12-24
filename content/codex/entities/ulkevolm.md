@@ -16,7 +16,7 @@ relations:
 review:
   aiWritten: true
 ---
-Ulkevolm lies on the western edge of the Mendari Desert, between the Kelder Mountains and the open dunes. The Roule Channel is its northern coast, and the hills of Triuci close it off to the south. Hill giants come down from Triuci to steal goats, so the southern herds travel with watchers and tigers, and few people live south of Helgetröm. Almost no rain falls here. The country can be lived in because of four rivers that come down from the mountains and hills. The Vikker Trokken reaches the sea at Frigardt and the Vikker Somewl at Mjelnigar. Farther east the Vikker Lonus and the Vikker Kestrl join at Ensyfjorum and run out together at Tuskagröm. A belt of dunes and dry scrub called the Daugstrom Avedja fills the middle of the country, between the Somewl and the Lonus.
+Ulkevolm lies on the western edge of the Mendari Desert, between the Kelder Mountains and the open dunes. The Roule Channel is its northern coast, and the hills of Triuci close it off to the south. Hill giants come down from Triuci to steal goats, so the southern herds travel with watchers and tigers, and few people live south of Helgetröm. Almost no rain falls here. The country can be lived in because of four rivers. Three of them, the Vikker Trokken, the Vikker Somewl and the Vikker Lonus, come down from the Kelder Mountains. The Trokken reaches the sea at Frigardt and the Somewl at Mjelnigar. The fourth, the Vikker Kestrl, flows north out of the lake Syphos Kestrl on the Xeltri Plateau. It joins the Lonus at Ensyfjorum, and they run out together at Tuskagröm. A belt of dunes and dry scrub called the Daugstrom Avedja fills the middle of the country, between the Somewl and the Lonus.
 
 The people are the Tarnak. Most of them travel with their clan's goats and caravans, riding or walking beside the great tigers they raise from cubs. Each clan also owns long-houses in the river towns, where the old, the sick and the craftspeople live all year and where the clan's shamans work. The towns grow millet and dates on watered ground beside the rivers. They sell salt and gemstones abroad and buy timber, metal and wool.
 
@@ -30,3 +30,4 @@ Roule is the nearest strong power and the largest customer. Its merchants fill t
 The old page put Ulkevolm in the Luquihn. The painted map puts it west of the Mendari, on the far side of the Sandreach.
 The Mendari page says that desert has no permanent settlements. Ulkevolm's towns all stand on rivers west of it, so both pages hold.
 The yearly meeting of clan heads extends daemon-vrak-nik, where the price-keepers' rolls are read at the year-turning.
+The Vikker Kestrl is painted flowing out of the lake Syphos Kestrl. The page used to bring all four rivers down from the mountains and hills.

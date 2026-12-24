@@ -16,16 +16,16 @@ role: lurker
 statblocks:
   - { id: ice-wyrms-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
 ---
-Massive serpentine creatures that swim through ice as easily as fish swim through water. Ice wyrms are native to the Pale Peaks and the frozen wastes beyond, where the cold runs deep enough to soak into the ground itself, and they emerge occasionally to hunt in the warmer north. They are not dragons. They lack wings, breath weapons, and any sign of intelligence. Their size and lethality make the distinction academic to anyone caught in their path.
+Massive serpentine creatures that swim through ice as easily as fish swim through water. Ice wyrms are native to the glaciers of the Pale Peaks, where the cold runs deep enough to soak into the ground itself, and they emerge occasionally to hunt in the warmer north. They are not dragons. They lack wings, breath weapons, and any sign of intelligence. Their size and lethality make the distinction academic to anyone caught in their path.
 
-An ice wyrm is not a flesh animal wearing a coat of ice. It is ice. The scales, the teeth, the long muscle of the body are Pelus-ice worked into the shape of a living thing, born and grown and fed in the frozen wastes the way any animal is, but made of the water plane's own cold substance rather than blood and bone. A living creature is held together by a soul, a shadow, and a spirit. The wyrm has none of the three. What moves it is the cold-Kethic pooled in the deep ice where it was spawned, drawn up into a wyrm-shaped body that hunts and grows and dies like an animal while being, underneath, a piece of the water plane on the move. An elemental knight is the same kind of thing built on purpose, a fragment of a plane sealed into a coherent shape. The wyrm is the wild version that no one made.
+An ice wyrm is not a flesh animal wearing a coat of ice. It is ice. The scales, the teeth, the long muscle of the body are Pelus-ice worked into the shape of a living thing, born and grown and fed in the glaciers the way any animal is, but made of the water plane's own cold substance rather than blood and bone. A living creature is held together by a soul, a shadow, and a spirit. The wyrm has none of the three. What moves it is the cold-Kethic pooled in the deep ice where it was spawned, drawn up into a wyrm-shaped body that hunts and grows and dies like an animal while being, underneath, a piece of the water plane on the move. An elemental knight is the same kind of thing built on purpose, a fragment of a plane sealed into a coherent shape. The wyrm is the wild version that no one made.
 
 ### Appearance
 Ice wyrms range from twenty feet to over a hundred feet in length, their bodies roughly cylindrical and tapering toward the tail. The hide is a sheath of interlocking scales of clear blue-white ice, cold to the touch and faintly translucent. The scales shift and flow as the wyrm moves, keeping their flexibility despite being frozen solid, because they are not frozen flesh but the wyrm's own substance holding whatever shape the wyrm gives it.
 
 The head is wedge-shaped, with a mouth that unhinges to swallow prey far larger than the head's apparent capacity. The teeth are crystalline ice and constantly regrow; a broken tooth falls away and a new one forms within hours, the way a crack in deep glacier closes over. The eyes are small, dark, and largely vestigial. Ice wyrms hunt by vibration.
 
-No one has watched an ice wyrm breed. The Frostwatch has logged individuals across the full range of sizes but never a juvenile small enough to suggest recent hatching. Where new wyrms come from is not known, though the wastes where the cold-Kethic pools deepest are the obvious place to look.
+No one has watched an ice wyrm breed. The Frostwatch has logged individuals across the full range of sizes but never a juvenile small enough to suggest recent hatching. Where new wyrms come from is not known, though the glaciers where the cold-Kethic pools deepest are the obvious place to look.
 
 ### Ice Swimming
 Ice wyrms move through frozen water as though it were open sea, leaving tunnels that close and refreeze behind them within minutes. There is no mystery to how. The wyrm is Pelus-ice, and so is the glacier it swims through. They are the same locked element, and between like and like there is no boundary to cross. The wyrm parts the ice ahead of it and lets it close behind the way a fish parts water, because to the wyrm the ice is not solid at all. It is simply more of what the wyrm is made of.
@@ -42,11 +42,11 @@ The attack pattern is consistent. The wyrm surfaces directly beneath or beside i
 Ice wyrms are not intelligent in any meaningful sense. They set no ambushes, do not coordinate with one another, and show no problem-solving. They are predators running on instinct, and their instinct is very good at what it does.
 
 ### Territory
-Ice wyrms are native to the deep glaciers of the Pale Peaks and the polar waste beyond. Under ordinary conditions they do not venture north of the peaks. They cannot cross the Shrapnel Strait while it runs liquid. The land route, through the passes below Azanfrain, is closed to them by warm ground. The Bellowing Mountains are volcanic, and heat from below keeps the soil in the passes from freezing under the snow. A frostwalker can walk over it, but a wyrm has no ice there deep enough to swim in. Only in the coldest winters does the frost reach far enough down to let a wyrm through, and the fortress keeps its defenses ready for those years.
+Ice wyrms are native to the deep glaciers of the Pale Peaks, and in winter they also hunt in the ice of the frozen sea to the south. Under ordinary conditions they do not venture north of the peaks. They cannot cross the Shrapnel Strait while it runs liquid. The land route, through the passes below Azanfrain, is closed to them by warm ground. The Bellowing Mountains are volcanic, and heat from below keeps the soil in the passes from freezing under the snow. A frostwalker can walk over it, but a wyrm has no ice there deep enough to swim in. Only in the coldest winters does the frost reach far enough down to let a wyrm through, and the fortress keeps its defenses ready for those years.
 
-During exceptionally cold winters, when the strait freezes solid and the northern ice sheet reaches south to meet it, ice wyrms sometimes follow their prey north. These incursions are rarer than frostwalker crossings and far more destructive when they happen. A single large wyrm can gut a fishing village in minutes.
+During exceptionally cold winters, when the strait freezes solid from shore to shore, ice wyrms sometimes follow their prey north. These incursions are rarer than frostwalker crossings and far more destructive when they happen. A single large wyrm can gut a fishing village in minutes.
 
-The Frostwatch reckons perhaps two dozen ice wyrms range the Pale Peaks region at any time, from small ones of twenty or thirty feet to enormous specimens approaching a hundred. The polar waste beyond presumably holds more, but no one has survived there long enough to count them.
+The Frostwatch reckons perhaps two dozen ice wyrms range the Pale Peaks region at any time, from small ones of twenty or thirty feet to enormous specimens approaching a hundred. The deepest glaciers presumably hold more, but no one has survived there long enough to count them.
 
 ### The Fengruk Response
 Azanfrain's defenses against ice wyrms differ from their frostwalker protocols.
@@ -83,12 +83,13 @@ How ice wyrms and frostwalkers relate is not clear. They do not interact. A wyrm
 ### Hooks
 The Deep One: An ice wyrm of unprecedented size, estimated at over two hundred feet, has been spotted in the deep glaciers of the Pale Peaks. It has not approached Azanfrain, but its presence suggests something in the wyrm ecology has changed. The Frostwatch wants to know what.
 
-The Breeding Ground: A Frostwatch scholar is convinced the wyrms must come from somewhere, and that finding the place might give the Watch leverage against them, or reveal something important about the deep wastes. Gondurak is reluctantly weighing an expedition.
+The Breeding Ground: A Frostwatch scholar is convinced the wyrms must come from somewhere, and that finding the place might give the Watch leverage against them, or reveal something important about the deep glaciers. Gondurak is reluctantly weighing an expedition.
 
 The Frozen Ship: A trading vessel was found frozen into the strait ice, its crew dead and partly eaten. The attack pattern points to an ice wyrm, but the ship was in water that should have been too warm for one. Something brought the cold with it.
 
 The Tame Wyrm: Rumors persist of a Fengruk exile in the Pale Peaks who has somehow tamed a small ice wyrm and uses it as a mount or guard beast. The Council dismisses this as impossible. Several merchants swear they have seen it.
 
 <!-- author-notes -->
+- The map has open sea south of the Pale Peaks and no polar waste, so the wyrms live in the glaciers of the range and go out onto the sea only when it freezes.
 - Changed fact: volcanic heat keeps the ground in the passes below Azanfrain unfrozen in most winters. The Pale Peaks join the Bellowing Mountains by land, as painted, and the page used to give only the open strait as the barrier.
 - What the elements leave behind, compared: the cold in a broken frostwalker's pieces does not let go of what it held. A cinderbound leaves a patch of heat where it fell. What a galebound held scatters on the wind. A destroyed hourbound can linger for years, out of step with the world's clock. Each of those was a living thing first. A wyrm never was, so it leaves nothing but scales.

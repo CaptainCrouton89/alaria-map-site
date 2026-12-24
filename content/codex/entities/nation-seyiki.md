@@ -2,7 +2,7 @@
 id: "nation-seyiki"
 name: "Seyiki"
 entityType: region
-blurb: "A distributed nation of dragonfly-riding gnomes living among the Chakatann pillars—the massive stone monuments left by the fallen Postronamas Empire in the western Piktiniti Desert."
+blurb: "A distributed nation of dragonfly-riding gnomes living among the Chakatana pillars—the massive stone monuments left by the fallen Postronamas Empire in the western Piktiniti Desert."
 coordinates: [10, 162]
 zoomLevel: 3
 tags: ["state", "gnome", "westwilds"]
@@ -15,7 +15,7 @@ relations:
   - { rel: spatial, kind: within, target: "1114" }
   - { rel: culture, kind: inhabitedBy, target: "race-gnome-seyiki" }
 ---
-A distributed nation of dragonfly-riding gnomes living among the Chakatann pillars—the massive stone monuments left by the fallen Postronamas Empire in the western Piktiniti Desert.
+A distributed nation of dragonfly-riding gnomes living among the Chakatana pillars—the massive stone monuments left by the fallen Postronamas Empire in the western Piktiniti Desert.
 
 ### Overview
 Seyiki isn't a single city but a network of pillar-communities, each hosting between 200 and 2,000 gnomes in carved chambers along the pillar sides. The largest, Tilinki, has 2,000 in its pillar and 3,000 more in a mud-brick town at its foot. The pillars rise hundreds of feet from the desert floor, and the Seyiki have adapted to vertical life: children learn to fall (safely, using wingsuit-robes) before they learn to climb.
@@ -56,7 +56,7 @@ The dragonfly-mounted cavalry is feared across the region. War-dancer breeds are
 **Treasure Hunters:** A constant irritation. Outsiders seeking crystal cores are tolerated if they ask permission; those who try to claim pillars by force discover why the Seyiki have held this territory for millennia.
 
 ### Notable Locations
-See atlas entry for Chakatann. Most Seyiki towns are vertical villages, each with its own history and trades. At Pelemele the pillar fell long ago, and people walk along the old climbing shafts. The main towns are [[manual-mpig9391-hguod|Tilinki]], [[narodo|Narodo]], [[pelemele|Pelemele]], [[alasoko|Alasoko]], [[fonorati|Fonorati]], [[leroko|Leroko]] and [[bhuku|Bhuku]].
+See atlas entry for Chakatana. Most Seyiki towns are vertical villages, each with its own history and trades. At Pelemele the pillar fell long ago, and people walk along the old climbing shafts. The main towns are [[manual-mpig9391-hguod|Tilinki]], [[narodo|Narodo]], [[pelemele|Pelemele]], [[alasoko|Alasoko]], [[fonorati|Fonorati]], [[leroko|Leroko]] and [[bhuku|Bhuku]].
 
 ### Player Hooks
 - Hire Seyiki guides to cross the Piktiniti safely
@@ -68,3 +68,4 @@ See atlas entry for Chakatann. Most Seyiki towns are vertical villages, each wit
 <!-- author-notes -->
 - Tilinki's ground town and the fine in Jüt come from `tilinki` and `narodo`. The page used to call relations with Jüt cordial.
 - The seven towns are the ones painted on the map.
+- Chakatana is spelled as on the painted map (was Chakatann).

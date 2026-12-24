@@ -38,8 +38,9 @@ The pressure is one-sided in its origin. Anarak is a military state hungry for r
 
 #### The Chedwin Strait
 
-The strait along Ta Minn's southwestern coast, separating the mainland from islands and connecting to the broader Middle Sea.
+The strait along Ta Minn's southwestern coast, with [[816|Thespia]] and [[768|Stipen]] on the other side. To the southeast it opens into the broader Middle Sea.
 
 <!-- author-notes -->
 - The Browtheil Hills are painted on the coast to the east. The page used to put them to the north and spell them Browthiel.
 - Ta Akikis is painted as hills. The page used to call it a city.
+- The Chedwin Strait was said to separate the mainland from islands. On the map Thespia and Stipen are on its other side.

@@ -11,11 +11,11 @@ relations:
 review:
   aiWritten: true
 ---
-Most [[nation-seyiki|Seyiki]] towns have a few poor households at the foot of the pillar. Tilinki has a second town there, larger than the one above it. About two thousand gnomes live in the chambers of the pillar, one of the tallest in [[998|Chakatann]]. Another three thousand live around its foot in low mud-brick houses roofed with brush and hide.
+Most [[nation-seyiki|Seyiki]] towns have a few poor households at the foot of the pillar. Tilinki has a second town there, larger than the one above it. About two thousand gnomes live in the chambers of the pillar, one of the tallest in [[998|Chakatana]]. Another three thousand live around its foot in low mud-brick houses roofed with brush and hide.
 
 ### Cargo for Jüt
 
-The [[rapisk-river|Rapisk River]] passes about fourteen miles to the east and runs on to [[1058|Jüt]], about 180 miles away. Hauler dragonflies carrying cargo to the coast follow it so that they can stop for water. Tilinki is the largest town near its west bank, so the other pillars send their twyl, chitin and locust flour here, and the haulers leave together in flights of twenty or thirty.
+The [[rapisk-river|Rapiski River]] passes about fourteen miles to the east and runs on to [[1058|Jüt]], about 180 miles away. Hauler dragonflies carrying cargo to the coast follow it so that they can stop for water. Tilinki is the largest town near its west bank, so the other pillars send their twyl, chitin and locust flour here, and the haulers leave together in flights of twenty or thirty.
 
 The ground families do the work that makes this possible. They sort and pack the loads, draw the water from the town's wells, and dig out the stalls where the haulers sleep. They own no mounts. The Seyiki rank people by how high they live, so a packer who has worked here all her life still steps aside for a boy from the upper chambers.
 
@@ -32,3 +32,7 @@ The next swarm is due in two years. This spring a well-digger named Qorika broke
 Olosketh, the oldest rider on the council, wants the well filled in and the locusts left to rise on their own. Her grandchildren have never ridden in a swarm, and a thin one would earn them little respect. Zilex, a merchant who sits beside her, has already sold forty loads of the flour in Jüt. The city is fining every Seyiki load because of a raid by [[narodo|Narodo]], so he needs still more flour to make the sale pay.
 
 The other pillars have a claim as well. Locusts that rise at Tilinki feed towns far beyond it, and those towns have no chamber to dig. They have called a Sky Moot, the gathering where pillars settle their disputes, to meet at Tilinki next month. Narodo, which is short of food, wants a share of the flour now. Most of the others want the digging stopped, and Olosketh expects them to win. Qorika has told the council that the ground families will pack no cargo for any pillar that votes that way.
+
+<!-- author-notes -->
+- The river is spelled Rapiski, as on the painted map (was Rapisk).
+- Chakatana is spelled as on the painted map (was Chakatann).

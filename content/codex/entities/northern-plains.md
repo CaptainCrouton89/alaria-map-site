@@ -17,7 +17,7 @@ review:
   notes: "Rewrote from stub: frozen grasslands, Beathamuir River, four member features (Wurmling Mountains, Temple of Zicadia, The Plumes, Jemco Mountains) each given a tight section."
 bannerPosition: "50% 31.8%"
 ---
-The Northern Plains are frozen grasslands in the Northlands, lying between several mountain ranges that are the bones of titanwurms, extinct beasts larger than mountains. The plains begin south of the Gwyndolsong Mountains and continue east past the Wurmling Mountains, which split them in two. The Beathamuir River winds across them on an east-west course. Glacial melt from the Nysanna Range, to the north, feeds the river and makes it one of the few sources of liquid water in a region where the ground stays frozen all year.
+The Northern Plains are frozen grasslands in the Northlands, lying between several mountain ranges that are the bones of titanwurms, extinct beasts larger than mountains. The plains begin south of the Gwyndolsong Mountains and continue east past the Wurmling Mountains, which split them in two. The [[beathamuir|Beathamuir]] bends far south around the Gwyndolsong Mountains, comes north again to the [[widow-river|Widow River]], and then runs east across the plains. Glacial melt from the Nysanna Range feeds the river, as do streams from the Anderegnons and the Senaveer Mountains. It is one of the few sources of liquid water in a region where the ground stays frozen all year.
 
 Nobody has built a permanent settlement here. Crossing the open ground is slow for most of the year, and travelers with cargo wait for the short period when the surface is hard enough to carry loaded sleds.
 
@@ -31,7 +31,7 @@ The Temple of Zicadia is a remote school at the northern tip of the Wurmling Mou
 
 ### The Plumes
 
-The Plumes are a cluster of geothermal vents east of the Wurmling range. From time to time they throw up intense columns of fire and steam. Strange archea, a kind of microbe, grow in the hot vents and feed the colonies of crabs that live around the rims. Docile Magma Snails are found throughout the area. The tundra around the vents is lifeless.
+The Plumes are a cluster of geothermal vents east of the Wurmling range. They often throw up intense columns of fire and steam. Strange archea, a kind of microbe, grow in the hot vents and feed the colonies of crabs that live around the rims. Docile Magma Snails are found throughout the area. The tundra around the vents is lifeless.
 
 ### Jemco Mountains
 
@@ -42,3 +42,5 @@ Map corrections made in the plain-prose rewrite:
 
 - The Jemco Mountains were described as marking the western reaches of the plains. The painted map puts them against the eastern side of the southern Wurmling Mountains, so the text now says that.
 - The plains were described as lying west of the Wurmling Mountains. The painted "Northern Plains" label runs across the range and continues east of it, and The Plumes, a member of this region, are on the eastern side. The text now has the Wurmling Mountains dividing the plains.
+- The course and sources of the Beathamuir follow the painted map and `beathamuir`. The page used to give it a plain east-west course and feed it from the Nysanna alone.
+- The Plumes erupt often, as on `the-plumes` (was from time to time).

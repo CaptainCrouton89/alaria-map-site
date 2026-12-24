@@ -2,7 +2,7 @@
 id: "1006"
 name: "Desendrum Mountains"
 entityType: wilderness
-blurb: "A rugged north-south ridge in the central Westwilds, the Desendrum range marks the transition between the forested west and the open plains to the east."
+blurb: "A rugged north-south ridge in the central Westwilds, the Desendrum range stands between two stretches of open grassland."
 coordinates: [141, 114]
 zoomLevel: 4
 tags: ["hills", "mountains", "geography"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L3661"]
 relations:
   - { rel: spatial, kind: within, target: "981" }
 ---
-A rugged north-south ridge in the central Westwilds, the Desendrum range marks the transition between the forested west and the open plains to the east. Despite the name "mountains," the Desendrum are modest by Alarian standards—more accurately described as a highland spine of worn peaks and steep-sided valleys. Locals call them the Desendrum Hills with equal frequency.
+A rugged north-south ridge in the central Westwilds, the Desendrum range stands between two stretches of open grassland. Despite the name "mountains," the Desendrum are modest by Alarian standards—more accurately described as a highland spine of worn peaks and steep-sided valleys. Locals call them the Desendrum Hills with equal frequency.
 
 #### Geography
 
@@ -18,7 +18,7 @@ The Desendrum stretch roughly 150 miles from the open plains in the north to the
 
 **The Spine**: The central ridge is rocky and exposed, a weathered backbone of ancient stone that has resisted the erosion that smoothed the surrounding terrain. Local legend claims the Spine is the skeleton of a dead titan, which accounts for its unnatural straightness.
 
-**The West Face**: The slopes facing the Walking Forest are heavily forested—overflow from the migrating woods. These forests are technically part of the Walking Forest's peripheral movement, though they shift more slowly than the core territory.
+**The West Face**: The western slopes catch most of the rain and are covered in grass. The [[manual-mpig55s6-jr54k|Duyon]] runs down them and across open grassland to the [[manual-mpig4p44-jhl4t|Unsan]]. The Ridge Clans winter their flocks along its banks when snow closes the passes.
 
 **The East Face**: The eastern slopes are dryer, transitioning to the grasslands that eventually become the Steppe of Aziirn. Scrub brush and hardy grasses predominate.
 
@@ -44,8 +44,9 @@ The Desendrum create their own weather patterns, forcing moisture from westerly 
 
 #### Why It Matters
 
-The Desendrum are a natural barrier that shapes trade, migration, and politics throughout the central Westwilds. They separate the Walking Forest's influence from the eastern plains, channel travel through predictable routes, and provide refuge for those who want to avoid the orc states' attention.
+The Desendrum are a natural barrier that shapes trade, migration, and politics throughout the central Westwilds. They separate the grassland along the Unsan from the eastern plains, channel travel through predictable routes, and provide refuge for those who want to avoid the orc states' attention.
 
 <!-- author-notes -->
 - The range is about 150 miles long on the painted map. The page used to say 120.
 - The Grelli Hills are about 145 miles west of the northern end. The page used to name them as that end.
+- The map paints open grass on both sides of the range, and the Walking Forest is about 416 miles away. The page used to cover the western slopes with its trees.

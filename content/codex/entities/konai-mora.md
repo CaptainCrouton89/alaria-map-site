@@ -29,7 +29,7 @@ Human settlements keep well away from the Jotunhills. The eastern edge of the Wi
 
 #### Soya Grei
 
-Soya Grei is a peninsula of rocky highlands east of the Bitterlands, where the mountains curve toward the coast. It overlooks Soothesong Sound. The name means "grey fortress" in an old Neth dialect, but no fortress stands there now. If there ever was one, the weather has worn it away completely.
+Soya Grei is open, rolling country southeast of Konai Mora, between the Bitterlands and the coast. Its cliffs overlook Soothesong Sound. The name means "grey fortress" in an old Neth dialect, but no fortress stands there now. If there ever was one, the weather has worn it away completely.
 
 Wind blowing through the rock formations in Soya Grei's cliffs makes a sound like singing. The Neth say it is the voices of the dead, singing to each other across the water. On quiet nights it can be heard for miles, and Soothesong Sound is named for it.
 
@@ -38,3 +38,4 @@ Wind blowing through the rock formations in Soya Grei's cliffs makes a sound lik
 - The page used to say the Mythandrulve are "smaller than Terragones but larger than chulpe." Terrogones are themselves Chulpe (race-chulpe), so the smaller kind is now named as the Skree, and the spelling follows race-chulpe-terrogones.
 - The description of Konai Mora itself was in the last section and now opens the page. The old blurb described only Soya Grei.
 - The Winterwood's edge facing the Jotunhills was called its northern edge. The painted map shows the forest west of the hills, so it is now the eastern edge.
+- Soya Grei was called a peninsula of rocky highlands where the mountains curve toward the coast. The map paints low, rolling ground joined to the plains.

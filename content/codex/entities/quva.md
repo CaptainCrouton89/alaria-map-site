@@ -11,7 +11,7 @@ relations:
 review:
   aiWritten: true
 ---
-The merchants of [[415|Greyport]] and [[414|Shipmarsh]] have a standing bounty on [[creature-chavux|Chavux]], the dragon who raids the strait. No Naga in Adron will kill a dragon, and the merchants would rather not be seen hiring somebody who might. They meet the foreigners in Quva, a day's ride upriver, where the road from [[sheimveiril|Sheimveiril]] reaches the [[413|Tanari]] and the inns have private dining rooms.
+The merchants of [[415|Grey Port]] and [[414|Shipmarsh]] have a standing bounty on [[creature-chavux|Chavux]], the dragon who raids the strait. No Naga in Adron will kill a dragon, and the merchants would rather not be seen hiring somebody who might. They meet the foreigners in Quva, a day's ride upriver, where the road from [[sheimveiril|Sheimveiril]] reaches the [[413|Tanari]] and the inns have private dining rooms.
 
 The [[race-naga-nagashi|Nagashi]] who own those inns think that the whole business is a crime against their blood. They have never turned a hunter away. They give good rooms and honest bills, and over supper they describe what became of the previous guests. They leave nothing out.
 

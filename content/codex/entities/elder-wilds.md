@@ -46,7 +46,7 @@ Even along the rivers, travelers can go for days without seeing a house.
 
 The beasts here are simply not worth the cost. Forty-foot apes roam the Apelands, territorial and violent. Pterodactyls hunt from the Archfalls. Water hags lurk in the river systems. Brain-eating amoebae infest the pools. Shadow hounds stalk the blue ruins of Everlong. The flooded Aphenlein forests can't support permanent structures: the moats shift seasonally, and anything built sinks.
 
-What settlements exist are either ancient (L'Coth D'hari's hidden Gamori communities), inaccessible (Urzula beneath its waterfalls), or the territory of beings who prefer solitude over company.
+What settlements exist are either ancient (L'Coth D'hari's hidden Gamori communities), hard to reach (Urzula beneath its waterfalls), or the territory of beings who prefer solitude over company.
 
 #### Relationship to Surrounding Regions
 
@@ -104,7 +104,7 @@ Everlong predates the Shemazari. Its builders are unknown. Its original purpose 
 
 The ruins are inhabited by shadow hounds, creatures of Malstaric origin that have somehow established a permanent presence in the material plane. They hunt at night, invisible in darkness, and their bites drain not blood but shadow, leaving victims diminished, faded, less substantial with each wound.
 
-### L'Coth D'Hari
+### L'Coth D'hari
 
 The northern peninsula of the Elder Wilds, a multi-lobed landmass of dense jungle surrounded by the South Sea. Territory of the Gamori, an elven people obsessed with death, transformation, and the sacred hunt.
 
@@ -131,3 +131,4 @@ Floods every year. Dolphins swim up from the ocean.
 - The Wanderlands are the painted country north of the Thundering Mountains, no longer called a peninsula (aboyinzu).
 - Farthing Inlet is off the list of places in L'Coth D'hari. The map paints it south of the Apelands, between them and Bloodwood.
 - The Gamori communities elect women as leaders, which joins the republic here to the matriarchy on race-elf-gamori.
+- Urzula is hard to reach. This page called it inaccessible, but ships come up Farthing Inlet to it (nation-urzula).

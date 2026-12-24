@@ -60,7 +60,10 @@ Sygosa is the largest settlement outside the four city-states. It stands on the 
 
 Istriv is a fishing village on the far southwestern coast, on the Sea of Sighs and beyond Vassum's reach. It owes allegiance to no city-state and pays tribute to none. The villagers are poor and isolated, and they mean to stay independent. They fish the dangerous waters near Viper Rapids and sell their catch to anyone who can pay.
 
+[[manual-mphcfp5k-e2y2y|Kiiri Island]] is about seventy miles off the northern coast. The trees that cover most of it are sentient, and they kill people who walk among them. Vassum kept a prison for pirates there until about a century ago.
+
 <!-- author-notes -->
+- Kiiri Island was added. It was missing from the page.
 - Eko was described as a village on the western coast whose boats work the Sea of Seven Snakes. The map draws it about 40 miles inland, on the river that reaches the sea at Tissen, and the water off Tissen is the Sea of Sighs. The text now follows the map.
 - The four city-states were described as standing around the island's rim. The map draws all four inland, around and among the mountains. The text now says they grew up around the range.
 - Kyagos was called an island. The map shows continuous land through Jungula Serpentine and the Sherivreen Jungle to Lethos, matching the peninsula in eoga and the original shacklands. The Sylthik are the human ruling caste (race-human-sylthik), and their rule in Syvlius ended with the revolt (syvlius).

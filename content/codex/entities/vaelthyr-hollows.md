@@ -18,5 +18,5 @@ Most people who come are surveyors, or cutters after the black crust of dead [[c
 
 <!-- author-notes -->
 - The map letters this place Crystal Caverns. It keeps the name Vaelthyr Hollows because another page is called Crystal Caverns (3030).
-- The map shows no island here. The rock with the shaft was added because creature-barrowgrind has cargo landed by boat and both creature pages have crews walking in the caves with torches. slumber-deep still says that the leyline crossing at Aphoryis is more than three hundred miles from the nearest land, and this rock is 255 miles from it.
+- The map shows no island here. The rock with the shaft was added because creature-barrowgrind has cargo landed by boat and both creature pages have crews walking in the caves with torches. The rock is 255 miles from the leyline crossing at Aphoryis. slumber-deep puts the nearest charted land more than three hundred miles from it, and most charts leave this rock out.
 - The map draws a Force leyline crossing another leyline at this pin. Page 3030 says that the only underwater crossing of Force and Earth is off New Chimea.

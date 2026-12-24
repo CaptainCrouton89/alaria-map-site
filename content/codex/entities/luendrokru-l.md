@@ -35,13 +35,17 @@ The deepest ruins, near Byvarnül Lake, are the oldest and strangest. The archit
 
 #### The Rivers
 
-Two rivers drain Luendrokrül, and a third rises in the mountains beside it:
+The Eagerli and three rivers that join it run through Luendrokrül, and the Minas rises in the mountains beside it:
 
 **Minas River** rises at the Safeway Passage and flows west out of the Cowardly Mountains, away from the forest. Its water runs unusually clear; locals say nothing lives in it, though no one can explain why.
 
 **Moshavril River** cuts through the forest's northern reaches, then turns south and joins the Eagerli. The healthiest section of forest, if Luendrokrül can be called healthy anywhere.
 
 **Eagerli River** runs east from Byvarnül Lake, drains the eastern forest and empties into the Deadloop. Settlements along its lower reaches are the closest thing to civilization that borders Luendrokrül directly, and even they keep their distance from the treeline.
+
+**Shyondori River** comes from the hills to the south and runs north through the forest to the Eagerli. The vanished people left a stone quay on it, and expeditions that come up by boat tie up there.
+
+**Shavrin River** runs north through the eastern forest and joins the Eagerli near the edge of the trees. It carries down the fallen wood that the settlements below burn, so nobody has to go into the forest to cut any.
 
 #### Why the Passage Exists
 
@@ -56,6 +60,8 @@ The Ix'Lorett of M'Svyla, when asked about their southern neighbor, simply say t
 The forest's heart, if it has one. A broad, still lake in the middle of the forest, surrounded by the oldest and strangest ruins. See the dedicated entry for details.
 
 <!-- author-notes -->
+- The map also paints the Shyondori and the Shavrin in the forest. The page used to name only two rivers in it.
+
 Changed: the forest's size and its rivers follow the painted map. The page gave four hundred miles, put the Minas along the forest's western edge, sent the Moshavril north to M'Svyla, and called the Eagerli the Egetli.
 
 Changed: the pin is on the painted name. It was on M'Svyla's pin, about 80 miles to the north.

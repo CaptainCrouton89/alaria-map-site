@@ -33,8 +33,8 @@ The landscape is classic African-style savanna: golden grass beneath wide skies,
 
 The rivers of Kadroka drain southwest into the Royko, which crosses Tytheri territory and reaches the open sea south of Bluesong Bay:
 
-- **Moiatai River**: Feeds into the Royko from the Lonesome Lake region
-- **Hurikono**: Stream system in the north, joining the Moiatai
+- **Moiatai River**: Comes down from the Morygun Mountains through the Penor Syalki and joins the Royko just above Gaku
+- **Hurikono**: Comes down from the hills north of Lonesome Lake, passes near the lake and joins the Moiatai about twenty miles above Gaku
 - **Sikuri River**: Comes down from the Remakemizi Mountains past Ponoigari, Toan, Skara, Arigaska, Eshesei and Dranabaru, and joins the Royko in the Bloodswamp
 - **Royko River**: The main river. It comes down from the Remakemizi Mountains, flows southwest past Noka, Gomato, Seyezka and Ibasaka, collects the others, and crosses Tythikerys to the sea
 - **Lagasuki River**: Drains the mountains around Sukinada and runs west to join the Sikuri at Arigaska
@@ -79,3 +79,4 @@ For detailed political information, see the state entry for Kadroka in Nations &
 - Ibasaka, Sukinada and Arigaska are painted with the city square, and Dranabaru with the triangle of a smaller town. The page used to call Dranabaru a city.
 - The places listed as villages are towns on their own pages. The pasture at Tonigichi is described on its page.
 - The courses of the Royko, Sikuri and Lagasuki follow the painted map. The page used to call the Sikuri only a southern tributary.
+- The Moiatai is painted coming from the Morygun Mountains through the Penor Syalki, and the Hurikono passing near Lonesome Lake. The page used to bring the Moiatai from the country around the lake.

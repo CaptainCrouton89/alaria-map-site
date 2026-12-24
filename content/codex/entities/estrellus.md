@@ -12,7 +12,7 @@ relations:
 review:
   aiWritten: true
 ---
-Estrellus is the one place in Kobuk that is meant to be seen. The Coghead goblins live underground and keep the rest of their mountains looking empty. To sell their goods they need markets on the surface, and this is the largest. It stands on the eastern edge of the range, where buyers can reach it along the foot of the hills from the Ethreik River without passing near the Warrens, the hollowed-out machine and tunnels where the Cogheads live.
+Estrellus is the one place in Kobuk that is meant to be seen. The Coghead goblins live underground and keep the rest of their mountains looking empty. To sell their goods they need markets on the surface, and this is the largest. It stands on the eastern edge of the range, where buyers can reach it along the foot of the hills from the Ethreiki River without passing near the Warrens, the hollowed-out machine and tunnels where the Cogheads live.
 
 ### A city on the surface
 

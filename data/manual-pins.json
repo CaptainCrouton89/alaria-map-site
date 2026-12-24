@@ -8520,8 +8520,8 @@
       "name": "Nokigappa",
       "type": "town",
       "coordinates": [
-        220,
-        339
+        219.64,
+        339.61
       ],
       "zoomLevel": 5,
       "createdAt": "2026-05-22T20:40:37.657Z"
@@ -10071,8 +10071,8 @@
       "name": "Tkono",
       "type": "ruins",
       "coordinates": [
-        327,
-        340
+        326.55,
+        340.55
       ],
       "zoomLevel": 5,
       "createdAt": "2026-05-23T02:38:55.091Z"
@@ -10082,7 +10082,7 @@
       "name": "Ndatis",
       "type": "town",
       "coordinates": [
-        328,
+        327.5,
         343
       ],
       "zoomLevel": 5,

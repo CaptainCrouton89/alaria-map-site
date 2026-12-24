@@ -6,6 +6,8 @@ blurb: "Southeast of the Nekanzi Jungle, where the coastline curves inward, lies
 coordinates: [113, 343]
 zoomLevel: 5
 sources: ["all_sections_formatted/Greenwater_Isles.md#L578"]
+relations:
+  - { rel: spatial, kind: within, target: "4446" }
 ---
 Southeast of the Nekanzi Jungle, where the coastline curves inward, lies the body of water that foreign sailors call Swindle Sound. The name comes from bitter experience: treacherous currents, hidden reefs, and sandbars that seem to shift between voyages have wrecked dozens of ships over the centuries. Captains who thought they'd found a shortcut around Tyunigogo's tolls discovered instead why the Neka don't bother patrolling these waters.
 
@@ -17,3 +19,6 @@ Smugglers still try. Some even succeed—there are channels through the sound th
 - A ship carrying something valuable went down in the sound—someone might pay well for its recovery
 - A smuggler claims to know a safe route through and is selling passage
 - Something in the sound has started actively hunting ships rather than just waiting for wrecks
+
+<!-- author-notes -->
+- Within Urok, because the sound is an inlet in its eastern coast.

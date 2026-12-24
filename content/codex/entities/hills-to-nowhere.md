@@ -14,7 +14,7 @@ The Hills to Nowhere are a desolate highland stretch of the Wurmspine range, run
 
 #### Geography
 
-The Hills to Nowhere span roughly sixty miles north to south, lower than the rugged peaks on either side of them. To the east they come down to the plains where the Ethreik River rises, and to the west to the dry ground north of the Deadwalk. The terrain is characterized by rolling highlands, shallow valleys, and sparse vegetation—mostly scrub grass, thornbush, and the occasional stunted tree clinging to a sheltered slope.
+The Hills to Nowhere span roughly sixty miles north to south, lower than the rugged peaks on either side of them. To the east they come down to the plains where the Ethreiki River rises, and to the west to the dry ground north of the Deadwalk. The terrain is characterized by rolling highlands, shallow valleys, and sparse vegetation—mostly scrub grass, thornbush, and the occasional stunted tree clinging to a sheltered slope.
 
 Water is scarce. A few seasonal streams cut through the hills during spring snowmelt, but they dry to bare rock by summer. The few reliable springs are jealously guarded by whatever happens to control the immediate area, which changes regularly.
 
@@ -52,7 +52,7 @@ Travelers who pass through sometimes add their own cairns, continuing a traditio
 
 Crossing the Hills to Nowhere is possible but unpleasant. No maintained roads exist. No services are available. Water must be carried or found through careful navigation to the few reliable springs.
 
-The safest approach is to skirt the hills entirely—the eastern edge, along the plains at the head of the Ethreik, has water and offers slightly better conditions. The western edge, toward the Deadwalk, is drier and more exposed.
+The safest approach is to skirt the hills entirely—the eastern edge, along the plains at the head of the Ethreiki, has water and offers slightly better conditions. The western edge, toward the Deadwalk, is drier and more exposed.
 
 Those who must cross directly should carry sufficient supplies for the entire journey, travel in groups, and accept that no help is coming if something goes wrong.
 

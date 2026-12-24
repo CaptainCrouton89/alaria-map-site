@@ -61,4 +61,4 @@ ROLE/CR — lurker, CR 9: invisible-in-dark ambush (Light Bends Away) + surprise
 
 EDGE (one, one direction; reverse computes):
 - cosmology/attunedTo → magic-force. The only navigable Force link; prose names Dynus/Force/Slumber Deep/New Chimea for readability. Reverse NOT authored on magic-force. NO edge authored to Slumber Deep (3126) — it is a place and already owns its inhabitedBy edge to creature-aphoryis; per convention the place-side authors any place↔creature link, and I must not edit existing files. The trench is named in prose only. No scholar attribution (approval-gated); assertions direct.
-- Slumber Deep lies under the Slumbering Abyss, the open ocean between eastern Aboyinzu and the Pindolin Islands, more than three hundred miles from the nearest land. The page used to put it off Phirexes.
+- Slumber Deep lies under the Slumbering Abyss, the open ocean between eastern Aboyinzu and the Pindolin Islands, more than three hundred miles from the nearest charted land. The page used to put it off Phirexes.

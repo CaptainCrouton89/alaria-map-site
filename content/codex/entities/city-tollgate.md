@@ -22,10 +22,10 @@ relations:
 A fortified city-state occupying a strategic island at the mouth of Phyndarr Sound—the self-proclaimed "Gatekeepers of the North." Tollgate charges tolls on ships passing between the Iron Sea and the Shattered Sea, and backs the claim with enough military force to make it stick.
 
 ### Position
-Tollgate sits on a small, rocky island at the northern entrance to Phyndarr Sound, close to the Kerstikill shore:
+Tollgate sits on a small, rocky island at the northern entrance to Phyndarr Sound, close to the Kerstikiil shore:
 - **North**: The forested coast of Goranyakak, and the channel that runs around the north and west of Migos to the Iron Sea and the routes to Clueanda
 - **South**: The broad southern basin of Phyndarr Sound, leading to the Shattered Sea
-- **East**: Kerstikill, on the mainland
+- **East**: Kerstikiil, on the mainland
 - **West**: The islands off northeastern Migos, then Migos itself, with the Iron Sea beyond it
 
 The island controls the bottleneck between the Iron Sea and everything south. A belt of shoals runs from the southern end of Migos to the waters north of Knova, too shallow for a loaded merchant ship. Local fishing boats cross it freely. A deep-draft ship can bypass Tollgate only by going west around Knova through the reefs of the Shattered Sea, which adds days of dangerous sailing.
@@ -102,6 +102,7 @@ This is why Tarkhon's standing threat against Tollgate is more than bluster and 
 - **Espionage**: Various powers want intelligence on who's shipping what through the strait
 
 <!-- author-notes -->
-- The pin was at [40, 220], about 590 miles from the Sound, with nothing painted there. It is now on a small painted island close to the Kerstikill shore.
+- The pin was at [40, 220], about 590 miles from the Sound, with nothing painted there. It is now on a small painted island close to the Kerstikiil shore.
 - The Cliffs of Syquindonos are about 600 miles west of the Sound, so they are no longer the eastern landmark. The Iron Sea is to the west, past Migos. The page used to put it to the north.
 - The water south of Iypos and north of Knova is too shallow for loaded merchant ships. On the painting it looks open, and a ship could otherwise sail straight between the Iron Sea and the south without passing Tollgate.
+- Kerstikiil is spelled as on the painted map (was Kerstikill).

@@ -12,4 +12,7 @@ relations:
 review:
   aiWritten: true
 ---
-Both [[1579|Grustos]] and [[1670|Qintas]] claim the Sobrevire, the old forest southeast of [[1598|Tropizo]], and they avoid the subject. If a court in either one tried a crime from the middle of the forest, the other would protest. Judges therefore refuse such cases, and a killing there goes unpunished.
+Both [[1579|Grustos]] and [[1670|Qintas]] claim the Sobrevire, the old forest southeast of [[1598|Tropiezo]], and they avoid the subject. If a court in either one tried a crime from the middle of the forest, the other would protest. Judges therefore refuse such cases, and a killing there goes unpunished.
+
+<!-- author-notes -->
+- Tropiezo was spelled Tropizo.

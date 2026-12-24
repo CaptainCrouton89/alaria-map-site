@@ -2,7 +2,7 @@
 id: "person-zephryx-sandelyx"
 name: "Zephryx Sandelyx"
 entityType: person
-blurb: "Young gnome jurist from Pastrova who argues shipping cases with the Aldriktch charter that her ancestor drafted."
+blurb: "Young gnome jurist from Pástrova who argues shipping cases with the Aldriktch charter that her ancestor drafted."
 tags: ["npc"]
 weight: minor
 relations:
@@ -10,7 +10,7 @@ relations:
 review:
   aiWritten: true
 ---
-Zephryx Sandelyx left the law school at [[460|Pastrova]] two years ago and has argued eleven cases since, all of them about cargo. She is a Goshwen gnome of twenty-six and a descendant of Qepi Sandelyx, who drafted the charter of the [[faction-aldriktch-trade-alliance|Aldriktch Trade Alliance]]. She carries Qepi's working copy in an oilcloth bag and will read from it to anyone who stands still.
+Zephryx Sandelyx left the law school at [[460|Pástrova]] two years ago and has argued eleven cases since, all of them about cargo. She is a Goshwen gnome of twenty-six and a descendant of Qepi Sandelyx, who drafted the charter of the [[faction-aldriktch-trade-alliance|Aldriktch Trade Alliance]]. She carries Qepi's working copy in an oilcloth bag and will read from it to anyone who stands still.
 
 Bestacia's advocates have twice won the case against Watar's fee at the Telphineas Strait, and Watar has twice paid the fine and carried on. Zephryx wants to find the case that Watar cannot pay its way out of. She believes it is in the clause that lets any member's shipping cross any member's water, because the clause does not say what counts as cargo, or as crew.
 

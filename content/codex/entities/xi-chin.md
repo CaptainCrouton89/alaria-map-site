@@ -13,7 +13,7 @@ relations:
   - { rel: culture, kind: inhabitedBy, target: "race-human", note: "trapped pilgrims, traders, refugees fused into the mixing-pot" }
   - { rel: culture, kind: inhabitedBy, target: "race-dwarf-drasnian" }
 ---
-Xi Chin rises from a high plateau in the central Tethryn Mountains, its white marble stark against the dark volcanic stone of the peaks. From a distance it seems to glow at dawn and dusk, the marble holding the light after the surrounding mountains have fallen into shadow. On a clear day the towers are visible from ships out in the Gulf of Xoth. What those ships cannot see is what the marble was built around.
+Xi Chin rises from a high plateau in the central Tethryn Mountains, its white marble stark against the dark volcanic stone of the peaks. From a distance it seems to glow at dawn and dusk, the marble holding the light after the surrounding mountains have fallen into shadow. On a clear day the towers are visible from ships in Phiona Bay, to the south. What those ships cannot see is what the marble was built around.
 
 ### The buried sphere
 
@@ -38,3 +38,4 @@ That power rests on the Chroniclers' Compact, the old agreement by which Xi Chin
 
 <!-- author-notes -->
 Deep origin of the orb-ships and what the Mira are is deliberately left open in-body, consistent with race-mira.md; do not resolve it here. The aura's cause, knowable to the GM: the sphere emits a preservation field that kept its Mira passengers whole across whatever long passage first brought them. The field binds any body that lingers in it, retuning the body's regulation to depend on the field's presence. The Mira are native to it and feel only longing and listlessness when away; non-Mira physiology adapts within four or five days and can no longer re-regulate once severed past that point, which is what kills departing visitors. This is why Mira travel freely between spheres and others cannot. The "fell from the sky" framing is literal and ancient; no claim is made about other worlds, and nothing here should be read as contradicting the canonical planar stack.
+- The towers are seen from Phiona Bay, about 90 miles south. The page used to say the Gulf of Xoth, which is on the far side of the Pearly Mountains.

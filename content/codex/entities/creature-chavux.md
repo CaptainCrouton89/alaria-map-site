@@ -21,7 +21,7 @@ The Naga say that the old dragon Eyatora reared Chavux on Nagayeshi, the island 
 
 ### The strait
 
-The channel along the east side of the Blades is the southwest approach to Greyport and the shipyards of Shipmarsh, and Chavux has made it his table. He does not hold the islands as a territory to rule, and he demands no tribute. He simply takes what passes when the mood is on him. A hull he wants is a hull he poisons and picks apart at his leisure; one he does not want he lets through, for reasons that are his own and probably amount to nothing. The raids come more often than they used to. The merchants read that as appetite. It is closer to boredom.
+The channel along the east side of the Blades is the southwest approach to Grey Port and the shipyards of Shipmarsh, and Chavux has made it his table. He does not hold the islands as a territory to rule, and he demands no tribute. He simply takes what passes when the mood is on him. A hull he wants is a hull he poisons and picks apart at his leisure; one he does not want he lets through, for reasons that are his own and probably amount to nothing. The raids come more often than they used to. The merchants read that as appetite. It is closer to boredom.
 
 ### Untouchable
 
@@ -29,11 +29,11 @@ No Naga in Adron will kill a dragon. The kingdom holds all dragonkind in trust t
 
 If anyone has a claim on him, it is Eyatora, the dragon-father's eldest living child, who keeps the hatch-ground and raises every clutch the island's fire brings up. She blesses bonds and judges riders, but she cannot order Chavux to leave, and she owes Adron nothing in any case. Whether she would so much as hear a petition over one of her own, no one in Adron can say, because no Nagashi has crossed Oblivion to ask her anything since the Severing cut the last of the bonds. The road to the one being who might move Chavux runs through a storm Adron no longer sails.
 
-And the trust binds the Naga, not the world. The merchant houses of Greyport and Shipmarsh are subject to Adron's law, but they would pay a great deal to have Chavux killed quietly by someone who owes nothing to Nagatayora. A foreign sellsword under no such prohibition could in principle do what no subject of Adron will. What no one has tested is what the kingdom would do afterward: whether the trust asks only that a Naga keep his own hands clean, or whether it asks Adron to avenge a dragon killed in its strait by anyone at all. The houses that would hire the blade do not know the answer. Neither does the throne. That uncertainty is the only thing that has kept the strait's problem unsolved this long.
+And the trust binds the Naga, not the world. The merchant houses of Grey Port and Shipmarsh are subject to Adron's law, but they would pay a great deal to have Chavux killed quietly by someone who owes nothing to Nagatayora. A foreign sellsword under no such prohibition could in principle do what no subject of Adron will. What no one has tested is what the kingdom would do afterward: whether the trust asks only that a Naga keep his own hands clean, or whether it asks Adron to avenge a dragon killed in its strait by anyone at all. The houses that would hire the blade do not know the answer. Neither does the throne. That uncertainty is the only thing that has kept the strait's problem unsolved this long.
 
 ### Hooks
 
-- The purse. The merchant houses of Greyport and Shipmarsh have pooled a standing bounty for outsiders willing to kill Chavux. Collecting it means surviving the dragon and then learning, the hard way, what Adron does to a dragon-slayer in its own water.
+- The purse. The merchant houses of Grey Port and Shipmarsh have pooled a standing bounty for outsiders willing to kill Chavux. Collecting it means surviving the dragon and then learning, the hard way, what Adron does to a dragon-slayer in its own water.
 - The petition. Someone proposes crossing Oblivion to ask Eyatora to call off one of her own. Reaching her through the storm is a Naga's problem; persuading a dragon who owes Adron nothing is everyone's.
 - The appetite. The raids are escalating. A green dragon old enough to stop being amused is a green dragon casting about for larger game, and the Shipmarsh yards sit a short flight up the coast.
 
@@ -48,7 +48,7 @@ CROSS-WRITER DEPENDENCY: relations carries history/participatedIn -> event-retur
 
 LORE-COMPLICATION applied on the sacrosanct rule (the cluster's load-bearing lever): the rule = no Naga of Adron will kill a dragon, so Chavux is untouchable. Two grounded, named inversions, both left unresolved:
   (1) Eyatora MIGHT have a claim on him as one of her hatched (B1 universal-hatch-ground consequence), but a dragon that has left the island answers to no one, not even her; she blesses bonds and does not compel dragons (creature-eyatora.md / middle-sea.md:64), she owes Adron nothing, and Adron has not crossed Oblivion to petition her since the Severing. The path exists and is blocked by Adron's own estrangement from the hatch-ground.
-  (2) The trust binds the NAGA, not foreigners. Greyport/Shipmarsh merchants would pay an outsider to kill him. The open question (left untested in-world): does the trust merely forbid Naga hands, or oblige Adron to avenge any dragon killed in its strait? Nobody knows; that is the lock on the bounty.
+  (2) The trust binds the NAGA, not foreigners. Grey Port/Shipmarsh merchants would pay an outsider to kill him. The open question (left untested in-world): does the trust merely forbid Naga hands, or oblige Adron to avenge any dragon killed in its strait? Nobody knows; that is the lock on the bounty.
 
 CANON GUARDS:
   - NO worships edge to creature-nagatayora (AD13). Reverence/trust is PROSE ONLY.
@@ -61,4 +61,4 @@ LAIR AND AGE: the painted map puts him in the middle of the chain, with the stra
 
 FLAG FOR ORCHESTRATOR (pre-existing, NOT introduced by me, outside my ownership): a SECOND "Chavux" entity exists — chavux.md (id "482", entityType poi), a pinned territory POI within the Blades (416). I did not touch it (not in my file ownership). The two are not in conflict (bestiary creature vs pinned lair-POI), but if the orchestrator wants a single canonical Chavux it may want to reconcile them in a later pass. the-blades.md's inhabitedBy edge points at THIS creature entity (creature-chavux); the POI keeps its within->416.
 
-No new coined names — every proper noun (Chavux, the Blades, Greyport, Shipmarsh, Nagayeshi, Eyatora, Nagatayora, Oblivion, Adron) pre-exists.
+No new coined names — every proper noun (Chavux, the Blades, Grey Port, Shipmarsh, Nagayeshi, Eyatora, Nagatayora, Oblivion, Adron) pre-exists.

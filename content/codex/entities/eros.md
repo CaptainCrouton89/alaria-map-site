@@ -36,6 +36,6 @@ The Nemo have a reason to listen. The Silzar burn whatever part of Gwyrdyr Fores
 
 <!-- author-notes -->
 - Land, rivers and border follow the painted map. It paints no road in Eros and only two settlements, Incarceri and Operra. Operra carries the red star of a capital, so it is written as the main gathering place of the Nemo.
-- Zetras Temple is only located here. Who built it is undecided.
+- Zetras Temple is only located here. Its builder, Zetras, a priest of the Evertorch, is on `zetras-temple`.
 - What happens if the forest dies follows race-elf-nemo.md and the first-death canon: a freed spirit crosses to Celestia and ends if nobody remembers its true name. The Caerene recitation is from daemon-vaerivra.md. The names on the list are ordinary ones, as in the notes of operra.md, so they would keep nobody in Celestia.
 - New here: a spirit whose tree falls passes to another old tree nearby.

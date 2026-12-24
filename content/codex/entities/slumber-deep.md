@@ -11,7 +11,7 @@ sources: ["all_sections_formatted/Rimihuica.md#L5482"]
 relations:
   - { rel: culture, kind: inhabitedBy, target: "creature-aphoryis" }
 ---
-Slumber Deep is an abyssal trench under the Slumbering Abyss, the stretch of open ocean between eastern Aboyinzu and the Pindolin Islands. It runs for hundreds of miles and plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross near its eastern end, more than three hundred miles from the nearest land. Where they meet, ships, animals and sailors hang motionless in the water. The sailors stay awake.
+Slumber Deep is an abyssal trench under the Slumbering Abyss, the stretch of open ocean between eastern Aboyinzu and the Pindolin Islands. It runs for hundreds of miles and plunges over three miles below sea level, far deeper than the surrounding ocean floor. A Force leyline and a Water leyline cross near its eastern end, more than three hundred miles from the nearest charted land. Where they meet, ships, animals and sailors hang motionless in the water. The sailors stay awake.
 
 ### The stasis effect
 
@@ -52,6 +52,8 @@ Sailors on the Dragon's Spine Coast know to keep out of the Slumbering Abyss. Ke
 The Chimeyan navy knows more than it admits. It lost a squadron to Slumber Deep during the War of Jade Crowns, when the ships took a long way round through the southern ocean to avoid enemy patrols. An enemy fleet caught them above the trench, and their mages took the ships under water to hide. The navy has classified all information about the trench. Its admiralty charts mark the area "unsurveyable—extreme currents" and recommend a wide detour. They do not mention the stasis, the fortress, or the lich.
 
 <!-- author-notes -->
+- The nearest painted island is about 340 miles from the crossing. The bare rock over the Vaelthyr Hollows is 255 miles from it and is missing from most charts (vaelthyr-hollows).
+
 The painted map decides where the trench is: under the Slumbering Abyss, with the Force and Water leylines crossing at the Aphoryis pin. Earlier text put it forty miles off Phirexes, which is about 1,870 miles away.
 
 The stasis catches wrecks at the crossing, not throughout the trench (creature-hollowbrine). The passages through it and the bubble are described in aphoryis. What Mirsalyenar wants, and the other way out, are in creature-aphoryis.

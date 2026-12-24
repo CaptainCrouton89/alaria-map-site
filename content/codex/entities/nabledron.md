@@ -58,8 +58,9 @@ The ruins are visible from considerable distance—the blackened walls stand out
 
 Approach by sea is theoretically possible but complicated by the leyline effects on coastal waters. Ships report unpredictable currents and occasional steam vents. Two rivers from the Pugrai lakes, which lie inland to the northwest, reach the sea north of the ruins and create navigation hazards of their own.
 
-Most expeditions approach overland from the northwest, coming down to the coast from Caffas territory and following it south. The journey is about 220 miles, fifteen days or more on foot, and requires careful provisioning. The coast route crosses three rivers, the Krelfassa and the two that drain Pugrai D'had and Pugrai Naihim, and there is nowhere along it to count on for supplies.
+Most expeditions approach overland from the northwest, coming down to the coast from Caffas territory and following it south. The journey is about 220 miles, fifteen days or more on foot, and requires careful provisioning. The coast route crosses three rivers, the Kreifassa and the two that drain Pugrai D'had and Pugrai Naihim, and there is nowhere along it to count on for supplies.
 
 <!-- author-notes -->
 - Directions, from the map: the Pugrai lakes are to the northwest, not the south, and the leylines cross at the ruins and run on southeast over the headland.
 - The Caffas Mountains are about 220 miles to the northwest, so the overland journey takes fifteen days or more, replacing several days. Three painted rivers cross the coast route.
+- Kreifassa is the painted spelling of the river. The page used to have Krelfassa.

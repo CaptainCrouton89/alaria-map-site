@@ -14,4 +14,4 @@ The northernmost of the three Pugrai lakes, fed by the [[4038|Elmynfrosk]] after
 Local legend claims that boats once came up the outlet river from the sea and used D'had as a harbor, before the leylines shifted. No archaeological evidence supports this, though the lakebed is littered with debris too deep to recover easily.
 
 <!-- author-notes -->
-- The map draws the Elmynfrosk, joined by the Yuforhi, entering the lake, and an outlet running northeast to the sea. The page used to put the lake on the coast at the mouth of the Krelfassa, which reaches the sea on its own to the north.
+- The map draws the Elmynfrosk, joined by the Yuforhi, entering the lake, and an outlet running northeast to the sea. The page used to put the lake on the coast at the mouth of the Kreifassa, which reaches the sea on its own to the north.
