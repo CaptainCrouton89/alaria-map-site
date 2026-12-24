@@ -2,7 +2,7 @@
 id: "262"
 name: "Palace of Light"
 entityType: fortress
-blurb: "A fortress-monastery built directly over the point where the light leyline surfaces, located in the high Widebarrow Mountains between Dern and Thorum."
+blurb: "A fortress-monastery built directly over the point where a branch of the light leyline surfaces, located in the high Widebarrow Mountains between Dern and Thorum."
 coordinates: [535.39, 240.07]
 zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L2287"]
@@ -10,7 +10,7 @@ relations:
   - { rel: spatial, kind: within, target: "3" }
   - { rel: cosmology, kind: channels, target: "magic-light" }
 ---
-The Palace of Light is a fortress-monastery in the high Widebarrow Mountains, in the unclaimed peaks between Dern and Thorum. It stands on the western shore of Lake Splendor, directly over the point where the light leyline surfaces, and the religious order that holds it keeps the leyline under control. The original structure dates to the late Second Eon. Over the millennia since, it has been rebuilt, expanded, and partially destroyed multiple times.
+The Palace of Light is a fortress-monastery in the high Widebarrow Mountains, in the unclaimed peaks between Dern and Thorum. It stands on the western shore of Lake Splendor, directly over the point where a branch of the light leyline surfaces, and the religious order that holds it keeps the leyline under control. The original structure dates to the late Second Eon. Over the millennia since, it has been rebuilt, expanded, and partially destroyed multiple times.
 
 ### Architecture
 
@@ -49,6 +49,7 @@ The answer to the Luminars' visions is on `creature-the-effulgence`: they are se
 
 The story of the lantern gives one account of the loss of the Third Moon. That the moon shattered in the Ezz Rift is stated openly on selengreyb-plateau.md and confirmed in the author notes of plane-stars-suns-and-moons.md. Neither page mentions the lantern. The Palace’s western shore location follows lake-splendor.md, and the cost of the Luminars’ magical sight follows creature-the-effulgence.md.
 - Dern and Thorum do not share a border on the map. The Palace stands in the unclaimed peaks between them.
+- The main light leyline is painted about 10 miles northwest of the Palace. A branch of it runs under Lake Splendor and surfaces here.
 
 Possible answers: Is the lantern of the third moon real?
 

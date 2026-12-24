@@ -47,3 +47,16 @@ STAT BLOCK (the-sporeglass-dnd5e-standard, CR 4, PB +2). Medium beast, AC 14, hp
 
 VOICE: definitional opener, no boldface, no banned antithesis, escalating-but-asymmetric caravan line, 4 hooks with varied framing.
 - Snakemarsh has only scattered family groups (snakemarsh), so the chapel and its priest-warden are now a family shrine and the grandmother who tends it.
+- The burst has one timer, Vent Burst (Recharge 5–6), and a Mirethrone's pulse stops it recharging. The burst pushes Tiny creatures 10 feet, which is how tanglefens end up on the bank. Attacks are +6 to hit (Dex +4, PB +2), and Vent Reflex triggers at 5 feet, the reach of the club.
+
+Possible answers: What blinded the three grandchildren?
+
+They climbed down to fetch the lamp after it fell from the platform. Their steps on the clay set off the vent, and the burst caught them at the foot of the cliff. The lamp is still lying there.
+
+A new crack has opened in the clay within thirty feet of the platform. The same burst blinded the children and put out the lamp. The next one will reach the platform too, so the sons are right to move.
+
+Possible answers: How did the last two scrapers die?
+
+A Scarclaw killed them. The burst blinded them on the ledge, and the cat came in under the cloud. There are claw marks in the clay beside the vent.
+
+They fell. The burst blinded them on the ledge, and they went over the edge into the channel. Their broken rope still hangs below the vent.

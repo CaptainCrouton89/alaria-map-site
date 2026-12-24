@@ -9,7 +9,7 @@ sources: ["all_sections_formatted/Ve.md#L1969"]
 relations:
   - { rel: spatial, kind: within, target: "3" }
 ---
-A small alpine lake nestled in a cirque between the highest peaks of the central Widebarrow Mountains, in the unclaimed country between Dern and Thorum. The light leyline runs directly beneath it, and the Palace of Light stands on its western shore.
+A small alpine lake nestled in a cirque between the highest peaks of the central Widebarrow Mountains, in the unclaimed country between Dern and Thorum. A branch of the light leyline runs beneath the lake and surfaces under the Palace of Light on the western shore.
 
 ### Properties
 
@@ -28,3 +28,10 @@ The Order of the Aureate Eye, which holds the Palace, teaches that the ruins are
 <!-- author-notes -->
 - The lake is in the unclaimed peaks between Dern and Thorum, which have no common border on the map.
 - The comparison with the Shepherds' Stones was removed, because those are a natural mountain range (shepherds-stones). The age of the ruins is now the Order's teaching.
+- The main light leyline is painted about 10 miles northwest of the Palace, so a branch of it feeds the lake and the Palace.
+
+Possible answers: What does the Order know about the Drowned Garden?
+
+The Order has seen who built it. A mirror in the Vault of Illumination shows elves building the Garden before humans came to Ve. It also shows a stair leading into the mountain from the lowest terrace. The other end of the stair is inside the Vault, and the Order has sealed it to keep thieves out.
+
+The Order has found nothing, and its teaching is a mistake. It took the oldest image in a mirror for a view of the Garden before humans, but the water in the image hides the builders. A diver lowered on a marked rope can read a human mason's name under the first arch. The Order imposed the ban because of the drownings.
