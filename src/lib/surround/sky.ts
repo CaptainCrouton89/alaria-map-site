@@ -59,3 +59,11 @@ export function moonOrbit(room: { x: number; y: number }, reach: number, narrow:
     },
   };
 }
+
+/** How strongly the dawn choir sings, from 0 to 1: it starts before Bryn reaches the map from the east and stops as the light passes over. */
+export function choirSong(seconds: number, path: number) {
+  const x = brynX(seconds, path);
+  const sun = x < -0.4 ? x + path : x;
+  const ramp = (from: number, to: number) => Math.min(Math.max((sun - from) / (to - from), 0), 1);
+  return ramp(1.6, 1.25) * ramp(0.5, 0.8);
+}

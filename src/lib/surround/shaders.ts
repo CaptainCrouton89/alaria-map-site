@@ -1,4 +1,4 @@
-import { BORDER_PARTS, WORLD_MILES } from './frame';
+import { BORDER_PARTS, CHECK_MILES, WORLD_MILES } from './frame';
 
 export const SKY_VERTEX = `#version 300 es
 in vec2 corner;
@@ -14,6 +14,7 @@ precision highp float;
 precision highp int;
 const float BORDER_PARTS = ${BORDER_PARTS.toFixed(1)};
 const float WORLD_MILES = ${WORLD_MILES.toFixed(1)};
+const float CHECK_MILES = ${CHECK_MILES.toFixed(1)};
 uniform vec2 view;        // CSS pixels
 uniform float ratio;      // device pixels per CSS pixel
 uniform vec3 world;       // left, top, size in CSS pixels
@@ -24,8 +25,11 @@ uniform float light;      // strength of day and night on the map
 uniform float reflection; // 0 until the mirror image has loaded
 uniform sampler2D map;
 uniform float border;     // width of the parchment in CSS pixels
-uniform vec2 orbits[2];   // half width and height of each moon's path in CSS pixels
+uniform vec2 orbits[3];   // half width and height of each moon's path in CSS pixels; the lost moon's is last
 uniform vec4 moons[2];    // x, y, radius in CSS pixels, phase
+uniform vec4 lost;        // the broken moon: x, y, radius in CSS pixels, and 1 while it is named
+uniform vec4 stack;       // the wall of the planar stack: centre, then half width and height, in CSS pixels
+uniform vec3 rift;        // the crack in the wall: x, y in CSS pixels, and 1 while it is named
 out vec4 color;
 
 float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
@@ -72,6 +76,80 @@ vec4 moon(vec2 px, vec4 m, vec3 bright, vec3 dark, out vec3 halo) {
   vec3 c = ground * (0.045 + lit * (0.60 + 0.48 * n.z));
   c += bright * 0.10 * pow(1.0 - n.z, 3.0); // thin rim, so a new moon can still be found
   return vec4(c, 1.0) * cover;
+}
+
+// The third moon: the largest piece still holds its round side, and the rest trail away from the break,
+// smaller and further apart. Each piece is a cell of the whole disc, moved outward and turned.
+vec4 brokenMoon(vec2 px) {
+  vec2 p = (px - lost.xy) / lost.z;
+  if (dot(p, p) > 6.0) return vec4(0);
+  // Where each piece came from, and how far it has gone
+  vec3 cells[8] = vec3[8](vec3(-0.40, 0.12, 0.0), vec3(0.30, -0.62, 0.16), vec3(0.46, -0.08, 0.20), vec3(0.24, 0.52, 0.13),
+    vec3(0.80, -0.36, 0.52), vec3(0.78, 0.26, 0.44), vec3(0.60, 0.70, 0.62), vec3(0.62, 0.02, 0.78));
+  float soft = 1.3 / lost.z;
+  vec4 c = vec4(0);
+  for (int i = 0; i < 8; i++) {
+    vec2 s = cells[i].xy;
+    float gone = cells[i].z, id = float(i);
+    float turn = gone * (1.6 * sin(id * 2.4) + 0.12 * sin(time * 0.13 + id * 1.7));
+    vec2 way = normalize(s + vec2(0.45, 0.0));
+    vec2 q = p + vec2(0.22, 0.0) - s - way * gone * 1.15 - 0.05 * gone * sin(time * vec2(0.11, 0.15) + id);
+    q = mat2(cos(turn), sin(turn), -sin(turn), cos(turn)) * q * (1.0 + gone * 0.35) + s;
+    vec2 rough = q + 0.13 * (vec2(noise(q * 4.5 + 3.0), noise(q * 4.5 + 19.0)) - 0.5) + 0.05 * (vec2(noise(q * 13.0), noise(q * 13.0 + 7.0)) - 0.5);
+    float inner = 9.0;
+    for (int j = 0; j < 8; j++) {
+      if (j == i) continue;
+      vec2 between = cells[j].xy - s;
+      inner = min(inner, dot((s + cells[j].xy) * 0.5 - rough, normalize(between)));
+    }
+    float cover = clamp(min(inner, 1.0 - length(q)) / soft + 0.5, 0.0, 1.0);
+    if (cover <= 0.0) continue;
+    vec3 n = vec3(q, sqrt(max(1.0 - dot(q, q), 0.0)));
+    float lit = 0.26 + 0.74 * smoothstep(-0.15, 0.95, dot(n, normalize(vec3(-0.65, -0.45, 0.55))));
+    float seas = smoothstep(0.38, 0.66, fbm(q * 1.9 + 40.0));
+    vec3 face = mix(vec3(0.70, 0.75, 0.74), vec3(0.36, 0.43, 0.47), seas * 0.7) * lit * (0.72 + 0.5 * fbm(q * 7.0 + 12.0));
+    face += vec3(0.30, 0.38, 0.38) * smoothstep(0.09, 0.0, inner) * lit; // the broken faces are paler
+    c = vec4(face, 1.0) * cover;
+  }
+  // Dust and grit along the trail
+  vec2 g = p - vec2(1.05, 0.10);
+  float trail = exp(-dot(g * vec2(0.9, 1.3), g * vec2(0.9, 1.3)) * 1.6);
+  float grit = 0.0;
+  for (int i = 0; i < 2; i++) {
+    float scale = i == 0 ? 4.3 : 9.7;
+    vec2 at = mat2(0.8, 0.6, -0.6, 0.8) * p * scale + float(i) * 13.0;
+    at += 0.8 * vec2(noise(at * 0.7), noise(at * 0.7 + 30.0));
+    vec2 cell = floor(at);
+    vec2 f = fract(at) - 0.25 - 0.5 * vec2(hash(cell + 2.0), hash(cell + 5.0));
+    f *= vec2(1.0, 0.6 + 0.9 * hash(cell + 6.0));
+    float size = 0.03 + 0.12 * pow(hash(cell + 8.0), 3.0);
+    grit += step(hash(cell), 0.42 * trail) * smoothstep(size + soft * scale, size, length(f)) * (0.25 + 0.4 * hash(cell + 4.0));
+  }
+  vec4 dust = vec4(vec3(0.60, 0.68, 0.68), 1.0) * (grit + 0.05 * trail * fbm(p * 3.0));
+  c += dust * (1.0 - c.a);
+  return c * mix(0.62, 1.0, lost.w);
+}
+
+// The open Ezz outside the stack: thought and emotion, wound around each other.
+vec3 openEzz(vec2 s) {
+  vec2 p = s * 0.0045;
+  vec2 bend = vec2(fbm(p + time * 0.010), fbm(p + 17.0 - time * 0.008));
+  float a = fbm(p * 1.2 + bend * 2.0);
+  float b = fbm(p * 1.2 - bend * 1.8 + 9.0);
+  vec3 c = vec3(0.016, 0.015, 0.026);
+  c += vec3(0.060, 0.115, 0.130) * smoothstep(0.30, 0.80, a);
+  c += vec3(0.150, 0.075, 0.090) * smoothstep(0.34, 0.82, b);
+  return c;
+}
+
+/** Distance in CSS pixels to the wall of the stack, positive outside it. */
+float wall(vec2 px, out vec2 outward) {
+  vec2 k = (px - stack.xy) / stack.zw;
+  vec2 k2 = k * k, k4 = k2 * k2;
+  float f = pow(max(dot(k4, k4), 1e-12), 0.125);
+  vec2 slope = k4 * k2 * k / pow(f, 7.0) / stack.zw;
+  outward = normalize(slope + 1e-9);
+  return (f - 1.0) / max(length(slope), 1e-6);
 }
 
 // The parchment keeps to the map as it moves and zooms. Its noise uses whole-number hashing, which
@@ -144,19 +222,11 @@ vec4 parchment(vec2 w, vec2 past, out float beyond) {
   float v = e + shake;
   float bar = max(0.13, 2.0 / border);
   float pen = max(0.022, 0.9 * soft);
-  float block = mod(miles, 100.0);
+  float block = mod(miles + CHECK_MILES * 0.5, CHECK_MILES * 2.0);
   float ink = stripe(v, 0.0, pen * 1.5, soft);
-  ink = max(ink, ends * stripe(v, 0.0, bar, soft) * stripe(block, 0.0, 50.0, 1.0 / mile));
+  ink = max(ink, ends * stripe(v, 0.0, bar, soft) * stripe(block, 0.0, CHECK_MILES, 1.0 / mile));
   ink = max(ink, stripe(v, bar, bar + pen, soft));
   ink = max(ink, 0.55 * smoothstep(14.0, 24.0, border) * stripe(v, 0.80, 0.80 + pen * 0.7, soft));
-  for (int i = 0; i < 3; i++) {
-    float every = i == 0 ? 250.0 : i == 1 ? 50.0 : 10.0;
-    float shown = i == 0 ? 1.0 : smoothstep(9.0, 18.0, every * mile / ratio);
-    float off = abs(mod(miles + every * 0.5, every) - every * 0.5);
-    float tall = i == 0 ? 0.12 : i == 1 ? 0.075 : 0.045;
-    float thick = max(0.5 / mile, 0.010 * unit * ratio / mile);
-    ink = max(ink, ends * shown * 0.9 * stripe(v, bar, bar + tall, soft) * clamp((thick - off) * mile + 0.5, 0.0, 1.0));
-  }
   ink *= 0.90 + 0.25 * layers(p + 17.0, 3.0, pixel);
   c = mix(c, vec3(0.135, 0.075, 0.040), clamp(ink, 0.0, 0.96));
   return vec4(c, cover);
@@ -217,19 +287,68 @@ void main() {
   c += vec3(0.30, 0.165, 0.055) * exp(-r * 5.2) + vec3(0.11, 0.055, 0.020) * exp(-r * 1.9);
   c += clear * (vec3(1.0, 0.62, 0.24) * exp(-r * 26.0) * 0.9 + vec3(1.0, 0.90, 0.68) * smoothstep(0.031, 0.027, r));
 
-  // The moons' paths, then the moons over them
-  for (int i = 0; i < 2; i++) {
+  // The moons' paths, then the moons over them. The lost moon's path is in pieces.
+  for (int i = 0; i < 3; i++) {
     vec2 q = px - world.xy - world.z * 0.5;
     vec2 k = q / orbits[i];
     float off = abs(dot(k, k) - 1.0) / max(length(2.0 * k / orbits[i]), 1e-6);
-    c += (i == 0 ? vec3(0.91, 0.83, 0.63) : vec3(0.69, 0.60, 0.89)) * 0.17 * clamp(1.0 - off * 1.1, 0.0, 1.0);
+    float line = clamp(1.0 - off * 1.1, 0.0, 1.0);
+    if (i < 2) {
+      c += (i == 0 ? vec3(0.91, 0.83, 0.63) : vec3(0.69, 0.60, 0.89)) * 0.17 * line;
+    } else if (line > 0.0) {
+      float along = atan(k.y, k.x) * 14.0;
+      float kept = smoothstep(0.42, 0.50, noise(vec2(along, 3.0))) * smoothstep(0.25, 0.40, noise(vec2(along * 5.0, 8.0)));
+      c += vec3(0.60, 0.76, 0.78) * mix(0.15, 0.55, lost.w) * kept * line;
+    }
   }
+  vec4 pieces = brokenMoon(px);
+  c = c * (1.0 - pieces.a) + pieces.rgb;
   for (int i = 1; i >= 0; i--) {
     vec3 halo;
     vec4 m = i == 0
       ? moon(px, moons[0], vec3(0.98, 0.96, 0.90), vec3(0.56, 0.58, 0.66), halo)
       : moon(px, moons[1], vec3(0.66, 0.56, 0.86), vec3(0.27, 0.19, 0.44), halo);
     c = (c + halo) * (1.0 - m.a) + m.rgb;
+  }
+
+  // The wall of the planar stack, and the open Ezz past it
+  vec2 outward;
+  float pastWall = wall(px, outward);
+  if (pastWall > -170.0) {
+    vec2 g = px - rift.xy;
+    float across = dot(g, vec2(-outward.y, outward.x));
+    float near = length(g);
+    // Where the Ezz Rift broke it the wall is uneven and stands a little open.
+    float broken = smoothstep(58.0, 20.0, near);
+    float jag = broken * 7.0 * (noise(vec2(across * 0.10, 2.0)) - 0.5);
+    float gap = broken * 2.6 * smoothstep(34.0, 0.0, abs(across));
+    float side = pastWall + jag;
+    float outside = smoothstep(-0.8, 0.8, side + gap);
+    vec3 ezz = outside > 0.0 || near < 200.0 ? openEzz(s) : vec3(0);
+    c = mix(c, ezz, outside);
+    vec3 film = 0.5 + 0.5 * cos(6.2831853 * (vec3(0.0, 0.33, 0.62) + 0.0016 * (px.x - px.y) + 0.35 * cloud + time * 0.006));
+    film = mix(vec3(0.66, 0.70, 0.76), film, 0.22);
+    float skin = exp(-abs(side) * 1.2) * 0.30 * (1.0 - 0.6 * broken) + 0.045 * exp(min(side, 0.0) / 16.0) * (1.0 - outside);
+    c += film * skin * (0.45 + 0.85 * noise(px * 0.010 + time * 0.02));
+    // One long crack runs inward from the break with two short ones off it, and a little light leaks through.
+    if (near < 200.0) {
+      float hot = mix(1.0, 2.0, rift.z);
+      float depth = -side;
+      float crack = 0.0;
+      for (int i = 0; i < 3; i++) {
+        float id = float(i);
+        float from = i == 0 ? 0.0 : 10.0 + 14.0 * id;
+        float reach = i == 0 ? 92.0 : from + 34.0;
+        float lean = i == 0 ? 0.10 : i == 1 ? 0.85 : -0.70;
+        float path = 15.0 * (noise(vec2(depth * 0.055, 7.0)) - noise(vec2(0.0, 7.0))) + 5.0 * (noise(vec2(depth * 0.21, 3.0)) - 0.5);
+        path += lean * max(depth - from, 0.0) + (i == 0 ? 0.0 : 6.0 * (noise(vec2(depth * 0.16, id * 9.0)) - noise(vec2(from * 0.16, id * 9.0))));
+        float fade = smoothstep(reach, from, depth) * step(from, depth);
+        crack = max(crack, fade * (0.75 * exp(-pow((across - path) / 0.8, 2.0)) + 0.13 * exp(-abs(across - path) / 5.0)) * (i == 0 ? 1.0 : 0.65));
+      }
+      vec3 leak = vec3(0.93, 0.74, 0.64);
+      c += leak * crack * 0.50 * hot;
+      c += (leak * 0.07 + ezz * 0.5) * exp(-near / 34.0) * hot;
+    }
   }
 
   c *= 1.0 - 0.60 * exp(-max(beyond, 0.0) / 7.0); // the sheet's shadow
@@ -240,6 +359,7 @@ void main() {
 
 // Daemon stars: position in CSS pixels, size, and a number that varies each one. The day marks on
 // the moons' paths are drawn with them; theirs is -1 for Auris and -2 for Nyxara.
+// The Fornace's stars are 2 to 3, its fire 3 to 4, and the dawn choir is -3.
 export const STAR_VERTEX = `#version 300 es
 in vec4 star;
 uniform vec2 view;
@@ -260,10 +380,24 @@ export const STAR_FRAGMENT = `#version 300 es
 precision highp float;
 in float glow;
 flat in float kind;
+uniform float time;
+uniform float choir; // how strongly the choir is singing
 out vec4 color;
 void main() {
   vec2 p = abs(gl_PointCoord * 2.0 - 1.0);
   float r = length(p);
+  if (kind < -2.5) {
+    // Rings of song, spreading from a small flame
+    float song = 0.0;
+    for (int i = 0; i < 3; i++) {
+      float age = fract(time * 0.16 + float(i) / 3.0);
+      song += exp(-pow((r - age * 0.92) * 34.0, 2.0)) * smoothstep(0.0, 0.12, age) * (1.0 - age) * 0.75;
+    }
+    float flame = exp(-r * r * 260.0) + 0.42 * exp(-r * r * 26.0);
+    vec3 c = (vec3(1.0, 0.78, 0.40) * song + vec3(1.0, 0.86, 0.56) * flame) * choir * smoothstep(1.0, 0.85, r);
+    color = vec4(min(c, 1.0), min(max(c.r, max(c.g, c.b)), 1.0));
+    return;
+  }
   if (kind < 0.0) {
     float dot = 0.5 * smoothstep(1.0, 0.45, r);
     color = vec4((kind > -1.5 ? vec3(0.91, 0.83, 0.63) : vec3(0.69, 0.60, 0.89)) * dot, dot);
@@ -272,7 +406,8 @@ void main() {
   float core = exp(-r * r * 130.0);
   float halo = 0.26 * exp(-r * r * 16.0);
   float rays = 0.55 * (exp(-p.y * 48.0) * exp(-p.x * 5.0) + exp(-p.x * 48.0) * exp(-p.y * 5.0));
-  vec3 c = vec3(1.0, 0.96, 0.86) * core + vec3(1.0, 0.80, 0.42) * (halo + rays);
+  vec3 tint = kind < 2.0 ? vec3(1.0, 0.80, 0.42) : kind < 3.0 ? vec3(0.62, 0.78, 1.0) : vec3(1.0, 0.42, 0.14);
+  vec3 c = mix(tint, vec3(1.0, 0.96, 0.90), 0.8) * core + tint * (halo + rays);
   c *= glow * smoothstep(1.0, 0.75, r);
   color = vec4(c, min(max(c.r, max(c.g, c.b)), 1.0));
 }`;
