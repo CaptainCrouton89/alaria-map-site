@@ -32,9 +32,10 @@ export function moonDay(cycleDays: number, date = Date.now()) {
 
 // Bryn crosses from east to west. The path is longer than the world, so night follows the light.
 const BRYN_SECONDS = 240;
-export const BRYN_PATH = 2.8;
+/** Length of the path in world widths. Longer than the widest view, so there is only ever one sun in it. */
+export const brynPath = (viewWidths: number) => Math.max(2.8, viewWidths + 0.7);
 /** Bryn's x position in world widths, where the world runs from 0 to 1. */
-export const brynX = (seconds: number) => 0.62 - (((seconds / BRYN_SECONDS) % 1) * BRYN_PATH);
+export const brynX = (seconds: number, path: number) => 0.62 - (((seconds / BRYN_SECONDS) % 1) * path);
 
 /**
  * A moon's place on its path around the map, as an offset from the centre in world widths.

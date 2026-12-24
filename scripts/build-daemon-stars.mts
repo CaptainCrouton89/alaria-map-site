@@ -55,7 +55,7 @@ const stars = entities.flatMap((daemon) => {
     return (daemon.lore.includes(name) ? 100 : 0) + shared * 10 - zoomLevel;
   };
   const place = places.get([...candidates].sort((a, b) => score(b) - score(a))[0])!;
-  return [{ daemon: daemon.name, place: place.name.replace(/ \(.*\)$/, ''), x: place.coordinates[0], y: place.coordinates[1] }];
+  return [{ id: daemon.id, daemon: daemon.name, place: place.name.replace(/ \(.*\)$/, ''), x: place.coordinates[0], y: place.coordinates[1] }];
 });
 
 fs.writeFileSync(path.join(REPO, 'src/lib/surround/daemonStars.json'), `[\n${stars.map((s) => `  ${JSON.stringify(s)}`).join(',\n')}\n]\n`);

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Location, MapConfig } from '@/types/location';
@@ -145,6 +146,7 @@ export function InteractiveMap({
   pinsVisible = true,
   flyTo,
 }: InteractiveMapProps) {
+  const router = useRouter();
   const mapRef = useRef<HTMLDivElement>(null);
   const leafletMapRef = useRef<L.Map | null>(null);
   const markersRef = useRef<Map<string, L.Marker>>(new Map());
@@ -263,7 +265,10 @@ export function InteractiveMap({
     map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
     // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
-    const removeSurround = createSurround(map, world, fitZoom);
+    const removeSurround = createSurround(map, world, fitZoom, (FIT_PAD_TL.y - FIT_PAD_BR.y) / 2, (path, newTab) => {
+      if (newTab) window.open(path, '_blank', 'noopener');
+      else router.push(path);
+    });
 
     // Zoom, fit and flyTo also move the map, but only manual drags fire dragend.
     map.on('dragend', ({ distance }) => {
@@ -279,7 +284,7 @@ export function InteractiveMap({
       map.remove();
       leafletMapRef.current = null;
     };
-  }, [config, tilesPath, onMapReady]);
+  }, [config, tilesPath, onMapReady, router]);
 
   // Keep a marker in the page only for pins near the view. Every pin at the closest zoom is
   // thousands of elements, and the browser repaints all of them on each frame of a drag.
@@ -505,8 +510,21 @@ export function InteractiveMap({
         .pin-tooltip.leaflet-tooltip-bottom::before {
           translate: calc(var(--slide, 0px) * -1);
         }
+        .pin-tooltip.leaflet-tooltip-left::before,
+        .pin-tooltip.leaflet-tooltip-right::before {
+          translate: 0 calc(var(--slide, 0px) * -1);
+        }
         .pin-tooltip.leaflet-tooltip-top::before {
           border-top-color: #4d4436;
+        }
+        .pin-tooltip.leaflet-tooltip-bottom::before {
+          border-bottom-color: #4d4436;
+        }
+        .pin-tooltip.leaflet-tooltip-left::before {
+          border-left-color: #4d4436;
+        }
+        .pin-tooltip.leaflet-tooltip-right::before {
+          border-right-color: #4d4436;
         }
         .pin-tip-head {
           display: flex;
