@@ -125,8 +125,9 @@ export interface ResolvedStatblock extends Statblock {
   variantLabel?: string;            // switcher display name, from the entity's frontmatter ref `label` (≠ the block's own card-title `label`)
 }
 
-/** portrait: upright banner beside the text. full-height: the banner fills the first screen. */
-export const PAGE_LAYOUTS = ['portrait', 'full-height'] as const;
+/** portrait: upright banner beside the text. full-height: the banner fills the first screen.
+ *  illustrated: one centred column with wide framed pictures. */
+export const PAGE_LAYOUTS = ['portrait', 'full-height', 'illustrated'] as const;
 export type PageLayout = (typeof PAGE_LAYOUTS)[number];
 
 export interface CodexEntry {

@@ -4,6 +4,9 @@ name: "The Order of Bryn"
 entityType: faction
 blurb: "The orthodox solar church that maintains the singing rota holding Bryn's warmth-band, collects the sun-tax, and enforces the law of light against unsanctioned prayer-coalitions."
 tags: ["faction", "solar", "orthodox", "theocracy"]
+banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/faction-order-of-bryn/banner.webp
+bannerPosition: "50% 12%"
+layout: illustrated
 relations:
   - { rel: polity, kind: rivalOf, target: "faction-the-dawnless", note: "the Order's heresy; the Dawnless recruit from its own disillusioned choirmasters and tithe-collectors, so the hunt is internal" }
   - { rel: history, kind: participatedIn, target: "event-solar-accord", note: "senior signatory; the rota, sun-tax, and law of light are the Order's institutional spine in treaty form" }
@@ -18,6 +21,8 @@ Its congregations are choirs, and the sun answers harmony rather than command. A
 
 The money follows the schedule. Communities in Bryn's warmth-path pay the sun-tax, a tithe on warmth itself, owed to whichever house of the Order holds their trail, and the law of light makes any choir that sings without sanction a criminal, the offense capital in the harder nations. The penalty for refusing the tax is not a fine levied in some courtroom. It is the next quarter. A community struck from the rota loses its warmth-season, and the cold arrives on schedule whether or not anyone in the chancery calls it punishment.
 
+![A tithe-collector of the Order of Bryn weighs out the sun-tax, owed to whichever house holds the trail overhead.](https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/faction-order-of-bryn/illo-sun-tax.webp)
+
 ### How the Order became a church
 
 The Order did not begin as a power. Bryn's cult was old and small, farmers and the seasonal priests who sang to the sun because the sun, alone among the things in the sky, sang back. It became a church the way most churches do, which is to say it won. Through generations of sun-wars the coalitions that held Bryn's trail the longest became the coalitions that held the grain, and then the nations, and a thing that holds that much arranges the law so that it keeps holding. The Order is what was still standing when the killing reached the exhaustion that produced the Solar Accord, and it signed that treaty as the senior party to it. The rota and the law of light both predate the Accord; the Accord is only the form they took once the coalitions agreed to stop burning each other's monasteries over the harvest.
@@ -31,6 +36,8 @@ The Order's writ runs across the mainland and stops at its edges. Off it, the su
 ### Warmth as a weapon
 
 A prayer-coalition is a siege engine that needs no army. The Order's ultimate instrument is the one the sun-tax penalty only gestures at: it can take the warmth back. Move the choirs off a latitude and Bryn's trail drifts after them, the warm band slides a few degrees, and fields that ripened last year stand green and frostbitten the next. There is no wall to breach and no garrison to starve out. There is a rota, quietly rewritten in a chancery, and a defaulting region brought to terms by the following harvest.
+
+![A community struck from the rota: green wheat frostbitten in the field while Bryn's warm band falls on the valley beyond.](https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/faction-order-of-bryn/illo-frost.webp)
 
 The same grip is the Order's exposure, and the larger one. The temperate belt that the southern trade lives on stays warm only while the Order holds Bryn where the sun presently runs. The hand that can starve one town for refusing the tithe is the hand the whole south hangs from, and everyone who ships grain across the warm sea knows it. The cities under the northern glaciers, grain still sealed in their jars and sun-murals intact on buried walls, are what the loss of that grip looks like once it is permanent.
 
