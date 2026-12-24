@@ -24,3 +24,6 @@ The hills on the southwestern edge of the Dunes of Kunagi are dry-lightning coun
 #### Aspects
 - Living lightning rod
 - Electricity courses through me
+
+<!-- author-notes -->
+- Shyalaviin lies on the southwestern edge of the Dunes, not south of them (shyaliviin).

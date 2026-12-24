@@ -43,7 +43,7 @@ The relationship is tense. Fire spirits aren't malicious, but they aren't benevo
 
 #### Outsiders and Trade
 
-The Neka are territorial but not isolationist. They trade with the outside world, but on their terms. Tyunigogo is the designated point of contact. Foreigners are not permitted to travel freely through Neka lands, but they can wait in the cooling zone at Tyunigogo's harbor for Neka traders to come to them. The harbor is an inlet on the east coast, about 50 miles from the village, and the walk takes about three days.
+The Neka are territorial but not isolationist. They trade with the outside world, but on their terms. Foreign ships trade at Tyunigogo's harbor. Foreigners are not permitted to travel freely through Neka lands, but they can wait in the cooling zone at Tyunigogo's harbor for Neka traders to come to them. The harbor is an inlet on the east coast, about 50 miles from the village, and the walk takes about three days.
 
 What the Neka offer: rare jungle materials (fire-resistant woods, medicinal plants that grow only near the leyline, the shells of fire-adapted insects), Sygozoki's flame-touched metalwork, and guide services through the jungle for those with legitimate business on the other side.
 

@@ -71,9 +71,9 @@ Bazz overlooks Labyrinth Sound, a maze of treacherous channels controlled by pil
 
 Atriik is a confederation of four city-states in southwestern Westrim. Lupuno, Shinii, and Wykakas are Kor monarchies, and Byonowidi is ruled by the Sharabha. The two peoples share a culture of elaborate courtesy, and their rulers use it to hide constant political maneuvering.
 
-The Milras Forest, a dense old-growth woodland, forms the northern border and contains the ruins of Milreun Palace. To the east, the Kunagi Hills lead into the Dunes and carry the desert trade. The Bloodlands, scarred by fighting, separate Atriik from Naruaghin territory in the Ishnit Jungles to the south. Fatiik Forest, on the same border, is also contested.
+The Milras Forest, a dense old-growth woodland, forms the northern border and contains the ruins of Milreun Palace. To the east, the caravan road crosses the Shyalaviin hills on its way into the Dunes. The Bloodlands, scarred by fighting, separate Atriik from Naruaghin territory in the Ishnit Jungles to the south. Fatiik Forest, on the same border, is also contested.
 
-Shark Bay, to the west, is Atriik's access to the sea, and the Kendor sea-folk of Watalina control it. Sprenwood, a managed forest on the coast, supplies timber and furs.
+Shark Bay, to the west, is Atriik's only sheltered harbor for seagoing ships, and the Kendor sea-folk of Watalina control it. Sprenwood, a managed forest on the coast, supplies timber and furs.
 
 All four city-states hold Mykala sacred. It is a ruined fortress at the base of a colossal tree whose canopy is 30 miles across.
 
@@ -100,3 +100,4 @@ Empty headings removed, still to be written: Political Climate, What Makes It In
 - Husakas is in the southeast of the Dunes on the painted map. It was described as southwestern.
 - The East Naruaghin are west of Lise on the painted map, and Inteus stands on the Gulf of Norag about 50 miles southwest of the city. Enapay was described as having no coastline, with the Gulf 30 miles south.
 - The present dispute over the Spotted Forest is the one in `spotted-forest.md`.
+- The caravan road from the Dunes crosses the hills lettered Shyalaviin. The page used to say the Kunagi Hills, which are farther southeast.

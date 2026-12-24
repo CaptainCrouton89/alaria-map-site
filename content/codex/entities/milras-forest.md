@@ -27,3 +27,6 @@ The Kor of Lupuno maintain careful logging operations along the forest's souther
 **The Timber Road**: A maintained track running from Lupuno into the forest's edge, used by logging operations. The road extends perhaps ten miles before becoming an unmaintained game trail.
 
 **The Wyrm Teeth Border**: The northeastern forest gives way to rocky, thorn-scrub hills, the beginning of the Wyrm Teeth range. Urk Noulgas, the ruined wyrm-keeper fortress, stands visible on the hills above the treeline.
+
+<!-- author-notes -->
+- The Eastern Springs are a provisional name. The stream at Lupuno is seasonal and runs to Shark Bay. The Sha Puniki rises north of Byonowidi (atriik).

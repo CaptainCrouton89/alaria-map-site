@@ -37,7 +37,7 @@ A goblin lineage ends abruptly. If a brood-father dies before he has chosen a qu
 - **Coghead** — Goblins of Kobuk who still practice part of a lost craft. They use handmagic to graft tools and lenses powered by Aether into their bodies and scorn gnomes for making devices they can put down. See [[race-goblin-coghead]].
 - **Darkling** — Pitch-black shadow goblins of Lethos who subsist on rodents and bats, wielding impenetrable darkness that only they can see through. See [[race-goblin-darkling]].
 - **Rudding** — Vengeful, justice-driven goblins of the Copper Hills who practice Deoric enchantment, ride domesticated Desert Mammoths, and prize copper above all. See [[race-goblin-rudding]].
-- **Blitzling** — Electric goblins of the hills south of the Dunes of Kunagi who accumulate and discharge devastating bursts of static electricity. See [[race-goblin-blitzling]].
+- **Blitzling** — Electric goblins of the hills on the southwestern edge of the Dunes of Kunagi who accumulate and discharge devastating bursts of static electricity. See [[race-goblin-blitzling]].
 - **Mudzwiti** — Jungle tribes who wear bone piercings and ride utahraptors into battle. Their kings live for centuries, and the tribes build elaborate tombs for them. See [[race-goblin-mudzwiti]].
 - **Spine Goblin** — Goblins born with the effects of a disease like leprosy that forced their ancestors' bones through their skin. They bind spikes to the exposed bone to use as weapons. See [[race-goblin-spine-goblin]].
 - **Wydling** (Icelings) — Pale blue frost goblins of the frozen north; patient nomadic hunters who track prey across the tundra in small family packs. See [[race-goblin-wydling]].

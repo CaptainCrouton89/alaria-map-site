@@ -18,9 +18,9 @@ A small inlet on Phyr Island's northern coast, sheltered by a curved arm of jung
 
 The bay earned its name honestly. Ships that anchor here and deal fairly with the people of Attlu depart unharmed. The curse does not reach the bay's waters, and the jungle surrounding it is merely dangerous rather than actively malevolent.
 
-A narrow trail leads from Safety Bay southeast to Attlu, crossing the Statue Hills. The journey takes about five days on foot. Attlu's traders make it regularly; outsiders are advised to hire a guide.
+A narrow trail leads from Safety Bay southeast to Attlu, crossing the Statue Hills. Attlu's traders can make the walk in five days. Outsiders should hire a guide and allow a week.
 
 <!-- author-notes -->
-- Attlu is about 109 miles from the bay in a straight line, so the walk takes five days. The page used to say two.
+- Attlu is about 109 miles from the bay in a straight line. Five days is the pace of traders who know the trail. The page used to say two.
 - The painted Statue Hills reach the northern coast, so the trail crosses them. The page used to have it skirt their northern edge.
 - The village is Attlu, as painted. The page used to spell it Attla.

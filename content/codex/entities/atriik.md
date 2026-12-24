@@ -51,7 +51,7 @@ The Sharabha royal family chafes at being the odd kingdom out—three Kor monarc
 
 ##### Shinii
 
-The eastern city-state, built on the Sha Monoka southwest of the Shyalaviin hills, as the gateway to desert trade. Shinii handles the caravans coming west from the Dunes of Kunagi, exchanging Atriik's furs and timber for glass, spices, and goods from across the desert.
+The eastern city-state stands on the Sha Monoka southwest of the Shyalaviin hills. Shinii handles the caravans coming west from the Dunes of Kunagi, exchanging Atriik's furs and timber for glass, spices, and goods from across the desert.
 
 **Population**: ~15,000
 

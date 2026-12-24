@@ -13,7 +13,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Central-south Atriik forest, Sha Kariki through center, contested with Bloodlands south — consistent with coords (131,278) and member placement."
+  notes: "Central-south Atriik forest, Sha Kariki rises here and flows southwest to the sea, contested with Bloodlands south — consistent with coords (131,278) and member placement."
 ---
 A transitional forest in central-southern Atriik, straddling the border between settled Kor lands and the contested Bloodlands to the south. The Sha Kariki rises in the forest and flows southwest to the sea.
 
@@ -39,3 +39,6 @@ Fatiik is officially part of Atriik, claimed by both Wykakas and Byonowidi depen
 **Fever Tree Grove**: A distinctive stand of yellow-barked fever trees near the forest's heart, visible from miles away when the sun hits them right. The grove is considered neutral ground by some local traditions—a place where enemies might negotiate rather than fight.
 
 **The Kariki Fords**: Three reliable crossing points on the Sha Kariki, each with a fortified camp nearby. During dry season, these are the most strategically valuable real estate in Atriik.
+
+<!-- author-notes -->
+- The Sha Kariki rises in Fatiik Forest and runs southwest to the sea (the-sha-kariki).

@@ -29,3 +29,4 @@ See also: Dunes of Kunagi
 - The map spells the name Shyalaviin. The old spelling is an alias.
 - The watchtowers, tolls and Last Water came from `kunagi-hills.md`, because the hills near Shinii are lettered Shyalaviin.
 - The length is measured on the painted hills, from [129, 258] to Sandskull. No boundary with the Kunagi Hills is painted, so Sandskull is used as the dividing point.
+- The caravan road crossing north of Shinii is provisional. The Dunes of Kunagi page gives the direction of travel, not the crossing point.
