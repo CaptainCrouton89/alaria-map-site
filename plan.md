@@ -1,0 +1,18 @@
+- telugai-bay (45 words): so little wind and current that rowing boats from Holik tow ships in
+- cha-lon-forest (45): the springs in it are the only dependable fresh water on Phenol, so crews from Yava land there for casks
+- tafframel-hills (40): desert sand blown over the Sandstorm Straits has half buried the southern hills
+- tafleur-wood (40): the trees flower together before the rains; Yava people come for the honey
+- tishkung-mountains (110): short steep rivers north, long ones south; footpath from Mung to the Soo; the nearest garrison is Slavewatch, 480 miles away
+- liki-forest (55): forest island; monkin live on it, which is what the fishermen will not talk about
+- agtakkeri-s-domain (45): the dragon's island, the lair in the eastern sea caves, landing only in the western coves
+- deyaak (45): low forest that floods in the rains; deer crowd on the rises
+- embaya (55): winding river; Gillykin on foot cut across the bends and beat the canoes to Ee
+- hokong (55): the Harbor-Reeve and his porters go up it to Eykoo Pass
+- lightning-passage (60): salt boats lower their masts when storm cloud builds
+- muti (50): canoes as far as Kodlang, track beside the water above that to Shlek
+- patapon-wood (45): hornbills spread the seed of the canoe trees, so Blem forbids shooting them
+- scream-strait (100), painted Screamstrait: Yava's pilots ride east to Sodunala and come home on a westbound ship
+- toti (45): breadfruit groves on the lower banks feed Henjung when it cannot fish
+- totl (20): the same river as the Toti, pinned twice
+- phenol (130): island with two forests and hills, no town because no river
+- sea-of-spiders (100): the sea spiders, Cpygos, the three shipping routes, no port on the south shore
