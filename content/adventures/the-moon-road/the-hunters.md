@@ -23,7 +23,7 @@ visits:
 
 ## Opening
 
-The party leaves [[tovekum]] on the morning of day 56. On the way in, the column found a [[creature-vexlings|Vexling]] killed by its own kind, and a boot-print that belonged to nobody on the Road. [[person-haldir-sennig|Haldir]] wants to know whose boot it was, how many more there are, and what day they mean to move. His knee will not carry him. He settled two meeting places with [[person-achtomo|Achtomo]] on the beach, because the supply ships had been worrying them both.
+The party leaves [[tovekum]] on the morning of day 56. On the way in, the column found a [[creature-vexlings|Vexling]] killed by its own kind. Beside it were a white peg and the prints of four people in nailed boots, tied to one rope. [[person-haldir-sennig|Haldir]] wants to know who they were, how many more there are, and what day they mean to move. His knee will not carry him. He settled two meeting places with [[person-achtomo|Achtomo]] on the beach, because the supply ships had been worrying them both.
 
 ```read-aloud
 Haldir draws the coast in the mud with his stick, then a river, then a long straight line between them. "Eight days," he says. "Same three rules. You walk where the one ahead walked, you don't speak in there, and when it goes quiet you stop." He looks at the line for a while. "There's a harbor where the river comes out. Twelve nights from now there's no moon, and Achtomo will be lying off it without a lamp. If you come to your senses before that, he'll be at Cold Landing two nights earlier." Somebody's grandmother gives you a parcel of dried fish and tells you to bring back the cloth.
@@ -65,17 +65,18 @@ The hunters keep to their dates. Watching the camp for one night is enough to le
 This is the evening of day 57, about twenty miles from the village.
 
 ```read-aloud
-Four pairs of boots stand in a row under a tree. They are good boots, with new soles. The socks are folded inside them. Four packs hang from a branch above, buckled shut, too high for any of you to reach without climbing. There is no blood and nothing is broken. Bare feet have walked away through the leaves to the northeast, side by side, not hurrying.
+Four pairs of boots stand in a row under a tree. They are good boots, with fresh nails in the soles. The socks are folded inside them. Four packs hang from a branch above, buckled shut, too high for any of you to reach without climbing. There is no blood and nothing is broken. Bare feet have walked away through the leaves to the northeast, side by side, not hurrying.
 ```
 
-The four were scouts. They met the gaze, took off their boots and followed. Nobody knows why the taken do that, and it is in no legion report. The tracks end at a stream after a mile. These four are not found again in this campaign.
+The four were scouts, and the nails match the prints beside the dead Vexling. They were alive on day 47. Some days later they met the gaze, took off their boots and followed. Nobody knows why the taken do that, and it is in no legion report. The tracks end at a stream after a mile. These four are not found again in this campaign.
 
-The packs hold six days' food, untouched, and four things worth finding:
+The packs hold six days' food, untouched, and five things worth finding:
 
 - **A hood** of oiled canvas that covers the eyes and shows the wearer only a patch of ground at the feet.
-- **A bundle of white pegs,** each a hand long. One is planted at the foot of the tree, at ankle height. More of them run away toward the river, thirty paces apart.
+- **A bundle of white pegs,** each a hand long, like the one the column found. One is planted at the foot of the tree, at ankle height. More of them run away toward the river, thirty paces apart.
 - **A pay slip** made out to Firmino Ferrao, scout, with half his wages assigned to Benvinda Ferrao, Rabaceira.
 - **A written order:** "If the trees go quiet, stop work and come back. No peg is worth a man. I. Cabral."
+- **A small stoppered jar** of silver grit. The label gives a date and an hour in a neat, slanting hand, which is not the hand that wrote the order.
 
 Anyone who read the name on Bastiao's belt on evening 5 has seen that surname. Let the players make the connection. If nobody does, it will come up again.
 
@@ -90,7 +91,7 @@ Both reach the camp on day 64.
 - **Straight to the river,** 100 miles, along the pegs. It passes thirty miles south of the queen. On two of the nights Vexlings go by overhead, all in one direction, and pay the party no attention.
 - **By Olivar's ground,** 112 miles, reaching him on day 60. The party knows the way, and his brood walks beside them again.
 
-If the party goes to Olivar, someone can sit with Bastiao. When he wakes he is polite and puzzled, and he asks whose turn it is to row. If the players have worked out who he is, his sister's name keeps him awake longer than anything has before. He laughs and says that she never let him steer. He gives his belt to anyone who has sat with him and says that it is for Idalina. If they already have the belt, he does not ask for it back, but he keeps feeling for the buckle.
+If the party goes to Olivar, someone can sit with Bastiao. He wakes at dusk for about an hour, polite and puzzled, and asks, "Is it my turn to row?" On evening 5 he would not take off his belt, because someone had hold of it. Now he unbuckles it himself for anyone who says that it is for Idalina, or for his sister. He laughs and says that she never let him steer. He wants a piece of rope to wear instead, and for the rest of the hour he keeps feeling for the buckle. If nobody here sat with him on evening 5, he does not give it up until the next dusk, and the party reaches the camp on day 65.
 
 Write down who sat with him. A person who has done it on two evenings is somebody he knows, and that will count on [evening 11](/adventures/the-moon-road/the-queen).
 
@@ -159,7 +160,7 @@ If the party argues, these are her answers:
 
 ### Telling her about Bastiao
 
-She has paid for four belts that were not his, so she is careful. She asks what he looked like and which hand he used. If the party says that he wanted to know whose turn it was to row, she gets up and goes outside for a few minutes.
+She has paid for four belts that were not his, so she is careful. She asks what he looked like and which hand he used. If the party says that he asked whether it was his turn to row, she stops writing. If they tell her that he once refused to take his belt off, because someone had hold of it, she gets up and goes outside for a few minutes.
 
 **If they have the belt,** she lays the two plates edge to edge on the table. After that she does not need to be persuaded of anything. She asks how to get to him, whether he eats, and what she should bring.
 
@@ -185,7 +186,7 @@ Every twenty days Idalina takes the barge down to post the letters and pay the f
 
 ### The warehouses
 
-The expedition rents two on the quay. In the first, crates with the hull and hook are stacked to the roof. The second is Teobal's. It holds 300 empty glass jars packed in straw, in three lots, and each lot is labelled for one of the river forts. The delivery note is in his writing: "Not before day 120. Garrison to fill as opportunity allows. Two marks paid for each."
+The expedition rents two on the quay. In the first, crates with the hull and hook are stacked to the roof. The second is Teobal's. It holds 300 empty glass jars packed in straw, in three lots, and each lot is labelled for one of the river forts. The delivery note is in the same slanting hand as the label on the scouts' jar: "Not before day 120. Garrison to fill as opportunity allows. Two marks paid for each."
 
 Vexling blood stays fresh for about an hour. Anyone who wanted a great deal of it would need Vexlings to come to him every night, at a place with walls and soldiers. Teobal expects a season of attacks on the forts, and he has told nobody.
 

@@ -19,7 +19,7 @@ What he has left is the bounty. When the legions found the creature the Vexlings
 
 The foresters who live along the western edge will tell anyone who asks that it does not work that way. The Wilds have always had a mother, they say, and always will; killing her is not a victory but a way of making the hive worse. Drauso does not listen to foresters. He cannot afford to. The bounty is the only road he has back, and a man on his last road does not weigh the rumor that the road goes nowhere.
 
-This spring, for the first time, the bounty has drawn someone with a real chance of earning it. An expedition of 140 people has sailed for the river port of Rabaceira under Idalina Cabral, who was one of his centurions in the Wilds. Drauso gave her his maps and his blessing. She asked him whether there was anything else she should know, and he did not mention what the foresters say.
+This year, for the first time, the bounty has drawn someone with a real chance of earning it. An expedition of 140 people has sailed for the river port of Rabaceira under Idalina Cabral, who was one of his centurions in the Wilds. Drauso gave her his maps and his blessing. She asked him whether there was anything else she should know, and he did not mention what the foresters say.
 
 <!-- author-notes -->
 PROVISIONAL coined name (Gorathi Iberian/Latinate register, plan §6): Drauso, epithet "the Wilds-Broken". Grep-collision-clean (zero hits, 2026-06-02). Silas may rename.

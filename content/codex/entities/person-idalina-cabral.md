@@ -15,8 +15,8 @@ The legion entered its missing as dead, because the dead are cheaper. Eleven of 
 
 Her reasoning since then has been simple. The Vexlings move as if they had one will, and that will is the queen's. If she dies, everyone the hive has taken should wake. The bounty Drauso offers is the largest in the empire's history, and she has promised all of it to the people who go with her.
 
-> She asked if there was anyone she should write to. I said it was only porter's work. She said yes, and who should she write to?
-> — a porter hired at Rabaceira
+> She asked if there was anyone she should write to. I said I was only the cook. She said yes, and who should she write to?
+> — a cook with the expedition
 
 They would follow her a long way. She pays on the day she said she would, she uses no slaves, and she stops the whole line when one person falls. Men still come to her with a legion belt to sell and a story about where they found it. She has bought four. None was his, and she knew it each time before she had finished paying.
 
