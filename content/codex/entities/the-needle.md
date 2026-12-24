@@ -7,11 +7,11 @@ coordinates: [130, 208]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L1047"]
 relations:
-  - { rel: spatial, kind: within, target: "2555" }
+  - { rel: spatial, kind: within, target: "2460" }
 ---
 The Needle is the narrowest point of the Tarkhon Strait, about two miles of water between Tarkhetan on the north shore and Torsnerhun fortress on the Astrelle shore.
 
-Nothing passes the Needle without Tarkhetan's permission. Firemages on both shores can burn ships attempting to run the strait. The navy patrols constantly. Even if a ship somehow slipped through, the fortresses further east would catch it.
+Nothing passes the Needle without Tarkhetan's permission. Firemages on both shores can burn ships attempting to run the strait. The navy patrols constantly. Ekfusy watches for ships that slip through heading east. The corresponding fort to the west, Fort Tenze, has stood in ruins since the Severance.
 
 This chokepoint is everything. Tarkhon's wealth, power, and existence depend on maintaining absolute control of the Needle.
 

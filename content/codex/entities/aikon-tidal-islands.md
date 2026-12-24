@@ -51,7 +51,7 @@ The Tide-Counters are a specialized class of Aikon who track the lunar cycles, p
 
 The Aikon tend the Tidal Gardens on the seabed, with beds of shellfish, seaweed, and fast-growing vegetables. Stone paths called the Old Roads cross the sand. Aikon ancestors laid them, and the present islanders maintain and extend them.
 
-In the Shipwreck Fields, vessels lost to centuries of navigation errors are slowly sinking into the sand. The Drowned Ruins are older than the Aikon settlement of the islands, and nobody knows who built them or why they are now underwater.
+In the Shipwreck Fields, vessels lost to centuries of navigation errors are slowly sinking into the sand. The Drowned Ruins are older than the present Aikon settlements on the peaks, and nobody knows who built them or why they are now underwater.
 
 ### The Drowned City
 
@@ -86,7 +86,7 @@ Possible answers: why do excavators not come back from the Drowned City?
 
 The city stands in the lowest part of the shelf, and the water returns there first, from behind. By the time a digger sees the sea on the horizon, the streets between the city and the nearest peak are already deep. The Aikon warn people, and treasure hunters take it for superstition.
 
-The dead of the city are still there. Their spirits were caught at the moment they drowned and have been held in the walls ever since. They crowd around anyone who stays past the turn of the tide and ask for their names. Someone who answers with a true name can free that spirit.
+An earlier digging party drowned inside a walled courtyard. The stone caught their spirits at the moment of death. As the tide turns, the trapped diggers call from behind the wall for help. Anyone who stops to dig them out risks drowning too. Breaking through the wall releases the spirits.
 
 The Tide-Counters give excavators the wrong hour. They began doing it after an expedition broke open a tomb, and only the senior Counters know. A junior Counter who has worked out the difference between the two tables is frightened and wants to tell someone.
 

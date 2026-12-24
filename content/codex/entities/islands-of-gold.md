@@ -28,7 +28,7 @@ Warm and cold currents meet here, so the water is full of sea life, which helps 
 
 A Seafloor Giant is a predator made of living stone. The smallest stand about 60 feet tall and the largest over 200. Giants cannot swim, so they walk along the bottom, and the spires on their backs break the surface. Barnacles and coral cover the rest of the body. From the deck of a ship, a Giant looks exactly like a reef or a small island.
 
-A hunting Giant waits in a shipping lane until a vessel comes close, then moves into its path. If the ship runs aground on the spires, the Giant lifts the hull and tilts it. The crew has only a few seconds to cut free before the Giant dives and drags the ship under to feed. Giants walk at perhaps a mile an hour, so they depend on ambush.
+A hunting Giant waits in a shipping lane until a vessel comes close, then moves into its path. If the ship runs aground on the spires, the Giant lifts the hull and tilts it. The crew has only a few seconds to cut free before the Giant crouches on the seabed and pulls the ship under to feed. Giants walk at perhaps a mile an hour, so they depend on ambush.
 
 The spires take decades to grow. Giants choose their positions well, but sailors who have watched them disagree about whether they think.
 

@@ -19,7 +19,7 @@ Migos is an island of rough rock and thin soil in the northern Western Isles, ab
 
 #### Position
 
-Migos sits along the shipping lanes between the Iron Sea and the central Shattered Sea. Traffic passes within sight of it, and most of that traffic passes by. To the south lie the Whisper Isles and the Murmuring Isles; east runs Phyndarr Sound and the routes toward Sheîr. The island is well placed for a port and badly placed for anything else.
+Migos sits along the shipping lanes between the Iron Sea and the central Shattered Sea. Traffic passes within sight of it, and most of that traffic passes by. To the south lie the Whisper Isles and the Mumbling Isles; east runs Phyndarr Sound and the routes toward Sheîr. The island is well placed for a port and badly placed for anything else.
 
 #### The interior
 

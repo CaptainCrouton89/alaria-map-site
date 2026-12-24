@@ -59,7 +59,7 @@ Most sailors have one rule for the Sea of Sharks: don't enter it.
 
 **The Desperate**: Some captains risk the crossing anyway—smugglers, those fleeing pursuit, or ships already too damaged to reach safer ports. Many become shark food.
 
-**The Teku Route**: Ships bound for Teku or the Islands of Gold must cross. They travel in convoys, post lookouts, and prepare for attacks. A few captains also use Teku as a stop on the way straight across, among them the Drachma who sail for the noble houses of Istokos. They hire Tekuan pilots who know when and where the sharks feed, and they cross only with cargo that pays for the risk. Casualties are expected.
+**The Teku Route**: Every ship bound for Teku enters shark waters. From the Shattered Sea, the direct route south to the Islands of Gold also crosses them. They travel in convoys, post lookouts, and prepare for attacks. A few captains also use Teku as a stop on the way straight across, among them the Drachma who sail for the noble houses of Istokos. They hire Tekuan pilots who know when and where the sharks feed, and they cross only with cargo that pays for the risk. Casualties are expected.
 
 ### The Islands
 
@@ -78,7 +78,7 @@ Attempts to colonize the others have failed. Ships carrying supplies and settler
 Almost nothing justifies entering the Sea of Sharks. Those who do have reasons:
 
 - **Teku**: The city-state at the sea's heart is the only civilization here
-- **Islands of Gold**: Treasure hunters heading south must cross the sharks
+- **Islands of Gold**: Treasure hunters from the north risk the direct crossing to save days of sailing
 - **Smuggling**: Pursuit stops at the sea's edge; some criminals risk the sharks rather than face capture
 - **Research**: Extremely brave (or foolish) scholars studying shark behavior, the sea's magical properties, or whatever lies beneath
 - **Desperation**: Ships with no other options

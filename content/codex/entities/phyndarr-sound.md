@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Western_Isles.md#L1330"]
 relations:
   - { rel: spatial, kind: within, target: "4165" }
 ---
-Phyndarr Sound is a broad gulf in the mainland coast and the main waterway between the northern Western Isles and the Iron Sea. Its water is calm compared with the Shattered Sea to the south or the open ocean. Every ship traveling north-south through this region passes through it.
+Phyndarr Sound is a broad gulf in the mainland coast and the main waterway between the northern Western Isles and the Iron Sea. Its water is calm compared with the Shattered Sea to the south or the open ocean. Most ships sailing north or south through the region use the Sound.
 
 ### Geography
 
@@ -18,7 +18,7 @@ The Sound opens to the south and is enclosed on its other sides:
 - **West**: Migos, with the Iron Sea beyond it
 - **North**: The forested mainland of Goranyakak
 - **East**: Kerstikill in the northeast and the Plains of Oblivion in the southeast
-- **South**: Open water, then the Whisper Isles, the Murmuring Isles and the Shattered Sea
+- **South**: Open water, then the Whisper Isles, the Mumbling Isles and the Shattered Sea
 
 The Sound is about 175 miles long from north to south. Its northern arm is 25 to 50 miles wide, and the southern basin spreads to as much as 140. At the northern end a channel runs around the north and west of Migos to the Iron Sea.
 
@@ -26,7 +26,7 @@ The Sound is about 175 miles long from north to south. Its northern arm is 25 to
 
 Phyndarr Sound is the primary shipping lane for northern Western Isles commerce:
 
-**North-South Trade**: Goods moving between the Iron Sea (and Clueanda beyond) and the Shattered Sea pass through the Sound. This includes Tarkhon trade, Knova supplies, and everything bound for the southern Western Isles.
+**North-South Trade**: Ships from the Iron Sea and Clueanda carry goods through the Sound to Knova and the southern Western Isles. Tarkhon merchants use the same route to reach the Iron Sea.
 
 **Coastal Access**: The Sound provides the easiest approach to the mainland coast around it. Traders heading south to Sheîr and Tarkhon often transit through here.
 
@@ -42,7 +42,7 @@ The Sound is well-charted compared to the Shattered Sea's chaos. Main channels a
 
 - **The Narrows**: The tightest part of the Sound, about 25 miles wide, between the islands off northeastern Migos and the Kerstikill shore. The tide runs fast through it, and ships have to keep clear of the rocks around the islands.
 
-- **The Southern Mouth**: Where the Sound opens toward the Whisper and Murmuring Isles. Beyond them the orderly channels dissolve into the maze of the Shattered Sea; pilots are essential beyond this point.
+- **The Southern Mouth**: Where the Sound opens toward the Whisper Isles and the Mumbling Isles. Beyond them the orderly channels dissolve into the maze of the Shattered Sea; pilots are essential beyond this point.
 
 ### Control Points
 
@@ -52,7 +52,7 @@ Sheîr lies about 335 miles to the south and has no territory here beyond the Wa
 
 Iypos on Migos controls the western approach. Their harbor serves ships entering or leaving the Sound, a natural resupply point.
 
-Tollgate holds the fortified island at the Sound's northern entrance, on the channel that leads around Migos to the Iron Sea. It has taxed north-south passage there for three centuries, and every ship running the corridor between the Iron Sea and the Shattered Sea passes under its gate towers and pays, or takes the long route around. Of all the Sound's powers, Tollgate is the one that treats the channel as a toll booth rather than a shared road, which is why everyone uses it and no one likes it.
+Tollgate holds the fortified island at the Sound's northern entrance, on the channel that leads around Migos to the Iron Sea. For three centuries it has charged ships sailing through in either direction. Its warships pursue captains who try to slip past without paying.
 
 Knova maintains no territorial claim, but its ships patrol the southern approaches. The triton patrol the waters below.
 
@@ -79,13 +79,13 @@ The Sound is safer than the Shattered Sea but not without dangers:
 ### Notable Locations Along the Sound
 
 - **The Watchfires**: A series of signal towers on islets off the eastern shore, maintained by Sheîr to guide ships and warn of threats. They stand on islets because the Plains of Oblivion behind the southeastern shore strip the memories of anyone who stays there
-- **Shelter Bay**: A natural harbor on the Migos side, neutral ground where ships can anchor during storms
+- **Shelter Bay**: A sheltered anchorage among the islets off northeastern Migos, neutral ground where ships can wait out storms
 - **The Narrows Light**: A lighthouse at the channel's tightest point, maintained by whoever remembers to fund it
 - **Ghost Anchor**: An anchorage near the northern gate where ships sometimes report seeing vessels that aren't there—probably fog and light playing tricks
 
 ### What Brings People Here
 
-Everyone passing between the northern and central Western Isles comes through Phyndarr Sound. It's a corridor, not a destination. The question isn't whether to use it, but how fast you need to pass through and how much you're willing to pay for safe passage.
+Captains sailing between the northern and central Western Isles can pay for passage through the Sound or spend several more days in rougher water to avoid Tollgate.
 
 <!-- author-notes -->
 - Size, shape and borders follow the painted map. The page used to give 80 miles by 15 to 30, with the Iron Sea to the north and Sheîr's territory to the east.

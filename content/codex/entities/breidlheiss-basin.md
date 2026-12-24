@@ -38,7 +38,7 @@ The giants worship mountain spirits and their own ancestors. They raise standing
 
 ### Lowlanders in the basin
 
-Humans and other small folk are here only because the giants allow it. A few mines operate with the giants' permission and pay tribute in refined metal. Traders sometimes come to the edge of the basin, but they need a giant escort to go any deeper. Crosswend kills anyone who tries to cross the open pasture without speaking its true name, and the Güli teach that name only to their own children. A giant escort speaks it on the party's behalf.
+Humans and other small folk are here only because the giants allow it. A few mines operate with the giants' permission and pay tribute in refined metal. Traders sometimes come to the edge of the basin, but they need a giant escort to go any deeper. Crosswend attacks travelers who try to cross the open pasture without its leave. The Güli teach its true name only to their children. A giant escort speaks the name and bargains with the wind for the whole party to pass.
 
 Most giants think of lowlanders as useful insects, occasionally amusing and not worth the effort of exterminating. A giant who takes offense can turn violent very quickly and remembers the insult for a long time.
 
@@ -65,5 +65,5 @@ Lost Lake lies high in the Sorgül Mountains. The giants forbid anyone to enter 
 <!-- author-notes -->
 - Stonetop Mines: this page used to call it a working human-giant mine in the Egül Mountains. The printed map marks it with the purple ruin symbol in the foothills west of the basin, southwest of Gülheim, and stonetop-mines.md describes it as abandoned, so this page now treats it as a ruin on the Camaran frontier.
 - The western frontier has hills and peaks between Gülheim and Stonetop on the painted map. The joint operation follows stonetop-mines.md, the danger to the Camaran towns follows person-filgerran-ii.md, and the exception to the giants' silence follows lost-lake.md.
-- Added Crosswend, which explains why traders need a giant escort. The name itself and the GM answers are in `creature-crosswend`.
+- Added Crosswend, which explains why traders need a giant escort. The name is a Güli ancestor’s name. As `creature-crosswend` explains, when a stranger returns a stray to the herd without claiming it, the wind spares the stranger and says its own name once.
 - The painted label reads Breidleheis. That spelling is an alias here, and every page uses Breidlheiss Basin.

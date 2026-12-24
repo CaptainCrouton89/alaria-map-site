@@ -34,7 +34,7 @@ Enymu occupies the northeastern portion of Tarkhon's core territory:
 - **East**: Frontier territories, eventually leading to Kerwin
 - **South**: The Tarkhon Passage (Midton Island and Ekfusy fortress lie offshore)
 
-The state is landlocked except for a small coastal stretch in the southeast, which provides limited access to the passage but no significant harbors.
+The Tarkhon Passage runs along much of Enymu’s southern border. Small vessels trade along the coast, but there are no large harbors.
 
 #### Terrain and Climate
 
@@ -65,7 +65,7 @@ Enymu is loyal to Tarkhon—but that loyalty shouldn't be mistaken for enthusias
 
 The relationship is fundamentally exploitative. Enymu produces; Nektuna profits. Enymu's grain feeds Tarkhetan's population, but Nektuna's merchants set the prices. The wealth flows out, and the Enymese see little return.
 
-This did not happen by drift. It was written down. Some five centuries ago, when Tarkhon was young and its new capital drew more mouths than the strait could feed, King Aldric I signed the Grain Compact, binding Enymu to supply Tarkhetan's bread at prices fixed in the Exchange at Aldrichold. No army enforced it; none had to. Enymu is landlocked but for a harborless coast, and every road to a paying market runs through ground the empire holds. The terms founded the Aldric line and chained it in the same breath. The Grain Compact has its own entry for how the bargain was struck.
+This did not happen by drift. It was written down. Some five centuries ago, when Tarkhon was young and its new capital drew more mouths than the strait could feed, King Aldric I signed the Grain Compact, binding Enymu to supply Tarkhetan's bread at prices fixed in the Exchange at Aldrichold. No army enforced it; none had to. Enymu has no port large enough to ship out the harvest. Tarkhon controls the roads to the grain markets and watches the sea approaches from Ekfusy on Midton Island. The terms founded the Aldric line and chained it in the same breath. The Grain Compact has its own entry for how the bargain was struck.
 
 King Aldric IV keeps the compact for reasons that do not flatter him. He believes King Selron II of Tarkhon is his friend. He inherited the terms from ancestors who accepted them, and he will not be the Aldric who repudiates his line's founding act. Defiance, in any case, looks worse to him than the slow bleed of a bad price.
 

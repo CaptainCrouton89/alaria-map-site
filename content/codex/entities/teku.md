@@ -31,7 +31,7 @@ Nobody has found out why the sharks are so large, so numerous or so aggressive. 
 
 ### The founding
 
-Centuries ago, a fleet of refugee ships was blown into the Sea of Sharks while fleeing a war that has since been forgotten. Most of the ships were destroyed. Hundreds of survivors from a dozen cultures washed up on the only island of any size. When some of them tried to sail away, the sharks destroyed their boats, and the rest stayed ashore and began to build.
+Centuries ago, a fleet of refugee ships was blown into the Sea of Sharks while fleeing a war that has since been forgotten. Most of the ships were destroyed. Hundreds of survivors from a dozen cultures washed up on what is now called Survivor's Island. When some of them tried to sail away, the sharks destroyed their boats, and the rest stayed ashore and began to build.
 
 Over the generations their descendants learned how to go to sea and come back. They reinforce their hulls with metal, which is heavy and expensive but works. They mix poisons and repellents that discourage sharks from coming close, and they train hunters to kill the ones that do. They also know when the sharks feed, where they gather, and how to move a ship without provoking an attack.
 
@@ -61,7 +61,7 @@ They carry harpoons and spears designed to pierce shark hide, and some tip their
 
 Most ships carrying goods between the Shattered Sea and the southern regions spend the extra days it takes to go around the Sea of Sharks. Captains who need to cross can put in at Teku, the only permanent settlement in these waters. The fees they pay account for most of the city's wealth.
 
-Captains hire Teku pilots, who know which routes are safest at which times, and armed escort ships that can drive off an attack. They buy news of where the sharks are massing and which routes are clear. In port they take on food, fresh water and shark repellent, and have their hulls repaired and reinforced.
+Teku’s pilots and armed escorts meet incoming convoys at the edge of shark waters. The pilots know which routes are safest at which times, and the escorts can drive off an attack. They buy news of where the sharks are massing and which routes are clear. In port they take on food, fresh water and shark repellent, and have their hulls repaired and reinforced.
 
 The fees are enormous. Captains pay them because a ship that crosses without help is likely to be lost.
 

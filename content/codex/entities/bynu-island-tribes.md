@@ -21,13 +21,13 @@ The Bynü Islands are a sprawling archipelago in the western Shattered Sea where
 
 ### Position and borders
 
-The islands lie at the western edge of the Shattered Sea. To the northwest, open water leads toward the Siren Islands and the Cliffs of Syquindonos. The central Shattered Sea is to the east, where the lights of Knova show in the distance. The sea deepens to the south, with the Drifting Isles to the southeast. To the west is the Stratlan Sea, the edge of the known world.
+The islands lie at the western edge of the Shattered Sea. To the northwest, open water leads toward the Siren Islands and the Cliffs of Syquindonos. To the east lie the Pelican Isles, with Knova farther on across the Shattered Sea. The sea deepens to the south, with the Drifting Isles to the southeast. To the west is the Stratlan Sea, the edge of the known world.
 
 No chart marks where Bynü waters begin. The Xicrein know the line exactly. A foreign crew finds out it is close when the daylight starts to dim.
 
 ### The twilight zone
 
-A ship sailing in passes from daylight to dusk over roughly an hour. The sun fades and the shadows lengthen, and by the time the ship is among the outer islands the light has settled into a dusk that stays the same at every hour. Deep in Bynü territory the sun is a dim glow that never climbs above the horizon. The stars are visible but faint, so a navigator cannot rely on them.
+A ship sailing in passes from daylight to dusk over roughly an hour. The sun fades and the shadows lengthen, and by the time the ship is among the outer islands the light has settled into a dusk that stays the same at every hour. Deep among the islands, no one can see the sun itself. A dim glow hangs along the horizon at every hour. The stars are visible but faint, so a navigator cannot rely on them.
 
 The twilight appears to be magical, and no outsider knows its source. Sailors who work the Shattered Sea offer four explanations: an ancient elven enchantment, a leak from a plane where it is always dusk, something beneath the islands that absorbs light, or a curse whose origin has been forgotten.
 

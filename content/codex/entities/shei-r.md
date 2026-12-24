@@ -38,7 +38,7 @@ Most of the other islands are the remains of volcanoes, steep-sided with narrow 
 
 ### Phyndarr Sound
 
-The Merchant's Run goes north past Knova to Phyndarr Sound, about 335 miles from the kingdom. The Sound is wide enough for easy sailing and sheltered from the worst storms, so ships traveling between Tarkhon and the Iron Sea use it as a major trade route. Sheîr has no territory there beyond the Watchfires, a line of signal towers on islets off the eastern shore. From the towers it collects tolls from foreign ships and hires out pilots. It also occasionally raids ships whose captains have not shown the kingdom proper respect.
+Phyndarr Sound lies about 335 miles north of Sheîr in a straight line. Ships on the Merchant's Run sail farther because they go by way of Knova. The Sound is wide enough for easy sailing and sheltered from the worst storms, so ships traveling between Tarkhon and the Iron Sea use it as a major trade route. Sheîr has no territory there beyond the Watchfires, a line of signal towers on islets off the eastern shore. From the towers it collects tolls from foreign ships and hires out pilots. South of the Sound, Sheîr sometimes raids ships whose captains have slighted the kingdom.
 
 ### The Seat
 
@@ -70,11 +70,11 @@ Beyond the Far Reach is the true Shattered Sea, where maps are unreliable and ma
 
 Sheîr controls the eastern approach to the Western Isles. Ships sailing from Tarkhon to the Shattered Sea must pass through its waters or take a much longer route. The kingdom charges tolls, supplies pilots for the dangerous passages, and keeps the best charts of the local waters. Captains who cooperate sail safely. Those who refuse have to face the reefs without a pilot, and they may be raided.
 
-There are three major routes. The Merchant's Run goes north from the Seat past Knova to Phyndarr Sound and the Iron Sea. The Drift Passage cuts through the central islands and is fast, but dangerous without a local guide. The Southern Track goes around Sheîr's islands toward Istokos and the Sea of Sharks.
+There are three major routes. The Merchant's Run heads northwest from the Seat past Knova, then northeast to Phyndarr Sound and around Migos to the Iron Sea. The Drift Passage cuts through the central islands and is fast, but dangerous without a local guide. The Southern Track goes around Sheîr's islands toward Istokos and the Sea of Sharks.
 
 ### The three tolls
 
-A captain sailing from the Middle Sea to the Shattered Sea by way of Phyndarr Sound pays three tolls. The Tarkhon Empire collects the first far to the east at the Tarkhon Strait, where it taxes everything leaving the inner sea. The ship then crosses the Sea of Merchants to Sheîr. The kingdom collects the second toll for passage through the eastern islands, where captains also hire pilots and buy charts. Tollgate collects the third at the northern entrance of Phyndarr Sound.
+A captain sailing from the Middle Sea to the Iron Sea by the Merchant's Run pays three tolls. The Tarkhon Empire collects the first far to the east at the Tarkhon Strait, where it taxes everything leaving the inner sea. The ship then crosses the Sea of Merchants to Sheîr. The kingdom collects the second toll for passage through the eastern islands, where captains also hire pilots and buy charts. Tollgate collects the third at the northern entrance of Phyndarr Sound.
 
 The Seat is content with its place in this arrangement, because it profits from imperial trade without owing the empire fealty. Its quarrel is with Tollgate, which taxes northbound ships that have already paid Sheîr. Sheîr has proposed that the two run the tolls together and split the money, and the Gatemaster of Tollgate refuses to share anything. Each power regards the other as the upstart.
 
@@ -83,10 +83,10 @@ The Seat is content with its place in this arrangement, because it profits from 
 Visitors come through the Seat to trade between Tarkhon and the Western Isles, or to hire a pilot and buy charts for the Shattered Sea. Others come for ships, since Bledreon shipyards build the best in the region. Bledreon sailors and raptor cavalry can be hired as mercenaries at premium prices. Smugglers come for the islands, which offer countless places to hide goods and ships.
 
 <!-- author-notes -->
-- On the painted map the Dolphin Islands are west of Sheîr, not south, and the Drifting Isles southwest. The route through Phyndarr Sound to Knova is the Merchant's Run. Sheîr collects from foreign ships on the eastern shore and Tollgate at the northern entrance, as described in phyndarr-sound.md and city-tollgate.md.
+- On the painted map the Dolphin Islands are west of Sheîr, not south, and the Drifting Isles southwest. From the Seat the Merchant's Run passes Knova before it reaches Phyndarr Sound. Sheîr collects from foreign ships on the eastern shore and Tollgate at the northern entrance, as described in phyndarr-sound.md and city-tollgate.md.
 - Sheîr is painted as islands only. The mainland strip is gone, the Seat stands on an island, and the farmland is on the larger eastern islands.
 - Peîndolyn and the large islands around it belong to the Aikon Tidal Islands. The Seat remains Sheîr's capital.
-- Phyndarr Sound is about 335 miles north, past Knova. Sheîr holds only the Watchfires towers there.
+- Phyndarr Sound is about 335 miles north in a straight line. The route via Knova is longer. Sheîr holds only the Watchfires there.
 
 Possible answers: what did the Ghost Treaty settle?
 

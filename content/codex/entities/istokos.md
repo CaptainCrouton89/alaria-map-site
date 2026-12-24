@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Istokos is richly built: Chargon eel-people, bloodline houses, sea-phobia inversion. House island breakdown is creative and consistent. The abandoned aquatic reefs add depth. Commoner/noble tension well-developed."
 ---
-Istokos is an island nation in the southern Western Isles and home to a nation of Chargon, an eel people whose ancestors here lived underwater. They gave up the sea to live on land and practice bloodline magic, and their nobles now dread the touch of water. Nobles keep their buildings sealed against rain and leave any work that might get them wet to commoners. That includes piloting, fishing, and unloading ships.
+Istokos is an island nation in the southern Western Isles. The Chargon, an eel people, once lived in the reefs here. Only the noble houses gave up the sea in exchange for bloodline magic. They now dread the touch of water. Nobles keep their buildings sealed against rain and leave any work that might get them wet to commoners. That includes piloting, fishing, and unloading ships.
 
 ### Position and borders
 
@@ -31,7 +31,7 @@ The nation is an archipelago of small islands, the largest about fifteen miles l
 
 The climate is tropical and warm all year. A monsoon season tests the elaborate systems the Chargon have built to keep the rain off. Visitors find the constant humidity oppressive, but it does not seem to bother the Chargon.
 
-The sea around the islands is warm and clear. Coral reefs ring the larger islands, and the schools of fish are massive. The Chargon hunted here when they lived in the water, and some part of them still yearns to go back. The currents between the islands are dangerous. The Chargon know them perfectly, but foreign ships regularly run aground on unmarked shoals.
+The sea around the islands is warm and clear. Coral reefs ring the larger islands, and the schools of fish are massive. Commoner families still fish where their ancestors hunted among the reefs. The currents between the islands are dangerous. The Chargon know them perfectly, but foreign ships regularly run aground on unmarked shoals.
 
 ### The house islands
 
@@ -57,9 +57,9 @@ The largest commoner settlement is Wetside, a fishing village that reverses nobl
 
 ### The abandoned reefs
 
-The Chargon lived in the reefs southwest of Istokos before they moved onto land. At low tide the ruins of their old buildings are visible, made of carved coral and shaped stone.
+Before they moved onto land, the Chargon lived in the reefs southwest of Istokos. Their halls held pockets of air where a diver could surface to breathe. At low tide the ruins of their old buildings are visible, made of carved coral and shaped stone.
 
-Nobles are forbidden to go there. Commoners sometimes dive in the ruins to look for artifacts or to feel closer to their past. Some of the divers never return, and nobody on the islands knows whether they died, fled, or chose to stay underwater.
+Nobles are forbidden to go there. Commoners sometimes dive in the ruins to look for artifacts or to feel closer to their past. Some divers never return. Nobody on the islands will say whether they died, fled or chose to stay in the reefs.
 
 ### Navigation and approach
 
@@ -79,7 +79,7 @@ The Chargon may have fled to these islands in the first place because the sharks
 
 Many visitors come to hire someone with bloodline magic. House Murk seers, House Coil assassins, and House Spark warriors are all available at premium rates. Merchants come because Istokos handles goods moving between the Shattered Sea and the ports to the south.
 
-Scholars and mages come to learn why a sea people rejected water. Collectors pay well for pre-Ascension Chargon relics from the abandoned reefs. People who need to disappear go to the commoner islands, where few questions are asked and there are excellent places to hide.
+Scholars and mages come to learn why the noble houses gave up the sea and what that cost them. Collectors pay well for pre-Ascension Chargon relics from the abandoned reefs. People who need to disappear go to the commoner islands, where few questions are asked and there are excellent places to hide.
 
 <!-- author-notes -->
 - The original placed Mueras to the east. The map shows it to the southeast, with other parts of the Rimihuica coast due east, so the position section now says that.

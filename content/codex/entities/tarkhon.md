@@ -23,7 +23,7 @@ review:
 
 The Tarkhon Empire holds land on two continents, Clueanda to the north and Rimihuica to the south, and the strait that runs between them. That strait is the only sea passage from the Middle Sea to the open western ocean. Every ship that uses it pays Tarkhon, which has made the empire one of the most powerful states in the region and one of the most resented.
 
-The Middle Sea opens into the strait at Kazül, a desert kingdom of glassmakers. Kazül feels the toll more directly than any other state on the inner-sea coast. Some captains sell cargo there before Tarkhon can tax it. On the trade route from the Middle Sea to the Shattered Sea, the imperial toll is the first of three. Across the Sea of Merchants, Sheîr charges for pilots and charts and for passage through the eastern islands. Farther north, Tollgate collects the third toll at the mouth of Phyndarr Sound. Tarkhon resents both powers in the Western Isles for taxing trade it would rather tax alone.
+The Middle Sea opens into the strait at Kazül, a desert kingdom of glassmakers. Kazül feels the toll more directly than any other state on the inner-sea coast. Some captains sell cargo there before Tarkhon can tax it. On the trade route from the Middle Sea through the Shattered Sea and Phyndarr Sound to the Iron Sea, the imperial toll is the first of three. Across the Sea of Merchants, Sheîr charges for pilots and charts and for passage through the eastern islands. Farther north, Tollgate collects the third toll at the mouth of Phyndarr Sound. Tarkhon resents both powers in the Western Isles for taxing trade it would rather tax alone.
 
 #### The northern holdings on Clueanda
 
