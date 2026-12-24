@@ -2,7 +2,7 @@
 id: "1316"
 name: "Circle of Stone"
 entityType: poi
-blurb: "Like Stonehenge but far more imposing—colossal stones arranged in an ancient circle, each stone unbreakable and emanating massive magical power."
+blurb: "Like Stonehenge but far more imposing: an ancient circle of colossal, unbreakable stones, each one emanating massive magical power."
 coordinates: [82.16, 80.98]
 zoomLevel: 5
 atmosphere: ancient
@@ -11,13 +11,13 @@ relations:
   - { rel: spatial, kind: within, target: "1311" }
   - { rel: origin, kind: createdBy, target: "race-korrun", note: "raised by the deep ancestors of the Korrun" }
 ---
-Like Stonehenge but far more imposing—colossal stones arranged in an ancient circle, each stone unbreakable and emanating massive magical power. The site sits at a convergence of Earth and Force leylines, allowing for extraordinarily powerful geomancy and force magic. The stones predate every civilization the Northlands remembers, and their builders left no name in any tongue the Northlands still keeps.
+The Circle of Stone is like Stonehenge but far more imposing. Its colossal stones stand in an ancient ring, each one unbreakable and emanating massive magical power. The site sits where an Earth leyline and a Force leyline cross, which allows for extraordinarily powerful geomancy and force magic. The stones are older than every civilization the Northlands remembers, and no language still spoken there has a name for the people who raised them.
 
-The Circle is not a monument raised beside that convergence. It is the armature of an old working that seized it. Someone in the deep past channeled Golus and Dynus together to bind the crossing leylines into one sustained working, and in the binding bent them out of true. The stones are what that working left behind: matter that earth-shaping packed and force locked into a mass denser than stone can ordinarily be, which is why no tool marks them and no weather wears them. The binding never spent the convergence. It over-tuned the seam, and the amplification has held ever since, which is why geomancy and force magic spike here past anything a natural crossing should give.
+The builders were the deep ancestors of the Korrun, the stone-touched people of the Blueshale Peaks. In the lost ages they channeled Golus, the earth leyline, and Dynus, the force leyline, together in a single working on a scale no one has matched since. It bound the two leylines to each other and bent both out of their natural course. Earth magic packed the stones far denser than stone can ordinarily be, and force magic locked them that way, so no tool marks them and no weather wears them. The binding still holds. It amplifies the crossing, and magic drawn here comes out much stronger than it would where two leylines cross naturally.
 
-The Circle has become a pilgrimage site for geomancers and force-attuned mages seeking to study or harness the immense power concentrated here. The draw and the danger are one fact. A working drawn on this over-tuned seam runs larger than it was aimed: Golus resolve sets the rock before the shaper means it to, and Dynus thrust lands at twice its intended size, the crossing throwing its full stored weight behind whatever small thing the shaper meant to do. Pilgrims who reach past their own control are sometimes found set waist-deep into the ground, or flung clear of the ring.
+Geomancers and force-attuned mages make pilgrimages to the Circle to study that power or harness it. The same amplification makes the place dangerous, because any earth or force magic worked here comes out larger than the caster intended. Rock sets hard before the shaper has finished with it, and a push of force lands at twice its intended size. Pilgrims who attempt more than they can control are sometimes found sunk waist-deep in solid ground, or lying outside the ring where their own magic threw them.
 
-The working is Korrun. The deep ancestors of that people raised the ring in the lost ages before any Northlands tongue now remembered them, channeling Golus and Dynus together in a working no one since has matched in scale. The modern Korrun recognize the hand in it — the stone packed to that density, the force-lock on the seam — though no complete account of why the ring was raised or how the binding was sustained has come down through their memory. What the Northlanders cannot read, the Korrun can only half-remember. The working is theirs even so. Whatever the ring was raised around, a central stone or a focus buried at its heart, still holds the charge of the moment the seam was bound, and that intact core is what keeps it over-tuned.
+Modern Korrun recognize their ancestors' work in the density of the stone and the force that locks it. They no longer know why the ring was raised or how the binding was sustained, and the Northlanders know even less. The ring was built around something, either a central stone or a focus buried at its heart. That core is intact and still holds the charge from the moment the leylines were bound, and it is what keeps the crossing amplified.
 
 <!-- author-notes -->
 
