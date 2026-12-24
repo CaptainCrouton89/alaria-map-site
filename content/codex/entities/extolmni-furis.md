@@ -2,7 +2,7 @@
 id: "3525"
 name: "Extolmni Furis"
 entityType: wilderness
-blurb: "Forested hills in the central part of Rakite, where the Ver Pes river cuts through rising terrain between the Ektolmni Grif and the plains proper."
+blurb: "Densely wooded hills in central Rakite, east of the Ver Pes. Rakiten hunt here by day and stay away from the stones in the clearings."
 coordinates: [49, 397]
 zoomLevel: 5
 tags: ["hills", "forest", "geography", "rakite"]
@@ -15,26 +15,29 @@ review:
   action: keep
   notes: "Extolmni Furis forested central hills where Ver Pes cuts through; matches central placement. Keep."
 ---
-Forested hills in the central part of Rakite, where the Ver Pes river cuts through rising terrain between the Ektolmni Grif and the plains proper. "Furis" means "hidden" in Rakiten—the woods here are dense enough to swallow sound and sight.
+The Extolmni Furis are forested hills in the central part of Rakite. They rise between the Ektolmni Grif to the west and the open plains of Tyror Weklis to the east, and the Ver Pes river bends around their western side. "Furis" means "hidden" in Rakiten. The woods are so dense that sound does not carry and nobody can see far through the trees.
 
-#### Character
+### The forest
 
-Unlike the open hills of Ektolmni Grif, the Extolmni Furis are heavily wooded—oak, beech, and maple covering the slopes in a tangle of old growth. The terrain is less broken than the western hills, but the forest makes navigation difficult. Paths disappear. Landmarks vanish behind trees. Even experienced Rakiten hunters get turned around here.
+The Ektolmni Grif is mostly open hill country, but old-growth oak, beech, and maple cover the slopes here. The ground is less broken than in the western hills. The forest still makes it hard to find a way through, because paths give out and the trees hide every landmark. Even experienced Rakiten hunters get lost.
 
-The Ver Pes flows through a narrow valley that cuts the Furis in half. This gap is the only reliable route through the hills—the forest is too thick for cross-country travel. Tribes following the river between Tyror Miig and Tyror Weklis pass through the gap, but they don't linger.
+The only reliable route past the hills is the valley of the Ver Pes, since the forest is too thick to cross. The river comes down from the Vokas Pendi in the south, turns north along the western edge of the hills, and runs on to Kro Shiik. Tribes moving between Tyror Miig and Tyror Weklis follow it, and they do not stop for long beside the woods.
 
-#### The Hidden Groves
+### The hidden groves
 
-Scattered through the Extolmni Furis are clearings where the trees draw back, leaving circles of grass twenty to fifty feet across. The Rakiten call these *furis-keth*, "hidden stones," because each clearing contains a boulder or stone outcrop at its center.
+Clearings are scattered through the forest, each a circle of grass twenty to fifty feet across with a boulder or an outcrop of rock at its center. The Rakiten call them *furis-keth*, "hidden stones."
 
-The stones are unremarkable—grey granite, weathered and moss-covered, showing no signs of carving or deliberate placement. But the clearings around them are wrong. The grass grows too green. Mushrooms cluster at the forest edge. Animals avoid the spaces—no tracks, no droppings, no birdsong.
+The stones are ordinary grey granite, weathered and covered in moss. They show no sign of having been carved or set in place. The ground around them is stranger. The grass is greener than it should be, and mushrooms cluster where the trees begin. Animals stay out of the clearings, so there are no tracks or droppings in the grass, and no birds sing there.
 
-Rakiten tradition holds that the *furis-keth* mark places where something sleeps. What sleeps, no one says. The clearings are avoided, and children are warned not to touch the stones.
+Rakiten tradition holds that something sleeps at each *furis-keth*, but the Rakiten do not say what it is. They avoid the clearings and warn their children never to touch the stones.
 
-#### Hunting Grounds
+### Hunting grounds
 
-Despite its strangeness, the Extolmni Furis provides excellent hunting. Deer are plentiful in the oak-mast season. Wild boar root through the forest floor. The rare forest buffalo—smaller and darker than their plains cousins—shelter here during harsh winters.
+The hunting in the Extolmni Furis is excellent. Deer are plentiful in the season when the oaks drop their acorns, and wild boar root through the forest floor. In harsh winters the rare forest buffalo shelter here. They are smaller and darker than the buffalo of the plains.
 
-Hunting parties enter the Furis at dawn and leave before dusk. They follow the river valley, venturing into the deeper woods only when pursuing wounded game. They don't camp under the trees. They don't build fires. They take what they need and get out.
+Hunting parties enter at dawn and leave before dusk. They keep to the river valley and go into the deeper woods only to follow wounded game. They never camp under the trees or light a fire there, and they leave as soon as they have the meat they need. The Rakiten do not ask why the game is so plentiful.
 
-The Furis provides generously, and the Rakiten don't ask why. Some gifts are better not questioned.
+<!-- author-notes -->
+- River course corrected in the prose pass. The page had the Ver Pes flowing through a narrow valley that cut the hills in half. The painted map draws it rising in the Vokas Pendi, running west and then north around the western side of the hills, and reaching Kro Shiik north of them. The reliable route is now the river valley along the western edge.
+- ver-pes.md and rakite.md still describe the river as running through the hills.
+- What sleeps at the furis-keth has no recorded answer on any page.
