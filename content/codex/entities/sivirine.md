@@ -2,7 +2,7 @@
 id: "3327"
 name: "Sivirine"
 entityType: town
-blurb: "The second city of Ethadia occupies the archipelago's northwest coast, facing the open Gindrik rather than the sheltered waters of the main harbor."
+blurb: "The second city of Ethadia, a fishing port of about fifteen thousand on the archipelago's northwest coast. Its people resent the capital, Regina, and what it takes in tax."
 coordinates: [197.27, 376.48]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L7169"]
@@ -14,30 +14,33 @@ review:
   action: keep
   notes: "Second city of Ethadia on archipelago NW coast; matches coord [197,376] W of island center. Coherent fishing-town writeup with Regina-rivalry theme. Placed within 3314."
 ---
-The second city of Ethadia occupies the archipelago's northwest coast, facing the open Gindrik rather than the sheltered waters of the main harbor. Approximately fifteen thousand people live here—sailors, fishers, and those who prefer distance from Regina's politics.
+Sivirine is the second city of Ethadia. It stands on the archipelago's northwest coast, facing the open Gindrik, while the capital, Regina, has the sheltered water of the main harbor. About fifteen thousand people live here. Many are sailors and fishers, and others came to get away from Regina's politics.
 
-#### Character
+### The people
 
-Where Regina is commercial and cosmopolitan, Sivirine is working-class and Ethadian. The population here traces its ancestry to the original founders rather than the merchants who came later. They speak older dialects, observe older customs, and maintain older grudges against the capital that has overshadowed their city.
+Regina is a commercial city with residents from many countries. Sivirine is working-class and Ethadian. Its families trace their ancestry to the founders of Ethadia, who were here before the merchants came. They speak older dialects and keep older customs, and they have resented the capital for generations.
 
-Sivirine's economy depends on fishing rather than trade. The Gindrik's richest waters lie northeast of the Strymün Isles, and Sivirine's fleets work them year-round. The catch is processed here—smoked, salted, dried—and shipped to markets throughout the region. It's honest work, the locals say. Unlike Regina.
+The city lives by fishing. The richest waters in the Gindrik lie northeast of the Strymün Isles, and Sivirine's fleets work them all year. The catch is smoked, salted, or dried in the city and shipped to markets throughout the region. Locals call it honest work, and they will add that Regina's trade is not.
 
-#### Layout
+### Layout and government
 
-Sivirine occupies a rocky peninsula with minimal natural harbor—a disadvantage for trade, an advantage for fishing boats that can beach on any shore. The town sprawls along the peninsula's spine, with processing facilities on the windward side (where the smell blows out to sea) and residential areas on the leeward.
+Sivirine is built along the spine of a rocky peninsula with very little natural harbor. Large trading ships have few places to dock, but fishing boats can be pulled up on any beach. The sheds where fish is processed are on the leeward side, so the wind carries the smell out to sea. Most people live on the windward side.
 
-No noble Families maintain compounds here. A few minor houses operate fishing operations, but political power resides in the Fisher's Council—an elected body representing the major fishing cooperatives. The Crown appoints a governor to represent royal interests, but wise governors listen more than they command.
+None of Ethadia's twelve great Families keeps a compound here, though a few minor noble houses run fishing operations. The Fisher's Council holds the real political power. Its members are elected to represent the major fishing cooperatives. The Crown appoints a governor to look after royal interests, and the governors who do well listen to the council more than they give it orders.
 
-#### Tensions
+### The quarrel with Regina
 
-Sivirine resents Regina. This resentment focuses on taxation (Regina takes more than its share), representation (the Council of Families ignores Sivirine's interests), and cultural contamination (Regina has forgotten what it means to be truly Ethadian).
+Sivirine has three complaints against the capital. Regina takes more than its share in taxes. The Council of Families, where the twelve Families sit, ignores Sivirine's interests. And in Sivirine's view, Regina has forgotten what it means to be Ethadian.
 
-These complaints are as old as the division between the cities. Usually, they remain complaints. Occasionally—when Regina's attention wanders or a particularly charismatic leader emerges—Sivirine pushes back. Tax refusals, work stoppages, and once (two centuries ago) an outright rebellion that lasted three months before the Families offered acceptable terms.
+The complaints are as old as the division between the two cities, and in most years nobody acts on them. When Regina is distracted, or when a charismatic leader appears in Sivirine, people refuse to pay their taxes or stop work. The city has rebelled outright once, two centuries ago. The rebellion lasted three months and ended when the Families offered terms that Sivirine would accept.
 
-The current mood is sullen but stable. Governor Aldric Thorne (a distant cousin of the Queen, exiled here for unspecified failures in Regina) has learned to work with the Fisher's Council rather than against it. But the underlying tensions persist, waiting for a spark.
+For now the city is sullen but stable. The governor is Aldric Thorne, a distant cousin of the Queen, who was exiled here for failures in Regina that nobody has specified. He has learned to work with the Fisher's Council. None of the three complaints has been settled, so the next popular leader could start the trouble again.
 
-#### Significance
+### Visitors and smugglers
 
-For outsiders, Sivirine matters primarily as an alternative entry point. Ships approaching from the northwest can reach Sivirine without passing Regina's watchers. Some cargoes—and some passengers—prefer this discretion. The Fisher's Council officially opposes smuggling but lacks the resources to prevent it.
+Ships coming from the northwest can reach Sivirine without passing Regina's watchers, which suits captains who have cargo or passengers to hide. The Fisher's Council officially opposes smuggling but does not have the resources to stop it.
 
-For players, Sivirine offers a different Ethadia: rougher, poorer, more honest about its grievances. People here will talk about things Regina prefers to ignore.
+Sivirine is rougher and poorer than Regina, and its people are open about their grievances. Characters who ask questions here will hear about matters that people in Regina prefer to ignore.
+
+<!-- author-notes -->
+The processing sheds and the homes have swapped sides. The earlier text put the sheds on the windward side "where the smell blows out to sea," but wind on a windward shore blows inland, over the town. The stated purpose was kept and the sides were corrected.
