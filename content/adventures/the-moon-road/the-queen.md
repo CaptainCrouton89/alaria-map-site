@@ -151,7 +151,7 @@ He can be reached. Ordering him does not work, because he was an officer's chapl
 | He walks with the column | His Vexlings go with him. The broods divide around them. All of them live, and they are beside the column on the night of day 119 |
 | Nobody comes, or he stays on his feet | The fighting lasts for an hour and makes hardly any noise. Eight of the nineteen are left in the morning, or fewer than half of a smaller number. He does not remember it, and he keeps counting them |
 
-If he goes along, he walks as far as the boundary stones and then goes back.
+If he goes along, he walks as far as the boundary stones and then goes back. If the queen is dead, he sits down outside the stones and stays.
 
 ### Bastiao
 

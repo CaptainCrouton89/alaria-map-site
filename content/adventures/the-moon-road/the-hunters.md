@@ -235,7 +235,7 @@ If they are being hunted for something they did at the camp or the warehouses, t
 
 They reach [[manual-mphdwfwf-2xx6w|Wasoo]] on day 70. Mireth gives them another forty marks for the Road's expenses. She wants to know the date of the march, and what the hunters are like.
 
-If the party brings the assembly's summons, she hears it through and does not defend herself. She says that she will come when the sixty are across.
+If the party brings the assembly's summons, she hears it through and does not defend herself. She says that she will come when the next group is across.
 
 If someone tells her that the mark on her silver chest is on every crate in the hunters' camp, she does not speak for some time. She did not know. The chest comes from [[person-nuvia|Nuvia]], a shipowner in Gorath who has paid for perhaps half of everything the Road has done. Nuvia is also supplying the people whose success would close it. She sells to both and sees nothing strange in that.
 
