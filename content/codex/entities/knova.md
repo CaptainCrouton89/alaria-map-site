@@ -21,7 +21,7 @@ Knova is an archipelago in the northern Western Isles, south of the Iron Sea. It
 
 ### Position and borders
 
-Knova is a cluster of rocky islands in the northeastern Shattered Sea. The Iron Sea lies to the north, with Clueanda's Westwilds beyond it. To the south is the Shattered Sea proper, toward the Drifting Isles. Open water leads east toward the Tarkhon coast and southeast toward Sheîr. The Foggy Isles lie to the northwest, and the Shattered Sea deepens to the west.
+Knova is a cluster of rocky islands in the northeastern Shattered Sea. The Iron Sea lies to the north, with Clueanda's Westwilds beyond it. Shoals between the two stop loaded merchant ships, which reach the Iron Sea through Phyndarr Sound instead. To the south is the Shattered Sea proper, toward the Drifting Isles. Open water leads east toward the Tarkhon coast and southeast toward Sheîr. The Foggy Isles lie to the northwest, and the Shattered Sea deepens to the west.
 
 Ships traveling between the Iron Sea and the Sea of Merchants often pass within sight of Knova's fortresses. The traffic makes the islands valuable for trade, and it means an enemy fleet using the same route has to pass those fortresses too.
 
@@ -62,3 +62,4 @@ A ship that comes without permission or a guide will almost certainly be lost. T
 <!-- author-notes -->
 - The painted map places Sheîr southeast of Knova and the Foggy Isles northwest. The account of Vesk's fight and of the agreement with the triton follows iron-academy.md.
 - Permission to visit comes from the Iron Academy, which rules Knova. This page used to send visitors to Sheîr.
+- The water north of Knova is too shallow for loaded merchant ships (city-tollgate).

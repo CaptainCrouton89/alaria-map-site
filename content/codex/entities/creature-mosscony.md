@@ -10,7 +10,7 @@ relations:
   - { rel: culture, kind: originatedIn, target: "2462", note: "colonial lichen-grazers of the Wurmspine scree; the prey-base the passes' parasites and predators all draw on" }
 role: minion
 statblocks:
-  - { id: mosscony-dnd5e-standard, system: dnd5e, label: "Standard", cr: 1 }
+  - { id: mosscony-dnd5e-standard, system: dnd5e, label: "Standard", cr: 0.5 }
 review:
   aiWritten: false
   action: keep
@@ -20,7 +20,7 @@ Small and sure-footed, the mosscony crops lichen and moss off the bare Wurmspine
 <!-- author-notes -->
 GM answers:
 
-WHAT IT IS / CANON. A small colonial alpine grazer (niche swarm-vermin / prey-base, CR1, role minion) of the Wurmspine scree (id 2462). Pika/marmot-like: crops lichen and moss off bare rock, sure-footed on sheer stone (Sure-Footed = ignores rock/scree difficult terrain, climbs sheer rock, advantage vs prone), lives in whistling colonies that scatter the instant one alarms (Colony Alarm = the whistle-and-scatter). Behavior authored straight off the statblock; the Ram is its only push-back and is incidental — it is prey, not a fighter.
+WHAT IT IS / CANON. A small colonial alpine grazer (niche swarm-vermin / prey-base, CR 1/2, role minion) of the Wurmspine scree (id 2462). Pika/marmot-like: crops lichen and moss off bare rock, sure-footed on sheer stone (Sure-Footed = ignores rock/scree difficult terrain, climbs sheer rock, advantage vs prone), lives in whistling colonies that scatter the instant one alarms (Colony Alarm = the whistle-and-scatter). Behavior authored straight off the statblock; the Ram is its only push-back and is incidental — it is prey, not a fighter.
 
 SHAPE (footnote). Tight single paragraph, four sentences, NO section headers, NO Hooks section, NO residue — per footnote weight and the batch residue cap. This is the structural floor of the batch (Quernmaw multi-section, down through to this headerless paragraph), so no shared silhouette with any sibling.
 
@@ -37,3 +37,4 @@ EDGE (one, outward, verified). culture/originatedIn 2462 (The Wurmspine; confirm
 VOICE. No boldface; straight quotes; definitional opener; no rule-of-three triads; no AI-vocab; no scholar attribution.
 
 - The kimril are a people, so the page no longer lists them as animals that are hunted.
+- The statblock is now a Tiny beast with 27 hit points at CR 1/2, to match the small animal on this page. It used to be Medium with 39 hit points at CR 1.

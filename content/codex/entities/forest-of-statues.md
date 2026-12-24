@@ -2,16 +2,18 @@
 id: "manual-mphbzhol-zkrha"
 name: "Forest of Statues"
 entityType: wilderness
-blurb: "A stretch of the Elder Wilds where the Stillness, a permanent Izzus breach, runs time unevenly and wears the unwary into standing stone."
+blurb: "A cold forest in northeastern Adron where the Stillness, a permanent Izzus breach, runs time unevenly and wears the unwary into standing stone."
 coordinates: [346, 155]
 zoomLevel: 5
 tags: ["wilderness", "time", "dangerous"]
 atmosphere: ancient
 relations:
-  - { rel: spatial, kind: within, target: "1806" }
+  - { rel: spatial, kind: within, target: "411" }
   - { rel: culture, kind: inhabitedBy, target: "race-sevrai", note: "the Stillness is the Sevrai's home breach" }
 ---
-The Forest of Statues is a stretch of the Elder Wilds where time does not keep one pace. Beneath it the Izzus seam, the time-layer of the elemental planes, lies torn open. The tear is called the Stillness, and it has stood open since the Lost Ages, when the seam ruptured on its own and never closed again. That is what sets the forest apart from the forest around it. Everywhere else in the Elder Wilds the hours run true. Here they run fast in one pocket and slow in the next, and in the deep places they nearly stop.
+The Forest of Statues is a stretch of hill forest at the northeastern corner of Adron where time does not keep one pace. Beneath it the Izzus seam, the time-layer of the elemental planes, lies torn open. The tear is called the Stillness, and it has stood open since the Lost Ages, when the seam ruptured on its own and never closed again. That is what sets the forest apart from the country around it. Everywhere else on this headland the hours run true. Here they run fast in one pocket and slow in the next, and in the deep places they nearly stop.
+
+The forest covers the hills along the southern shore of Havloc Inlet, east of the Majesty Mountains and north of the Fantasy Lakes. The Time leyline crosses its western end on the way out over the water. Most of the trees are conifers. Fog comes in off the inlet and the Denrik Sea for much of the year, and winters are long and snowy. No road reaches it. Travelers from Adron leave the last road at Ojani and cross the mountains on foot by way of Stillstone, the ruined bond-forge 31 miles west of the forest's center. The other way in is by boat, about a hundred miles down the coast from Xandur to a small river mouth on the inlet.
 
 ### The Stillness
 
@@ -33,14 +35,26 @@ A people lives in the breach and crosses it the way no one from outside can. The
 
 What the breach leaves behind, the Sevrai keep. In the slow zones they turn up time stones, dense little knots of the seam's own substance, and a worker who carries one can lean on it to bend the local rate in a small space, the way a shaper standing on a strong leyline reaches further than open ground allows. They are rare, the Sevrai hold nearly all of them, and they amplify the rate and nothing else. None of them is a door into a year already spent.
 
+### Ciri
+
+Ciri is the oldest and most storied of the Sevrai. By the outside world's calendar she has been in the forest for close to four centuries, yet she is not deathless and has worked no magic to lengthen herself. She was already an older woman when she arrived. Since then she has lived in the slow heart of the Stillness, where a year outside passes in about four days, so her body has aged only some 1,600 days while the world went on ahead of her. Carried out of the breach, she would keep the world's rate like anyone. The age is the ground's doing, not hers.
+
+She carries a time stone, and she still takes students, the determined and the capable, and teaches them to feel the breach and to hold the slow. The price is not what the travelers' tales say, a fragment of the soul. It is the toll the element takes from anyone who works it past their depth. A student learns to summon the Izzus register, the patience and the regret and the long anticipation, and to pour it into the breach, and the pouring leaves them emptied of exactly those feelings, numb and flat for days until the feeling seeps back. Train long enough and hard enough under Ciri and it stops coming back all the way. Such students return unhurried, unsurprised, and never quite present, turned toward a then they can no longer step out of.
+
 <!-- author-notes -->
 
-CONTAINER confirmed: `node scripts/codex.mts entity show --id 1806` → 1806 is the Elder Wilds (region, Aboyinzu eastern peninsula). Locked per wave5 brief (race-sevrai originatedIn→1806; "the Stillness sits in the Elder Wilds, NOT in Old Tolaria"). within→1806 authored here; this fixes the orphan.
+- The forest is in Clueanda, where the map paints it, on the Time leyline south of Havloc Inlet. It used to be described as part of the Elder Wilds in Aboyinzu. It is within Adron (411): no border is painted on this headland, and Stillstone, Gemecas and the Majesty Mountains beside it are all Adron's.
+- Silas's note of 2024 says that time witches live in this forest, and that one of them, Ciri, has a time stone and trains people for a price.
+- Ciri's section and the notes on the breach moved here from elder-wilds.
+- Ciri entered as an older woman and has lived about 1,600 days since, at four days to each outside year. Her water-clock stands in a slower pocket (race-sevrai).
+- New facts: the forest's conifers, fog and snowy winters, and the two ways in (on foot from Ojani by way of Stillstone, or by boat from Xandur).
 
-inhabitedBy→race-sevrai authored here (one direction; reverse computes). race-sevrai already reciprocates in prose (originatedIn→1806, "arose in the Forest of Statues"); per brief, race-sevrai.md NOT edited this wave.
+Cause of the Stillness, for the GM: in the Lost Ages the Izzus seam beneath the forest ruptured and never closed, so the time-layer presses through across the whole forest. The closest cause is stress in the deep structure of the seam. It was not a paragon working past their limit, which caused the World Fire, and it was not an attempt to map a leyline in Deoric. The page leaves the exact event undated, and the GM can choose the specifics.
 
-DISTINCT IZZUS SURFACE — held to locked canon (wave5 brief + race-sevrai/creature-hourbound/elderran): the Stillness is a NATURAL deep-past seam rupture that failed to reclose, NOT Elderran's built Apparatus catastrophe (contrast stated in body), NOT the Salt Tomb's localized stall, NOT Besnoumeru's quiet stable seat. LOCAL RATE ONLY honored throughout — never history, never the Great Cycle. Statues are living people running slow, not removed from time.
+The Stillness differs from the other Izzus places. The Salt Tomb (3816) is one structure locked near zero rate. The Caves of Nykthos nullify themselves and are not a breach. Elderran was torn by the Apparatus, and Besnoumeru's seam is quiet. The Stillness is an open natural breach with pockets of fast, slow and nearly stalled time across the whole forest.
 
-Prose names Vesimar nowhere; this file's Elderran-contrast names the Apparatus of Severance and Old Tolaria only (prose, no edge — those entities are owned by other writers this wave). No new creature/person entity coined. No scholar attribution (approval-gated); all assertions stated directly.
+The breach bends only the local rate, never history or the Great Cycle. The statues are living people running slow. Ciri's age comes from where she lives and not from any magic that lengthens life.
 
-The §9 withheld-cause for the Stillness (deep-past seam rupture, exact trigger GM-choosable) lives in elder-wilds.md author-notes and is not re-litigated here.
+The cost of Ciri's teaching is the Kethic emotional toll. An older text priced it at a piece of the soul, which contradicts canon.
+
+The inhabitedBy edge to race-sevrai is authored here, and race-sevrai has originatedIn to this page.

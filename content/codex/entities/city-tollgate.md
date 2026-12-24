@@ -28,7 +28,7 @@ Tollgate sits on a small, rocky island at the northern entrance to Phyndarr Soun
 - **East**: Kerstikill, on the mainland
 - **West**: The islands off northeastern Migos, then Migos itself, with the Iron Sea beyond it
 
-The island controls the bottleneck between the Iron Sea and everything south. Ships can bypass Tollgate, but the alternative routes add days of dangerous sailing.
+The island controls the bottleneck between the Iron Sea and everything south. A belt of shoals runs from the southern end of Migos to the waters north of Knova, too shallow for a loaded merchant ship. Local fishing boats cross it freely. A deep-draft ship can bypass Tollgate only by going west around Knova through the reefs of the Shattered Sea, which adds days of dangerous sailing.
 
 ### The Gatekeepers
 Tollgate's inhabitants call themselves Gatekeepers, and they take the role seriously. For three centuries, they've collected tolls from ships passing through "their" waters and used the wealth to build fortifications that make their small island nearly unassailable.
@@ -95,7 +95,7 @@ Tollgate is the northern end of a longer road. A cargo carried from the Middle S
 This is why Tarkhon's standing threat against Tollgate is more than bluster and less than a plan. The empire already takes the first and largest cut at the narrows, and the sight of two island powers taxing the same hulls afterward is a grievance Tarkhetan has aired for years. Lord Brennan reads it correctly. An island fortress that has never fallen is a poor target for even a fire-mage fleet, and the tolls would still need collecting once the empire held the rock. So the threat recurs, and the toll house stays open.
 
 ### What Brings People Here
-- **Necessity**: Ships traveling north-south pay the toll or take dangerous alternate routes
+- **Necessity**: Merchant ships traveling north-south pay the toll or take dangerous alternate routes
 - **Services**: Tollgate offers resupply, repairs, and rest for those who've paid their way
 - **Employment**: The Gatekeepers hire sailors, soldiers, and specialists
 - **Negotiation**: Establishing standing agreements that reduce future toll rates
@@ -104,3 +104,4 @@ This is why Tarkhon's standing threat against Tollgate is more than bluster and 
 <!-- author-notes -->
 - The pin was at [40, 220], about 590 miles from the Sound, with nothing painted there. It is now on a small painted island close to the Kerstikill shore.
 - The Cliffs of Syquindonos are about 600 miles west of the Sound, so they are no longer the eastern landmark. The Iron Sea is to the west, past Migos. The page used to put it to the north.
+- The water south of Iypos and north of Knova is too shallow for loaded merchant ships. On the painting it looks open, and a ship could otherwise sail straight between the Iron Sea and the south without passing Tollgate.

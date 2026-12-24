@@ -51,7 +51,7 @@ The Council controls:
 
 ### Economy
 
-Iypos exists because of geography. Every ship traveling between the Iron Sea and the central Shattered Sea benefits from stopping here for supplies, repairs, or rest. The harbor charges fees; the merchants sell goods; the city profits.
+Iypos exists because of geography. Every ship traveling between the Iron Sea and the central Shattered Sea benefits from stopping here for supplies, repairs, or rest. The channel south of the city is too shallow for loaded merchant ships, so they go around the north of Migos and through Phyndarr Sound. Only fishing boats take the short way south. The harbor charges fees; the merchants sell goods; the city profits.
 
 **Major Industries:**
 - **Maritime services**: Repairs, resupply, crew hiring
@@ -92,3 +92,4 @@ Harbor Master Theodras navigates these pressures by being useful to everyone and
 <!-- author-notes -->
 - Iypos is painted on the western coast of Migos. The page used to say the southeastern coast.
 - Peri Selir and Toilir are painted on the mainland. The page used to put them on the western shore of Migos.
+- The channel south of the city is too shallow for loaded merchant ships, which is why they pass Tollgate (city-tollgate).

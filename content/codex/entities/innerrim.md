@@ -94,7 +94,7 @@ See: Sakatia
 
 #### Mount Tolaria
 
-Old Tolaria took its name from this peak, the highest point in the region. The mage-kings built their observatory and ritual citadel on the summit, where several leylines converge. The citadel was sheared away when the Apparatus failed. The summit is now a flat expanse of fused stone that throws off arcs of wild magic, and climbers hear fragments of old incantations in the air.
+Old Tolaria took its name from this peak, the highest point in the region. The mage-kings built their observatory and ritual citadel on the summit, where several minor leylines converge. The citadel was sheared away when the Apparatus failed. The summit is now a flat expanse of fused stone that throws off arcs of wild magic, and climbers hear fragments of old incantations in the air.
 
 #### Ekadriel
 
@@ -113,3 +113,4 @@ Ekadriel was a waystation east of Mount Tolaria, where practitioners rested and 
 - The map puts the Grailwood north of Elderran, about 70 miles north of Mount Tolaria. It was described as northeast of the mountain.
 - The Green Mountains border the region on the north, not the east.
 - The Innerrim was described as the Godahi basin itself. The basin is its eastern part, and Old Tolaria lies about 400 miles to the northwest (old-tolaria, jungles-of-godahi).
+- The leylines under Mount Tolaria are minor local ones, separate from the great painted lines (mount-tolaria).

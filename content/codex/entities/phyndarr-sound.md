@@ -20,7 +20,7 @@ The Sound opens to the south and is enclosed on its other sides:
 - **East**: Kerstikill in the northeast and the Plains of Oblivion in the southeast
 - **South**: Open water, then the Whisper Isles, the Mumbling Isles and the Shattered Sea
 
-The Sound is about 175 miles long from north to south. Its northern arm is 25 to 50 miles wide, and the southern basin spreads to as much as 140. At the northern end a channel runs around the north and west of Migos to the Iron Sea.
+The Sound is about 175 miles long from north to south. Its northern arm is 25 to 50 miles wide, and the southern basin spreads to as much as 140. At the northern end a channel runs around the north and west of Migos to the Iron Sea. Loaded merchant ships have to take it, because the water between the southern end of Migos and Knova is too shallow for them. Local fishing boats use the short way south of Migos.
 
 ### Why It Matters
 
@@ -85,7 +85,7 @@ The Sound is safer than the Shattered Sea but not without dangers:
 
 ### What Brings People Here
 
-Captains sailing between the northern and central Western Isles can pay for passage through the Sound or spend several more days in rougher water to avoid Tollgate.
+Captains sailing between the northern and central Western Isles can pay for passage through the Sound or spend several more days in the rougher water west of Knova to avoid Tollgate.
 
 <!-- author-notes -->
 - Sheîr charges once per voyage, at the Watchfires or in the eastern islands. The page read as if a ship paid at both.
@@ -93,3 +93,4 @@ Captains sailing between the northern and central Western Isles can pay for pass
 - The Narrows are about 25 miles wide as painted. They used to be five.
 - The Foggy Isles are far to the west, so they are gone from this page. The drifting fog comes from the haze painted over the Whisper Isles.
 - Sheîr is about 335 miles south and holds only the Watchfires. Knova's patrols come from the south.
+- Shoals between Migos and Knova keep loaded merchant ships on the route past Tollgate (city-tollgate).

@@ -19,7 +19,7 @@ Migos is an island of rough rock and thin soil in the northern Western Isles, ab
 
 #### Position
 
-Migos sits along the shipping lanes between the Iron Sea and the central Shattered Sea. Traffic passes within sight of it, and most of that traffic passes by. To the south lie the Whisper Isles and the Mumbling Isles; east runs Phyndarr Sound and the routes toward Sheîr. The island is well placed for a port and badly placed for anything else.
+Migos sits along the shipping lanes between the Iron Sea and the central Shattered Sea. Traffic passes within sight of it, and most of that traffic passes by. Loaded merchant ships go around the north of the island, because the water off its southern end is too shallow for them. To the south lie the Whisper Isles and the Mumbling Isles; east runs Phyndarr Sound and the routes toward Sheîr. The island is well placed for a port and badly placed for anything else.
 
 #### The interior
 
@@ -40,3 +40,4 @@ Migos stays independent for unremarkable reasons. The harbor is valuable but sin
 <!-- author-notes -->
 - Migos is painted about 120 miles long and 60 across, with Iypos on its western coast. The page used to call it small, allow a day to cross it, and put Iypos on the southeastern coast.
 - Peri Selir and Toilir are painted on the mainland. The page used to put them on the island's western coast.
+- The water off the southern end is too shallow for loaded merchant ships (city-tollgate).

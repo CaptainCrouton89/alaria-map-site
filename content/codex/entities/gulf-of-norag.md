@@ -18,7 +18,7 @@ The gulf's primary danger isn't the reefs or the sharks. It's what watches from 
 
 ### Strategic Significance
 
-The Gulf of Norag represents an untapped trade route. Ships traveling between the Greenwater Isles and the western mainland currently swing wide around the Ishnit coast, adding days to their journey to avoid the gulf's dangers. A safe passage through the gulf—and more critically, a friendly port on its shores—would cut significant time from the voyage.
+The Gulf of Norag represents an untapped trade route. Merchants in the Greenwater Isles who want to trade with Enapay currently unload on Westrim's western coast and send their goods overland. With a safe passage through the gulf and a friendly port at Inteus, they could sail north from Movasi and send the goods about fifty miles up the Ishtar to Lise.
 
 No one controls the gulf. The Naruaghin tribes don't build ships. The Dwelyn of Enapay maintain no naval presence. The waters are technically unclaimed, which means they belong to whoever's willing to fight for them.
 
@@ -42,3 +42,4 @@ Ambitious merchants occasionally anchor in the gulf's eastern reaches, trading w
 
 <!-- author-notes -->
 - Inteus, an Enapay town, is painted at the mouth of the Ishtar (lise, enapay). The page used to say that the gulf had no settlements.
+- The route through the gulf would open direct trade between the Greenwater Isles and Enapay. The page used to say it would shorten voyages to the western mainland, which lies on the other side of the Ishnit peninsula.

@@ -2,7 +2,7 @@
 id: "person-tamboxal"
 name: "Tamboxal"
 entityType: person
-blurb: "A creole broker out of Nadang who keeps the bribe economy running and makes a practice of never asking where the cargo goes."
+blurb: "A creole broker out of Pelaka who keeps the bribe economy running and makes a practice of never asking where the cargo goes."
 tags: ["npc", "tamadrez", "shacklands"]
 relations:
   - { rel: polity, kind: allyOf, target: "person-kishuntar", note: "moves the day-to-day graft Kishuntar's office runs on; half-guesses the reeve's secret, says nothing" }
@@ -22,3 +22,5 @@ Coined Tamadrezan name "Tamboxal" is PROVISIONAL (coined-exotic register; no ono
 Embodies rule "most northerners just don't look south" — the fatalist-survivor broker. Half-aware of Kishuntar's secret, deliberately doesn't pursue it (recursive texture on §3.8).
 
 Edge AUTHORED: person-tamboxal → polity/allyOf → person-kishuntar (same writer; target on disk). Prose: Helmo (Volso's broker), the bribe economy.
+
+- Tamboxal works out of Pelaka, where Kishuntar is reeve (person-kishuntar). He used to be placed in Nadang, which is inland south of the mountains.
