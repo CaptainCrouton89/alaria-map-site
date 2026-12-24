@@ -2,7 +2,7 @@
 id: "1309"
 name: "Ethundra"
 entityType: wilderness
-blurb: "South of Withepest, where the steppe begins to transition toward the forested foothills of the Kharvorn Mountains, lies the region called Ethundra—a borderland of scrubby…"
+blurb: "A borderland of scrub and frozen marsh between the open steppe and the Winterwood, where Jotun hunting parties raid Zwaeron camps for prisoners."
 coordinates: [280, 81]
 zoomLevel: 4
 sources: ["all_sections_formatted/Clueanda.md#L6130"]
@@ -14,6 +14,9 @@ review:
   action: keep
   notes: "On-theme borderland between steppe and Kharvorn foothills; coords 280,81 (southern plains) match 'south of Withepest, transition to Winterwood'."
 ---
-South of Withepest, where the steppe begins to transition toward the forested foothills of the Kharvorn Mountains, lies the region called Ethundra—a borderland of scrubby vegetation, frozen marshes, and the first scattered stands of hardy conifers that eventually thicken into the Winterwood.
+Ethundra is a borderland of scrub and frozen marsh southeast of Withepest, where the open steppe begins to give way to the forested foothills of the Kharvorn Mountains. Scattered stands of hardy conifers grow here, and to the west and south they thicken into the Winterwood.
 
-Ethundra is marginally more hospitable than Withepest proper. Small game survives here—arctic hares, foxes, ptarmigan—and the Zwaeron sometimes establish temporary camps in the more sheltered valleys. But the region is contested territory, with Jotun hunting parties occasionally ranging down from the Jotunhills to raid Zwaeron camps and carry off prisoners for their frozen larders.
+The land is slightly more hospitable than Withepest. Arctic hares, foxes, and ptarmigan survive on it, and the Zwaeron sometimes set up temporary camps in the more sheltered valleys. The Jotun contest this ground. Their hunting parties occasionally come down from the Jotunhills to the southeast, raid the camps, and carry prisoners home to their frozen larders.
+
+<!-- author-notes -->
+Directions follow the painted map. Ethundra lies southeast of Withepest; the page used to say south. The Winterwood borders it to the west and south, and the Jotunhills rise to the southeast.
