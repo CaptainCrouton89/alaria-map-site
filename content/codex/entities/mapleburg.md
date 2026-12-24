@@ -9,4 +9,4 @@ sources: ["all_sections_formatted/Clueanda.md#L2406"]
 relations:
   - { rel: spatial, kind: within, target: "manual-mpjrcf71-gtrw6" }
 ---
-An interior town surrounded by managed forests, particularly maple groves tapped for syrup. The town has a sweetness to it—literally—that feels incongruous with Sylke's general grimness. The locals take quiet pride in their product.
+An interior town in Sylke, surrounded by managed forests, particularly maple groves tapped for syrup. The syrup gives the whole town a sweet smell, which seems out of place in a kingdom as grim as Sylke. The locals take quiet pride in their product.
