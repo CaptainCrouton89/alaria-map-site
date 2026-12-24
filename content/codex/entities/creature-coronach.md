@@ -2,7 +2,7 @@
 id: "creature-coronach"
 name: "Coronach"
 entityType: creature
-blurb: "The one Golden-Age song that survived — by becoming a thing that compels every listener to take up its refrain and never stop singing."
+blurb: "The one Golden-Age song that survived. It forces everyone who hears it to take up its refrain and keep singing until their bodies give out."
 tags: ["creature", "daemon-spawned", "haunting", "music"]
 weight: standard
 atmosphere: cursed
@@ -15,25 +15,33 @@ review:
   aiWritten: false
   action: keep
 ---
-A coronach is a song that learned to stay alive without anyone to remember it. No Golden-Age song survives — Hellúneth, the goddess of sung memory, insisted her music never be written, and when the Long Winter killed the singers before they could teach the next mouths, every chain of memory she required snapped at once and the whole of that music died with her. Except for one. One song she had made and let go of, a thing that slipped its maker and would not be held, came through the cold by the only route left open to it: it stopped needing to be remembered and started taking the throats it needed instead. It is the surviving Golden-Age song, and the reason it survived is the reason you do not want to hear it.
+A coronach is a living song that forces the people who hear it to sing it. It is the only music left from the Golden Age. Hellúneth, the goddess of sung memory, insisted that her songs never be written down, so they lasted only as long as singers taught them to other singers. The Long Winter killed those singers before they could teach the next generation, and Hellúneth and the rest of her music died with them.
+
+The coronach was a song she had made and then let go of. Since it no longer depended on anyone remembering it, it outlived her by seizing the voices of living people.
 
 ### How it carries
 
-The coronach is heard long before it is seen, and most who hear it never see it at all. When it is seen it is a slow turning column of warped air, a heat-shimmer with the suggestion of many faint open mouths in it, every mouth a throat it has taken and worn out. It moves at the speed of a sound carrying down a valley. What it does is simple and almost gentle. It sings, and a listener who hears the refrain finds the phrase catching in them the way a tune catches, except that this one does not let go — the mouth opens, the voice takes up the song, and the body stands and sings it and will not stop, cannot be argued out of it, cannot be frightened off it, sings until the throat tears and the legs fold and the singing goes on as a dry whisper past the point a person should have stopped. Every voice that takes up the refrain feeds the song that took it. A coronach with a field of singers around it is a coronach you cannot shout down.
+Most people who hear a coronach never see it. Those who do see a slowly turning column of warped air, like heat-shimmer, with many faint open mouths in it. Each mouth belonged to someone whose throat it has worn out. It moves as fast as a sound carries down a valley.
 
-It is no ghost, whatever the holding looks like. There is no dead self in it and no road any working could send one down; a spirit-speaker listening for the dead in it hears only the music. It does not raise the people it takes, or keep them, or want anything from them but the noise they make while they last. The horror is that the song is indifferent. It is not cruel and it is not hungry in any way a person could bargain with. It is only trying to keep being sung, and a throat is a throat.
+A listener who catches the refrain finds it stuck in their head, as any tune might be. Then their mouth opens and they begin to sing. They stand where they are and cannot stop, whatever anyone says to them or threatens them with. They sing until their throat tears and their legs give way, and even then they go on in a dry whisper.
+
+Every voice that joins in strengthens the coronach. Once it has a field of singers around it, nobody can drown it out by shouting.
+
+The coronach wants nothing from its singers except the sound they make. It feels no cruelty or hunger, so nobody can bargain with it, and it does not keep the people it uses or raise them afterward. Spirit-speakers who listen for a ghost in it hear only music, because it holds no dead person who could be laid to rest.
 
 ### Ending one
 
-A coronach can be ended for good, which sets it apart from the haunts that only move when you break them. It is a single thing, not a contagion — kill the song-body and the song is gone, the held voices fall silent mid-phrase, and the ones whose throats survived will not carry it again. The trouble is the choir. While its singers ring it, the song mends faster than a blade can open it and shrugs off what should drop it. So the killing runs backward from every instinct: you silence the singers first. Stop their ears, or strike them senseless, or get them deaf and out of earshot, and the coronach starves of the voices propping it up in the same breath, and then it is only a song with nothing to sing it, thin enough to cut. Hunters who have done it say the worst part is having to knock down the screaming people you came to save before you can save them.
+Some haunts only move elsewhere when they are broken, but a coronach can be killed for good. When its body of warped air is destroyed, its singers fall silent in the middle of a phrase. Those whose throats have survived are free of it and cannot pass the song on.
+
+The singers have to be silenced first. While they are singing, the coronach heals faster than a blade can cut it and shrugs off blows that should bring it down. Hunters stop the singers' ears, knock them unconscious, or deafen them and get them out of earshot. The coronach weakens as soon as the last voice stops, and then it is thin enough to cut down. Hunters who have done this say the worst part is having to knock down the screaming people they came to save.
 
 ### Hooks
 
-*The valley that sings at dusk.* A high pass on an old Golden-Age road fills with a faint chorus every evening, and the herders below have learned not to camp within earshot, and a season's worth of travelers who did not know have not come back down the far side. A trade house that needs the pass open is hiring, and has not been told that the cargo it will be bringing home is the choir.
+*The valley that sings at dusk.* Every evening a faint chorus fills a high pass on an old Golden-Age road. The herders below have learned not to camp within earshot, but a season's worth of travelers did not know, and none of them came down the far side. A trade house needs the pass open and is hiring people to clear it. Nobody has told the house that the missing travelers are the chorus, or that whoever clears the pass will have to bring them home.
 
-*The collector's wax.* A scholar of dead music believes a coronach is a living recording of the last true Golden-Age melody and means to capture the refrain in some form that can be studied without killing the only copy. The plan requires getting close enough to transcribe a song that takes anyone who hears it, and the scholar has already lost two assistants to the work and is quietly recruiting a third party who will not be missed.
+*The collector's wax.* A scholar of dead music believes a coronach is a living recording of the last true Golden-Age melody. The scholar wants to capture the refrain in a form that can be studied, without killing the only copy. Someone has to get close enough to transcribe it, and it takes anyone who hears it. Two assistants have already been lost to the work, and the scholar is quietly recruiting a third person who will not be missed.
 
-*The deaf hunter.* The one person who cleared a coronach from a northern hold did it stone-deaf, and word of the method has spread faster than the method's one hard requirement, so there are now several bands convinced they can take a coronach if they simply plug their ears, walking toward a song that mends itself off the very people they will be too muffled to hear screaming.
+*The deaf hunter.* The one person who cleared a coronach from a northern hold was stone-deaf. Word has spread that deafness is the trick, and several bands now think they can take a coronach by plugging their ears. The stories leave out that the singers must be silenced first. The bands are walking toward a coronach that will heal from the voices of its singers, and with their ears plugged they will not hear those people screaming.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -51,3 +59,5 @@ EDGE (one, one direction; reverse computes): origin/createdBy → daemon-hellune
 STATBLOCK — coronach-dnd5e-standard, CR 6, controller. Hand-checked: cha18→+4, wis16→+3, con15→+2, F=+2·15=30 ✓, hp avg 15·4.5+30=97.5≈98 ✓, wis save +6 (3+PB3), cha save +7 (4+PB3), perception +6 (3+3), performance +7 (4+3), pp 16=10+6 ✓, Discordant Note +7 (PB3+cha4), Binding Refrain/Swelling Chorus DC 15 = 8+PB3+cha4 ✓. Self-Perpetuating + the deafen-to-kill counter are the fiction made mechanical. statlint --strict clean.
 
 NAME — "coronach" is a real, obscure word: a Gaelic/Scots funeral dirge or lament sung for the dead. Used here for the surviving death-song of a dead goddess of song. grep-collision-checked clean; not a reserved pattern; no compound naming head.
+
+PROSE PASS. No fact was changed on purpose. The deaf-hunter hook used to mention "the method's one hard requirement" without naming it; it now says the requirement is silencing the singers first, which is what "Ending one" and the statblock's Self-Perpetuating trait both say. Plugged ears do protect the hunters themselves (Heard, Not Seen).
