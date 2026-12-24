@@ -9,7 +9,7 @@ Vorra Haldekan is thirty-five and writes the manifests at Paktala. Corin, the po
 
 She remembers what she writes. She does not try to, and she would stop if she knew how. In sixteen years she has entered 4,118 people on ships, each with an age, a trade and a price, and she can say them in order. In the pen, people come to her quietly to ask after a sister or a son. She tells them the ship and the date. She tells them only what they ask, since some of them have worked out how to ask without wanting the answer.
 
-> The fourteenth of Goldreap, the Constancy, line nine. He was down as a cooper. You said he was a cooper, so I think it was him.
+> The fourteenth of Goldreap, the Fair Return, line nine. He was down as a cooper. You said he was a cooper, so I think it was him.
 > — Vorra Haldekan
 
 She once saw Corin burn a page that had a blot on it. She wrote it out again that night from memory, blot included, and hid it under the floor. There are now a great many pages under the floor.
