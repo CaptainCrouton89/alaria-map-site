@@ -2,19 +2,19 @@
 id: "4460"
 name: "Chitinwood"
 entityType: wilderness
-blurb: "East of the Phalkrene Mountains, the forest floor crunches underfoot."
+blurb: "A forest east of the Phalkrene Mountains where horse-sized beetles are the dominant animals and their shed shells cover the ground."
 coordinates: [80, 332]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L893"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }
 ---
-East of the Phalkrene Mountains, the forest floor crunches underfoot. Chitinwood takes its name from what covers everything: the shed exoskeletons, the gnawed remains, the living shells of countless giant beetles.
+Chitinwood is a forest east of the Phalkrene Mountains, and its floor crunches underfoot. The ground is covered with the shed exoskeletons and gnawed remains of countless giant beetles, and living ones crawl among them. The forest is named for all that chitin.
 
-This is not a civilization. There is no hive-mind, no beetle-society, no alien intelligence to negotiate with. Chitinwood is simply an ecosystem—one where beetles the size of horses are the dominant life form. Rhinoceros beetles that can gore through trees. Stag beetles whose mandibles shear through bone. Bombardier beetles that spray caustic chemicals. And countless smaller varieties that swarm, burrow, devour.
+Beetles the size of horses are the dominant animals here. Rhinoceros beetles can gore through trees, stag beetles have mandibles that shear through bone, and bombardier beetles spray caustic chemicals. Countless smaller kinds swarm, burrow and eat whatever they find. They are ordinary animals with no shared mind or society, so nobody can negotiate with them.
 
-The beetles aren't aggressive by nature; they're simply beetles, doing what beetles do. But everything in Chitinwood has adapted to them. Predators have evolved chitin-cracking jaws. Prey have developed shells of their own. The trees grow thick, corky bark. Even the birds have beak-plates that can pry larvae from wood.
+Everything else in Chitinwood has adapted to living beside the beetles. Predators have jaws that crack chitin, and many of the animals they hunt have grown shells of their own. The trees have thick, corky bark. Even the birds have plated beaks strong enough to pry larvae out of the wood.
 
-Travelers can pass through Chitinwood, but they must move carefully. Disturbing a beetle's territory, stumbling into a mating display, or simply smelling like food can trigger swarming behavior. The forest floor is littered with the picked-clean skeletons of those who made mistakes.
+The beetles are not aggressive by nature, and travelers who move carefully can pass through. A traveler who disturbs a beetle's territory, stumbles into a mating display or simply smells like food can set off a swarm. The picked-clean skeletons of people who made those mistakes lie all over the forest floor.
 
-Chitin itself is valuable—beetle-plate armor, tool components, alchemical ingredients. Hunters from Pyonokraus occasionally venture into the edges of the forest to harvest, but they never go deep. Something larger lives in Chitinwood's interior. No one has seen it clearly. They've only found the shells it leaves behind—each one the size of a building.
+Beetle chitin sells well as armor plate, tool parts and alchemical ingredients. Hunters from Pyonokraus occasionally come to the edges of the forest to harvest it, but they never go deep, because something larger than the horse-sized beetles lives in the interior. No one has seen it clearly. The hunters have found only the shells it leaves behind, each one the size of a building.
