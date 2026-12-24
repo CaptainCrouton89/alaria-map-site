@@ -16,7 +16,9 @@ review:
 ---
 The Shailin are the yellow-eyed halflings of Sestros. They live in constant readiness for prophecies that always seem just about to come true. Their daemon, Talresses, whispers something different to each of them. One hears a fragment of a possible future, another a warning about a path not taken, and another a promise of glory that needs just one more sacrifice.
 
-They plan their lives around what they hear. Their cities have empty throne rooms for kings not yet born, and they maintain armies for wars not yet declared. Children are taught skills for professions that don't yet exist. Every Shailin carries a small journal of their personal prophecies, and the collected journals fill vast libraries of futures that contradict each other. The most respected people in Shailin society are the "Nearly Blessed," whose prophecies almost came true.
+The Shailin also share one belief about their whole people. They are destined to be the next great order of beings, as the dragons, the elves and humankind each were in their own age. Their daemon has promised it. He has not said when, and they wait patiently, because they are sure that it will come.
+
+They plan their lives around these promises. Their cities have empty throne rooms for kings not yet born, and they maintain armies for wars not yet declared. Children are taught skills for professions that don't yet exist. Every Shailin carries a small journal of their personal prophecies, and the collected journals fill vast libraries of futures that contradict each other. The most respected people in Shailin society are the "Nearly Blessed," whose prophecies almost came true.
 
 Before any major choice, a Shailin performs a "future reading." They consider each option in turn while listening to the whispers, and trust Talresses to guide them to the right one. This frequently leads to disaster. The Shailin keep their faith anyway, because they take each disaster as a necessary step toward a greater destiny still to come.
 
@@ -44,3 +46,5 @@ The Shailin were like this long before they had their faith. They were already l
 
 <!-- author-notes -->
 - The Concordance's conclusion is summarized from the public text of faction-the-concordance.md. The page previously only hinted at it.
+- Settled from Silas's notes (Shailin.md): the whole people believes that it is destined to be the next great order of beings, and waits patiently. The personal prophecies stay beside this belief. The promise is false.
+- The comparison with the dragons, the elves and humankind is made up here, from the ages when each was the greatest people in the world.

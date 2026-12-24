@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Great Expansion (~4,800 BSD). **Cohort: current.** Marolan rose out of the Drachman corsair-runs of the middle Expansion, when raiding the deep-sea routes between Drachma and the eastern trade-ports became a recognized profession rather than a furtive one.
 
-**Worshipped by:** Drachman captains and their officer-rank, the bond-bos'ns who keep the oath-rolls, the dockside priests who refuse fares from any ship that has not paid its share to the wave. Qindo blue-skin sailor-pirates carry the same prayers; their inflection treats the wave-pact as a family inheritance rather than a captain's office. The Swordsmen of the Drifting Isles keep his rites in their Romance-tradition maritime form — the only patron they share with the mainland Drachmans.
+**Worshipped by:** Drachman captains and their officer-rank, the bond-bos'ns who keep the oath-rolls, the dockside priests who refuse fares from any ship that has not paid its share to the wave. Qindo blue-skin sailor-pirates carry the same prayers; their inflection treats the wave-pact as a family inheritance rather than a captain's office. Swordsmen who have left their tribes in the Drifting Isles to become pirates keep his rites in their Romance-tradition maritime form. He is the only patron they share with the mainland Drachmans.
 
 Marolan and Gavelos are siblings in the sense that the same dockside priest will keep both shrines, and the same captain will pray to each on different days. Gavelos is the shore-shrine god — the navigator who blesses the route home, who hears the prayer of the merchant before they raise the merchant's sail. Marolan is the shipboard god, prayed to at the bow at the moment the raid is decided, in the brief window between the lookout's call and the captain's order. His worship is feral by Gavelos's standards; the sea welcomes both. Drachman priests teach that a corsair who has not paid to Marolan before the strike will be answered for by Gavelos on the way home, and that the corsair who has paid both is not in danger from either.
 
@@ -25,3 +25,4 @@ His shrines are at the pier-foot, at the height the tide reaches on a normal hig
 
 <!-- author-notes -->
 - The Swordsmen were placed in the Free Isles. race-swordsmen, drifting-isles and western-isles place them in the Drifting Isles.
+- His Swordsmen worshippers are the pirates. The tribes of the Drifting Isles do not raid (Silas's notes, Swordsmen.md).

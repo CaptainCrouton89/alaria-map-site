@@ -32,7 +32,7 @@ The Wytrolape are apes, white-furred and large, and left alone they would be not
 
 ### Moon Rage
 **Passive ability.**
-Under the War Moon (both moons dark, typically 2-3 days per month) or when reduced to below half your maximum HP, you must make a CN 12 Presence save at the start of each of your turns. On a failure, you enter a rage:
+Under the War Moon (Hollownight, the one night in every 253 days when both moons are dark) or when reduced to below half your maximum HP, you must make a CN 12 Presence save at the start of each of your turns. On a failure, you enter a rage:
 
 - You gain A2 on all attack rolls and might checks
 - Your unarmed attacks deal an additional 1d6 damage
@@ -44,3 +44,6 @@ The rage lasts until all nearby creatures are dead, unconscious, or out of sight
 ### Ape Strength
 **Passive ability.**
 You have a climb speed equal to your movement speed. You can wield heavy weapons with one hand and throw objects (or willing creatures) up to 60 feet as an action—thrown objects deal 2d6 damage to the target on a hit (Agility save CN 12 to avoid), and willing creatures land safely.
+
+<!-- author-notes -->
+- The War Moon is Hollownight, one night in every 253 days, as on plane-stars-suns-and-moons and xandur. The ability used to say 2-3 days per month.

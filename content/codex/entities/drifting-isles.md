@@ -28,3 +28,8 @@ Experienced captains use local knowledge and magic that tells them where the cur
 The Swordsmen are a tribal people who have lived among the moving islands for generations. They build no permanent settlements. They follow the islands as they drift and camp on whichever ones are stable at the time. Their name refers both to their mastery of the sword and to their sacred bond with the swordfish of these waters, which they treat as partners. The fish swim alongside their canoes as scouts and warn them of submerged hazards and incoming crosscurrents. In return, the Swordsmen drive away sharks and protect the swordfish's spawning grounds. A Swordsman who harms a swordfish is cast out of the tribe.
 
 Swordsmen also work as pilots for passing ships, and they ask to be paid in iron. Most of their customers are Drachma, the seafaring humans who crew merchant and pirate ships in every western channel. The islands may have moved since a captain's chart was drawn, so a Drachma captain who wants to keep his ship hires a Swordsman. There is no safer way to cross the Drifting Isles.
+
+Some Swordsmen leave their tribes and become pirates. The tribes do not raid with them, but they sometimes shelter them, because a ship that chases a pirate in among the islands is likely to be wrecked.
+
+<!-- author-notes -->
+- Settled from Silas's notes (Swordsmen.md): the pirates are Swordsmen who have left their tribes. race-swordsmen has the full account.

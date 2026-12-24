@@ -48,13 +48,13 @@ legendary:
 lairIntro: "On initiative count 20 (losing initiative ties), while she is in one of her Lyagnadarr cave networks, Svorinthak takes a lair action to cause one of the following effects; she can't use the same effect two rounds in a row:"
 lair:
   - name: "Call the Get"
-    text: "She gives a low call. 1d4 Lyndwyrmspren arrive at a cave mouth within 120 feet of her and act on initiative count 20 from the next round. Use the wyvern statistics for each; they are allied with Svorinthak and fight her enemies, and they withdraw if she flees or dies. She can't use this effect again until she finishes a short or long rest."
+    text: "She gives a low call. 1d4 of the lesser dragons descended from her arrive at a cave mouth within 120 feet of her and act on initiative count 20 from the next round. Use the wyvern statistics for each; they are allied with Svorinthak and fight her enemies, and they withdraw if she flees or dies. She can't use this effect again until she finishes a short or long rest."
   - name: "Scree Slide"
     text: "Loose bone-white rock pours down in a 20-foot square she can see within 120 feet. Each creature there must succeed on a DC 18 Dexterity saving throw or take 10 (3d6) bludgeoning damage and be knocked prone. The area becomes difficult terrain."
   - name: "Kiln Draft"
     text: "Hot wind howls through the tunnels in a 60-foot line, 10 feet wide. Each creature in it must succeed on a DC 18 Strength saving throw or be pushed 15 feet in a direction she chooses and have its open flames extinguished."
 regionalEffects:
   - name: "The Get Patrols"
-    text: "Lyndwyrmspren packs of four to twelve range within 10 miles of whichever cave network she is using that season. Intruders are spotted within a day, and she learns of them by the next dusk."
+    text: "Packs of four to twelve lesser dragons, her descendants, range within 10 miles of whichever cave network she is using that season. Intruders are spotted within a day, and she learns of them by the next dusk."
   - name: "Bleached Silence"
     text: "Within 6 miles of her current lair, game is scarce and wary, and Wisdom (Survival) checks to forage have disadvantage. Should she die, these regional effects fade over 1d10 days, though her get remain."
