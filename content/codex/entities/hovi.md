@@ -12,9 +12,9 @@ Hovi is Ubrik's western harbor, at the mouth of a small river where the road fro
 
 The bread comes from the Strugmar trading house of Watar. Its agent, [[person-zadrik-gradmar|Zadrik Gradmar]], has a table on the quay where he buys the deeds to lost mines. He pays in loaves and passage, and people who have a deed to sell eat well for a season. Everyone else depends on fish and on what the bakers can spare.
 
-Ragna Skelgar, the harbormaster, dislikes the trade and cannot replace the bread. Strenna Ovnar, whose family has baked here for five generations, bakes Zadrik's loaves because he owns the only flour in town. She has asked him where the wheat comes from. He told her that he would rather not say, and she has started keeping the empty sacks.
+Ragna Skelgar, the harbormaster, dislikes the trade and cannot replace the bread. Hovi has nine bread ovens. Strenna Ovnar, whose family has baked here for five generations, fires four of them with Zadrik's flour, because he owns the only flour in town. In a fifth she bakes fish-meal flatbread and sells it to everyone else at cost. The other four are cold.
 
 <!-- author-notes -->
-Campaign: Four Hundred at Low Ford, evening 5 (bread-and-paper), evening 8 and the-quay-at-hovi. Everything here is provisional: Ragna Skelgar, Strenna Ovnar, the 600 townspeople, the 2,000 refugees and the eleven berths.
-The secret: the wheat is the cargo Adnar never received. Zadrik bought it at the strait on 17 Greysky, 3375 SD, and had the Adnar marks scraped off the sacks. The paint had soaked through, so the mark still shows on the inside. The public pages keep the grain case undecided (Silas, 24 December).
+Campaign: Four Hundred at Low Ford, evening 5 (bread-and-paper), evening 8 and the-quay-at-hovi. Everything here is provisional: Ragna Skelgar, Strenna Ovnar, the 600 townspeople, the 2,000 refugees, the eleven berths and the nine ovens.
+The secret: the wheat is the cargo Adnar never received. Zadrik bought it at the strait on 17 Greysky, 3375 SD, and had the Adnar marks scraped off the sacks. The paint had soaked through, so the mark still shows on the inside. Strenna Ovnar has asked where the wheat comes from, was told that he would rather not say, and has kept the empty sacks since then. None of this is on the public page. The public pages keep the grain case undecided (Silas, 24 December).
 Map: Hovi is at the west end of the painted road to Rotkola (24 miles). The lane runs west to Lepti.
