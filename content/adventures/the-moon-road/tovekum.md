@@ -20,7 +20,6 @@ visits:
   - person-achtomo
   - person-corin
   - person-ilva-merrekan
-  - person-ruvek-sollekan
   - person-dorrum-varnekan
   - person-norrun-tessekan
 ---
@@ -39,7 +38,7 @@ The village is [[tovekum]]. The old man is [[person-korvath-orrekan|Korvath Orre
 
 ### What is true
 
-- About 412 people live here. The plots and the storehouse can feed about 450. This column brings the number close to that, and Korvath knows it to the basket. There is room for perhaps eleven more after tonight. Ninety-one are still to come, in two groups, and the party is the only one here who might know that.
+- About 412 people live here. The plots and the storehouse can feed about 450. This column brings the number close to that, and Korvath knows it to the basket. There is room for perhaps eleven more after tonight. The next group is thirty-one people. Haldir knows that, because Mireth sent word with the last boat, and he tells the party if they ask. After them there will be sixty more, and nobody knows that yet.
 - [[person-mireth-aurevan|Mireth]] has told the dwarves of Trømgar, who pay for much of the Road, that the freed live "spread along the coast in small camps". She lied because Trømgar would treat a village as a barracks. Korvath has known for six years and has told nobody.
 - [[person-haldir-sennig|Haldir]] has two letters in his salt bag. One of them will bring this out.
 - Haldir cannot lead a column again, and there is no second guide.
@@ -55,7 +54,7 @@ Nothing is hunting anyone this evening. When the players wait for the attack, le
 | **Wenna Corvekan,** 70, keeper of the roll | To have every name right. She will not let the roll be copied for anybody |
 | **Dannum Harrekan,** 71, one of the first fourteen settlers | To keep the rule against leaving. It was made because of his son Nessum |
 | **Lunna Hollekan,** 38, who runs the second kitchen | To stop lying awake doing sums. She has three children |
-| **Sunna Ostekan,** 50, canoe-builder | Somebody to try her new boat. It is two canoes lashed side by side under a deck of poles, and everyone says it looks like a raft with a grudge |
+| **Sunna Ostekan,** 50, canoe-builder | Somebody to try her new boat. It is two canoes lashed side by side under a deck of poles, and nobody will get on it |
 | **Orsa Pennekan,** 46, here for two years | Her two sons, whom she left in the pen at [[manual-mphdxasg-s6po8|Penlang]] |
 | **Rissa Lorrekan,** 21, the first child born here | To see a town |
 | **Orlum Reddekan,** 19 | To go back with weapons. His father Bettrum burns the charcoal and wishes he would talk about something else |
@@ -152,7 +151,7 @@ Each escapee has three days and the use of whatever is lying about. Ask every pl
 
 **Write the thing and the person on the escapee's card.** Somebody will be using it on evening 12.
 
-Perrum Vennekan makes a sheath, if he got through the jungle without being shamed. He asks for his knife back. He says that the knife is for whoever is on duty in the second kitchen.
+If no player speaks for Perrum Vennekan, he makes a wooden sheath. On the third evening he lays it on the stone with his knife in it, and says that it is for whoever is cutting up fish in the second kitchen. Nobody had asked him for it.
 
 ### The storehouse door
 
@@ -163,7 +162,7 @@ He answers any question about food exactly. If somebody asks how many people the
 > There's room for eleven. I don't mean I'd like there to be. I mean there's fish for eleven. How many are you fetching?
 > — Korvath Orrekan
 
-If the party tells him that it is ninety-one, he sits down on a basket. He is not angry. He asks when. The party may also decide not to tell him, and he can see that they are deciding it.
+If the party tells him that it is thirty-one, he sits down on a basket. He is not angry. He asks when. The party may also decide not to tell him, and he can see that they are deciding it.
 
 This is also the time to ask him about Mireth, if anyone has begun to wonder what her backers have been told. Asked directly and alone, he says that there is a letter coming that he does not want to read out, and that he will. See "The letters" below.
 
@@ -223,7 +222,7 @@ It meets after dark on day 55, in the boat shed. If the column arrived on day 56
 
 Clear the middle of the room, or put a strip of paper down the middle of the table. One side is yes and the other is no.
 
-- **The players speak as their escapees,** and they vote. Everyone who came through the jungle has a vote from the first day. A speaker begins with the name that is on the roll and the year he or she came: "Marrun Dessekan, 3376."
+- **The players speak as their escapees,** and they vote. Everyone of sixteen or over who came through the jungle has a vote from the first day. Jorrun may speak and has no vote. A speaker begins with the name that is on the roll and the year he or she came: "Marrun Dessekan, 3376."
 - **The party has no vote.** Each party member may speak once in the whole evening. Say so at the start, so that the players can choose which question to spend it on.
 - **You are Korvath.** Put the question. Hear from two or three villagers, in a sentence or two each. Ask each escapee by name whether he or she wants to say anything. Then say, "Stand where you stand."
 - **They move.** When everyone has gone to a side, walk down the middle, slowly. Until you reach the end, anyone may cross. Do not look round if you hear someone cross behind you.
@@ -253,7 +252,7 @@ Then somebody at the back says, "What small camps?"
 
 **If anyone asked Korvath about it beforehand,** he answers. Mireth told Trømgar that they live in camps, because if Trømgar knew of a village it would send sergeants. She told him so six years ago. He agreed with her, and he should have said so in this shed, and he didn't.
 
-**If nobody did,** he says nothing for too long, and Wenna asks him in front of everyone, "Did you know?" He says yes. About thirty of the first households, who have followed him for twenty years, will not stand on his side tonight.
+**If nobody did,** he says nothing for too long, and Wenna asks him in front of everyone, "Did you know?" He says yes. About thirty of the people who have followed him for twenty years sit down where they are and do not vote again tonight.
 
 Some people are grateful to Mireth, and some are very angry. She has been making promises in their name to people with an army. Orsa Pennekan proposes that she come here herself and say it to their faces. There is no argument about that. Somebody has to carry the message, and they look at the party.
 
@@ -261,15 +260,15 @@ Some people are grateful to Mireth, and some are very angry. She has been making
 
 Put it in two parts. First, whether to take more people at all. If yes, whether to set a number.
 
-Lunna speaks against it and has the sums with her. Orsa speaks for it, and she says two names. Dannum says that nobody ever came through those trees who wasn't somebody's Orsa, and that the fish don't know it.
+Lunna speaks against it and has the sums with her. Orsa speaks for it, and she says two names. Dannum says that he would vote for any one of them by name, and that there are still only so many fish.
 
-**If the players change nothing,** the assembly says yes to more people and sets a number: thirty.
+**If the players change nothing,** the assembly says yes to more people and sets a number: thirty. If thirty of the first households have stopped voting, the number stands only if enough of the newcomers want it.
 
 ### Question two: What do we answer Sigvar?
 
 Orlum wants the list sent tonight, with his own name at the top. Rissa says that nobody is putting her on a sheet. Wenna says that the roll will not be copied while she is alive. Lunna wants to know about the physician.
 
-**If the players change nothing,** no list is sent. Nobody in the village thinks of a third answer: that anyone who wants to fight may go and say his or her own name, and no one else's. A player may. If someone proposes it, Korvath puts it as a question, and it is so close that the newcomers' votes decide it.
+**If the players change nothing,** no list is sent. Nobody in the village thinks of a third answer: that anyone who wants to fight may go and say his or her own name, and no one else's. A player may. If someone proposes it, Korvath puts it as a question, and it is so close that the newcomers' votes decide it. If the thirty have stopped voting, it passes.
 
 Hallum has been waiting for this since he left the pen. If nobody speaks for him, he says that he is going whatever they decide, and then he apologizes for shouting.
 
@@ -279,12 +278,12 @@ Marrun Dessekan asks to leave. Her brother is in [[3278|Yava]], on the far side 
 
 Everyone who objects is thinking of Nessum, and somebody will say his name.
 
-**If the players change nothing,** she loses by about thirty-five votes. Any one good argument is enough, if the newcomers stand with her: the sandals, a contact for the Road in Yava whom she would be going to work for, or somebody trustworthy who promises to travel with her.
+**If the players change nothing,** she loses by about thirty-five votes, or by five if the thirty have stopped voting. Any one good argument is enough, if the newcomers stand with her: the sandals, a contact for the Road in Yava whom she would be going to work for, or somebody trustworthy who promises to travel with her.
 
 ```gm
 **What moves them.** The numbers are in the table under "GM secrets".
 
-- **First households:** the sandals. Also Korvath, on the evening he changes his mind about anything. If he has been shamed over the letter, half of them stop following him.
+- **First households:** the sandals. If Korvath had to be asked about the letter in front of everyone, half of them do not vote. Count thirty instead of sixty.
 - **Kitchens:** food they can see. If people have been standing in the creek for three days, they vote to take more. A physician moves half of them on question two.
 - **Canoe crews:** the fish trap, or anyone who has been out in Sunna's new boat. Winning half of them turns "thirty" into "as many as come". They were told what the jungle does to people who shed blood in it. If a [[creature-vexlings|Vexling]] was hurt on evening 5 and nobody says so before they find out, they vote to take nobody.
 - **Arrivals:** news of the people they left. On question three, a use for a friend in Yava.
@@ -320,7 +319,7 @@ End on one of these, whichever your table has earned:
 
 On day 56 the party goes east. Haldir wants to know who left the boot-prints beside the dead Vexling. [Evening 7](/adventures/the-moon-road/the-hunters) begins there.
 
-The escapees may come or stay. Those who are leaving the village (Hallum and any other volunteers, Marrun, and Rissa if she was given leave) walk to Cold Landing with Ilva, if she has been trained. If not, Haldir takes them. He can still keep up with a few people who know the rules. Achtomo picks them up on the night of day 66, and the party finds them in his boat, or in Wasoo.
+The escapees may come or stay. Those who are leaving the village (Hallum and any other volunteers, Marrun, and Rissa if she was given leave) walk to Cold Landing with Ilva, if she has been trained and has not gone east with the party. Otherwise Haldir takes them. He can still keep up with a few people who know the rules. Achtomo picks them up on the night of day 66, and the party finds them in his boat, or in Wasoo.
 
 Hallum goes to Sigvar with the assembly's leave or without it. If it was without, he goes at night, and the peg he took out of the boat shed wall is in his pocket. Somebody has already put a new one in the hole.
 
@@ -331,7 +330,7 @@ Somebody's grandmother gives the party a parcel of dried fish.
 | Decision | What follows |
 |---|---|
 | **As many as come** | The village leg is open. If the food job is not done, the storehouse is empty thirty days after the number passes 450. Everyone knows the day |
-| **Thirty more** | The third group is let in. The sixty have to be voted on again on evening 12, when they are already at the stones |
+| **Thirty more** | The third group is let in. There are thirty-one of them. Wenna writes them all down and mentions it to nobody. When sixty more come, they have to be voted on again, on evening 12 |
 | **Nobody** | The village leg is closed. When the third group arrives they are not turned away from the food. Bettrum feeds them at the charcoal pits, a mile up the creek, and they are not on the roll. If the food job was done, the assembly meets again when the trap is full and lets them in |
 | **A list was sent** | On evening 9 Sigvar knows whom to call, and he calls them |
 | **Volunteers only** | Each volunteer is a person who gave a name. On evening 9 they can still say no |
