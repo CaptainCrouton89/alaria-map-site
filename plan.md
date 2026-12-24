@@ -1,0 +1,13 @@
+# Plan: erasnus-ubrik-joswik (9 towns)
+
+| Town | Region on the map | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|---|
+| Rusala | Ubrik | halfway between the northern and southern mine fields; neither field would let the other keep the records | problem | the survey hall holds a drawing of every shaft in Ubrik, and anyone may still come in and copy one | most clerks have fled; Strugmar offers the town wagons out in exchange for the northern drawings; Vendmar wants them kept, because they show which old tunnels lead south |
+| Mastat | Erasnus (had none) | the paved river road from Erdene ends here, near the Bestacian border | problem | the inn's best servant is a ghoul who left the forests of Bestacia | an old guest is dying upstairs, fresh death drives ghouls into a frenzy, and a ghoul hunter will follow her if she leaves town |
+| Zeynettin | Erasnus (had none) | halfway along the cart track from Edge to Bartov, half the length of the paved toll road | lasting | mending the track is forbidden, because a good free track would draw wagons off the toll road; the town lives by pulling carts out of the mud | - |
+| Luditz | Watar (had none) | harbor on the inlet, at the end of the road from Brumov | lasting | its families own sheds in the other ports, and rent must be collected in person or by a relative, everywhere on the same day | landlords want several rent days; the council families rent sheds themselves and keep the law |
+| Franlar | Erasnus (had none) | border depot for ore from Feyatrov on its way to Bestacia; the ore stopped fifteen years ago | lasting | gnome inventors rent the empty ore sheds for work that is too loud, foul or dangerous for Petra | the town wants to choose which experiments it lives beside, and the gnomes will not say what an experiment will do |
+| Tilibel | Erasnus (had none) | the only deep well on the open plain, where five cart tracks meet | short | the ox that draws the rope has worn its path so deep that only its horns show | - |
+| Gefenik | Erasnus (had none) | first town below the Abaddan mines on the road to Simonsor | short | miners at the end of a contract hand their pay to an innkeeper, who gives them a daily allowance however much they shout | - |
+| Madran | Erasnus (had none) | end of a side road; firewood for the salt pans at Tuzakli | short | the woods are cut in fifteen lots, one each winter, and people give their age by the lots | - |
+| Veleria | Joswik (had none) | lake town at the head of the river to Shardale | short | bare rock, so the gardens and the graves share the only soil, across the lake | - |
