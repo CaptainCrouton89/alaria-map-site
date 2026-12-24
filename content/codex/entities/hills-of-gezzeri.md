@@ -2,7 +2,7 @@
 id: "3832"
 name: "Hills of Gezzeri"
 entityType: wilderness
-blurb: "Mad max, water starved people living in the hills/cliffs of the desert."
+blurb: "Dry desert hills where the water-starved Gezzerin live in sealed cliff dwellings and hide from giants."
 coordinates: [99, 433]
 zoomLevel: 4
 tags: ["poi"]
@@ -17,8 +17,8 @@ review:
   action: keep
   notes: "Rewrote from 175-char stub: expanded Gezzerin water-scarcity culture and giant-avoidance survival into 3 paragraphs; all facts from authored blurb + parent body"
 ---
-The Hills of Gezzeri rise along the western reaches of the Sandreach Mountains as a series of broken cliffs and eroded canyon walls, not tall enough to trap moisture but jagged enough to hide in. The Gezzerin people have made a life here, and the word is used loosely: the Hills receive almost no rainfall, springs are contested, and the nearest open water requires a full day's march across exposed terrain.
+The Hills of Gezzeri are a stretch of broken cliffs and eroded canyon walls along the western reaches of the Sandreach Mountains. They are too low to trap moisture, so almost no rain falls here. The few springs are contested, and the nearest open water is a full day's march away across exposed ground. The people who live here, the Gezzerin, use the jagged rock to hide in.
 
-The Gezzerin answer to water scarcity is extraction — condensation traps set into north-facing rock faces, channels carved to route what little dew collects before sunrise, and a strict rationing culture that treats a wasted mouthful as a serious offense. Their dwellings are cut directly into the cliff faces, with narrow entrances that can be sealed from inside with fitted stone plugs. This serves two purposes: it keeps what little moisture they accumulate from evaporating, and it keeps giants out.
+The Gezzerin collect what water they can from the air. Condensation traps are set into the north-facing rock, and carved channels carry off the little dew that gathers before sunrise. Water is strictly rationed, and wasting a mouthful is a serious offense. The Gezzerin cut their homes directly into the cliff faces and give them narrow entrances, which can be sealed from the inside with fitted stone plugs. A sealed entrance keeps the stored water from evaporating and keeps giants out.
 
-The giant threat is not abstract. Giants range the Sandreach foothills and have learned that Gezzerin settlements sometimes cache water and dried provisions. A Gezzerin village's first line of defense is invisibility — when a giant is spotted on the ridgeline, everyone disappears into the rock and the entrance stones go in behind them. Gezzerin children learn to move to their sealed door in complete silence before they learn to read.
+Giants range the Sandreach foothills, and they have learned that Gezzerin settlements sometimes hold caches of water and dried provisions. A village's first defense is to hide. When someone spots a giant on the ridgeline, everyone goes into the rock and pulls the entrance stones in behind them. Gezzerin children learn to reach their own door in complete silence before they learn to read.
