@@ -13,7 +13,7 @@ relations:
 review:
   aiWritten: true
 ---
-Taluskylä makes anchor chain. The road from [[865|Kisko]] ends at its quay on the south shore of Rathscar Bay, and Ubrik's silver used to cross from here to [[478|Rathscar]], twenty-two miles by water. The silver has stopped. The chain-works still runs one furnace of its four, and Camaran buys everything it makes.
+Taluskylä makes anchor chain. The road from the lake east of [[865|Kisko]] ends at its quay on the south shore of Rathscar Bay, and Ubrik's silver used to cross from here to [[478|Rathscar]], twenty-two miles by water. The silver has stopped. The chain-works still runs one furnace of its four, and Camaran buys everything it makes.
 
 The town is in [[864|Ubrik]]. In 3374 SD a Camaran company of 120 soldiers landed "for its protection" and stayed, and it enforces Camaran's ban on magic here. In the spring of 3375 its clerks wrote down every dwarf attuned to earth and put them on ships, and their families went with them. About ninety houses are still empty. The people who remain sweep those doorsteps along with their own.
 
