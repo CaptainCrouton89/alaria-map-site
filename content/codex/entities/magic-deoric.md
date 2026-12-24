@@ -13,13 +13,15 @@ review:
 Deoric is the language of absolute power. A statement spoken in true Deoric can tear the world apart, given a speaker with the knowledge to compose it and the capacity to bear what wielding it costs. It is the titans' native tongue, the command-language Azus's first creations used to give reality its form. The spoken language is nearly dead now. Its written form survives in the runes of handmagic and in the forbidden rituals that the few who still know the words continue to perform.
 
 ### Handmagic
-The amount of power required to channel Deoric is immense, let alone wield it in a purposeful way. It is only through the strengthening of the astral and malstaric threads, the bindings between one's soul, spirit, and shadow, that one can hope to channel the power necessary to use Deoric.
+The amount of power required to channel Deoric is immense, let alone wield it in a purposeful way. It is only through the strengthening of the astral and malstaric threads, the bindings between one's soul, spirit, and shadow, that one can hope to channel the power necessary to use Deoric. A ritual gets its power from a sacrifice instead.
 
 Handmagic runes are tattooed on the back of one's hands using titan blood (or ground titan bone mixed into a paste). The hands serve a dual purpose: they are the extremities through which the runes are articulated, since specific hand movements activate specific runes, and their distance from the spirit's core in the chest provides the leverage needed to control the flow of cosmic power.
 
 With stronger threads, one's hands can bear more runes. However, inscribing too many runs the risk of snapping one's threads entirely, killing the owner instantly as their soul, spirit, and shadow fly apart.
 
-The threads can be worked as well as strengthened. Mending a frayed astral thread, reknitting the soul-binding through the Ethereal overlay, is what soul-healers do; severing or twisting a malstaric thread through the Nethereal overlay is what necromancers do. Both are Deoric. Azus fixed the soul-binding when he ordered death, settling how soul, spirit, and shadow hold together, and the threads answer to the command-language that authored them. Reshaping them is that language's own work, and like any Deoric working it is paid for in life.
+A soul-healer reaches through the Ethereal Plane and mends a frayed astral thread. A necromancer reaches through the Nethereal Plane and stops a dead person's shadow from leaving, so that the corpse gets up. The same command binds the corpse, so that it obeys him. Both give their commands in Deoric, because the threads that hold a soul and shadow to a living body answer to Azus's language. Both pay in life. Mending a thread takes some of the healer's own. Raising a corpse takes more than one whole life, paid once, so a necromancer needs victims even if he gives some of his own. Binding a corpse that is already walking takes much less, and he can pay for that himself.
+
+At an ordinary death the threads break, and the soul and shadow leave by the roads that Lyzaria, the first titan to die, made for them. The spirit's way to Celestia came later, with the Ezz Rift.
 
 #### Why Handmagic Strains the Threads
 The astral and malstaric threads were designed to carry essence inward: soul-energy from Aurus down through the Ethereal Plane, shadow-energy from Nydus up through the Nethereal Plane, both sustaining the spirit at their center. They are feeding tubes, not power cables.
@@ -40,9 +42,9 @@ The most dangerous thing a fluent reconstructor ever attempted was to write Deor
 
 For functional use, such as handmagic runes and ritual inscriptions, only titan blood or bone paste holds the charge. It is magically draining to write, because the text is so powerful. Writing a rune or simple command takes about an hour to complete, and causes you to lose 10 hitpoints. You regain hitpoints lost in this way at a rate of 1 hitpoint each week.
 
-Once Deoric text is read by someone other than the author, the text disintegrates into ash. For this reason, along with the reasons above, any book of Deoric text is incredibly valuable.
+Once Deoric text is read by someone other than the author, the text disintegrates into ash. For this reason, along with the reasons above, any book of Deoric text is incredibly valuable. Reading means following the text through as a command, from its first stroke to its last. A person who has already learned a stroke can recognize it on a wall or a floor without harming the text it belongs to.
 
-This self-disintegration applies to actively charged Deoric text, not to ancient titan inscriptions, which are inert historical artifacts rather than live workings.
+This happens only to a finished text that still carries its charge. Ancient titan inscriptions are inert historical artifacts, and they can be read safely. An unfinished working does not turn to ash either, because it was never a complete command. It is dangerous in another way. Anyone who speaks it aloud takes up the work where the writer stopped, and the strain falls on the reader's own threads.
 
 ### Deoric, Daemons, & Celestia
 Deoric is the titans' native tongue, the language Azus's first creations used to give form and command to reality. What mortals practice today is a reconstruction, assembled from the fragments the titans left behind.
@@ -63,7 +65,7 @@ Daemons cannot cast Deoric within Celestia, but they can reach across the bounda
 2. The daemon perceives this through the Psywinds and answers along the same current, projecting its corrections and extensions back through the Psywinds in near-real time to supply the structure a mortal hand cannot complete on its own
 3. The Deoric magic takes effect on the Material Plane, where it functions normally
 
-The Psywinds carry the prayer up and the correction back; the channel runs both ways for as long as the ritual stays live. The worshipper supplies the body, the sacrifice, and a working already underway. The daemon supplies reach and refinement: the structural depth to make a clumsy invocation precise, and the one place where the magic can actually fire. What a daemon cannot do is teach a mortal who knows nothing. Guidance reshapes a working in progress; it does not put the first grammar in a worshipper's head. That a mortal gets only from the mortal tradition: a teacher who has crossed into composing novel Deoric, or the inert texts the Vyanoweir left behind.
+The Psywinds carry the prayer to Celestia and the correction back; the channel runs both ways for as long as the ritual stays live. The worshipper supplies the body, the sacrifice, and a working already underway. The daemon supplies reach and refinement: the structural depth to make a clumsy invocation precise. What a daemon cannot do is teach a mortal who knows nothing. Guidance reshapes a working in progress; it does not put the first grammar in a worshipper's head. That a mortal gets only from the mortal tradition: a teacher who has crossed into composing novel Deoric, or the inert texts the Vyanoweir left behind.
 
 This is why daemon worship requires active followers. A daemon who loses all worshippers loses any way to act on the Material Plane through Deoric, trapped in Celestia, rich in knowledge and unable to spend it, slowly fading as their name is forgotten.
 
@@ -73,3 +75,6 @@ This is why daemon worship requires active followers. A daemon who loses all wor
 Handmagic comes in two main varieties—unique abilities, and skill buffs. Both strain the threads, though skill buffs are generally simpler and cheaper, as the enhancement is usually a less complicated rune.
 
 For players of Heart Rush, strengthening one's threads takes the form of gaining XP and spending it on handmagic talents.
+
+<!-- author-notes -->
+Changed: a text turns to ash only if it is finished, charged and read through; recognizing a known stroke is safe, and an unfinished working strains the reader instead. The adventure the-engine-in-chains needs all three.

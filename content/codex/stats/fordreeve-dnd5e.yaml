@@ -5,7 +5,7 @@ label: "The Fordreeve"
 subtitle: "Large aberration, lawful neutral"
 defense:
   ac: 18
-  acSource: "the accreted weight of the toll"
+  acSource: "natural armor"
   hp: 294
   hitDice: "28d10 + 140"
   speed: { walk: 0, fly: 40, hover: true }
@@ -26,22 +26,22 @@ traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If the Fordreeve fails a saving throw, it can choose to succeed instead."
   - name: "Toll-Ledger"
-    text: "The Fordreeve knows the name-of-record of every shade and every living thing that has ever crossed its ford. While a creature owes the crossing an unpaid toll, the Fordreeve has advantage on attack rolls against it and the creature has disadvantage on saving throws against the Fordreeve's Sweep the Shadow."
+    text: "The Fordreeve knows the everyday name of every shade and every living thing that has ever crossed its ford. These names give it no magical power over anyone. The toll for a living creature is one secret that nobody else knows, told to the river. While a creature owes the crossing an unpaid toll, the Fordreeve has advantage on attack rolls against it and the creature has disadvantage on saving throws against the Fordreeve's Sweep the Shadow."
   - name: "Bound to the Crossing"
-    text: "The Fordreeve cannot leave the banks of its Malstaric ford. It is not destroyed when reduced to 0 hit points if any name in its ledger remains unsettled — instead it re-forms over its crossing after 24 hours. Settling or striking every name in its ledger (see lore) ends it permanently."
+    text: "The Fordreeve cannot leave the banks of its Malstaric ford. If it is reduced to 0 hit points, it re-forms over its crossing after 24 hours. For the first 4 hours, a held shadow can be found in the shallows with a successful DC 18 Wisdom (Perception) check, and it returns to its owner if the owner is within 30 feet. The river then takes every shadow still held. It ends permanently if every debt it holds is paid or if the ford is destroyed."
 actions:
   - name: "Multiattack"
     text: "The Fordreeve makes two Spectral Toll attacks. It can replace one attack with a use of Levy."
   - name: "Spectral Toll"
-    text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 18 (4d6 + 4) necrotic damage plus 9 (2d8) cold damage, and the target's maximum hit points are reduced by an amount equal to the cold damage taken until it finishes a long rest."
+    text: "*Melee Spell Attack:* +12 to hit, reach 10 ft., one target. *Hit:* 21 (4d6 + 7) necrotic damage plus 9 (2d8) cold damage, and the target's maximum hit points are reduced by an amount equal to the cold damage taken until it finishes a long rest."
   - name: "Levy"
-    text: "The Fordreeve names the toll owed. One creature it can see within 60 feet must succeed on a DC 20 Charisma saving throw or be charged a toll it cannot pay: it takes 22 (4d10) psychic damage and is marked as in arrears until it pays or the Fordreeve is destroyed."
+    text: "The Fordreeve names the toll owed. One creature it can see within 60 feet that has not paid for this crossing must succeed on a DC 20 Charisma saving throw or be charged at once: it takes 22 (4d10) psychic damage and is marked as in arrears until it pays or the Fordreeve is destroyed."
   - name: "Sweep the Shadow (Recharge 5–6)"
-    text: "The Fordreeve sweeps a creature's shadow into the Malstaric current. One creature it can see within 60 feet must make a DC 20 Charisma saving throw. On a failure, the creature takes 36 (8d8) cold damage and its shadow is swept downstream and held: the creature is incapacitated and cannot leave the plane while its shadow is held. At the end of each of its turns it can repeat the save, ending the effect on a success. While a creature's shadow is held, the Fordreeve may ransom it (see lore). On a success, the creature takes half damage and is not swept."
+    text: "The Fordreeve sweeps a creature's shadow into the Malstaric current. One living creature it can see within 60 feet that still has its shadow and has not paid for this crossing must make a DC 20 Charisma saving throw. On a failure, the creature takes 36 (8d8) cold damage and its shadow is swept downstream and held: the creature is incapacitated. At the end of each of its turns it can repeat the save, and on a success its shadow returns and the effect ends. After three failed repeats, the creature is no longer incapacitated, but the Fordreeve keeps the shadow for ransom. Until it is returned, the creature casts no shadow, cannot sleep or gain any benefit from a long rest, and cannot willingly cross a river or stream. It dies after 14 days of this. It can leave the plane. If the Fordreeve lets the river take the shadow, the creature dies. The Fordreeve returns the shadow at once, and all these effects end, if a willing creature pledges that its own shadow will be held at this ford when it dies. On a success, the creature takes half damage and is not swept."
 legendaryCount: 3
 legendary:
   - name: "Read the Roll"
-    text: "The Fordreeve makes a Wisdom (Insight) check or learns the name-of-record of one creature it can see."
+    text: "The Fordreeve makes a Wisdom (Insight) check or learns the everyday name of one creature it can see."
   - name: "Levy a Toll"
     text: "The Fordreeve uses Levy."
   - name: "Sweep (Costs 2 Actions)"

@@ -21,7 +21,7 @@ languages: ["—"]
 cr: 10
 traits:
   - name: "Heir-Scent"
-    text: "The scionbane catches the living continuation of a bloodline the way a hound catches blood. Given an heirloom, a relative, or a place a line still holds, it can track the nearest inheritor of that line unerringly across any distance, ignoring cold trails, water, and crowds, until that inheritor is dead. While it can sense such an heir within 120 feet, it has advantage on attack rolls against that creature and on Wisdom (Survival) checks to follow it."
+    text: "The scionbane catches the living continuation of a bloodline the way a hound catches blood. Given an heirloom, a relative, or a place a line still holds, it can track the nearest inheritor of that line unerringly across any distance, ignoring cold trails, water, and crowds, until that inheritor is dead or has given up the inheritance. An heir who truly renounces the name, the seat, and anything else that passes with them breaks the trail at once, and the scionbane turns to the next heir. If every heir does so and the family's register is destroyed, the hunt ends. The trail returns if any of them secretly keeps a claim or a page of the register. While it can sense such an heir within 120 feet, it has advantage on attack rolls against that creature and on Wisdom (Survival) checks to follow it."
   - name: "Made for the War"
     text: "The scionbane is a weapon of flesh, not a daemon and not a beast that breeds — every one walking was forged in the God War and none has been made since. It carries no spirit that any road could carry out of the world, and magic that turns or commands undead does nothing to it."
   - name: "Reliquary Gut"

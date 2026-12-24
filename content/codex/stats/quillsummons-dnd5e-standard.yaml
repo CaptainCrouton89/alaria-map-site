@@ -2,7 +2,7 @@ id: quillsummons-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Quillsummons"
-subtitle: "Medium fiend (judicial spirit), lawful evil"
+subtitle: "Medium construct, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
@@ -18,19 +18,19 @@ conditionImmunities:
   - "charmed"
   - "frightened"
 senses: { darkvision: 60, passivePerception: 14 }
-languages: ["Deoric", "Common"]
+languages: ["understands Orc but can't speak"]
 cr: 2
 traits:
   - name: "Flyby"
     text: "The quillsummons doesn't provoke opportunity attacks when it flies out of an enemy's reach."
-  - name: "Homes on the Name"
-    text: "The quillsummons always knows the direction and distance to any creature whose true name it has been issued, so long as that creature is on the same plane — the name rides the prayer-current straight to the courier."
-  - name: "Service Is Served"
-    text: "Once the quillsummons touches a named creature with its writ (see Serve the Writ), the summons is served: the rest of the apparatus may lawfully act on that creature. Intercepting and destroying the quillsummons before it serves the writ denies the court its standing over the target."
+  - name: "Follows the Blood"
+    text: "The quillsummons always knows the direction and distance to the person whose blood is on its shackle, or to that person's body, so long as they are on the same plane. If the shackle is broken, the quillsummons is destroyed."
+  - name: "Waits for a Death"
+    text: "The quillsummons doesn't attack the person it follows. While that person is alive, it flies away from anyone who threatens it and returns within a day. It attacks other creatures only to get past them or to defend itself. If the person has been dead for an hour and hasn't been marked, the quillsummons is destroyed."
 actions:
   - name: "Multiattack"
-    text: "The quillsummons makes two Quill-Flense attacks, or one Quill-Flense attack and uses Serve the Writ."
+    text: "The quillsummons makes two Quill-Flense attacks, or one Quill-Flense attack and uses Write the Mark."
   - name: "Quill-Flense"
-    text: "*Ranged Weapon Attack:* +5 to hit, range 40/120 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage from a volley of loosed writing-quills."
-  - name: "Serve the Writ"
-    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature whose true name the quillsummons has been issued. *Hit:* 5 (1d6 + 2) force damage, and the target is Served — cited to the court so the rest of the apparatus can act on it."
+    text: "*Ranged Weapon Attack:* +5 to hit, range 40/120 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage from a volley of loosed quills."
+  - name: "Write the Mark"
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 5 (1d6 + 2) piercing damage. Alternatively, the quillsummons touches the body or the ashes of the person it follows. If that person died within the last hour, and their blood on the shackle is still holding their spirit, the spirit is sealed in the shackle, and the quillsummons is destroyed."

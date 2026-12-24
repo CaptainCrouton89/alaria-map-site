@@ -15,7 +15,7 @@ review:
 
 **Era of ascension:** Golden Age of Man (~170,000 years ago). **Cohort: dead.** **Died:** God War & Long Winter (~75,000 years ago), when sons did not outlive fathers and the patient generations his worship required went uncompleted.
 
-**Worshipped by:** The patrilineal traditions of the Golden Age, the aristocratic houses that tracked descent in registers handed father to son, and the household head-of-table cults at every level of wealth. No living culture maintains his worship. (The worships edge is authored downstream on the worshipper, not here.)
+**Worshipped by:** The patrilineal traditions of the Golden Age, the aristocratic houses that tracked descent in registers handed father to son, and the household head-of-table cults at every level of wealth. No living culture maintains his worship.
 
 Borráath was the household-line patrimony — the small god of the seat at the table that was occupied in turn. His worship was the lineage register: the marked page, the spoken name at the meal, the formal handing-on of the house's inherited objects when a father died and his eldest sat for the first time at the head. Where Romath was the office of kingship — institutional, public, scaled to nations — Borráath was the same shape one room across, in every household that kept any kind of record at all. His priesthood was a profession only in the aristocracies; among everyone else, the father was the priest.
 

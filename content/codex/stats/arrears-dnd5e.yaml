@@ -26,7 +26,7 @@ traits:
   - name: "The Rite Convened"
     text: "While the Arrears can see a creature it has marked with *Name the Debt*, any of its collectors (creatures it commands) that can see the same target have advantage on attack rolls against it."
   - name: "Cannot Take the Unconsented"
-    text: "The Arrears cannot reduce a creature to 0 hit points unless that creature has, at any point during the encounter, willingly agreed aloud to pay the debt. Against the unconsenting it can wound to 1 hit point but no lower; the rite forbids it the final taking until consent is given."
+    text: "The Arrears cannot reduce a creature to 0 hit points unless that creature has willingly agreed aloud to pay the debt at any time since the Arrears came to collect it, even days earlier. Agreeing to make the pain stop counts. Agreement forced by magic, such as *dominate person*, does not. Against the unconsenting it can wound to 1 hit point but no lower; the rite forbids it the final taking until consent is given."
   - name: "Innate Spellcasting"
     text: |
       The Arrears's innate spellcasting ability is Charisma (spell save DC 20, +12 to hit with spell attacks). It can innately cast the following spells, requiring no material components:

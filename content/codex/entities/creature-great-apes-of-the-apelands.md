@@ -37,5 +37,3 @@ Why apes of this size evolved here, whether natural adaptation, magical interven
 
 ### Anchor Tree Connection
 Anchor Trees are particularly numerous in and around the Apelands. Whether the apes and the trees share some relationship, whether the apes guard them, avoid them, or are somehow connected to the titan remains beneath, is pure speculation.
-
-See: Elder Wilds - The Apelands

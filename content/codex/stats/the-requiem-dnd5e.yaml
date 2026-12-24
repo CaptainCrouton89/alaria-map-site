@@ -2,14 +2,14 @@ id: the-requiem-dnd5e
 system: dnd5e
 variant: standard
 label: "The Requiem"
-subtitle: "Gargantuan aberration (mind), unaligned"
+subtitle: "Gargantuan aberration, unaligned"
 defense:
   ac: 18
   acSource: "the press of grief"
   hp: 275
   hitDice: "22d12 + 132"
   speed: { walk: 0, fly: 40, hover: true }
-abilities: { str: 20, dex: 8, con: 22, int: 12, wis: 18, cha: 24 }
+abilities: { str: 20, dex: 8, con: 22, int: 1, wis: 18, cha: 24 }
 saves: { con: 11, wis: 9, cha: 12 }
 skills: { perception: 9, insight: 9 }
 damageResistances:
@@ -22,15 +22,15 @@ conditionImmunities:
   - "frightened"
   - "prone"
 senses: { blindsight: 120, passivePerception: 19 }
-languages: ["all", "telepathy 120 ft."]
+languages: ["—"]
 cr: 15
 traits:
   - name: "Legendary Resistance (3/Day)"
     text: "If The Requiem fails a saving throw, it can choose to succeed instead."
   - name: "Tide of Mourning"
-    text: "A creature that starts its turn within 30 feet of The Requiem takes 22 (4d10) psychic damage and must succeed on a DC 20 Wisdom saving throw or be incapacitated until the start of its next turn, drowning in grief for people it never knew."
+    text: "A creature that starts its turn within 30 feet of The Requiem takes 22 (4d10) psychic damage and must succeed on a DC 20 Wisdom saving throw or fall prone and be incapacitated, with a speed of 0, until the start of its next turn, drowning in grief for people it never knew."
   - name: "Reforms"
-    text: "When The Requiem is reduced to 0 hit points it collapses to a silent scar in the current and reforms after 1d10 days, UNLESS, before then, a keening-font or song is raised over the scar to give the orphan grief a vessel again. Only that ends it; damage alone scatters it and buys time."
+    text: "When the Requiem is reduced to 0 hit points or destroyed outright, it breaks up. Wherever that happens, a silent patch of air is left at the place where the keenfont died, and the Requiem re-forms there after 1d10 days with all its hit points. It doesn't return if a new keenfont has been raised in the same place before then."
 actions:
   - name: "Multiattack"
     text: "The Requiem makes two Crushing Grief attacks."
@@ -49,15 +49,15 @@ legendary:
 lairIntro: "On initiative count 20 (losing initiative ties), The Requiem takes a lair action to cause one of the following effects; it can't use the same effect two rounds in a row:"
 lair:
   - name: "The Names Rise"
-    text: "The ended spirits' last names surface all at once. Each creature in the lair that can hear must succeed on a DC 18 Wisdom saving throw or take 11 (2d10) psychic damage and be deafened until initiative count 20 on the next round."
+    text: "Every name the keenfont used to repeat is shouted at once, too many to make out any of them. Each creature in the lair that can hear must succeed on a DC 18 Wisdom saving throw or take 11 (2d10) psychic damage and be deafened until initiative count 20 on the next round."
   - name: "Drowning Quiet"
     text: "Until the next lair action, no creature in the lair can be heard beyond 15 feet — speech, command, and verbal spellcasting all fail past that range."
   - name: "Pull of Sorrow"
-    text: "One creature within 60 feet must succeed on a DC 18 Strength saving throw or be pulled 30 feet toward the silent scar at the lair's heart."
+    text: "One creature within 60 feet must succeed on a DC 18 Strength saving throw or be pulled 30 feet toward the place where the keenfont died."
 regionalEffects:
   - name: "Joyless Reach"
     text: "Within 6 miles, song and laughter die in the throat, and travelers find themselves grieving strangers they never met."
   - name: "Unanswered Air"
-    text: "Within 6 miles, prayer sent up the current returns nothing — whatever was asked for never lands."
+    text: "Within 6 miles, prayers go unanswered."
   - name: "No Comfort"
-    text: "Within 1 mile, a secret grief can't be set down. Should a new keening-font be raised over the scar, these effects fade over the course of 1d10 days."
+    text: "Within 1 mile, nobody can be consoled for a loss. If a new keenfont is raised where the old one died, these effects fade over the course of 1d10 days."

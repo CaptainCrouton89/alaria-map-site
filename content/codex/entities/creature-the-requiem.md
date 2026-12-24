@@ -2,7 +2,7 @@
 id: "creature-the-requiem"
 name: "The Requiem"
 entityType: creature
-blurb: "A gargantuan mass of grief that rises where a keenfont was killed. Damage scatters it for a few days, and only raising a new font ends it."
+blurb: "What a keenfont's grief turns into when the font is destroyed. Beating it buys a few days. Only a new keenfont ends it."
 tags: ["creature", "celestia", "mind-psychic", "legendary", "brute"]
 weight: legendary
 atmosphere: cursed
@@ -10,53 +10,47 @@ role: brute
 statblocks:
   - { id: the-requiem-dnd5e, system: dnd5e, label: "Standard", cr: 15 }
 relations:
-  - { rel: cosmology, kind: inhabits, target: "plane-celestia", note: "it stands over the silent scar where a keenfont died at the Celestia seam; emergent collapse of orphan-worship, not a daemon and not prayed-to" }
+  - { rel: cosmology, kind: inhabits, target: "plane-celestia", note: "it stands at the world's edge, where Celestia begins, over the place where a keenfont died" }
 review:
   aiWritten: false
   action: keep
 ---
-The Requiem is a gargantuan mass of grief that forms when a keenfont is killed. A keenfont is a song that sustains itself where the living world meets Celestia, the plane of the spirits of the dead. Mourning and prayers that no daemon receives gather at this seam and feed the song. It holds thousands of these laments in balance, taking in new grief, shedding old, and singing the names of forgotten dead whose spirits last only as long as those names are sung. When the font dies, its grief has nowhere else to go. All of it collapses onto the spot where the font stood, then rises again at once as the Requiem.
+When a [[creature-keenfont|keenfont]] is destroyed, the pass goes silent. The people who killed it have about a minute to feel pleased. Then one of them starts to cry, and can't say why, and the air over the place where the font hung begins to fold in on itself.
+
+A keenfont is a mass of voices at the edge of the world, made from the grief of thousands of mourners. Destroying it removes the voices and leaves the grief, which comes together into a single thing as big as a barn. That is the Requiem.
 
 ### What it does
 
-Any creature that comes near the Requiem begins to grieve for strangers it never met. The sorrow has no cause the victim can name, and it is heavy enough to drive a creature to its knees and hold it there. The Requiem crushes whatever it reaches under the weight of that mourning. It also releases the lament in waves that leave its victims unable to think. It feels no hatred or cruelty toward them. It spreads because grief is all it is made of, and everything around it ends up grieving too.
+People near it are overcome with sorrow for someone they never knew. It drops them to their knees and they can't get up, and the Requiem rolls over them. It has great weight, and it crushes whatever it reaches. It isn't cruel and it has no plan. It moves toward people, and they begin to grieve, and it grows louder.
 
-The creatures that lived around the font are scattered by the time the Requiem stands. The gallhymn, small parasites that drank from the font, have nothing left to feed on. The bierdescant that hunted them flee the scar, the silent patch of the seam where the font used to be. The grey wanmatins, motes of song that thickened in the air as a warning before the font failed, are driven off or swallowed.
+For miles around, nobody can sing. Prayers from anywhere near it are never answered.
 
-The thousands of spirits whose names survived only in the song ended for good the instant the font died. Nothing can bring them back. Only the mourning for them survives, and the Requiem is made of it.
+The names the keenfont used to repeat are lost. Some may have been the true names of dead people, and a spirit in Celestia lasts only while somebody living knows its true name. Until the font died, a name could still be learned there before the last person who knew it was gone. The Requiem repeats nothing that anyone could learn from.
 
-### Whether it can be ended
+### Why it comes back
 
-Enough damage makes the Requiem come apart. It collapses back into the scar, and the pressure of its grief lifts from the area. Within days it forms again, because the grief that made it still has nowhere to go. This happens every time it is beaten in a fight.
+Enough damage will break it up. The pressure lifts and the pass goes quiet. Wherever it was beaten, all that is left is a patch of air where no sound carries, at the place where the keenfont died. Within ten days the Requiem forms there again, because the grief it is made from is still there.
 
-To end it for good, someone has to raise a new keening-font over the scar. That means gathering mourning there and singing the names of the dead until the song can sustain itself again. The Requiem's grief then drains into the new font, and it does not return. The work is slow and difficult. Anyone singing over the scar is within the Requiem's reach unless the party has scattered it and can finish before it forms again. Most parties will try to kill it first, so a GM should give them a way to learn why it keeps coming back.
+What ends it is a new keenfont in that spot, which gives the grief somewhere to settle. A keenfont can be started on purpose. It takes thirty people or more who have lost someone, mourning aloud in turns, by day and by night. They sit in a ring around the silent patch, just far enough away from it to hear each other. Nothing can be heard inside it, but the grief in what they say still drifts in. After about five days the patch begins to say their own words back to them, and it goes on when they stop. Then it is done, and the Requiem doesn't return.
+
+The mourners can't do this while the Requiem is standing. Somebody has to break it up first, and nobody can say whether it will be gone for one day or ten. The mourners have to be ready and waiting nearby when it falls. If it re-forms before they finish, they are sitting all around the place where it appears.
 
 ### Hooks
 
-*The thing that won't stay dead.* A war-band has killed the Requiem over the seam three times, and it keeps coming back. They are out of ideas and nearly out of people. The party can help them put it down a fourth time, or find out why it returns. The answer is that the war-band's own predecessors destroyed the keenfont that stood there, and the Requiem will not stop until someone builds another.
+*The fourth time.* A war-band has beaten the Requiem three times and it keeps coming back. They have nineteen fighters left out of sixty and want help killing it again. Nobody has told them what would end it, or that they already have it. The families of the forty-one dead are camped a mile down the pass, and there are enough of them to raise a new font.
 
-*The font-raiser.* Someone who understands the seam plans to raise a new keening-font over the scar and end the Requiem for good. The work will take days of gathering grief and singing names in the open, within reach of the Requiem, and they need an escort that can survive there until the song takes hold. They are also the reason the original font is gone, and they have not told the party.
+*Someone who knows how.* Sorelin Dase has gathered thirty mourners and needs guards who can break the Requiem up and then hold the pass for five days. The plan is sound. What she hasn't told anyone is that she paid for the old keenfont to be destroyed. Several of the mourners lost family when it became the Requiem, and they will learn the truth from her when it is her turn to speak.
 
 <!-- mechanics -->
-The Requiem is a legendary creature with a lair at the silent scar where its keenfont died. Its lair actions and the six-mile reach of its regional effects — song dying in the throat, prayer returning unanswered, grief that cannot be set down — are in the statblock sidecar. Note the load-bearing rule for any GM running it: reducing it to 0 hit points does not kill it. It collapses and reforms in 1d10 days unless a keening-font or song is raised over the scar before then; only that ends it, and only then do the regional effects fade over 1d10 days. A party that wins the fight has bought a week, nothing more.
+Reducing the Requiem to 0 hit points, or destroying it outright, doesn't end it. It re-forms after 1d10 days unless a new keenfont has been raised in the same place by then. The GM should roll the 1d10 in secret. If the mourners get five full days, the new font holds and the regional effects fade over the next 1d10 days. If the Requiem re-forms first, their work is lost and has to be started again.
 
 <!-- author-notes -->
-The font-raiser plans to work within reach of the Requiem. Other parties can use the interval after a fight, as the Reforms trait and the mechanics here specify. A spirit lost with the font is one whose name it alone kept, as in the keenfont’s grandmother hook.
+No spirit ends when the font dies. What is lost is the chance to learn a true name from it. A spirit ends later, if the last living person who knows its true name dies without passing it on.
 
-GM answers / mysteries:
-- The Requiem is the cluster's apex and its central cautionary payoff: it is born when a keenfont (creature-keenfont) is killed, which is why killing the font is the worst possible move. The thousands of forgotten dead the font held end permanently in the same instant — the catastrophe.
-- Resolution beat: "restore the font/song; damage only scatters-and-reforms." Distinct from all four other creatures' beats. The "residue" is its regional-effects fade (mechanics), NOT a lore "what it leaves behind" section — none is authored, per the anti-convergence rule.
+The Requiem is grief with no person in it. It is not a daemon and nobody prays to it.
 
-Canon-coherence proof:
-- Emergent collapse of orphan-worship (the cluster's orphan-pool extension, flagged in creature-keenfont). Inhabits the Celestia seam over the dead font's scar. NOT a daemon: no Deoric grammar, not prayed-to, holds no reserve, grants no miracle — substrate/knowledge/worship gates untouched. Not undead, no daemon-lineage.
-- Spirit-permanence respected: the names the font held DID end for good when it died (consistent with "forgotten = permanent end"); the Requiem carries only their unspent grief, not the spirits themselves. It resurrects nothing.
+The numbers for raising a new font, thirty people and about five days, were invented for this entry.
 
-Effulgence-chassis note (deliberate, per the locked plan): the CR15 statblock SHAPE mirrors creature-the-effulgence-dnd5e (Gargantuan aberration; ac 18; hp 275 / 22d12+132; legendary 3; cone recharge 5–6; lair + regional + fade-over-1d10-days). The FICTION is distinct: effulgence = Aurus radiant-light bleaching distinct form back to the White Sun; Requiem = psychic objectless GRIEF flooding from collapsed orphan-worship. Damage types swapped radiant→psychic, mechanism light→grief, save profile and res' adjusted to the grief fiction (psychic immunity, charmed/frightened/exhaustion/prone immunities; Wisdom-based saves and DCs). Values per the locked statblock doc, transcribed exactly.
+*The fourth time:* the war-band were hired to kill the original keenfont by a village that had lost pilgrims to it. The captain has begun to suspect that they caused this.
 
-Dedup (kept here only; the body no longer compares the Requiem with other creatures):
-- The Unsaying (CR14 void): deliberately erases true-names (void/Nilus). The Requiem is psychic grief-flood, erases nothing, not void, not a daemon, emergent not predatory.
-- graveskein (CR4 controller): unmourned dead's shed death-instants pooled as weather over a grave-field. The Requiem is collapsed orphan-WORSHIP, devotion inverted, born of a font's destruction, a legendary apex with a lair.
-
-Edge decision: ONE outward edge, one direction — cosmology/inhabits → plane-celestia (verified present in compiled.json). It stands over the scar at the Celestia seam; inhabits a plane is the truthful type. Reverse not authored.
-
-5-way cross-link (all in prose): born when the keenfont dies; the end-state of the gallhymn winning (the font drained to failure); the bierdescant flees it / its absence precedes the collapse; the wanmatins are the omen that precedes it. Quest-givers unnamed; no scholar attribution.
+*Someone who knows how:* her brother sat down beside the font and starved. She wanted it dead and was told it was only a monster. She means to confess during the mourning because she thinks it will count for more. She is wrong about that, and if the mourners walk out on the third day the font fails.

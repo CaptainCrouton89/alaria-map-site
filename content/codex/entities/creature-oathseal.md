@@ -2,12 +2,12 @@
 id: "creature-oathseal"
 name: "Oathseal"
 entityType: creature
-blurb: "A captive spirit remade as an overseer in En'tashri's court of the dead. It writes the court's sentence into a condemned spirit's true name and chains that spirit into the slaver-god's column."
-tags: ["creature", "celestia", "spirit", "true-name", "controller"]
+blurb: "The spirit of a dead captive, held in an iron shackle and forced to guard its chain. Enti priests seal dying captives into it."
+tags: ["creature", "celestia", "spirit", "controller"]
 weight: major
 atmosphere: cursed
 relations:
-  - { rel: origin, kind: createdBy, target: "daemon-entashri", note: "the manifest binding-word of En'tashri's spirit-side column; the daemon made the first seal-bearer from a captive it had already taken, to keep its columns unbroken among the dead" }
+  - { rel: origin, kind: createdBy, target: "daemon-entashri", note: "his Enti priests seal dying captives in his name, and the belief of his worshippers gives the chain its reflection in Celestia" }
 role: controller
 statblocks:
   - { id: oathseal-dnd5e-standard, system: dnd5e, label: "Standard", cr: 9 }
@@ -15,57 +15,69 @@ review:
   aiWritten: false
   action: keep
 ---
-An Oathseal is a dead captive whom En'tashri's court in Celestia has made into an overseer. It carries the slaver-god's binding-word, and its one task is to seal condemned spirits into his column and make certain no link breaks. A Quillsummons serves the spirit with a writ, a swarm of Chaffdockets marks the charge, and the court crier, a hollowdecree, reads the verdict. Then the Oathseal presses the finished sentence into the spirit's true name, and the spirit joins the chain of captives. The court's bailiffs, the stillgavels, drive the column across Celestia without end.
+On the coast road into Atyeska, a woman in a line of chained captives sits down in the snow and cannot get up. The Enti raiders who took her stop the line and send for their priest. He paints a mark on her forehead and reads a sentence aloud over her. As she stops breathing, he clamps a small iron seal onto her shackle and scratches one last stroke into it.
 
-### A slave made an overseer
+The raiders leave her body by the road and take the shackle home. As far as they are concerned, she is still in the line.
 
-Every Oathseal began as a living captive. The Enti orcs took it in a raid, walked it home in a column, and dedicated it by name to En'tashri so the daemon would count the chain unbroken. An unclaimed spirit passes freely into Celestia when its body dies. The Enti still held this captive's name, so the court claimed the spirit for the column as soon as it reached Celestia.
+### Why they do it
 
-The spirits who endure that column longest eventually stop straining against the chain and start helping to keep it. The court lifts them out of the line, gives them the binding-word, and makes them press it on the next spirit. An Oathseal remembers being a link, which is why it is good at the work. It knows every way a spirit tries to slip the seal because it tried all of them itself, and failed.
+The Enti are orcs who live by raiding for slaves, and they dedicate every column of captives to a daemon called En'tashri. A column that arrives with nobody lost is a prayer to him. If one captive escapes or dies on the way, there is an empty shackle in the line, and the prayer fails unless a priest can fill it.
 
-### What the seal does
+The seal is how he fills it. The sentence is in Deoric, a language of commands that the world itself obeys, and it orders the shackle to keep hold of her spirit, the part of her that thinks and chooses. Other people's spirits go to Celestia, the plane where the dead live on. Hers stays in the iron.
 
-The Oathseal works on the true name because that is the one part of a Celestia spirit that other powers can take hold of. It brands the sentence into the name, which stays intact and belongs to the captive. The Oathseal stores no names itself. From then on the condemned cannot be spoken of, prayed to, or remembered as themselves, only as the thing the court found them to be. A sealed spirit stays where the Oathseal sets it and goes where the column is driven. Neither the captive nor anyone speaking for it can talk it free. The authority that issued the sentence no longer attends the court.
+A Deoric command takes about an hour to write, which is too long when somebody is dying in the snow. So the priest writes his seals at home and leaves the last stroke out of each. An unfinished seal does nothing and has cost him nothing but ink. He uses a paste made from the blood or bone of dead titans, the only thing that can hold a Deoric command, and a clan may trade half the takings of a raid for a small pot of it. Deoric writing turns to ash if anyone but its writer reads it, so once the last stroke is made he folds a cap of lead over the seal.
 
-The rites that settle the dead have no effect on an Oathseal. It died once, as a captive, and has not risen since. What remains of that captive is now a body for the binding-word, so laying it to rest does nothing and neither does turning it. A priest who takes it for undead and relies on the usual cures ends up sealed beside the spirit they came to free.
+Deoric is paid for in life, and the payment is taken on the road, as he reads the sentence. The priest cannot kill another captive to pay for the sealing, because that would break the column too. He pays with years of his own, and Enti priests look old at forty.
 
-### What happens when one is destroyed
+### The chain
 
-Destroying an Oathseal releases the captive who became the overseer from the binding-word. That spirit can at last be forgotten and end. This is the only rest anyone in the column gets.
+When a band gets home, the sealed shackle is added to a long chain that the clan keeps. Each link holds one captive who died on a march, or who escaped from one and was claimed later. They can't see the hall where the chain hangs. All they know is the road, the snow, and the back of the person in front, and they never arrive.
 
-The rest of the column stays chained. The sentences are written into the names of the condemned and logged in a court that no fire reaches, so they outlast the Oathseal that set them. The court raises another keeper from the line, and it presses the same seals again. A party that kills an Oathseal to liberate the column will find the chain intact the next morning with a new overseer at its head. Just an hour earlier, that overseer was one of the slaves they came to save.
+The Enti put a captive at the head of every living column to set the pace. She can feel it through the chain when someone behind her slips a shackle, and if she doesn't call out, the whole line goes without food. The dead have a leader too. She is whichever captive on the chain has been held the longest, and the Enti call her the Oathseal, after the seals their priests use.
 
-A sentence is lifted only when the case behind it is quashed. Someone has to find a flaw in a proceeding that is centuries old and have the court's bench honor it. The bench is empty, with no judge left to hear the argument, so anyone who finds a flaw must also find a way to make the bench convene.
+Celestia takes its shape from what the living believe, and the Enti believe that their dead captives are still walking. So a traveler in Celestia can see each clan's column on a reflection of the Atyeskan coast, with a tall woman or man at its head. It is only a reflection. Nobody can be freed there, because the captives are in the iron.
+
+An ordinary spirit in Celestia lasts for as long as somebody living remembers its true name, a secret name that few people ever learn. The spirits in the chain last for as long as their shackles do, whether or not anyone remembers them.
+
+### Stopping a sealing
+
+A sealing is easy to spoil for anyone who knows how it works.
+
+The sentence is passed on "the one who bears this mark". The mark is only soot and fat. If a fellow captive wipes it off with a sleeve before the priest finishes, the sentence has nobody to fall on.
+
+The sentence takes about a minute to read, and it has to be read without a break. If the priest is silenced or knocked down, or stops to cough, he must begin again, and the captive may die before he finishes.
+
+The last weakness is in the words. A sentence with no end would cost more life than any priest has, so every sentence says when it will be over, and the priest picks something he believes will never happen. The words bind the Enti as strictly as the captive. If the thing does happen, the shackle opens and the captive is free.
+
+### Breaking the chain
+
+Break a link, or the seal on it, and its captive is free for good. If somebody living knows her true name, she goes on to Celestia as any other spirit does. If nobody does, she ends. Few people ever tell anyone their true name, so for most of the captives freedom is the end, and those who break a chain should know that before they start.
+
+The Oathseal comes when the chain is threatened. Her spirit rises out of her shackle, half again as tall as she was in life, with the chain running out of her own hands. She has no body, only the shape the seal gives her, and she can't go far from the iron. She fights to defend the chain whether she wants to or not.
+
+There are two ways to stop her. If she is struck down, she sinks back into her shackle and can't rise again until the clan seals another captive. If somebody opens or breaks her own link, or destroys the seal on it, she is free and gone in the middle of the fight.
+
+Neither one frees the others. The next time a captive is sealed, whoever has then been held the longest becomes the Oathseal. For as long as one link is left, the clan can have another.
 
 ### Hooks
 
-*The overseer who remembers.* A spirit-speaker working the thin country has made contact with an Oathseal that still answers to the name it carried as a captive. That name belongs to a living family who have spent four generations trying to recover their stolen ancestor. The Oathseal has no power to release the column, and ordering it to is useless. It does know the exact procedural defect in its own original sentence, a flaw that could overturn every sentence in the column if anyone could get the court to hear the case. In exchange for that proof, it wants someone to destroy it. It cannot ask for this outright.
+*The great-grandmother.* The chain in Chiyaqax was begun ninety years ago, after the minotaurs of Danak broke the old one. Its Oathseal was the first captive sealed into it, a woman from a fishing village. Her family has handed down her true name for four generations, so that she will still have a place in Celestia when somebody frees her. They hire the party to break her link. When the Oathseal rises to defend it, she begs them, while she is trying to kill them, to find her family first and make them forget her name. She has walked for ninety years and wants to end.
 
-*The unbroken inheritance.* An Enti war-band has begun dedicating its living columns to En'tashri by the true names of captives long dead. The band's reckoners keep those names in a knotted record older than the band itself. If the record is cut, the spirit-column loses its claim on every name in it, and a generation of the chained could come unbound at once. The record is the most sacred thing the Enti own, and they will answer its theft by coming to take the thieves in a column of their own.
+*Until Snow Creek runs dry.* For two generations the priests of Anulgix have sealed their captives with those words, and thirty-one shackles now hang on that chain. An engineer who escaped from Anulgix has worked out that the creek could be dammed for a single day in late winter, when it is lowest. The Enti settlements downstream drink from it, and they will notice within the hour.
 
-*The bench that will not sit.* Somewhere in Celestia is the seat the Oathseal's authority flows from, empty since the daemon stopped attending its own court. A coalition of the column's victims believes a sentence can be lawfully overturned if the bench can be forced to convene for even an instant. With them is one heretic Enti who calls the taking a cruelty and has been hunted by his own kin for saying so. They need someone to carry the appeal in and to be standing there when a court built never to acquit is asked, for the first time in an age, to rule.
+*Nine links.* On one march last winter, a priest sealed nine captives. He is thirty-four and looks seventy. He ran away before the band got home, so the nine shackles were never added to the clan's chain, and he has them with him. Until they are, the clan's prayer isn't finished. He wants to open them, but not until he knows what will happen to each captive, so he needs somebody to visit nine families and ask whether anyone knows a true name. Some of the families will want him dead. His clan is a few days behind him.
 
 <!-- author-notes -->
-The captive enters Celestia under the Enti claim, as in the account of the living column dedicated to En'tashri. The bailiff takes custody after sealing (creature-stillgavel). The absent authority leaves the means of convening the court unresolved; the original did not settle who could reverse a verdict.
+The spirits are held in the shackles, in the living world. The column in Celestia is a reflection of what the Enti believe, as with the Sanctdoom, and nobody comes back from Celestia here. The Oathseal cannot seal anyone. That takes a living priest, the ink, the mark and the sentence.
 
-GM answers (mysteries-must-have-answers):
+Anyone but the priest who wrote it can also destroy a seal by prying off the lead cap and reading it, if they can read Deoric. That frees the captive as breaking it does.
 
-WHAT IT IS — the verdict-BINDER of Wave 8 Batch B (judicial Celestia / "machinery of permanent verdict"), role controller, CR 9, the true-name-spirit slot (the wave plan budgets true-name-spirit sparingly; this is the one in Batch B). The unifying batch conceit: an apparatus with the full FORM of a court (summons, docket, decree, seal, gavel) whose SUBSTANCE is En'tashri's "unbroken column" — it convicts everything it tries and sentences the spirit to be chained into an eternal driven column. Procedurally perfect, substantively slavery. The Oathseal is the piece that presses the sentence into the condemned's true name and makes the link.
+The unfinished seals hold no charge. The life is paid when the sentence is read, once for each captive, which is why nine sealings on one march aged a priest so badly. Paying in advance works only for souljacks. The Deoric entry gives a price of 10 hit points for writing a command. A priest pays in years instead, so he loses no hit points (ours).
 
-CANON ANCHOR (En'tashri / daemon-entashri.md, verified id) — En'tashri is a current-cohort Enti-orc slaver-patron; domains slave-chain / conquest-as-virtue / the unbroken column; his prayer is a captive-column "that arrives unbroken — no captive lost." I extended ONE canon fact coherently: the Enti dedicate captives to him by name, and the names they still hold do not release the captive's spirit freely to Celestia at death — En'tashri's apparatus claims those named spirits into a spirit-side column (slavery that does not end at death). This is BOUNDED: it claims only spirits whose names the Enti cult still holds/dedicates, NOT all Celestia spirits (which persist freely while remembered, per world-systems-invariants Death row). createdBy = MAKER (the daemon made the first seal-bearer), NOT the deferred daemon-lineage mechanic (no parent-daemon teaching child-daemon). The lore-complication (set-a-rule-then-invert): the column builds its keepers from its own kept; the heretic Enti who calls the taking cruelty mirrors En'tashri's canon ("anyone who calls it cruelty is a person who has never had to feed a tribe through a thin year").
+No true name is used. The Enti could not learn hundreds of them, so the sentence is passed on whoever bears the mark. That is part of why it costs a priest years.
 
-CANON SAFETY — Deoric: the apparatus EXECUTES En'tashri's fixed binding-word (template-level Deoric, below the grammar gate); it does not compose novel commands, so it does not violate the knowledge-gate invariant (mortals/sub-daemon things cannot hold generative Deoric grammar; daemons alone do in Celestia). The Oathseal is NOT a daemon (no substrate/knowledge/worship ascension claim) — it is the daemon's made instrument. True-name death-strand consumed verbatim: a spirit persists only while its true name is held in a living mind; the Enti's living reckoners ARE that living mind, which is how the column keeps its links from ending. No claim about soul/shadow strands. No new daemon, no new geography (Celestia named via the plane; the "bench/seat" is prose-only).
+The shackle holds the spirit, so being forgotten does not end it. When the shackle opens, the ordinary rule applies.
 
-DEDUP / WHAT IT IS NOT (the load-bearing checks — there is a name-strand cluster this must not collide with):
-- creature-the-unsaying (W7, Celestia, CR14): ENDS spirits by erasing the name from living memory (void appetite). The Oathseal is its functional OPPOSITE — it never ends or erases; it KEEPS the name bound and legible forever. The comparison is kept here (the eater grants an ending; the seal denies it).
-- creature-graywrit (Zylogmus/W9): files + HOLDS the names of the grid-dead in an inert archive ("a jailer, not a devourer"; custody/limbo). The Oathseal is ACTIVE — it does not shelve names; it writes a sentence onto the name and DRIVES the spirit in a column (compelled march, not inert custody). Kept Graywrit out of the body to avoid pulling the W9 registry register in; the distinction is here in notes. NOT in the Zylogmus archive register; this is judicial/sentence register.
-- creature-wryledger (mis-files one name into wrongness) / creature-drovenomen (census-puppets the filed): the Oathseal neither corrupts a name's spelling nor puppets a census; it binds a SENTENCE for a specific condemnation.
-- Distinct from element-bound haunts (galebound/cinderbound): not a strand-displacement remnant; a made instrument of a living daemon.
+This entry absorbed three smaller creatures of the same court. The mark that can be washed off, the reading that must not be broken, and the wording that binds both sides came from them.
 
-BANNED-BEAT (Batch B tally — this entry must NOT land on a banned beat): resolution is "quash-the-case / destroying-it-does-not-free-the-bound" — explicitly NOT futile-kill-clears-a-season (that beat is B2 Chaffdocket only), NOT disgorge-on-death (killing it releases ONLY the worn-out keeper, by design, not the held column — deliberately avoids the disgorge beat), NOT a rescue-clock (that is B5 Quillsummons), NOT corpse-seeds-next. The one residue-like passage ("What ending one does") is framed as what destruction does/does-not UNDO, not a generic carcass — it earns its place because it is findable, mechanically distinct, and a live lever (the procedural-defect trade in hook 1). The "not undead" disclaimer appears ONCE, mid-body, varied wording ("answers to none of the rites that settle the dead"), never the opener.
-
-EDGE (one only, one direction; reverse computes): origin/createdBy → daemon-entashri. Verified present in compiled.json (name "En'tashri"). Reverse NOT authored on the daemon. Prose names En'tashri, the Enti, Celestia, the column, the prayer-current for readability/auto-link; no second edge.
-
-CROSS-LINKS (Batch B process-web, named in prose): "the summons finds you" (Quillsummons), "the swarm tallies you" (Chaffdocket), "the crier reads the verdict" (Hollowdecree), the column is driven/kept by the bailiff (Stillgavel). The Oathseal seals; the others serve/mark/pronounce/enforce around it.
-
-NAMING — "Oathseal" (modifier Oath + head -seal): a seal binds and closes a document; the binder seals the sentence onto the name; "oath" ties to En'tashri's binding-word domain. Head -seal: 0 prior creature `^name:` uses (the 75 grep hits were substring noise). Coined name grep-0. Claimed in naming-head-ledger under Wave 8 → Batch B. STATBLOCK: CR 9 controller, PB +4; bespoke (binder/compeller chassis); spell save DC 17 = 8+4+CHA5, spell attack +9 = 4+5; HP 142 ≈ 15d10+60 (CON 18, F=4·15=60); all saves/skills/passive computed by hand; validated to 0 statlint warnings.
+The Oathseal is not undead. Turning does nothing to her.

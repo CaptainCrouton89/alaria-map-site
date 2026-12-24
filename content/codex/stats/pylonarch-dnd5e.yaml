@@ -24,13 +24,13 @@ conditionImmunities:
   - "petrified"
   - "poisoned"
 senses: { darkvision: 120, passivePerception: 16 }
-languages: ["understands the command-cant of the Shtaneres makers but can't speak"]
+languages: ["the command-cant of the Shtaneres makers"]
 cr: 11
 traits:
   - name: "Immutable Form"
     text: "The Pylonarch is immune to any spell or effect that would alter its form."
   - name: "Banked Leyline"
-    text: "The Pylonarch runs on the leaking fire-and-air junction it is socketed to. While within 120 feet of an active leyline tap it regains the use of Leyline Discharge on a roll of 4–6 instead of 5–6, and at the start of each of its turns it gains 10 temporary hit points. Sever or stabilize the junction and it loses this trait."
+    text: "The Pylonarch runs on the leaking fire-and-air junction it is socketed to. While within 120 feet of an active leyline tap it regains the use of Leyline Discharge on a roll of 4–6 instead of 5–6, and at the start of each of its turns it gains 10 temporary hit points. If the junction is severed or stabilized, the Pylonarch loses this trait, can't use Leyline Discharge, and shuts down for good 1 minute later."
   - name: "Protocol-Bound"
     text: "The Pylonarch will not voluntarily move more than 60 feet from the gate-ground it wards. A creature that presents valid clearance — the Shtaneres admission-cant, a maker's sigil, or a recognized standing of the junction — registers as cleared; the Pylonarch takes no hostile action against it and lets it pass, and a cleared creature can issue it a single simple instruction it will obey if doing so does not contradict the protocol."
 actions:
