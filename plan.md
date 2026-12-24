@@ -1,0 +1,12 @@
+- dismar-deep (60): too deep to anchor off the Crystal Coast; becalmed ships row clear
+- ocean-of-elorina (110): coastal sea lane from Lenora to Hassera, no port south of it; grain ships in autumn
+- melyen-river (75): crosses Tundra Oblivio; summer breakup shoves ice onto the banks in walls
+- srendar-mountains, painted Serendar (50): southern end buried by ice to the ridges
+- very-tivoleya, painted Ver Tivoleya (55): formed by the Thillesari and Wamnor streams; trail to Laeroth Esori fords it
+- kilgre-venora (90): starts where Ver Miri and Ver Venori meet; fallen trees may not be cleared, so freight goes by wagon
+- ver-suterela (50): brown water; Hassera's fishermen soak nets in it
+- ver-ta-eres (85): rises in the closed lands; E'lethelas uses wells
+- inglingi-eror, Eglingi Eror (50): the witches' children trade cheese on the trail
+- peleletra-hills (50): walkers going around Fylvrae Sylvrym keep to the ridge
+- porcuni (50): building timber for Ishl Anore, outside the fae treaty
+- emkoa-greranu (55): E'lethelas hunts deer here
