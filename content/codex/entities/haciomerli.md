@@ -10,7 +10,7 @@ relations:
 review:
   aiWritten: true
 ---
-Haciomerli makes goat cheese in the hills at the southern edge of Griselia, where the road from Mejingfjord ends and foot tracks go on to Safov and Pekesi. The cheese travels in brine. Full-sized barrels are too heavy to carry over the tracks, so the town made its own tubs, and half the cheese spoiled in them. In spring a dwarblin cooper named Brumdak moved up from Safov and set up shop. Nothing has leaked since.
+Haciomerli makes goat cheese in the hills at the southern edge of Griselia, where the road from Mejingfjord ends and foot tracks go on to Šafov and Pekesi. The cheese travels in brine. Full-sized barrels are too heavy to carry over the tracks, so the town made its own tubs, and half the cheese spoiled in them. In spring a dwarblin cooper named Brumdak moved up from Šafov and set up shop. Nothing has leaked since.
 
 His workshop is two hundred paces from the brood-hall, where the town's children are born and raised. Every goblin knows that the dwarblin used to be dwarves, and that they were changed while living beside a goblin brood in Watar. Vezrak, the steward of the hall, believes that they stole something from that brood and that Brumdak will do the same here. Her nephews burned down his timber shed last week. She wants him gone within five days, before the next children are born.
 
