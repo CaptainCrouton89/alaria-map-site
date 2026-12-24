@@ -59,7 +59,7 @@ Khalira is passionate even by Neferati standards—fierce, impatient, and absolu
 
 **Appearance**: Striking rather than beautiful. Bright red skin that seems to genuinely flicker with inner fire. Sharp features, short-cropped hair, and eyes that blaze with intensity. She carries herself like a weapon waiting to be used.
 
-**Philosophy**: The Neferati created Tarkhon. The humans stole it. Every day the Evertorch burns in Tarkhetan is an insult to Neferati honor. Accommodation is surrender. Patience is cowardice. The fire kingdoms have the power to take back what's theirs. They lack only the will.
+**Philosophy**: The Neferati created Tarkhon. The humans stole it. Every day Tarkhetan keeps the Evertorch is an insult to Neferati honor. Accommodation is surrender. Patience is cowardice. The fire kingdoms have the power to take back what's theirs. They lack only the will.
 
 **Role in the Council**: The voice of confrontation. Khalira pushes for action: demanding the Evertorch's return, threatening withdrawal from Tarkhon, proposing alliances with Tarkhon's enemies. The other monarchs have spent considerable effort restraining her.
 
@@ -110,4 +110,5 @@ Unlike the other kingdoms, Wadiyah's military isn't defensive. It's built to att
 **With Tarkhon**: Khalira has cut back direct contact with Tarkhetan. Wadiyah still pays tribute and deals with the empire through the Council of Four Flames, but it keeps no merchants in the capital's markets and no representative at court.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - The eastern side is mountains on the map (the Kana Jakel range), not coast.

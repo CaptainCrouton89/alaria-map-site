@@ -32,7 +32,7 @@ Each kingdom is built around an Eternal Flame, a fire that has burned since the 
 - **The Flame of Gissemari**: Burns in a great forge where master craftsmen create works of legendary beauty.
 - **The Flame of Wadiyah**: Burns in a pit so deep that none have seen its bottom. The oldest priests say it connects to the world's molten heart.
 
-The Evertorch in Tarkhetan was kindled from the Flame of Yaif, carried north when the empire was founded. The flame was lent to the new city, not surrendered to it, and the bloc's claim on the Evertorch rests on that loan rather than on sentiment. See The Carried Fire.
+The Evertorch, in the imperial cathedral beyond Kisne, was kindled from the Flame of Yaif, carried north when the empire was founded. The flame was lent to the new city, not surrendered to it, and the bloc's claim on the Evertorch rests on that loan rather than on sentiment. See The Carried Fire.
 
 ### The Neferati People
 The first Neferati were born where the flood of Ezz stirred the elemental fire. Their distinctive red skin seems to flicker with inner fire in certain lights. Curling ram horns crown their heads, their eyes are dark as coals, and their hair is black as charcoal.
@@ -55,7 +55,7 @@ Current monarchs:
 ### The Founding Legacy
 Six centuries ago Neferati from Yaif founded Tarkhon on the strait and carried fire north to light the Evertorch. For nearly three centuries fire-blooded emperors held the throne, and much of what still governs the empire was written in Neferati hands. That founding is told in the Neferati Founding and the loan of the flame in The Carried Fire; what matters to the bloc is that the fire was lent on recorded terms and never returned.
 
-Then the bloodline thinned. Generations of marriage to local humans faded the fire from the imperial line until the emperors were Neferati in little more than name. At the Severance the throne passed to a fully human heir, the Neferati who resisted were outmaneuvered, and the pure-blooded withdrew south to the Kingdoms of Fire. The Evertorch stayed in Tarkhetan. The Kingdoms have called themselves founders in exile ever since.
+Then the bloodline thinned. Generations of marriage to local humans faded the fire from the imperial line until the emperors were Neferati in little more than name. At the Severance the throne passed to a fully human heir, the Neferati who resisted were outmaneuvered, and the pure-blooded withdrew south to the Kingdoms of Fire. Tarkhetan kept the Evertorch. The Kingdoms have called themselves founders in exile ever since.
 
 ### Why They Stay
 The Kingdoms of Fire could leave Tarkhon. They have the military strength to resist reconquest. Four kingdoms of firemages in defensible terrain would be nearly impossible to subdue. So why do they remain?
@@ -82,7 +82,7 @@ Several scenarios could push the Kingdoms of Fire out of Tarkhon:
 ### Relations with Tarkhon
 The relationship is stable but not warm. The Kingdoms of Fire pay their tribute, maintain trade agreements, and participate in imperial councils. In return, they receive preferential trade terms and effective autonomy.
 
-But there's always an edge. The Neferati ambassadors in Tarkhetan are too numerous, too well-informed, too interested in the Evertorch's flame. High Priestess Salenne has noticed them studying the torch, measuring its light, taking notes.
+But there's always an edge. The Neferati ambassadors in Tarkhetan are too numerous, too well-informed, too interested in the Evertorch's flame. High Priestess Salenne has noticed them at the cathedral beyond Kisne, studying the torch, measuring its light, taking notes.
 
 King Selron II knows the Kingdoms of Fire are dangerous. He treats them carefully, grants them respect, and never pushes too hard. His greatest fear is that they'll remember their claim, and act on it.
 
@@ -110,4 +110,5 @@ And if one kingdom breaks from the bloc, either toward accommodation or toward c
 Something is going to change. The only questions are when, and how much fire will be involved.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - Yaif and Kabir had their directions swapped. On the painted map Yaif is easternmost and Kabir northwestern, facing the Sea of Merchants.

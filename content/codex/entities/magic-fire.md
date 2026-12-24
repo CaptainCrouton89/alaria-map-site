@@ -2,7 +2,7 @@
 id: "magic-fire"
 name: "Fire"
 entityType: magic
-blurb: "The Kethic element of flame and heat, channeled through the Yolus leyline, whose surfacing beneath Tarkhetan feeds the Evertorch and the Firemage Corps."
+blurb: "The Kethic element of flame and heat, channeled through the Yolus leyline, which feeds the Firemage Corps at Tarkhetan and the Evertorch beyond Kisne."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/magic-fire/banner.webp
 tags: ["magic", "elemental"]
 sources:
@@ -22,4 +22,7 @@ Fire is the Kethic element of heat and burning: the struck flame, the banked coa
 
 Fire answers faintly almost anywhere, since the elemental stack presses against the whole world at once. Where a fire leyline runs close under the surface, though, the element bleeds through, and Kethic worked on that seam outperforms the same work done anywhere else. That same closeness can turn ruinous: the worst recorded rupture of the Yolus leyline was the World Fire, around 10 BSD, when the seam tore open under a single overreaching shaper and fire bled into the world faster than anyone could call it back. A smaller version of the same failure stands open now. The branch of the Yolus that surfaces beneath the Fleimrut Mountains tore in 2500 SD and never closed, the Fleimrut Awakening, and fire elementals still climb out of that breach into the range. The fault is local to the Fleimrut branch; the seam runs true everywhere else it surfaces. The Yolus leyline runs under the Needle and the hills of the Old City on its north shore. The empire's Firemage Corps is built on that single fact. It is an order of fire-shapers whose work draws on the seam under their boots, which is also why the Corps cannot pack up and carry its edge to another city.
 
-The same seam surfaces in the cathedral at the city's heart, where the Evertorch has burned without fuel since the Neferati founders kindled it six centuries ago from the sacred fire of Yaif. Whether the flame is no more than a leyline burn, as the empire's geologists hold, or whether something was given to light it and still pays to keep it lit, is a question the cathedral declines to settle. The heritage is not in question. The Kingdoms of Fire have not forgotten whose hands lit it, and fire-Kethic in the south still carries the character of Yaif's flame, plain to any Neferati priest who stands before it.
+The same seam surfaces again in the imperial cathedral beyond Kisne, about thirty miles northeast of Tarkhetan, where the Evertorch has burned without fuel since the Neferati founders kindled it six centuries ago from the sacred fire of Yaif. Whether the flame is no more than a leyline burn, as the empire's geologists hold, or whether something was given to light it and still pays to keep it lit, is a question the cathedral declines to settle. The heritage is not in question. The Kingdoms of Fire have not forgotten whose hands lit it, and fire-Kethic in the south still carries the character of Yaif's flame, plain to any Neferati priest who stands before it.
+
+<!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.

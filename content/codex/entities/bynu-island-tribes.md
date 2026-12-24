@@ -104,11 +104,11 @@ Most do not return, and the few who do rarely try again.
 
 Possible answers: what causes the twilight?
 
-The Dark leyline causes it. The painted map runs a black line through the middle of the archipelago, the same line color that crosses Shadowkeep, where a dark-shaper tore the seam and left a shadow the noon sun does not lift. Something tore the seam here too, and dark from Vulus has been seeping into the air and the sea since. A strong enough dark-shaper might close the tear, and the Xicrein would kill to prevent it.
+The Dark leyline causes it. The painted map runs a black line through the middle of the archipelago, the same line color that crosses Shadowkeep, where a dark-shaper tore the seam and left a shadow the noon sun does not lift. Something tore the seam here too, and dark from Vulus has been seeping into the air and the sea since. That dims the day. The light at night comes from the black palms, whose leaves store what daylight reaches them and shine faintly on their upper side after sunset. The cliffs and the canopy hide them from the water, so a crew sees only the glow along the horizon. A strong enough dark-shaper might close the tear, and the Xicrein would kill to prevent it.
 
 The Xicrein made it. The first Nightsingers sang the dusk into place to hide the tribes from an enemy, and their descendants renew it every night. Ships that hear the singing have come too close to the work. If the Nightsinger tribe were lost to a feud, the islands would have daylight within a month.
 
-Something under the Deeproot Forests drinks light. It lies in a flooded cave below the central island and grows a little each century, and the edge of the twilight moves outward as it does. The Stonetongue keep the measurements and have told the other tribes that the Drachma trading camp will be inside the dusk within a generation.
+Something under the Deeproot Forests drinks light. By day it takes most of the sun. At night it gives a little back through a shaft that opens above the treetops, enough to keep the islands in dusk. It lies in a flooded cave below the central island and grows a little each century, and the edge of the twilight moves outward as it does. The Stonetongue keep the measurements and have told the other tribes that the Drachma trading camp will be inside the dusk within a generation.
 
 Possible answers: do the Xicrein have an arrangement with Qorgath?
 

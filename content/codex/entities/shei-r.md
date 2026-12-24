@@ -38,7 +38,7 @@ Most of the other islands are the remains of volcanoes, steep-sided with narrow 
 
 ### Phyndarr Sound
 
-Phyndarr Sound lies about 335 miles north of Sheîr in a straight line. Ships on the Merchant's Run sail farther because they go by way of Knova. The Sound is wide enough for easy sailing and sheltered from the worst storms, so ships traveling between Tarkhon and the Iron Sea use it as a major trade route. Sheîr has no territory there beyond the Watchfires, a line of signal towers on islets off the eastern shore. From the towers it collects tolls from foreign ships and hires out pilots. South of the Sound, Sheîr sometimes raids ships whose captains have slighted the kingdom.
+Phyndarr Sound lies about 335 miles north of Sheîr in a straight line. Ships on the Merchant's Run sail farther because they go by way of Knova. The Sound is wide enough for easy sailing and sheltered from the worst storms, so ships traveling between Tarkhon and the Iron Sea use it as a major trade route. Sheîr has no territory there beyond the Watchfires, a line of signal towers on islets off the eastern shore. From the towers it hires out pilots and collects its toll from foreign ships that have not yet paid it. Sheîr charges once per voyage. A captain who paid in the eastern islands shows the receipt at the Watchfires, and one who paid at the Watchfires shows it in the islands. South of the Sound, Sheîr sometimes raids ships whose captains have slighted the kingdom.
 
 ### The Seat
 
@@ -83,7 +83,7 @@ The Seat is content with its place in this arrangement, because it profits from 
 Visitors come through the Seat to trade between Tarkhon and the Western Isles, or to hire a pilot and buy charts for the Shattered Sea. Others come for ships, since Bledreon shipyards build the best in the region. Bledreon sailors and raptor cavalry can be hired as mercenaries at premium prices. Smugglers come for the islands, which offer countless places to hide goods and ships.
 
 <!-- author-notes -->
-- On the painted map the Dolphin Islands are west of Sheîr, not south, and the Drifting Isles southwest. From the Seat the Merchant's Run passes Knova before it reaches Phyndarr Sound. Sheîr collects from foreign ships on the eastern shore and Tollgate at the northern entrance, as described in phyndarr-sound.md and city-tollgate.md.
+- On the painted map the Dolphin Islands are west of Sheîr, not south, and the Drifting Isles southwest. From the Seat the Merchant's Run passes Knova before it reaches Phyndarr Sound. Sheîr charges once per voyage, at the islands or at the Watchfires, so the route has three tolls. The receipts are new. Tollgate collects separately at the northern entrance to the Sound.
 - Sheîr is painted as islands only. The mainland strip is gone, the Seat stands on an island, and the farmland is on the larger eastern islands.
 - Peîndolyn and the large islands around it belong to the Aikon Tidal Islands. The Seat remains Sheîr's capital.
 - Phyndarr Sound is about 335 miles north in a straight line. The route via Knova is longer. Sheîr holds only the Watchfires there.

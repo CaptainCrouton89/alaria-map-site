@@ -48,7 +48,7 @@ The Sound is well-charted compared to the Shattered Sea's chaos. Main channels a
 
 Several powers maintain presence along the Sound:
 
-Sheîr lies about 335 miles to the south and has no territory here beyond the Watchfires, a line of signal towers on islets off the eastern shore. From the towers it claims the right to inspect any ship using the Sound. In practice, Sheîr collects tolls from foreign vessels but doesn't interfere with commerce that might enrich it.
+Sheîr lies about 335 miles to the south and has no territory here beyond the Watchfires, a line of signal towers on islets off the eastern shore. From the towers it claims the right to inspect any ship using the Sound. In practice, Sheîr collects its toll from foreign vessels that have not yet paid it but doesn't interfere with commerce that might enrich it. It charges once per voyage, and a receipt from the Watchfires or the eastern islands covers the rest of the trip.
 
 Iypos on Migos controls the western approach. Their harbor serves ships entering or leaving the Sound, a natural resupply point.
 
@@ -88,6 +88,7 @@ The Sound is safer than the Shattered Sea but not without dangers:
 Captains sailing between the northern and central Western Isles can pay for passage through the Sound or spend several more days in rougher water to avoid Tollgate.
 
 <!-- author-notes -->
+- Sheîr charges once per voyage, at the Watchfires or in the eastern islands. The page read as if a ship paid at both.
 - Size, shape and borders follow the painted map. The page used to give 80 miles by 15 to 30, with the Iron Sea to the north and Sheîr's territory to the east.
 - The Narrows are about 25 miles wide as painted. They used to be five.
 - The Foggy Isles are far to the west, so they are gone from this page. The drifting fog comes from the haze painted over the Whisper Isles.

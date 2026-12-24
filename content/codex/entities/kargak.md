@@ -15,7 +15,7 @@ Kargak is the capital of Istokos and covers most of a small island at the northe
 
 **Notable Features:**
 
-- **The Dry Palace**: Central complex where the nobility conducts all business. Elaborate drainage, covered walkways, and sealed chambers keep seawater permanently excluded. The Tasting ceremonies occur in specially designed pools that can be drained and refilled with imported freshwater.
+- **The Dry Palace**: Central complex where the nobility conducts all business. Elaborate drainage, covered walkways, and sealed chambers keep seawater permanently excluded. The Tasting ceremonies occur in specially designed pools that can be drained and refilled with imported freshwater. A commoner draws a cup from each pool and drinks it in front of the stewards to show that no seawater has seeped in. If the water tastes of salt, the stewards drain the pool and send for another load from the springs on the larger islands.
 
 - **The Covered Streets**: During monsoon season, fabric awnings extend across every street in the noble quarter. Commoners walk in the rain; nobles never feel a drop.
 
@@ -24,4 +24,5 @@ Kargak is the capital of Istokos and covers most of a small island at the northe
 - **The House Compounds**: Each noble house maintains a sealed estate. Some haven't allowed outside water within their walls in generations.
 
 <!-- author-notes -->
+- The page named the Tasting without saying what happens at it. It now tests the palace pools for seawater.
 - Position follows the painted map: a small island at the northeastern edge of Istokos. There is no large main island.

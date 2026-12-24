@@ -36,11 +36,13 @@ So there is a quiet traffic in getting a marked child off the seam before the Ci
 
 ### The seam it cannot leave
 
-A short walk from the Citadel the same seam surfaces again, in the cathedral at the city's heart, where the Evertorch burns. The Corps and the cathedral draw on one leyline, and the order's own scholars have not always been quiet about it. Vaznik of Tarkhetan, a natural-philosopher of the Firemage tradition who worked the Citadel's measurements in the late 3200s, mapped what the Corps' shapers could do at points along the leyline's course and concluded that the empire's holiest flame was nothing more sacred than the seam surfacing inside a building. Geology, he wrote, not miracle. His treatise circulated in Corps copies and never won cathedral approval, and the order it came from has not disowned it. The clergy hold the flame a gift from Yaif; the soldiers who command the same fire treat it as plumbing.
+About thirty miles northeast of the Citadel the same seam surfaces again, in the imperial cathedral beyond Kisne, where the Evertorch burns. The Corps and the cathedral draw on one leyline, and the order's own scholars have not always been quiet about it. Vaznik of Tarkhetan, a natural-philosopher of the Firemage tradition who worked the Citadel's measurements in the late 3200s, mapped what the Corps' shapers could do at points along the leyline's course and concluded that the empire's holiest flame was nothing more sacred than the seam surfacing inside a building. Geology, he wrote, not miracle. His treatise circulated in Corps copies and never won cathedral approval, and the order it came from has not disowned it. The clergy hold the flame a gift from Yaif; the soldiers who command the same fire treat it as plumbing.
 
 For all that power, the Corps is the most fixed asset the empire owns. An empire that taxes both shores of the Needle would dearly like a second Corps elsewhere and cannot raise one, because the advantage is the seam and the seam is here. A fire-shaper trained anywhere off it is a lesser thing, and the deepest of them are bound to the ground that deepened them. Tarkhon's sharpest weapon sits on a single hill, and every commander who has ever planned a war against the empire knows exactly where it is and that it cannot be picked up and moved.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
+
 Authoring decisions and open flags (stripped from public build):
 
 WHAT THIS RESOLVES. Seven entity files name "Firemage Corps" (magic-fire, magic-kethic, magic-midnight-fire, evertorch, nektuna, event-fleimrut-awakening, era-world-fire) plus technology.md leans on it; none had a faction page and it was absent from overview-factions.md. This is the missing page (loose-lore-audit §A5).

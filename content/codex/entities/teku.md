@@ -78,9 +78,9 @@ Other visitors come to salvage cargo from wrecks. A few come to disappear, since
 
 Possible answers: why are the sharks so large, numerous and aggressive? (`sea-of-sharks` gives these in full.)
 
-A half-dead titan under the center of the sea leaks raw Deoric charge into the water, and the sharks that feed there grow huge and ravenous.
+A half-dead titan poisons a deep trench near the center of the sea. Dying fish draw sharks from hundreds of miles around, and the largest defend the rim. Teku's hunters burn the poisoned fish without knowing what poisons them.
 
-The Seafloor Giants take the prey around the Islands of Gold and drive the sharks north, crowding them into one sea with too little to eat.
+Sharks grow huge in the rich waters of the Islands of Gold. The Seafloor Giants drive them north, crowding them into one sea with too little to eat.
 
 The sharks are the brood of one ancient mother inside the Circle. The Shark Council knows and keeps the hunters away from her.
 

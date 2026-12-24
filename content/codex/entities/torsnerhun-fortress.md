@@ -3,7 +3,7 @@ id: "2467"
 name: "Torsnerhun Fortress"
 entityType: fortress
 blurb: "The most prestigious military posting in Tarkhon, directly across the Needle from Tarkhetan itself."
-coordinates: [129, 208]
+coordinates: [129.3, 207.97]
 zoomLevel: 5
 sources: ["all_sections_formatted/Rimihuica.md#L134"]
 relations:
@@ -18,3 +18,6 @@ Torsnerhun and Tarkhetan together control the Needle—the narrowest point of th
 **Posting**: Torsnerhun is where careers are made. Officers assigned here are on the rise—they've distinguished themselves and are being groomed for higher command. The competition for posting is fierce.
 
 **Commander**: **General Halric Vance**, a decorated veteran in his fifties. Loyal to the crown, respected by his troops, and aware that his position makes him a political figure whether he likes it or not.
+
+<!-- author-notes -->
+- The pin is on the painted fort.

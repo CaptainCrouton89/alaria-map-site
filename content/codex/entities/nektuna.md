@@ -33,7 +33,7 @@ Tarkhetan is built on hills overlooking the Needle. From the palace walls you ca
 
 #### The Old City
 
-The Old City covers the highest hills. The oldest and wealthiest noble families have their estates here, close to the royal palace and the great cathedral where the Evertorch burns.
+The Old City covers the highest hills. The oldest and wealthiest noble families have their estates here, close to the royal palace and the Citadel of Flames.
 
 #### The Middle City
 
@@ -49,9 +49,9 @@ Tunnels, cellars, and forgotten passages run beneath the streets. Smugglers and 
 
 ### The Evertorch cathedral
 
-The Evertorch has burned in Tarkhetan's cathedral without interruption for six centuries. It is the empire's holiest symbol. Rulers are crowned in its light, and the most binding oaths are sworn before it.
+The Evertorch has burned in the imperial cathedral beyond Kisne, about thirty miles northeast of Tarkhetan, without interruption for six centuries. It is the empire's holiest symbol. Rulers travel there from the capital to be crowned in its light, and the most binding oaths are sworn before it.
 
-The city's Neferati founders brought sacred fire north from Yaif and kindled the Evertorch when they established Tarkhetan. The flame has never been moved. The cathedral was built around it and made grander over the centuries as the empire grew wealthy. It is also a center of fire magic, where rituals draw on both the Evertorch and the fire leyline beneath the Old City.
+The city's Neferati founders brought sacred fire north from Yaif and kindled the Evertorch when they established Tarkhetan. The flame has never been moved. The cathedral was built around it and made grander over the centuries as the empire grew wealthy. It is also a center of fire magic, where rituals draw on both the Evertorch and the same fire leyline that runs beneath the Old City.
 
 The cathedral's clergy are human, and they do not like to discuss where the flame came from. Neferati lit it with fire from Yaif, and the traditions kept around it are Neferati too. The Kingdoms of Fire, the four Neferati monarchies in the empire's southwest, have not forgotten this.
 
@@ -84,6 +84,7 @@ Kerwin is far away, and its place in the empire is mostly nominal. King Ulyas pa
 The four kingdoms are nominally tributaries, but they negotiate as a bloc. They remember that Neferati founded the empire humans now rule. The relationship is stable for now, and it would not take much to break it.
 
 <!-- author-notes -->
+- The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - Prose pass. The page used to say the Evertorch is "sustained by Neferati traditions". evertorch.md says the flame needs no maintenance, so the page now says only that the traditions kept around it are Neferati.
 - Astrelle holds the southern shore as Nektuna's vassal (astrelle.md, torsnerhun-fortress.md). Tarkhon pays Vogenfeld to guard the passes, as recorded in event-vogenfeld-pact.md and vogenfeld.md; the old description called Vogenfeld a tributary.
 - Enymu's tribute is grain. The page used to add conscripts.
