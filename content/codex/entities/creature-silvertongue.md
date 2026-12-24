@@ -27,7 +27,7 @@ So the plague cannot be hidden for longer than a day, and anyone who looks into 
 
 Silvertongues do not speak, and no pack has ever been seen to have a leader. They remember how to use things. They can work a winch or dig out a blocked shaft, and they have been known to leave a lamp burning on a road at night and wait beside it. A pack eats some of the people it catches and holds the others down to force slick silver into them. It stays in a place until nobody is left there, then moves toward the nearest large group of living people. The hills of northern Ubrik are now empty, which is why the packs have started to come south and west.
 
-Earth-attuned dwarves can feel slick silver within about ten paces, as a cold dread. Mines in the south post attuned lookouts for this reason.
+Earth-attuned dwarves can feel slick silver within about ten paces, as a cold dread. Few of them say so in public. There is plenty to dread in Ubrik without any silver nearby, and a crowd at a mine gate will not take one dwarf's word for a feeling.
 
 ### Killing one
 
