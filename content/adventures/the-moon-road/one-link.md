@@ -296,6 +296,7 @@ Write on the Road sheet that the tunnel is clear. From here to the head of the H
 ## Over the mountains
 
 <!-- scene id=one-link-crossing type=event place=eykoo-pass tag=core must-reach=false -->
+<!-- lead to=emperor-the-news type=temporal via="the thirty-one reach Wasoo on day 91" reveals=manual-mphdwfwf-2xx6w -->
 
 Take one short scene for the crossing, by whichever way the thirty-one chose. If the party is not with them, the players speak only for the escapees.
 
