@@ -38,7 +38,7 @@ Lamenrae's certainty about him is GENUINE self-deception in the canonical readin
 killing, does not know Amrela was the hand); GM dial to cold cover supported by Fork D. See person-
 lamenrae / person-amrela author-notes for the full resolution and the dial.
 
-The visions at Murder Creek are echoes of the killings there. Keep Istor's killer unnamed in public prose. Svedlind (id 2431) is the death-site and Taoinor's seat (svedlind-capital.md: palace
+The visions at Murder Creek are echoes of the killings there, not a curse and not divine (see murder-creek.md). Keep Istor's killer unnamed in public prose. Svedlind (id 2431) is the death-site and Taoinor's seat (svedlind-capital.md: palace
 on the creek island, "his advisors handle most governance while he broods"). Murder Creek (2378),
 Whitewood, Suftos Hills referenced from klevnaf.md without restating region lore.
 

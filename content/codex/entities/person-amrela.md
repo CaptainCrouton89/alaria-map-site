@@ -21,9 +21,9 @@ There is one thing about her that the perceptive find faintly strange, and they 
 <!-- author-notes -->
 GM-KNOWABLE TRUTH (Fork D — never in public prose; identical across person-istor-xxvi, person-lamenrae,
 person-taoinor, and murder-creek): Amrela killed Istor XXVI. She administered the poison at Svedlind,
-acting for the matrilineal cause on what she believed was Lamenrae's unspoken will — she had learned, or
-convinced herself, that Istor was about to name his uncle Taoinor heir and break the precedent Lamenrae
-embodies. She moved first. She was NEVER ordered to do it and has never told Lamenrae the truth. She then
+acting to put Lamenrae on the throne, on what she believed was Lamenrae's unspoken will — she had learned, or
+convinced herself, that Istor was about to name his uncle Taoinor heir over his own
+daughter. She moved first. She was NEVER ordered to do it and has never told Lamenrae the truth. She then
 built the frame against Taoinor — the servants near the chambers, the cupbearer, the reconciled accounts
 (istora.md "The Accusation") — which is why her certainty in the public prose above predates the evidence:
 she was assembling proof for a thing she already knew, because she had done it. This is the Fork D
@@ -43,8 +43,7 @@ the theft he actually committed. Amrela's whole conduct (the reforms, the steadi
 doubles as making herself too necessary to question. She is not hiding; she is governing where no one
 looks twice.
 
-Mechanism (locked, three-strand death): the haunting is shadow-residue, not curse/divine; killer stays
-OPEN in all public prose. Public body keeps Amrela's guilt strictly DENIABLE — the "certainty before the
+Mechanism: Murder Creek's visions are echoes of the killings done there (see murder-creek.md), not a curse and not divine. The killer stays OPEN in all public prose. Public body keeps Amrela's guilt strictly DENIABLE — the "certainty before the
 evidence" beat is the only tell, framed so the court rationalizes it away. Nothing in public prose states
 or should let a reader conclude she did it.
 
@@ -52,7 +51,7 @@ NAME: "Amrela" coined for this entity — soft branch of onomastics-elf.md (Isto
 prefix + -rela (-rela = grace/movement) suffix; open vowels, soft l/r/n, no harsh clusters. Collision
 check run before commit: grep -rliE "amrela" content/codex/entities/ → 0 hits (also checked amriel,
 amrael, elowira, velsira, aenwira — all 0). Deliberately NOT a My- name to avoid confusion with the
-existing wight-lord Mylanor (person-mylanor). PROVISIONAL pending sign-off.
+existing wight Mylanor (person-mylanor). PROVISIONAL pending sign-off.
 
 EDGE authored here (ONE direction): {rel: polity, kind: memberOf, target: "2420"} (Istora). No rivalOf /
 foundedBy. Svedlind (2431) named as death-site in author-notes only. BACKLINK QUEUED in backlinks-todo.md:

@@ -2,28 +2,40 @@
 id: "person-mylanor"
 name: "Mylanor"
 entityType: person
-blurb: "A Winter Elf commander killed in the Crimson Coast succession war, risen from the River of Wights as a wight-lord that commands the dead and serves no master."
+blurb: "A Winter Elf commander killed in the Crimson Coast succession war. He got up out of the River of Wights as a wight, and the dead of the upper river follow him."
 tags: ["npc"]
 weight: minor
 review:
   aiWritten: false
   action: keep
 ---
-Mylanor was a lord of the Winter Elves and a commander in the first years of the war that broke the Crimson Coast kingdom in two. The records that survive do not agree on which claimant he served, Lamenrae or her uncle Taoinor, and it has stopped mattering. He was killed somewhere in the northwestern highlands, violently and carrying a grievance, and his body went into the water that his kind would give its name to.
+At dusk a dead Winter Elf walks the bank of the upper River of Wights and goes round his sentry posts. Nobody is standing at them. He stops at each place where he would have put a sentry, looks out over the water, and walks on, because he did it every evening when he was alive. A crowd of corpses walks behind him and stops when he stops.
 
-He did not stay dead, and he did not stay down. The River of Wights runs through country where the First Dark drains slow, so the violently dead pool there and rise on their own, with no necromancer to call them. Mylanor's shadow rose carrying more than most. It kept the cold cleverness of the lord he had been and the reflex of command, and the lesser wights along the upper river move when it moves them. What it does not keep is Mylanor. The self that bore the name faded to Celestia at his death, the way every self does. What gives orders now is the spite of a dead man wearing the shape of a living one's authority, and that is worse than a haunting, because it can plan.
+Mylanor was a lord of the Winter Elves and a commander in the first years of the war that broke the Crimson Coast kingdom in two. The war was over the throne of a murdered king. His daughter Lamenrae claimed it, and so did his uncle Taoinor. Each of them now says that Mylanor fought on their side. The elves who served under him say that both are right, because he began the war with Taoinor and went over to Lamenrae. He was killed in the northwest, in the fighting over the fords of the upper river, and his body went into the water.
 
-Both halves of the broken kingdom understand what a captain who cannot be killed a second time would be worth, and both have failed to take him. So has Chaal Nazzerox. The necromancer-state sent one of its better thread-binders, Vazreth Sythrox, up the river some years ago to clamp the wight-lord to a proper leash. The leash never closed. Mylanor felt the Deoric working reach for his shadow, turned it back on the man who cast it, and left him dead on the bank with his life-price already spent. The river raised Vazreth the way it raises all its violent dead. His shadow stands among the lesser wights of the upper water now, taking the orders Mylanor gives. Mylanor holds his stretch of the upper water and answers to nothing. That is the difficulty with him. He is a standing officer with no king left to recall him and no caster to dismiss him, and he has all the time the dead have.
+### The wight
+
+Many of the dead dropped into the River of Wights get up again. The First Dark, the current that carries the shadows of the dead down to the underworld, runs too slowly there to take them, and a corpse with its shadow still in it can walk. Most are mindless. Mylanor had spent most of four centuries fighting, and he no longer had to think about how to do it. That kind of cunning stays in the shadow, so he got up as a wight. Mindless dead follow any wight that is near them, and he soon had a crowd of them behind him. He can't give them orders. They go where he goes, and they attack anyone who touches them or gets in their way.
+
+The wight is not the elf. Mylanor's spirit, the part of him that thought and remembered, went to Celestia when he died. What walks the bank has no grudge against whoever killed him, and it wants nothing. Lamenrae once sent envoys to shout across the water that he could have his lands back. The wight stood and heard them out, as Mylanor had always done with envoys. Then it went back to its rounds.
+
+### Fighting him
+
+Mylanor starts every battle the same way. He goes round behind the enemy and comes in through the baggage, and the dead come in after him. He did this all his life, and he can't tell that anyone has noticed. A few of the elves who served under him are still alive, and they know his other habits too.
+
+If he is cut down near the river, he gets up again. He has to be burned or cut to pieces. He can't leave the river country, because the First Dark runs at its usual speed outside it and would take his shadow.
+
+A necromancer who bound him could march him anywhere. That is why both halves of the kingdom want him, and so does Xynoth Azkonor, the lich who rules Chaal Nazzerox. Some years ago Xynoth sent his best necromancer, Vazreth Sythrox, with three captives who were each to pay a few years of life for the binding. Two guards held the captives behind him. He had begun to speak the command when Mylanor came out of the water at his back, and the captives were in the way of the dead who followed. The guards and two of the captives were killed, and the third captive ran. The captives had been paying as he spoke, and now the rest of the price came out of Vazreth all at once. He fell, too weak to finish the command, and Mylanor killed him where he lay. His corpse got up that night, and it follows Mylanor now.
 
 <!-- author-notes -->
-Name "Mylanor" derived from onomastics-elf.md soft branch (Winter Elf / Istori register): My- prefix (shadow/silver) + -lanor terminal echoing the soft l/n consonants and the -nor of Taoinor. Matches the Istor/Lamenrae/Taoinor register in crimson-coast.md. PROVISIONAL pending sign-off.
+A wight holds a shadow and never a spirit. Mylanor has cunning and habits, and no spite, grievance or wish. Do not have him scheme or bargain.
 
-Taxonomy cross-checked against plane-life-and-death.md and creature-wights.md: Mylanor holds a SHADOW, never spirit. His "command" is the residual cunning/spite of the shadow plus a retained behavioral pattern, NOT restored personhood or free will — the spirit (the self) faded to Celestia and ended. Stated explicitly in-text so no reader infers the person returned.
+He did not sense or turn the spell by magic. He came round behind through the baggage, as he always does, and the captives were standing where the baggage would be. He leads his followers and never gives them orders, because nobody has bound them. Do not have him post sentries or send out a party. person-vazreth-sythrox.md tells the same event and must match. person-xynoth-azkonor.md gives a short version of it.
 
-Caster-free origin: he rose from the River of Wights (id 2441) where the First Dark runs slow (creature-undead.md:17), so he has NO necromancer-binding dependency. This is deliberate — it lets Wave 1 avoid an orphan edge to the not-yet-created necromancer person.
+Our invention: the evening rounds, the envoys, the habit of going for the baggage, and that he fought first for Taoinor and then for Lamenrae.
 
-WAVE-2 RESOLVED (was a Wave-1 deferral): the Chaal Nazzerox thread-binder is now the named character Vazreth Sythrox (person-vazreth-sythrox, created Wave 2). His failed expedition is told from his side on his own page; this page states it from Mylanor's side (Mylanor turned the Deoric binding, killed the binder, and the river raised Vazreth's shadow as one of Mylanor's lesser wights). The mylanor<->necromancer reciprocity is PROSE-ONLY BOTH WAYS by design — there is no clean edge kind for "attempted and failed to bind" (boundTo is wrong: Mylanor is explicitly UNBOUND and masterless). NO mylanor↔vazreth edge wired either direction. This page still authors no edges.
+Taoinor is the murdered king's uncle, so he is Lamenrae's great-uncle.
 
-NO edges authored on this file: there is no event-* entity for the Crimson Coast succession war (verified — it lives only in crimson-coast.md / aboyinzu.md prose), so the history/participatedIn edge the sub-plan permits has no valid target. The relationship to the war stays prose-only. This leaves person-mylanor a non-geographic orphan (info-level only). FLAG TO LEAD: if a later pass creates an event entity for the Istori succession war (Istor XXVI's murder, Lamenrae vs Taoinor), Mylanor should gain history/participatedIn → that event.
+The name follows the soft Winter Elf register of Istor, Lamenrae and Taoinor. It is provisional until Silas signs it off.
 
-Lamenrae, Taoinor, the succession war, and the River of Wights are named in prose only; their files are owned by other writers/waves. Chaal Nazzerox named as a place only (no edge).
+No edges. The succession war has no event entry. If one is written, add history/participatedIn to it. No edge kind fits a failed binding, so the tie to Vazreth stays in prose.

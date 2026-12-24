@@ -16,6 +16,6 @@ The Suftos Hills run north to south through the middle of the Crimson Coast, nea
 The early dead of that fighting were never carried home. A sentry camped in one of the draws hears a man calling for help from the next ravine, and there is nobody there. The man was killed years ago. A killing leaves an echo in the place where it happened. Ordinarily it takes a trained diviner to hear one, but so many people were killed here in those first winters that anyone can. Sentries who go to look fall into the ravines in the dark, or walk into rangers from the other side, who have learned which draws the voices come from and wait beside them. Patrols do not camp long in the draws after dark, and enough of them have come back short that the habit goes unquestioned.
 
 <!-- author-notes -->
-The voices are echoes of the early killings, the same cause as the visions in Murder Creek. The First Dark runs at its usual speed under these hills, so the dead stay down. The voices draw sentries into falls and ambushes.
+Silas decided that the voices are echoes of the early killings, the same cause as the visions in Murder Creek (see murder-creek.md). Ours: the sentry, the falls and the rangers who wait beside the draws, which are why patrols come back short. The First Dark runs at its usual speed under these hills, so no dead get up here.
 
 Changed: Avuul is inhabited, so the hills are no longer called depopulated. The painted border runs east of the hills' label.
