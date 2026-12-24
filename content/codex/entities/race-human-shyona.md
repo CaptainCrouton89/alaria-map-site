@@ -15,14 +15,19 @@ review:
   aiWritten: false
   action: keep
 ---
-Shyonan humans are defined by the careful ordering of things: words, days, relationships, duties. The culture prizes craft over boldness and ceremony over spontaneity. Towns scatter across the interior Gilded Plains without any single settlement dominating — an arrangement that reflects the Shyonan belief that authority is earned through demonstrated competence, not inherited title. The Shyona are a people of the human, defined by the craft-and-ceremony traditions of Ve's northeastern plains, not a separate biological lineage.
+The Shyona are the humans of Ve's northeastern plains. They value craft over boldness and ceremony over spontaneity, and they take care to do things in their proper order, whether that means choosing their words, planning a day, or meeting a duty to a relative. They share their ancestry with other humans, and it is these traditions that make them a distinct people.
 
-Family obligation sits at the culture's center. To betray one's family is the ultimate dishonor; the punishment is exile and the formal stripping of one's name. The condemned become *nobody* — erased from family records, forbidden to speak their former identity, sent from Shyona as a social death sentence. That some survive and build new lives is regarded in Shyona as a minor scandal and a greater shame; the first such survival, in the Hills of Dolor, is the founding the survivors themselves call the Refusal.
+Their towns are scattered across the whole region, on the Gilded Plains and well beyond them, and no single settlement dominates the others. This suits the Shyonan belief that a person earns authority by showing competence and cannot simply inherit it with a title. A council of provincial lords governs, and each lord administers a cluster of towns. The council deliberates at length because its members expect an agreement reached slowly to last longer than one forced quickly.
 
-Martial training runs through Shyonan culture but expresses itself as discipline rather than aggression. Blade-dancing schools operate in the major towns; the art blends weaponry with formal movement, and the finest practitioners are treated as artists as much as fighters. Scholarly expeditions are another Shyonan tradition — the culture values careful documentation of the world and has produced more cartographers, naturalists, and historians than conquerors.
+Family obligation matters more to the Shyona than anything else, and betraying one's family is the ultimate dishonor. The punishment is exile and the formal stripping of one's name. The condemned person becomes *nobody*: their name is struck from the family records, they are forbidden to speak of who they were, and they are sent out of Shyona. Shyonans treat them as dead. Some exiles survive and build new lives, which Shyonans regard as a minor scandal and a greater shame. The first exiles to do so survived in the Hills of Dolor and founded a people of their own, the Nameless Ones, who call that founding the Refusal.
 
-Governance is distributed across a council of provincial lords, each administering a cluster of towns. The council values deliberation; an agreement reached slowly is considered more durable than one forced quickly.
+Shyonans train in the martial arts as a discipline, and they do not prize aggression. The major towns have blade-dancing schools, which teach an art that blends weaponry with formal movement. The finest blade-dancers are treated as artists as much as fighters.
+
+The Shyona also have a tradition of scholarly expeditions. They value careful documentation of the world, and they have produced more cartographers, naturalists, and historians than conquerors.
 
 #### Aspects
 - My family's name carries weight I must not squander
 - I will see this done properly or not at all
+
+<!-- author-notes -->
+MAP CHECK: an earlier version placed Shyona's towns across "the interior Gilded Plains." The painted map labels the Gilded Plains only in the north, just above the Sunrise Mountains, and shows towns over the whole of Shyona, including its coasts. The text now says so.
