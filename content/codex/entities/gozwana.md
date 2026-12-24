@@ -19,6 +19,6 @@ Gozwana is the best place to camp on the Ellis Gozwa, and nearly every crew stop
 It is looked after by about three hundred Caerene elves of [[3046|Eoga]], who live in the trees overhead. They learned long ago that crews will go ashore somewhere, so they keep one landing comfortable to stop them from trying others. They clear the ground and lay out the wood before dawn. The gifts embarrass them. Eogans do not like to take anything from a human, and they cannot give the gifts back without being noticed, so a hollow tree behind the village holds several centuries of tobacco, buttons and coins.
 
 <!-- author-notes -->
-- Settled from Silas's old notes: Eoga is a hidden nation of Caerene elves with no trade. This is a village in the trees that boat crews have never noticed. 
+- Settled from Silas's old notes: Eoga is a hidden nation of Caerene elves with no trade. This is a village in the trees that boat crews have never noticed.
 - Made up here: the landing, the gifts, the hollow tree and the number of people.
 - The river is the Ellis Gozwa. The page used to spell it Cozwa.
