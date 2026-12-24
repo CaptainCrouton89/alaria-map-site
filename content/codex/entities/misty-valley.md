@@ -59,11 +59,11 @@ Some argue the Drowned Road never existed, that it was a cartographer's fantasy 
 
 Treasure hunters occasionally search for the Road, reasoning that any trail worth mapping must have led somewhere worth reaching.
 
-**GM Information:** The Drowned Road was real, and it was built by the Vetharak civilization as a supply route to a now-submerged coastal facility. The facility was built to watch something on the seafloor off the Shipwreck Coast: a severed hand of the titan that sleeps beneath the Thundering Mountains. The hand has turned to stone, but it still moves when the titan dreams, and the Vetharak read its movements to learn how deeply the titan slept.
+**GM Information:** The Drowned Road was real, and it was built by the Vetharak civilization as a supply route to a now-submerged coastal facility. The facility was built to watch something on the seafloor off the Shipwreck Coast: a severed hand of the titan that sleeps beneath the Thundering Mountains. The flesh around the bones has turned to stone. The Vetharak watched the fingers move in the titan's dreams to judge how deeply it slept.
 
 The road was deliberately destroyed during the civilization's collapse, its stones scattered and its route flooded. The Vetharak did this themselves. They feared that someone would quarry the hand for titan bone, and that the titan would feel it and stir.
 
-**Plot hook:** The coastal facility still exists, partially submerged at the base of the sea cliffs. It holds centuries of records of the hand's movements, and a flooded passage that leads out along the seafloor to the hand itself. Anyone who compares the records with the hand today can tell how close the titan is to stirring. Anyone who cuts into the hand brings it closer.
+**Plot hook:** The coastal facility still exists, partially submerged at the base of the sea cliffs. It holds centuries of records of the hand's movements, and a flooded passage that leads out along the seafloor to the hand itself. Anyone who compares the records with the movements of the fingers today can judge when the titan will next stir. Cutting into the hand makes it stir sooner.
 
 #### Related Locations
 

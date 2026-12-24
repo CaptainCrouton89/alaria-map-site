@@ -21,7 +21,7 @@ Danak is the highland interior of the Frostmarch Peninsula—rolling hills, spar
 
 The most distinctive feature of Danak is the Valley of Thagrund, a broad lowland sheltered between ridges that collects what little warmth the peninsula's climate allows. The Valley serves as the region's agricultural center and a traditional ground for inter-clan gatherings, the one place where the otherwise independent Danaki clans meet on neutral terms.
 
-Danak's eastern flank, beyond the forest of Chinayqax Munaga, is defined by its long dispute with the Enti orc confederation of Atyeska. Raids run both directions across the highland edge, and the Danaki reckon time by these cycles of conflict as much as by season.
+The Danaki have long fought the Enti orcs of Atyeska, whose confederation lies to the east across the forest of Chinayqax Munaga. Raids run both directions across the highland edge, and the Danaki reckon time by these cycles of conflict as much as by season.
 
 <!-- author-notes -->
 - Atyeska is painted due east of Danak, across the forest of Chinayqax Munaga. The page used to put it to the southeast.

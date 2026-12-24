@@ -64,5 +64,5 @@ Shinishini, at the western end of the range, is known for its performers. Its th
 <!-- author-notes -->
 - Map corrections: the painted range is a shallow curve open to the north, so the text no longer says it walls in an interior on all sides. Bu is no longer contrasted with "southern cousins," because the map puts it level with Grisel and south of the other six. "Browthiel Hills" is now "Browtheil Hills," matching the map label and that place's own page.
 - Pholiki and Shinishini were missing from the list of eight. Their entries here come from their own pages, and Shinishini's position comes from the map.
-- Bu was near the northern rim. The map draws it in the middle of the range's width, about level with Grisel.
+- The page used to put Bu near the northern rim. The map draws it in the middle of the range's width, about level with Grisel.
 - The other city-states used to ignore the claim of Grisel's brood-father. Their deference now matches `grisel`.

@@ -25,7 +25,7 @@ The Ezuri did not begin here. Their flight into the trees happened long ago and 
 > The young leave and come back grey. We who stayed do not come back at all, because we never went.
 > — a saying of the Stipen canopy-councils
 
-The elders have closed the road to Thespia because woodcutters from Tutton were caught felling trees in the forest. Foreign ships may anchor only at [[violoin|Violoin]], so all of the country's foreign salt and iron now comes in there.
+The elders have closed the road to Thespia because woodcutters from Tutton were caught felling trees in the forest. Foreign ships may anchor only at [[violoin|Violoin]], so all of the country's foreign salt and iron now come in there.
 
 <!-- author-notes -->
 - Added the closed road, the anchorage at Violoin and the returned gnomes at Byorn, from the pages `embrulton`, `violoin` and `byorn`.

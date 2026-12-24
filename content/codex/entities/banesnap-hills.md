@@ -16,7 +16,7 @@ The Bonesnap Hills are a broken line of ridges and valleys between the southeast
 
 The hills run about a hundred and twenty miles from northeast to southwest along the mountains. At the northern end they descend to the Strangle River in the Misty Valley. At the southern end they reach Deception Creek, north of the Elder Mountains. Most ridges top out under 2,000 feet, but the ground is steep and irregular and cut by many small canyons. The seaward slopes drop sharply, and the exposed ridgelines above them look out over the Shipwreck Coast.
 
-The hills stand below the fog line, so they are drier than the peaks above them, and sea wind scours the ridges. Fog spills down over them most mornings and many evenings, and the views are clear only between. Little grows here except tough grasses, thorny shrubs, and the occasional pine twisted by the wind. The soil is too thin and rocky to farm.
+The hills stand below the fog line, so they are drier than the peaks above them, and sea wind scours the ridges. Fog spills down over the hills most mornings and many evenings. The view usually clears by midday. Little grows here except tough grasses, thorny shrubs, and the occasional pine twisted by the wind. The soil is too thin and rocky to farm.
 
 ### The bonesnap beetle
 

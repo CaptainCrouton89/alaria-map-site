@@ -34,7 +34,7 @@ Enymu occupies the northeastern portion of Tarkhon's core territory:
 - **East**: Frontier territories, eventually leading to Kerwin
 - **South**: The Tarkhon Passage (Midton Island and Ekfusy fortress lie offshore)
 
-The Tarkhon Passage runs along much of Enymu’s southern border. There are small ports at Zaru, the capital, and at Kubuna, but no large harbors. Tarkhon controls the passage, so ships from these ports sail only as far as the empire allows.
+The Tarkhon Passage runs along much of Enymu’s southern border. Small vessels trade along the coast, but there are no large harbors. The two small ports are at Zaru, the capital, and Kubuna. Tarkhon controls the passage, so ships from these ports sail only as far as the empire allows.
 
 #### Terrain and Climate
 

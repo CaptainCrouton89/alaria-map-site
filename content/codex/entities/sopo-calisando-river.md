@@ -3,7 +3,7 @@ id: "1591"
 name: "Sopo Calisanda River"
 aliases: ["Sopo Calisando River"]
 entityType: water
-blurb: "A shallow river running east from the mountains of Grustos to the coast, which waters most of the state's grain."
+blurb: "A shallow river that flows east from the mountains to the coast and waters most of the grain fields in Grustos."
 coordinates: [294, 426]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L1702"]

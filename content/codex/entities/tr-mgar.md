@@ -28,7 +28,7 @@ Every settlement here is a fortress. The armor worn into battle bristles with sp
 Trømgar occupies the Thunderdark Peaks in the eastern Inner Rim, a compact but fiercely defended territory roughly 200 miles across. The borders are defined by:
 - **Southwest**: Nashua and the toxic marshlands of the Ix'Vasyla
 - **East**: The Croaking Briars, a living thorn-barrier separating Trømgar from Phirexes
-- **Southeast**: The Duskwood Forest and Whispering Mangroves, across the border in Phirexes, which Trømgar claims but does not hold
+- **Southeast**: The Duskwood Forest and Whispering Mangroves, both claimed by Trømgar but held by Phirexes
 - **North**: Highland wilderness stretching toward colder regions
 
 The terrain is predominantly mountainous, with steep peaks, deep valleys, and the carved fortress-settlements that make Trømgar nearly impossible to conquer. The eastern slopes descend into forested foothills before meeting the supernatural barriers of the Croaking Briars.

@@ -3,7 +3,7 @@ id: "3231"
 name: "Tekos"
 entityType: city
 tags: ["citystate"]
-blurb: "The southern city-state, built on the shores of Lake Teklan in the southern mountains of Kyagos."
+blurb: "Tekos is the southernmost of the four city-states of Kyagos, in the mountains on the north shore of Lake Teklan."
 coordinates: [372, 361]
 zoomLevel: 4
 sources: ["all_sections_formatted/Rimihuica.md#L6297"]
@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Southern city-state near Lake Teklan — matches map placement (SE)."
 ---
-The southern city-state, built on the shores of Lake Teklan in the southern mountains of Kyagos. The Killing Hills lie to the south, and the Mythlias jungle is beyond them. Tekos was always the most traditional of the four city-states—conservative, hierarchical, deeply invested in the scar-ranking system and the social order it represented.
+Tekos is the southernmost of the four city-states of Kyagos, in the mountains on the north shore of Lake Teklan. The Killing Hills lie to the south, and the Mythlias jungle is beyond them. Tekos was always the most traditional of the four city-states—conservative, hierarchical, deeply invested in the scar-ranking system and the social order it represented.
 
 The city sits roughly 35 miles from the astral current, on the opposite side of the mountains from Syvlius. Before the revolution, this was a disadvantage—Tekos had to route its exports through Syvlius's infrastructure, paying tolls and accepting dependency. Now that dependency is severed, and Tekos faces a choice: build its own connection to the astral trade, or accept permanent economic decline.
 

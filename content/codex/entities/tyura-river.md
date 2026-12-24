@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Aboyinzu.md#L565"]
 relations:
   - { rel: spatial, kind: within, target: "1444" }
 ---
-A northern river flowing from the Green Mountains through rebel-held territory. The Tyurah was once famous for its clarity, because snowmelt from the mountains kept it cold and clean year-round.
+A northern river flowing from the Green Mountains through rebel-held territory. The Tyurah was once famous for its clarity—snowmelt from the mountains kept it cold and clean year-round.
 
 The rebels control the Tyurah now. They've fortified the river crossings and collect tolls from anyone foolish enough to travel north. Rumor says they're diverting water to flood the Stalking Fields, turning the ancient battleground into a marsh.
 

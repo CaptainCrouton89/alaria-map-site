@@ -2,7 +2,7 @@
 id: "1982"
 name: "Deception Creek"
 entityType: water
-blurb: "A creek in the southern Foggy Mountains that repeatedly drops into flooded caves and resurfaces miles away, on its way to the sea at the Shipwreck Coast."
+blurb: "A creek that repeatedly vanishes into flooded caves between the southern Foggy Mountains and its mouth on the Shipwreck Coast."
 coordinates: [401, 489]
 zoomLevel: 5
 sources: ["all_sections_formatted/Aboyinzu.md#L4733"]

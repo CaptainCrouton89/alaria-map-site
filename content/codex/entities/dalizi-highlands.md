@@ -25,7 +25,7 @@ The Hills of Tharoz are windy, unclaimed ridges northwest of the Foggy Mountains
 
 South of the Troyan Mountains, the high country gives way to the ancient forest of the Dalizi Wildlands, which spreads east of Lake Tonactlet Chipe. Leylines cross there, and old powers live under the trees.
 
-Deep in the forest are the Reflection Lakes. The stillest of them is called Mirror Lake, a body of water with a surface so perfectly still and reflective that it appears as polished glass. It is believed that if you can find your reflection in the lake's mirrored surface, you will see your true self—and within that reflection, discover your true name. Many seekers have journeyed to Mirror Lake in search of this revelation, though few claim to have succeeded in glimpsing what the waters reveal.
+Deep in the forest lies Mirror Lake, the stillest of the Reflection Lakes. Its surface looks like polished glass. It is believed that if you can find your reflection in the lake's mirrored surface, you will see your true self—and within that reflection, discover your true name. Many seekers have journeyed to Mirror Lake in search of this revelation, though few claim to have succeeded in glimpsing what the waters reveal.
 
 <!-- author-notes -->
 - The Hills of Tharoz section repeated wilderness-hills-of-tharoz.md word for word. It is now a short summary, and the hills are northwest of the Foggy Mountains, as on the map.
