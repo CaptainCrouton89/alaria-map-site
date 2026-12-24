@@ -25,7 +25,7 @@ Fengruk geologists attribute this to the ice composition, claiming its high mine
 
 The Pale Peaks are technically traversable during summer months, when the ice retreats enough to expose passes through the range. Explorers have documented routes south to the coast, mapped the near glaciers, and catalogued the wildlife, mostly arctic-adapted predators and the herds of ice-dwelling ungulates they hunt.
 
-In winter a party can walk on from the coast over the sea ice. Those that go more than a hundred miles south of the peaks simply vanish. The Fengruk stopped sending exploratory parties three centuries ago after losing four in succession. They've concluded that whatever lies beyond the Pale Peaks doesn't want to be found.
+A party that crosses in summer and waits on the coast for winter can walk on over the sea ice. Those that go more than a hundred miles south of the peaks simply vanish. The Fengruk stopped sending exploratory parties three centuries ago after losing four in succession. They've concluded that whatever lies beyond the Pale Peaks doesn't want to be found.
 
 #### The Threats
 
@@ -60,5 +60,5 @@ The ice that holds the ruins is not the seasonal freeze of the modern peaks. It 
 The Fengruk do not know who built them, and they do not investigate. Some doors, they say, are better left frozen shut.
 
 <!-- author-notes -->
-- The range is on the mainland south of the Bellowing Mountains, with open sea about 50 miles south of the label, as painted. The page used to put it across the Shrapnel Strait, at the edge of a southern polar waste that the map does not have. The lost expeditions now went out over the winter sea ice.
+- The range is on the mainland south of the Bellowing Mountains, with open sea about 50 miles south of the label, as painted. The page used to put it across the Shrapnel Strait, at the edge of a southern polar waste that the map does not have. The lost expeditions now went out over the winter sea ice. Ice wyrms took them: in winter the wyrms hunt in that ice, and they feel footsteps through it.
 - The Pale Peaks join the Bellowing Mountains by land, as painted, and Azanfrain guards the passes there. The page used to make the frozen strait the only way north.

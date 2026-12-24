@@ -23,7 +23,7 @@ Sand Reach is the massive desert that stretches across the entire northern porti
 
 #### Boundaries and Position
 
-- **North**: The desert extends to the northern coast, with the islands of Phenol and Shir across the water
+- **North**: The desert extends to the northern coast, with the islands of Roule, Phenol and Shir across the water
 - **East**: Transitions to Sequestria (barren plains) and the Free Isles offshore
 - **South**: The Sand Reach Mountains form the southern boundary
 - **West**: Reaches toward the Seacleft Coast and Greenwater Sea
