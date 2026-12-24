@@ -81,7 +81,7 @@ Emnatt Nazzerath, the capital, was once the grandest city in southern Terrenia. 
 
 The other cities each do a job for him. Parthemylos keeps the census and the quota accounts. Armies gather at Sklevyurn, where slave smithies arm them, and the forward base for the mountain campaigns is Eyovlix, on the Melkron River. Gorvul Mkayin was built on the shore of Deadman's Lake because corpses sunk in that lake stay dead, and the empire wanted control of it. Captives and tribute from the north are sorted there. Pyaal Faras deals with the hags of Hagswood, on terms that neither side discusses.
 
-Two places inside the empire's claimed territory have never fallen. One is the Gray Citadel, a fortress in the Steed Hills that is crowded with refugees and always close to starving. The other is the walled city-state of Melthrayn, which is besieged twice a year and buys its salt and iron from the empire's own officers.
+Two places inside the empire's claimed territory have never fallen. One is the Gray Citadel, a fortress in the Steel Hills that is crowded with refugees and always close to starving. The other is the walled city-state of Melthrayn, which is besieged twice a year and buys its salt and iron from the empire's own officers.
 
 ### The rivers
 

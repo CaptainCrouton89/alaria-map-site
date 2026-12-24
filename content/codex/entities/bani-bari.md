@@ -17,7 +17,7 @@ review:
   action: keep
   notes: "Capital of Kura, confirmed by red dot at [114,240] near region center, about 30 miles west of the ley line. Twin-throne/dual-monarchy lore coherent and consistent with region body. capitalOf 2727 authored."
 ---
-Bani Bari, the capital of Kura, sits at the heart of the nation, about 30 miles west of the Ley Line of Fire. The city is divided into two halves—the Sunward District on the east side, facing the ley line, home to most of the fire-attuned Nuun, and the Shadeward District on the west side, home to most of the water-attuned Nuun.
+Bani Bari, the capital of Kura, sits at the heart of the nation, about 30 miles west of the Ley Line of Fire. The city is divided into two halves: the Sunward District on the east side, facing the ley line, home to most of the fire-attuned Nuun, and the Shadeward District on the west side, home to most of the water-attuned Nuun.
 
 The Twin Throne sits at the exact center, a palace of fused glass and sandstone. Here the blue-eyed Nuun king and the golden-born Nuun king hold court together. The palace architecture draws heat from the ley line, 30 miles to the east, for the city's famous glass foundries. The golden-born king's crown keeps that heat in check, while the blue-eyed king's crown ensures drinking water flows in the central fountain.
 

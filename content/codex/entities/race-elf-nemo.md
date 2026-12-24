@@ -27,7 +27,7 @@ The Caerene who tried this did not mean to be trapped. They meant to dissolve in
 
 A Nemo remembers how sunlight felt on its skin, and it has no skin. That is the cold in them. They asked to stop being separate people, and thousands of years later they are still the same people.
 
-Cutting down one tree frees nobody, because the whole forest holds them. If the forest died, they would all be free at once. Each spirit would then cross to Celestia, and would last there only while someone living knew its true name, a secret name that very few people ever learn, even their own. The Nemo have been in the trees for so long that almost nobody knows any of their names.
+Cutting down one tree frees nobody, because the whole forest holds them. If the forest died, they would all be free at once. Each spirit would then cross to Celestia, and would last there only while someone living knew its true name, a secret name that very few people ever learn, even their own. The Nemo have been in the trees for so long that almost nobody living knows their true names.
 
 #### Aspects
 - Trapped between life and death

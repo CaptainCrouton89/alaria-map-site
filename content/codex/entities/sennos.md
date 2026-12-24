@@ -26,7 +26,7 @@ Everything that Sennos sells has to be carried away by someone else. Neth trader
 
 ### The account
 
-The Sennites once lived in Argysis. Thousands of years ago they betrayed the other dwarves. The dwarves of Argysis and Hephake drove them out in vengeance, and the Sennites fled into the workings under Ennros Lake. When the water broke in, their leader sacrificed half the Sennites without warning to Orghul, a power in the lake's deepest trench. The survivors could breathe only water. Since then, every generation has paid in years of life. The amount was fixed for the whole people when the bargain was made. It falls due once in every generation, and if it is not paid in full, they will all drown.
+The Sennites once lived in Argysis. Thousands of years ago they betrayed the other dwarves. The dwarves of Argysis and Hephake drove them out in vengeance, and the Sennites fled into the workings under Ennros Lake. When the water broke in, their leader gave the Sennites no warning before sacrificing half of them to Orghul, a power in the lake's deepest trench. The survivors could breathe only water. Since then, every generation has paid in years of life. The amount was fixed for the whole people when the bargain was made. It falls due once in every generation, and if it is not paid in full, they will all drown.
 
 The civic hall keeps the account. The debt is divided equally among the adults then living, and a clerk writes down each name and the number of years. The last time, it was six years each. The next payment is due in three years.
 

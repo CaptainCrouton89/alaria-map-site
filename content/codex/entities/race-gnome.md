@@ -113,5 +113,5 @@ You can vanish into the undergrowth with preternatural ease. You can hide even w
 
 <!-- author-notes -->
 The content of the original unfinished command — what the inscriber was trying to make — is deliberately left open for future authoring. The load-bearing fact is that the working was interrupted and bred true incomplete, not what it was for. Do not pin its purpose without coordinating, since it would touch every gnome heritage at once.
-- The Ohblex account of birth from gems is their own explanation per race-gnome-ohblex.md, “The making.” Their monopoly is on the finest clockwork, since the guilds of Camaran make less precise instruments. The mechwurm, the Qipi clicks, the Seyiki robes and the age at which Lacirean children learn Stillspeech follow the respective heritage pages.
+- The first Ohblex were born from gems, as in Silas's notes and race-gnome-ohblex.md. Their monopoly is on the finest clockwork, since the guilds of Camaran make less precise instruments. The mechwurm, the Qipi clicks, the Seyiki robes and the age at which Lacirean children learn Stillspeech follow the respective heritage pages.
 - The height in the opening paragraph now matches the Vitals, 2.5-3.5 feet.
