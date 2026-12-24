@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5qecy-rp3k6"
 name: "Sivava Noni"
-entityType: wilderness
+entityType: water
 blurb: "The river that carries hardwood from the forest to Sarmamayo."
 coordinates: [363, 526]
 zoomLevel: 5

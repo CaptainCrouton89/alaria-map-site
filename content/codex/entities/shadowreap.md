@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5bnva-jpnni"
 name: "Shadowreap"
-entityType: wilderness
+entityType: water
 blurb: "Open ocean east of Ve where drifting clouds of darkness tear ships apart."
 coordinates: [627, 218]
 zoomLevel: 4
