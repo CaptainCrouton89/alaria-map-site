@@ -2,7 +2,7 @@
 id: "3196"
 name: "Jungles of Titania"
 entityType: wilderness
-blurb: "The green heart of Gorath."
+blurb: "The jungle at the center of Gorath, where the empire began and most of its people still live."
 coordinates: [270, 312]
 zoomLevel: 3
 tags: ["jungle", "biome", "heartland"]
@@ -17,8 +17,19 @@ review:
   action: keep
   notes: "Trimmed from 9.9k to 3 focused paragraphs; kept terrain/rivers/seasonal/ruins hooks; cut resource lists, travel section, wildlife section, For Adventurers section"
 ---
-The green heart of Gorath. The Jungles of Titania sprawl across central Gorath between the Lucenia and Droaz rivers, stretching from the Myjornis Mountains in the north to the coastal lowlands in the south. This is where Gorath was born, where the empire's wealth grows, and where most of its million citizens live. It is also where Gorath arms itself. The legions muster and provision in the Titania heartland before they march north to the Nashua front or west toward the Moon Wilds, and the river-roads that float timber in peacetime carry soldiers in war.
+The Jungles of Titania cover central Gorath, from the Myjornis Mountains in the north to the coastal lowlands in the south. The Poison Hills mark their western side and the Droaz River their eastern side, and the Lucenia River runs through the middle. Gorath began here. Most of the empire's million citizens still live in this jungle, and most of its wealth is grown or cut here.
 
-Despite centuries of settlement, the jungle remains dominant. Gorathi civilization exists in clearings carved from the green—along rivers, around fortress-cities, in the logged-over Purlin Hills—while the forest surrounds everything, always pushing back. Three seasons mark the year: the Wet, when daily rains flood the lowlands and halt campaigns; the Dry, when logging, agriculture, and warfare resume; and the Transition, when the jungle's creatures are most active and unpredictable. Travel by river is fast and relatively safe; overland trails require constant re-clearing against vegetation that reclaims paths within weeks.
+The legions also gather and take on supplies in Titania before they march east to the Nashua front or west toward the Moon Wilds. The rivers that carry timber in peacetime carry soldiers in war.
 
-Between the settled corridors stretches true wilderness—vast stretches never logged, never mapped, hosting predators that have learned humans are prey and ruins of unknown origin half-buried in the undergrowth. The Skaag speak of tunnel networks beneath the jungle floor connecting ancient sites. The Gorathi tell themselves they've conquered the Jungles of Titania. The logging road into the Purlin Hills has been cleared and reclaimed by the undergrowth eleven times in living memory; the Gorathi do not count this as losing.
+Centuries of settlement have cleared only a small part of the forest. The Gorathi live along the rivers, around their fortress-cities, and in the Purlin Hills, where much of the timber has been logged. Travel by river is fast and fairly safe. The overland trails have to be cut again and again, because the undergrowth can cover a path within weeks. The logging road into the Purlin Hills has been lost and recut eleven times in living memory. The Gorathi still say they have conquered the jungle, and they do not count the road as a defeat.
+
+The year has three seasons. In the Wet, daily rain floods the lowlands and military campaigns stop. Lowland logging, farming and war all start again in the Dry. The third season is the Transition, when the jungle's creatures are at their most active and hardest to predict.
+
+Away from the settled corridors, large areas have never been logged or mapped. The predators there have learned to hunt humans. Ruins of unknown origin lie half-buried in the undergrowth, and the Skaag say that tunnels beneath the jungle floor connect the ancient sites.
+
+<!-- author-notes -->
+Facts changed in the prose pass:
+
+- The jungle was said to lie between the Lucenia and Droaz rivers. The painted label runs from beside the Poison Hills, across the Lucenia, to the Purlin Hills. gorath.md also has the Lucenia flowing through the heart of the jungle, and poison-hills.md puts Titania directly east of those hills.
+- The legions were said to march north to the Nashua front. The map, gorath.md and nashua.md put Nashua to the east.
+- Logging that stops in the Wet is now lowland logging, because the-purlin-hills.md says the drier hills are logged all year.
