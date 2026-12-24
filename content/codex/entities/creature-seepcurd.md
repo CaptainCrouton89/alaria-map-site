@@ -58,4 +58,4 @@ STAT MATH (CR2, PB+2): str16(+3) con16(+3); HP 45 = 6d8+18, flat 18 = 3·6 ✓, 
 
 VOICE: no boldface, straight quotes, definitional opener, burstiness, no rule-of-three triads, no AI-vocab; ### sentence-case; hooks *italic titles*; quest-givers unnamed. Minor-weight silhouette: shorter, three short sections + two folded hooks under a ### Hooks header — distinct shape from Scarpfall (major, residue+resolution) and Shardscout (footnote, no headers).
 
-CORRECTION. The springs are spring water and no longer meltwater: the Durnigan plateau is watered by seasonal rains and has no snow or ice.
+CORRECTION. Seasonal rains feed the Durnigan springs. The page used to call the water meltwater.

@@ -33,7 +33,7 @@ Small communities line the river's banks, most of them in the upper reaches wher
 
 ### Trade route
 
-The Marmoroy is the most practical water route into Locquine territory. Traders go downstream by barge, then transfer to smaller boats at Sorrow's Rest, where they either push on up the minor tributaries or cut overland to the Misery's main channel. Poling the barges back upstream is the slow part, several days on the river. The route avoids the worst of the grief while still carrying bulk goods by water. The trade is modest but steady: luxury goods moving into Locquine, pixie artifacts moving out, provisions going both ways.
+The Marmoroy is the most practical water route into Locquine territory. Traders go downstream by barge to Sorrow's Rest. There they take smaller boats the rest of the way down to Locquine or cut overland to the Misery's main channel. Poling the barges back upstream is the slow part, several days on the river. The route avoids the worst of the grief while still carrying bulk goods by water. The trade is modest but steady: luxury goods moving into Locquine, pixie artifacts moving out, provisions going both ways.
 
 ### Why "Marmoroy"
 

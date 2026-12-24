@@ -23,7 +23,7 @@ Tangiern is the largest state on the Crimson Coast by territory, and the only on
 
 Tangiern holds the western two-thirds of the Crimson Coast. The Dragon's Spine walls it off to the north, Klevnaf lies on its eastern march, where rangers from both elven kingdoms fight over the Suftos Hills, and the Void runs unbroken along the whole southern shore. Most of the kingdom is the Fragenstor Mielthøn, the dark conifer forest the Tangier call the Forest of a Thousand Thoughts. Settlement clings to the river valleys and the coastal fringe; the deep interior is left to itself, and the people prefer it that way.
 
-Two rivers carry the country down to the sea. The Rabbit River runs through the heartland past the capital at Nøsen, and the Magrask falls cold and fast out of the northern mountains. In the northwest stand the older woods, Hilda's Forest and the ruins of Hildaneir, which the Tangier avoid for reasons their grandparents could not name, alongside the Pools of Tragedy, dark lakes no one drinks from twice. The coast itself is poor ground for a seafaring people: rocky, fogbound, and treacherous, with few harbors worth the word. The Tangier have made the sea sacred anyway, because the sea is where they send their dead.
+One river carries the country down to the sea. It falls cold and fast out of the northern mountains as the Mogrask, takes the name Rabbit at the capital, Nøsen, and runs on through the heartland to the coast. In the northwest stand the older woods, Hilda's Forest and the ruins of Hildaneir, which the Tangier avoid for reasons their grandparents could not name, alongside the Pools of Tragedy, dark lakes no one drinks from twice. The coast itself is poor ground for a seafaring people: rocky, fogbound, and treacherous, with few harbors worth the word. The Tangier have made the sea sacred anyway, because the sea is where they send their dead.
 
 ### Giving the dead to the Void
 
@@ -42,7 +42,7 @@ What the Tangier truly fear is a death far up the Rabbit or the Magrask in deep 
 
 Tangiern lives on timber, fur, and the Void trade. The Fragenstor yields lumber faster than any single market can take it, and Tangier ships carry worked wood and trapped fur around the shores of the Void to ports the inland kingdoms have never charted. Hunting and trapping feed the same fleets; Tangier furs are good enough that buyers tolerate the long, cold crossing to get them. Farming barely figures. The season is short, the soil is sour with centuries of pine needles, and cleared ground reverts to forest inside a generation unless it is fought for. Most food is hunted or shipped in.
 
-The capital, Nøsen, sits at the Rabbit's junction and still smells of the logging camp it grew from. Tirenthar, on the lower Rabbit about thirty miles inland, is the kingdom's chief port despite a coast that fights every hull that uses it. Frostrien holds the eastern road and the garrison that watches the elven march. The smaller towns are sawmills and waystations strung along the rivers, feeding timber down to the coast and the dead down with it.
+The capital, Nøsen, sits where the Mogrask becomes the Rabbit, and still smells of the logging camp it grew from. Tirenthar, on the lower Rabbit about thirty miles inland, is the kingdom's chief port despite a coast that fights every hull that uses it. Frostrien holds the eastern road and the garrison that watches the elven march. The smaller towns are sawmills and waystations strung along the rivers, feeding timber down to the coast and the dead down with it.
 
 ### The king and his jarls
 
@@ -78,3 +78,5 @@ EDGES: added polity/ruledBy → person-halvard (authored on this region, reverse
 Kept within → 2368 (Crimson Coast) and culture/inhabitedBy → race-human.
 
 Changed: only Murder Creek is to the east. The River of Wights and the Pools of Tragedy are in the northwest.
+
+- Changed: the Mogrask (painted spelling; the page had Magrask) and the Rabbit are one river, renamed at Nøsen. The page used to call them two rivers that meet there.

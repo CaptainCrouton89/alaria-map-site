@@ -18,7 +18,7 @@ conditionImmunities:
   - "frightened"
 senses: { tremorsense: 180, passivePerception: 11 }
 languages: ["—"]
-cr: 4                          # CR 4 → 1100 XP, PB +2
+cr: 3                          # CR 3 → 700 XP, PB +2
 traits:
   - name: "Pressure-Ripe Pods"
     text: "The spitneedle swells barbed seedpods under turgor pressure all season and fires them when a warm-blooded thing crosses its tremorsense. It opens fire at up to 180 feet — a range no melee fighter closes before taking the volley."

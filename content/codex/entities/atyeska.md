@@ -14,7 +14,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Rewrote from stub; added Enti orc confederation, Wolfhawk Bay and Geshwin Passage coast geography, 4 named clan-holds, longstanding war with Danaki minotaurs of Danak from parent body."
+  notes: "Rewrote from stub; added Enti orc confederation, Startip Bay, Wolfhawk Bay and Geshwin Passage coast geography, 5 named clan-holds, longstanding war with Danaki minotaurs of Danak from parent body."
 ---
 Atyeska is a loose confederation of Enti orc clans on the eastern coast of the Frostmarch Peninsula. Its cliffed shoreline runs south from Startip Bay, around Wolfhawk Bay and along the Geshwin Passage, the cold strait between Frostmarch and the Northern Isles. Inland the country is forested, but sea spray and arctic wind thin the trees along much of the shore. The Enti live there by fishing, raiding other coasts, and trading with ships that use the passage.
 

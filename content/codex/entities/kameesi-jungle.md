@@ -16,4 +16,5 @@ Much of the wildlife is venomous or poisonous. Serpents drop from the branches, 
 The Zelle are more dangerous than any of these. They are crimson-winged pixies who claim the jungle as their territory, and they treat every stranger as a threat or as a sacrifice. Outsiders who enter uninvited rarely leave.
 
 <!-- author-notes -->
-- The painted map shows the jungle covering the northern end of the northwestern peninsula, with the Phalkrene Mountains, Chitinwood and Thrallwood to the south. The page previously said the jungle dominated the whole peninsula.
+- The painted map shows the jungle covering the northern end of the northwestern peninsula, with the Phalkrene Mountains, Chitin Wood and Thrallwood to the south. The page previously said the jungle dominated the whole peninsula.
+- Chitin Wood is the painted spelling. The page used to have Chitinwood.

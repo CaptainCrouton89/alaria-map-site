@@ -38,5 +38,5 @@ Olavren does not want to be the first king since Kilren to uproot a forest tree.
 Caervin, the Lenoran agent who counts the grain in, has seen the crack and the tree. He wants dry storage agreed before the wagons leave A'valenor, where the sheds are too damp to hold grain over the winter. He will not sign for grain divided among private houses, because he cannot count it there. If nothing is agreed, he will send the harvest home and tell the Landsmeet, Lenora's ruling council, why.
 
 <!-- author-notes -->
-- The painted label reads "Ishl Anore". Other pages write "Ishla'Anore".
+- The painted label reads "Ishl Anore". The Illron page still writes "Ishla'Anore".
 - Giving up the streets is the crown's own caution. The treaty does not require it, and how the fae regard the beech is left open.

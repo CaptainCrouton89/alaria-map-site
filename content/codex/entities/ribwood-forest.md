@@ -2,7 +2,7 @@
 id: "3471"
 name: "Ribwood Forest"
 entityType: wilderness
-blurb: "A forest in eastern Eskiloko, south of the Tyvern Isles, the source of a rare fireproof timber called ribwood. The Tuktuk who live there ambush loggers."
+blurb: "A forest in eastern Eskiloko where Tuktuk warriors ambush loggers who come for the rare fireproof timber called ribwood."
 coordinates: [46, 320]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L1027"]

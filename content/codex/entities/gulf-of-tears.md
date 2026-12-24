@@ -2,7 +2,7 @@
 id: "3056"
 name: "Gulf of Tears"
 entityType: water
-blurb: "The body of water separating Phirexes from the broader Emerald Coast region to the northwest, where the fogs of the swamp finally release their hold."
+blurb: "The Gulf of Tears separates Phirexes from the rest of the Emerald Coast to the northwest. The swamp fog ends a few miles offshore."
 coordinates: [325, 272]
 zoomLevel: 3
 tags: ["sea", "bay", "geography", "emerald coast"]
@@ -11,7 +11,7 @@ relations:
   - { rel: spatial, kind: within, target: "3014" }
   - { rel: culture, kind: inhabitedBy, target: "race-halfling-dengar" }
 ---
-The body of water separating Phirexes from the broader Emerald Coast region to the northwest, where the fogs of the swamp finally release their hold. The gulf is named for the tears of Dengar refugees who have made it this far, close enough to smell freedom, to see the fog-free horizons, only to realize they cannot go further.
+The Gulf of Tears separates Phirexes from the rest of the Emerald Coast to the northwest. The swamp fog ends a few miles offshore. The gulf is named for the tears of Dengar refugees who have made it this far, close enough to smell freedom, to see the fog-free horizons, only to realize they cannot go further.
 
 #### The Fog Line
 

@@ -13,7 +13,7 @@ abilities: { str: 13, dex: 16, con: 14, int: 4, wis: 13, cha: 7 }
 skills: { perception: 3, stealth: 5 }
 senses: { darkvision: 60, passivePerception: 13 }
 languages: ["—"]
-cr: 3
+cr: 1
 traits:
   - name: "Pack Tactics"
     text: "The gristleskulk has advantage on an attack roll against a creature if at least one of the gristleskulk's allies is within 5 feet of the creature and the ally isn't incapacitated."

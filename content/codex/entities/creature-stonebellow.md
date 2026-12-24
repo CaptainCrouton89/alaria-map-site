@@ -2,7 +2,7 @@
 id: "creature-stonebellow"
 name: "Stonebellow"
 entityType: creature
-blurb: "A wild elemental made of stale, pressurized cave air. An open flame wakes it, and it crushes intruders with a single blast."
+blurb: "A wild elemental made of stale, pressurized cave air. An open flame wakes it, and it holds enough pressure for two crushing blasts."
 tags: ["creature", "wild-elemental", "cave", "earth", "artillery"]
 weight: standard
 atmosphere: dangerous
@@ -15,13 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A stonebellow is a pocket of stale, highly pressurized cave air that has woken up and gained a will. It forms miles underground, in large sealed cavities where no current reaches and the air has sat undisturbed for ages. Although it is made of air, it is an earth elemental. The surrounding rock gives the air its weight and holds it still, and the stonebellow is as slow and patient as that rock. Until something disturbs it, nobody can tell it from ordinary dead air. Then it releases all its pressure at once, hard enough to crush a party against the far wall.
+A stonebellow is a pocket of stale, highly pressurized cave air that has woken up and gained a will. It forms miles underground, in large sealed cavities where no current reaches and the air has sat undisturbed for ages. Although it is made of air, it is an earth elemental. The surrounding rock gives the air its weight and holds it still, and the stonebellow is as slow and patient as that rock. Until something disturbs it, nobody can tell it from ordinary dead air. Then it releases its pressure in a blast hard enough to crush a party against the far wall.
 
 ### Where it forms
 
 A stonebellow needs a cavity that stone has sealed for an age, so that pressure can build inside. It cannot form where the air is thin or moving. Most are found in the deepest dead-end galleries, in chambers that once flooded and later drained, and in pockets that dwarven holds have walled off and marked do-not-cut.
 
-It does not breathe, eat, or hunt. All it wants is for its cavity to stay as it is, and it treats anyone who enters as a disturbance to be stopped. Stopping them uses up its pressure. Afterward it is slack and harmless for a long while, until the pressure in the sealed cavity slowly builds again.
+It does not breathe, eat, or hunt. All it wants is for its cavity to stay as it is, and it treats anyone who enters as a disturbance to be stopped. Stopping them uses up its pressure, and a full cavity holds enough for two great blasts. After the second, the stonebellow is slack and harmless until the pressure builds again, which takes generations.
 
 ### What wakes it
 
@@ -33,9 +33,9 @@ Dwarven deep-crews learned this by losing people, and they teach a plain rule: i
 
 A roused stonebellow drives a wall of dense air down the gallery, hard enough to break ribs and knock people off their feet. The air is too stale to breathe, so anyone caught in the blast is choking while the weight pins them down.
 
-It can spend its pressure in one great blast or in shorter, narrower bursts. When cornered it alternates, using bursts to drive attackers back and then crushing whoever it has pinned. It is bound to its cavity and cannot pursue far. Once its pressure is spent, it can only wait.
+It can spend its pressure in a great blast or in shorter, narrower bursts. When cornered it alternates, using bursts to drive attackers back and then crushing whoever it has pinned. It is bound to its cavity and cannot pursue far. After its second great blast the pressure is spent, and it can only wait.
 
-Crews that have to clear a pocket provoke the blast from behind cover. When it has passed, they go in and finish the slack elemental before its pressure returns.
+Crews that have to clear a pocket provoke the stonebellow from behind cover until it has blasted twice, because after the first blast it still has another. Then they go in and finish the slack elemental.
 
 ### Getting past one
 
@@ -68,6 +68,8 @@ CANON SAFETY. Pure elemental, no daemon/lineage/death-strand. Quest-givers (dwar
 
 NAME. "Stonebellow" — stone (its earth nature / the rock that binds it) + bellow (the booming pressure-discharge, and a bellows that drives air). Folk/deep-crew register. Head -bellow; grep-clean (0 hits; no creature uses -bellow as a head — bellowing-mountains is a place). Deliberately avoided -damp (chokedamp) and -gale/-gust (galebound/air family). Slug creature-stonebellow and stat id stonebellow-dnd5e collision-checked free.
 
-STATBLOCK (stonebellow-dnd5e, CR5, PB+3) — hand-computed: STR16(+3) DEX14(+2) CON16(+3) INT6(-2) WIS12(+1) CHA8(-1). HP 93 = 11d10+33 (11×5.5=60.5, +33=93.5→93, within rounding; flat=conMod3×11=33 ✓). Save con +6 (3+PB3). Stealth +5 (dex2+PB3). passivePerception 11 = 10+wisMod1, no perception skill ✓. Slam (melee) +6 (str3+PB3). Pressure Lance (ranged) +5 (dex2+PB3), range 60. Crushing Exhalation DC 14 = 8+PB3+con3 (Constitution-based crush/suffocate). Fed by Open Flame = the rouse trigger (recharge on ignition) — the live GM lever (don't strike a light). Air/diffuse form + nonmagical-attack resistance + elemental condition-immunity set, reflavored from the SRD Air Elemental (CR5) chassis. CR5→PB+3, XP 1800. Lints clean to 0.
+STATBLOCK (stonebellow-dnd5e, CR5, PB+3) — hand-computed: STR16(+3) DEX14(+2) CON16(+3) INT6(-2) WIS12(+1) CHA8(-1). HP 93 = 11d10+33 (11×5.5=60.5, +33=93.5→93, within rounding; flat=conMod3×11=33 ✓). Save con +6 (3+PB3). Stealth +5 (dex2+PB3). passivePerception 11 = 10+wisMod1, no perception skill ✓. Slam (melee) +6 (str3+PB3). Pressure Lance (ranged) +5 (dex2+PB3), range 60. Crushing Exhalation DC 14 = 8+PB3+con3 (Constitution-based crush/suffocate). Fed by Open Flame gives it advantage near a flame, and its reaction Roused by Flame uses a remaining blast when one is lit or carried close — the live GM lever (don't strike a light). Crushing Exhalation has two uses and does not recharge. Air/diffuse form + nonmagical-attack resistance + elemental condition-immunity set, reflavored from the SRD Air Elemental (CR5) chassis. CR5→PB+3, XP 1800. Lints clean to 0.
 
-REWRITE NOTE. "The light they cannot put out": the statblock's Fed by Open Flame trait counts only nonmagical open flame, so by the rules a magical light that is not a flame does not rouse the stonebellow or recharge its blast.
+REWRITE NOTE. "The light they cannot put out": the statblock's Fed by Open Flame trait counts only nonmagical open flame, so by the rules a magical light that is not a flame does not rouse the stonebellow or trigger Roused by Flame.
+
+CHANGED FACT. The cavity holds pressure for two great blasts, as in the statblock. The page used to give it one.

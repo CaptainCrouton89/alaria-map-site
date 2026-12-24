@@ -29,11 +29,11 @@ The Tuktuk claim these islands as their ancestral territory, though they took th
 
 The Tuktuk organize themselves by clan and village, each settlement a defensive holdfast centered on extended family groups. Villages are built to withstand assault: thick walls, choke-point approaches, communal structures that can shelter the entire population during attacks. The architecture reflects a people who expect to fight for what they have.
 
-**Mtrako**: The primary settlement of the Tyvern Isles, an eastern coastal village and the main seafaring base. Shipwrights work here, building the sturdy vessels the Tuktuk use for fishing, raiding, and trade. Mtrako's warriors are the most likely to interact with outsiders. They raid foreign shipping and occasionally engage in legitimate commerce. The village maintains a rough harbor where non-Tuktuk ships can anchor, though visitors should expect close observation.
+**Mtrako**: The primary settlement on the island of Tyvern, an eastern coastal village and the main seafaring base. Shipwrights work here, building the sturdy vessels the Tuktuk use for fishing, raiding, and trade. Mtrako's warriors are the most likely to interact with outsiders. They raid foreign shipping and occasionally engage in legitimate commerce. The village maintains a rough harbor where non-Tuktuk ships can anchor, though visitors should expect close observation.
 
-**[[manual-mpii6g1i-ij0uc|Nkoko]]**: A village on the east coast of the southern island. Its families moved there from the Tower of Gwyndar, and they still send watchers north to guard it.
+[[manual-mpii6g1i-ij0uc|Nkoko]] is a village on the east coast of the southern island. Its families moved there from the Tower of Gwyndar, and they still send watchers north to guard it.
 
-**[[manual-mpii6bpj-2xsru|Iiunas]]**: A fishing village south of Nkoko, across the strait from the lair of the dragon Lady. The still water around her island is spreading toward the houses.
+[[manual-mpii6bpj-2xsru|Iiunas]] is a fishing village south of Nkoko, across the strait from the dragon Lady's lair. The still water around her island is spreading toward the houses.
 
 #### Jungles of Tyvern
 

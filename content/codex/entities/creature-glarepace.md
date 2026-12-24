@@ -27,7 +27,7 @@ One hunter follows the chosen animal while the rest of the pack lopes along wide
 
 The Glarepace depends on the climate of the Sandreach. The scour-flats there throw a blinding glare, and the midday heat can drop a laboring animal in hours. The packs hunt through the hottest part of the day on purpose, because that is when prey tires fastest and their own endurance gives them the greatest advantage. The Glarepace lives only in this country. On a temperate steppe the same pack would starve, because the animals there would not collapse from the heat.
 
-Glarepaces eat the smaller and weaker animals of the Sandreach: swarming vermin, faregusts, and above all the sick. An animal already growing thin from disease, or from borers feeding under its hide, will collapse sooner than a healthy one. A pack will trail such an animal for days, watching how badly it stumbles and waiting for it to fall.
+Glarepaces eat the smaller and weaker animals of the Sandreach: swarming vermin, faregusts, calves cut from the cisternback herds, and above all the sick. An animal already growing thin from disease, or from borers feeding under its hide, will collapse sooner than a healthy one. A pack will trail such an animal for days, watching how badly it stumbles and waiting for it to fall.
 
 ### The starving pack
 
@@ -56,7 +56,7 @@ DEDUP / WHAT IT IS NOT (acute cross-batch convergence — two CR4 desert predato
 - NOT creature-saltharrier (W10-2, CR4 skirmisher predator, the salt-crust flats of Al G'hesh). Harriers STRIKE-AND-WHEEL and kill fast by repeated passes; the Glarepace NEVER strikes early, trades no wounds, and would lose a straight fight — it kills by OUTLASTING, not by speed. Different anchor (Sandreach glare vs salt-crust flats). Re-designed off an earlier "-harrier"/pack-marker concept precisely to clear Saltharrier.
 - NOT creature-wakegaunt (W10-1, lean Malstaris pack-predator that hunts by following its parasites' clot-MARKS to a bloom). Different biome (Sandreach vs Malstaris); different method (persistence/heat-exhaustion vs scent-mark trail-following to a gathered pack); no marks, no bloom. Avoided head -gaunt (Wakegaunt) and -harrier (Saltharrier) entirely.
 
-FOOD-WEB CROSS-REFERENCE. Preys the small base, hardest on the SICK. Named Sandreach prey: creature-faregust. Cisternbacks live only in the Dunes of Kunagi, so they are not prey here. Vermin are staple prey.
+FOOD-WEB CROSS-REFERENCE. Preys the small base, hardest on the SICK. Named Sandreach prey: creature-faregust, and calves cut from the Sandreach herds of creature-cisternback. Vermin are staple prey.
 
 EDGE (one, one direction): culture/originatedIn -> 3662. Verified region (scout §4A). Reverse NOT authored.
 

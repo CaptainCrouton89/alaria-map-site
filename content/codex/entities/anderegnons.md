@@ -23,8 +23,11 @@ If this is true, then the malstaric ash of the Anderegnons is quite literally th
 
 The Bollinger Mining Company discovered the ash deposits two decades ago and has since established a precarious extraction operation. Malstaric ash is extraordinarily valuable: essential for certain shadow-magic rituals, useful in alchemical processes, and prized by artificers working with darkness-infused materials.
 
-The operation is expensive and dangerous. Food must be shipped in; ash must be shipped out. The supply route skirts the eastern edge of the Senaveer Mountains, threading a needle between territories: stray too far west and the northern rocs will descend; stray too far east and the Atowatowa will capture and kill any trespassers.
+The operation is expensive and dangerous. Food must be shipped in; ash must be shipped out. Both pass through Prandionya, the company's city in the foothills where the Senaveer Mountains meet the Anderegnons. The supply route skirts the eastern edge of the Senaveer Mountains, threading a needle between territories: stray too far west and the northern rocs will descend; stray too far east and the Atowatowa will capture and kill any trespassers.
 
 The miners themselves are a desperate lot: criminals working off debts, adventurers seeking fortune, and a handful of true believers who think the ash holds secrets worth dying for. Turnover is high. The company pays well, but the wind, the cold, the isolation, and the ever-present threat of Atowatowa raids take their toll.
 
 The Atowatowa have so far limited themselves to raids on supply caravans rather than direct assaults on the mining camps. Some observers believe this restraint won't last, that the herders are waiting for something, perhaps a sign from their ancestors or a tactical advantage. Others think the Atowatowa are simply patient, knowing that the mountains themselves will eventually kill or drive out the intruders without need for open war.
+
+<!-- author-notes -->
+- Prandionya and its part in the ash trade come from prandionya.md.

@@ -46,7 +46,7 @@ A choirabyss can be wounded. A strong enough attack can drive it off a shelf or 
 
 If the choirabyss does die, its court breaks up and the water is clear for a season. Then the silence wakes another old mind farther down, which begins to sing in its place. The trench is deep enough to hold many of them.
 
-The practical answer is to leave its water. A crew that sails out of the water where the broadcast carries is free of it. After that, someone has to close the salvage lines and pilgrim routes that keep bringing crews back to the wrecks within its reach. Without new bodies to feed on, the lesser creatures scatter and go back to hunting for themselves.
+The practical answer is to leave its water. Once a crew sails beyond the reach of the song, the mistakes stop. After that, someone has to close the salvage lines and pilgrim routes that keep bringing crews back to the wrecks within its reach. Without new bodies to feed on, the lesser creatures scatter and go back to hunting for themselves.
 
 Captains who understand this mark the affected water in black on their charts and do not sail it for a generation. Captains who cannot afford to lose the route call that cowardice, and they hire heroes to open it.
 
@@ -56,7 +56,7 @@ Captains who understand this mark the affected water in black on their charts an
 
 *The court rises.* Siltgleaners are coming up in numbers around the salvage ships over the trench, where no large kill has been found. The crews read them as death omens, and they are right to be afraid, because a choirabyss may be moving to new feeding water and driving the scavengers up ahead of its court. If it is, every wreck in its path will fill with creatures that attack together, which makes them far more dangerous than they are when each hunts for itself.
 
-*The captain who came back singing.* A captain wrecked in the black water was rescued after three days adrift. He came home with useful chart corrections, and with the choirabyss's command hidden underneath all of them. His advice is saving ships in the short term while it slowly steers the whole company toward the deep channel where the broadcast is strongest. He is honest and sane, and he is the best navigator in the house. Exposing him means proving that the choirabyss is still listening through him.
+*The captain who came back singing.* A captain wrecked in the black water was rescued after three days adrift. He came home with useful chart corrections, and with the choirabyss's command hidden underneath all of them. His advice is saving ships in the short term while it slowly steers the whole company toward the deep channel where the broadcast is strongest. He is honest and sane, and he is the best navigator in the house. During those three days the choirabyss planted a command in him that outlasted the song. The party must prove that it can still listen through him.
 
 *The silence bargain.* The choirabyss has been quiet for a week, and for the first time in decades the marked water is passable. Some rival in the deep has silenced it. The rival may be a gravewell made bold by hunger, or it may be something that no chart names. The trade houses want to run the route immediately. The pilots want to know what was strong enough to silence the choirabyss before they sail over it.
 

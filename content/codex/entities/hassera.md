@@ -14,3 +14,8 @@ review:
 King Kilren's army gathered at Hassera three thousand years ago and left by the Diagonal Trail, which still enters the forest here. The soldiers never came back. Each had given a true name for the muster roll, which was lost with them. Elves believe that a dead person's spirit lasts in Celestia only while somebody living remembers their true name. Nobody knows whether any of these spirits reached it, so the town remembers all ten thousand.
 
 Three people in different households learn each name and recite their share aloud. The town cannot check on someone who has left, so nobody may move away until another person has learned their names. Hassera is a shrinking fishing harbor with little work for the young. An adult now carries about seventy-five names, where their grandparents carried fifty. People who want to leave offer boats and even houses to anyone who will take over their share.
+
+Once a year, after the spring high water, barges from the giant city of [[3884|Vog Dridril]] come down the [[manual-mpihb2cl-27ncu|Xcraya]] to the sea, about 40 miles south of the town. Hassera's boats go down the coast a few at a time to meet them, and exchange sea salt, dried fish and seashells for grain, hides and dried fruit.
+
+<!-- author-notes -->
+- The salt trade with the giants' barges follows vog-dridril.md.

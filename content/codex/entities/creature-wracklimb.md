@@ -35,7 +35,7 @@ WEIGHT / STRUCTURE. Footnote — deliberately HEADERLESS (no ### sections), two 
 
 DEDUP / "WHAT IT IS NOT": stated in one clause — the bone is only the sturdiest inert scrap in the heap, holding no strand. Distinct from any animated-dead; it is a construct of inert wrack (contrast is construct-vs-animated, no undead/turning language).
 
-ROLE = brute (low, blind, high-Strength melee that walks down its target; statblock = two bone-club Slams, Blind Senses via tremorsense/blindsight, construct immunities). CR 1.
+ROLE = brute (low, blind, high-Strength melee that walks down its target; statblock = two bone-club Slams, Blind Senses via tremorsense only, construct immunities). CR 1.
 
 FOOD-WEB LINK (batch cross-reference): shares the Wastes with the Scaldwhirl — a Scaldwhirl's churning grit is exactly the motion a Wracklimb walks toward, and the chimeric dead the Wastes leave are the bone the Wracklimb is built from. Named in the Scaldwhirl file's notes and here.
 

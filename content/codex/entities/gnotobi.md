@@ -65,7 +65,7 @@ Each family guards its refinement techniques jealously. The broad strokes are si
 
 All roads lead to Orangeport, or rather, all water does.
 
-The **Golden River** flows through Gnotobi's lake and continues north to Droughd Sound on Turquish Bay. This is the only practical route for moving product to market. Overland caravans through the desert are slow, expensive, and vulnerable to raiders. The road east runs more than 130 miles through dry country to Idate, a river town in Shyona. The river is faster, cheaper, and easier to defend.
+The **Golden River** flows through Gnotobi's lake and continues north to Droughd Sound on Turquish Bay. This is the only practical route for moving product to market. Overland caravans through the desert are slow, expensive, and vulnerable to raiders. The road east runs more than 130 miles through dry country to Idate, a river town in Shyona. Shipping down the Golden River to Orangeport is faster, cheaper and easier to defend than sending a caravan.
 
 Gnotobi maintains a fleet of shallow-draft cargo boats that shuttle Orange Flake downstream to Orangeport. The **Goldwatch**, mercenaries from Keshwindi under the Goldwatch Compact, escort every shipment. River pirates are a persistent problem, despite (or because of) the enormous value of the cargo.
 

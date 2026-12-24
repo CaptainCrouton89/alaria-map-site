@@ -11,4 +11,4 @@ relations:
 ---
 Population: ~300
 
-An isolated village in the northeastern forest, positioned along the Magrask River valley. Mornigster exists primarily to monitor the mountain passes and provide early warning of anything coming down from the Dragon's Spine. It's a hardship posting; residents rotate out after a few years.
+An isolated village in the northeastern forest, positioned along the Mogrask River valley. Mornigster exists primarily to monitor the mountain passes and provide early warning of anything coming down from the Dragon's Spine. It's a hardship posting; residents rotate out after a few years.

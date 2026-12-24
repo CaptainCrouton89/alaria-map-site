@@ -40,7 +40,7 @@ The main chamber, by the accounts of the few who have seen it and survived, cont
 
 The coves on Shanori's western coast are killing grounds.
 
-When Agtakkeri takes prisoners from Gorathi ships, it brings them here. The rocky beaches show evidence of prolonged occupation: fire pits, restraint points carved into the stone, dark stains that the tide never quite washes away. Fishermen from Pukot Island, working the waters off those beaches, have heard screaming for days after an attack.
+When Agtakkeri takes prisoners from Gorathi ships, it brings them here. The rocky beaches show evidence of prolonged occupation: fire pits, restraint points carved into the stone, dark stains that the tide never quite washes away. A storm once drove a fishing boat from Pukot Island in among the western coves. The crew heard screaming for days after an attack.
 
 The dragon asks its prisoners questions. Names. Ranks. Family connections. It particularly wants to know if any are descended from the Veryx bloodline, the dragonslayer dynasty that scarred its eye. Those prisoners receive special attention.
 
@@ -83,5 +83,5 @@ The other major islands in the archipelago maintain a careful distance from Shan
 <!-- author-notes -->
 - Shanori measures about 85 by 65 miles on the painted map, and Pukot, about 120 miles from west to east, is larger. The page used to say fifteen miles by eight and call it the largest.
 - Pukot is to the northeast across about 20 miles of sea. The page used to say north, across five miles.
-- Pukot fishermen hear the screaming from their boats, because the western beaches are too far from Pukot for sound to carry.
+- A storm drove the Pukot crew close enough to hear the screaming. The western beaches are too far from Pukot for sound to carry.
 - The name is spelled as painted. It used to be "Shinori".

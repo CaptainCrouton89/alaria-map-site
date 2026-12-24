@@ -11,7 +11,7 @@ relations:
   - { rel: culture, kind: originatedIn, target: "3", note: "a wet high valley of the Widebarrow Mountains, where mire-wood, high gullies and old root seams meet" }
 role: controller
 statblocks:
-  - { id: the-mirethrone-dnd5e-standard, system: dnd5e, label: "Standard", cr: 11 }
+  - { id: the-mirethrone-dnd5e-standard, system: dnd5e, label: "Standard", cr: 7 }
 review:
   aiWritten: false
   action: keep
@@ -41,9 +41,9 @@ Guides who mistake it for a Heartwode, the root-mind that grows and shelters a l
 *The drowned survey.* A cartographer's party went up the valley in the dry months and mapped a clean network of fords. Half of those fords are now under standing water that the season alone cannot explain, and the cartographer is missing. His last pages describe a low sound he could feel in his teeth before the water rose.
 
 <!-- author-notes -->
-GM answers (mysteries-must-have-answers): Mirethrone is the CR11 batch controller — a high-impact valve over movement and timing that remains ecological rather than supernatural.
+GM answers (mysteries-must-have-answers): Mirethrone is the CR7 batch controller — a high-impact valve over movement and timing that remains ecological rather than supernatural.
 
-WHAT IT IS / NICHE. CR 11, role CONTROLLER, highland-swamp terrain-control anchor built from root, plant, and fungus. The only large controller in the batch and a terrain valve, not a damage racer.
+WHAT IT IS / NICHE. CR 7, role CONTROLLER, highland-swamp terrain-control anchor built from root, plant, and fungus. The only large controller in the batch and a terrain valve, not a damage racer.
 
 DEDUP. vs Heartwode (grove root-mind that grows/shelters a forest), vs Sallowfen (water-table held in balance), vs Lornsward (centerless field-wide organism): explicit "what it is not" section. The Mirethrone unbalances water to schedule a basin and has a fightable crown.
 
@@ -55,7 +55,7 @@ NAME. "The Mirethrone" — definite-article descriptive, no capped/retired head.
 
 DE-TRIAD. Old lines 23/25/27 were three tidy X-Y-and-Z triads. Reworked: opener pairs Scarclaw+Sporeglass then names Stonegrout separately (not a triad); the water/vent line is now two clauses, not three; the "layered wall" line is two-part ("dead stems over wet pouches, threaded through with mineral root"), and the call sequence is "calls / roots answer / goes still" recast as cause-and-effect rather than parallel triple.
 
-STAT BLOCK (the-mirethrone-dnd5e-standard, CR 11, PB +4). Huge plant. AC 16, hp 142 = 15d12 + 45, Str 18 (+4). Thorn Lash +8 to hit (PB +4, Str +4), damage now 2d10 + 4 to match the mod. Vague traits (Root Pulse / Rooted Lull / Canopy Command) rewritten as concrete 5e effects or cut.
+STAT BLOCK (the-mirethrone-dnd5e-standard, CR 7, PB +3; it was CR 11). Huge plant. AC 16, hp 142 = 15d12 + 45, Str 18 (+4). Thorn Lash +7 to hit (PB +3, Str +4), damage 2d10 + 4. Save DCs are 15. Vague traits (Root Pulse / Rooted Lull / Canopy Command) rewritten as concrete 5e effects or cut.
 
 VOICE: definitional opener, no boldface, no banned antithesis, triads broken, 3 hooks with varied framing.
 

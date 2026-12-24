@@ -1,6 +1,7 @@
 ---
 id: "656"
-name: "Peecked Hills"
+name: "Parched Hills"
+aliases: ["Peecked Hills"]
 entityType: wilderness
 blurb: "Western hills between the coast and the desert interior."
 coordinates: [200, 179]
@@ -10,3 +11,6 @@ relations:
   - { rel: spatial, kind: within, target: "652" }
 ---
 Western hills between the coast and the desert interior.
+
+<!-- author-notes -->
+- The name was Peecked Hills. The painted label reads Parched Hills.

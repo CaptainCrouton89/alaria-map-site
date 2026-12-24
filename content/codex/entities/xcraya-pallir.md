@@ -1,6 +1,7 @@
 ---
 id: "3886"
-name: "Xcraya Pallir"
+name: "Xcraya Paliir"
+aliases: ["Xcraya Pallir"]
 entityType: wilderness
 blurb: "The mountain range on the southern edge of Malo Kon-Greikh."
 coordinates: [97, 469]
@@ -16,3 +17,4 @@ TODO
 
 <!-- author-notes -->
 - The map letters the name along the mountain range south of the Xcraya valley. The page used to be a water entity pinned on the river near Egzahd.
+- The name was Xcraya Pallir. The painted label reads Xcraya Paliir.

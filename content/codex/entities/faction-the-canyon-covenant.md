@@ -14,7 +14,7 @@ review:
 ---
 The Canyon Covenant is the death-keeping order of the Gozi, the Goshwen gnomes who hold the red-rock gorges of Zintacas. Its keepers memorize the sending, the spoken knowledge of how to return a bound shadow-native, or demon, to Malstaris, the plane where the shadows of the dead belong. Most Gozi live and die without anyone needing it. The keepers learn it anyway and pass it on.
 
-A Kazüli dig in the deep Jahazai Desert is cutting down toward an Ederhi binding-circle. The dig lies a full day's flight by raptor into Kazül from the Djobi frontier, where Gozi country begins. The covenant has watched over that circle since before Kazül had kings, because the thing chained inside it is a demon. Riders are already moving to the Djobi frontier. They will give the diggers one warning before they strike, and they do not expect anyone to listen.
+A Kazüli dig in the deep Jahazzi Desert is cutting down toward an Ederhi binding-circle. The dig lies a full day's flight by raptor into Kazül from the Djobi frontier, where Gozi country begins. The covenant has watched over that circle since before Kazül had kings, because the thing chained inside it is a demon. Riders are already moving to the Djobi frontier. They will give the diggers one warning before they strike, and they do not expect anyone to listen.
 
 ### The creed and the death-order
 

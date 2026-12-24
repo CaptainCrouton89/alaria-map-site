@@ -10,7 +10,7 @@ relations:
   - { rel: cosmology, kind: inhabits, target: "3662", note: "stands singly across the open Sandreach flats, spacing itself by the range of its own volleys so that a stand of spitneedle covers a wide crossing in overlapping fire" }
 role: artillery
 statblocks:
-  - { id: spitneedle-dnd5e, system: dnd5e, label: "Standard", cr: 4 }
+  - { id: spitneedle-dnd5e, system: dnd5e, label: "Standard", cr: 3 }
 review:
   aiWritten: false
   action: keep
@@ -35,7 +35,7 @@ Where a snarespine, a barbed cactus-vine, has sealed a defile, a spitneedle ofte
 
 *The crossing that shoots back.* A shortcut across an open Sandreach pan has started maiming the parties that take it. Drovers and animals reach the far side with barbed pods sunk in them, and two people have since died of wounds that "would not close." A stand of spitneedle has grown up on the pan, and the map still sells it as the fast way. Someone has to clear a lane by burning the plants. The party doing it will be on open ground with no cover and a long way to the far side, and if they bunch up around one plant they are easy targets for the next.
 
-*The green wound.* A caravan guard took a pod in the shoulder a week ago and would not let the surgeon dig deep. Now the shoulder is hard and turning green, and he is feverish and behaving strangely. The seedling in him is well rooted, and a camp surgeon cannot take it out cleanly without help. He has perhaps days before it is too deep to cut out without killing him.
+*The green wound.* A caravan guard took a pod in the shoulder two days ago and would not let the surgeon dig deep. Now the shoulder is hard and turning green, and he is feverish and behaving strangely. The seedling in him is well rooted, and a camp surgeon cannot take it out cleanly without help. He has perhaps a day before it is too deep to cut out without killing him.
 
 <!-- author-notes -->
 GM answer / mystery: none hidden — both hooks resolve plainly (burn a lane; cut the seed out in time). Resolution beat = (iv) corpse-seeds-the-next: a host who dies sprouts a new spitneedle. This is the ONLY corpse-seeds-next beat in batch C. (The green-wound hook is a rescue-clock for ONE victim but the creature's defining resolution beat is the corpse-sprouts mechanic; the rescue framing belongs to C2, so I kept C4's emphasis and closer on the seeding, not on a rescue clock — checked against the rotation.)
@@ -49,3 +49,5 @@ Food-web cross-links (prose, by name, no edge): cisternback and sandshroud (exis
 Edge decision: cosmology/inhabits → 3662 (place). One outward edge, one direction, reverse not authored. Chose inhabits over originatedIn because the spitneedle is defined by occupying and covering open flat ground (its whole tactic is the terrain it stands on); it dwells the Sandreach flats rather than being merely native to them.
 
 Naming head: -needle (grep-verified 0 prior name-SUFFIX uses across content/codex/entities/ name frontmatter; "Spitneedle" 0 entity collisions). RENAMED from the original "-seed" submission: -seed collided with the existing creature-wanderseed.md ("Wanderseed"), so the head was swapped to -needle from the Batch C exclusive pool (concept/CR/role unchanged — still the barbed-pod artillery cactus). Corpus-names.txt carries Needlekelp / Needlereed / Needleknot, all of which use needle as a PREFIX (head -kelp / -reed / -knot), so -needle as a suffix-head remains fresh. Spit- prefix names the firing; distinct from existing "Wanspit" (head -spit).
+
+CHANGED FACTS. Challenge rating 3, was 4. The guard in the second hook was hit two days ago, because a rooted seed takes 2d4 from the host's hit point maximum every day and a guard has about 11.

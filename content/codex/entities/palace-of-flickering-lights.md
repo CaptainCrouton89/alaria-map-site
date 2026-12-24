@@ -2,7 +2,7 @@
 id: "3596"
 name: "Palace of Flickering Lights"
 entityType: fortress
-blurb: "A marble fortress at the northern edge of Tyror Miig, where the plains give way to the Ver Kanis headwaters."
+blurb: "A marble fortress on the western side of Tyror Miig, where the plains give way to the Ver Kanis headwaters."
 coordinates: [44.65, 390.98]
 zoomLevel: 5
 tags: ["poi", "sarakiel", "rakite"]
@@ -14,9 +14,9 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent on-theme fortress of fallen Sarakiel at N edge of Tyror Miig; geography matches map (inside Rakite, NW). Keep."
+  notes: "Coherent on-theme fortress of fallen Sarakiel on the W side of Tyror Miig; geography matches map (inside Rakite, NW). Keep."
 ---
-A marble fortress at the northern edge of Tyror Miig, where the plains give way to the Ver Kanis headwaters. Home to a community of fallen Sarakiel who've been here for a thousand years, slowly forgetting what they used to be.
+A marble fortress on the western side of Tyror Miig, where the plains give way to the Ver Kanis headwaters. Home to a community of fallen Sarakiel who've been here for a thousand years, slowly forgetting what they used to be.
 
 The Palace sits where the Light and Void leylines cross, the seams of Kunus and Nilus running together beneath the marble. The crossing is a fact of the site, not the reason the Sarakiel settled it.
 
@@ -72,3 +72,4 @@ And a few, the oldest, the most devout, whisper about return. Not to the stars, 
 
 <!-- author-notes -->
 - The founders used to be a squadron that fell a thousand years ago. Per race-fallen-angels.md there was one fall, in deep prehistory, so the founders were already grounded and the thousand years counts from the building of the Palace.
+- The palace is on the western side of Tyror Miig, as painted. The page used to put it at the northern edge.

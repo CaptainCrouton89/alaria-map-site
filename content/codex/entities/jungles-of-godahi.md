@@ -33,7 +33,7 @@ Where the ground drains poorly there are large marshes, and they are often more 
 
 Thick undergrowth and dangerous animals slow even experienced jungle travelers to 10 to 15 miles a day on foot. Most goods move by canoe and barge on the rivers.
 
-The jungle exports rare hardwoods, spices, medicinal plants, dyes, feathers, pelts, and venoms. Canoes take much of this up the rivers to Vystril, and pack trains carry it over the Tambrielle passes. Flatboats on the Vortek River then bring it down to the port of Garum, and ships take it to markets across Alaria.
+The jungle exports rare hardwoods, spices, medicinal plants, dyes, feathers, pelts, and venoms. Canoes take much of this up the rivers to Vystril, and pack trains carry it over the Tambrielle passes. Flatboats carry the goods down the Vortek River. Two days above Garum the crews pay the river pilots and carry every load around the falls. At Garum they load the goods onto ships bound for markets across Alaria.
 
 <!-- author-notes -->
 - The map spells the river Ellis Gozwa, not Ellis Cozwa.

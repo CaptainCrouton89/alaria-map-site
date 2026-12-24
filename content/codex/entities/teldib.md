@@ -1,7 +1,7 @@
 ---
 id: "4438"
 name: "Teldib"
-entityType: town
+entityType: city
 blurb: "The great port on the Bay of Roule, Teldib is the commercial and naval heart of southern Roule."
 coordinates: [100.36, 394.39]
 zoomLevel: 5
@@ -22,3 +22,4 @@ Teldib's admiral is technically subordinate to the Parliament of Flowers, but in
 
 <!-- author-notes -->
 - The Sunbeam Prison used to be visible from anywhere in the city. The painted map puts it 157 miles away, southwest of Nylos.
+- The map paints the square symbol of a city here. The page used to be typed as a town.

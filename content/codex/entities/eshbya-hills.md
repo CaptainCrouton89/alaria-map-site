@@ -20,7 +20,7 @@ The Eshbya Hills lie west of the main Kelder range, in the transitional zone bet
 
 The southern harvesting disaster struck the Eshbya Hills hardest. The villages of Novranas, Salenial, and Myrth all had to be evacuated when workers began showing symptoms: wasting sickness, skin discoloration, children born wrong.
 
-The specific cause remains sealed in priesthood archives. What's known publicly is that certain titan remains in this region were contaminated with something worse than disease, which people believe spread through contact and persisted across generations. It really spread through the springs and groundwater the villages drank from.
+The specific cause remains sealed in priesthood archives. The public record gives no cause for the sickness. People blame tainted titan remains and believe the sickness spread by touch. The villagers fell ill from drinking contaminated water from springs and shallow groundwater. Some of their descendants still suffer a milder form of the wasting.
 
 #### Current State
 

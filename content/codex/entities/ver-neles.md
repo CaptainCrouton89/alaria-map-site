@@ -24,13 +24,13 @@ The course runs roughly east-northeast, cutting through increasingly contested g
 
 #### The Colonial Stretch
 
-The lower Ver Neles flows through the heart of Roule's Rakite holdings. The three villages—Kilik, Ilyasca, and Golyayla—all draw water from the river or its tributaries.
+The lower Ver Neles flows through the southern part of Roule's Rakite holdings. Halfling farms stand along it, and the farmers have dammed the river and cut channels from it to water their fields. The colony's three villages, Kilik, Ilyasca, and Golyayla, stand on a cape on the coast, about 75 miles north of the river's mouth.
 
-**Kilik**, the oldest and largest settlement, sits at a natural ford where the river widens and shallows. The halflings built their first permanent structures here, and the village has grown into something approaching a proper town—wooden buildings, a central square, a small temple to Gythry. The ford is now a bridge.
+**Kilik**, the oldest and largest settlement, sits on the narrow neck that joins the cape to the mainland. The halflings built their first permanent structures here, and the village has grown into something approaching a proper town, with wooden buildings, a central square, and a small temple to Gythry.
 
-**Ilyasca** lies downstream, where the river passes through low hills before reaching the coastal plain. The settlers chose this location for its defensible position; the hills provide warning of approach from any direction. Ilyasca is the most nervous of the three villages, its inhabitants convinced that something watches them from the grass.
+**Ilyasca** lies 18 miles east of Kilik, on the cape's north shore. It is the most nervous of the three villages, its inhabitants convinced that something watches them from the grass.
 
-**Golyayla**, the easternmost settlement, occupies the river's mouth where it meets the sea. A fishing village primarily, with boats that work the coastal waters and a small dock that receives supply ships from Roule proper. The colonists here spend more time looking seaward than inland.
+**Golyayla**, the easternmost settlement, is the colony's harbor, farther along the same shore. Fishing boats work the coastal waters from here, and supply ships from Roule proper land here. The colonists here spend more time looking seaward than inland.
 
 #### The Problem
 
@@ -42,7 +42,7 @@ But Ver Neles is different. The river connects Kro Shiik to the sea—the sacred
 
 Young hunters have begun watching the settlements. Not attacking—the Rakiten gift-giving culture makes unprovoked violence shameful—but observing. Counting. Learning the halflings' routines. When the tribes finally decide to act, they'll know exactly where every colonist sleeps.
 
-Roule's leaders know about the Rakiten, and have sent the land-factor Wendel Corvos to the autumn convocation with an offer of rent for the water. The colonists who traveled with him have watched the talks. Most settlers have met no Rakiten and still believe the land was empty when they arrived. They don't know they're drinking contested water, and they put the occasional missing goat or unexplained fire down to bad luck.
+Roule's leaders know about the Rakiten, and have sent the land-factor Wendel Corvos to the autumn convocation with an offer of rent for the water. The colonists who traveled with him have watched the talks. Most settlers have met no Rakiten and still believe the land was empty when they arrived. The farmers on the river don't know they're drinking contested water, and they put the occasional missing goat or unexplained fire down to bad luck.
 
 #### Significance
 
@@ -52,3 +52,4 @@ The river will eventually force a confrontation. Either the Rakiten will act, or
 
 <!-- author-notes -->
 - Roule's leaders know the Rakiten exist and are negotiating (person-wendel-corvos, faction-kro-shiik-convocation). Most settlers do not.
+- Kilik, Ilyasca and Golyayla are on a cape north of the river, as painted. The page used to put all three on the Ver Neles, with a ford and bridge at Kilik and Golyayla at the river's mouth. The dams belong to the farms on the river.

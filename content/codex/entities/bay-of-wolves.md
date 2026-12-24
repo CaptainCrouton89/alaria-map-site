@@ -14,7 +14,7 @@ A deep inlet in the western coast of Wycendeula, framed by the wooded Wolfmaw pe
 
 #### Geography
 
-The Bay of Wolves runs about 125 miles from its mouth to the tip of its northeastern arm, and about 80 miles to the mouth of the Twilight River in the southeast. Its average width is 40 miles. The northwestern shore is open grassland, and the eastern and southern shores are forested. The southern shore is the Wolfmaw peninsula, about 30 miles across, which separates the bay from the Wolfmaw inlet to the south and gives the bay its protected character.
+The Bay of Wolves runs about 125 miles from its mouth to the tip of its northeastern arm, and about 80 miles to the mouth of the Twilight River in the southeast. Its average width is 40 miles. The northwestern shore is open grassland, and the eastern and southern shores are forested. The southern shore is the Wolfmaw peninsula, roughly 20 to 50 miles across, which separates the bay from the Wolfmaw inlet to the south and gives the bay its protected character.
 
 The water is cold year-round, fed by rivers draining the Fylvrae Sylvrym interior. Visibility is poor—silt from the forest floor washes down with every rain, staining the bay a murky green-brown. The bottom is soft mud and decomposing vegetation, unsuitable for anchoring in most areas.
 
@@ -64,3 +64,4 @@ The bay could be a valuable harbor if the forest weren't there. But the forest i
 - Size and shores follow the painted map: 125 miles from the mouth to the tip of the northeastern arm, 80 miles to the mouth of the Twilight River, open grassland on the northwestern shore and forest on the others. The page used to say 80 miles in all, with a forested northern shore.
 - The Wolfmaw is the inlet south of the bay, and the Jaws are the headlands at that inlet's mouth (the-wolfmaw). The page used to call the Wolfmaw a forked peninsula.
 - The Twilight River enters in the southeast, as painted, and the marshy deltas are on the wooded eastern shore. The page used to put the river at the bay's head and the deltas on the northern shore.
+- The peninsula is about 20 miles across at its western end and about 50 in the east, as painted. The page used to say 30.

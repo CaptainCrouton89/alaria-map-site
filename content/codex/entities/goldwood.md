@@ -28,7 +28,7 @@ Small shrines stand along the forest's edge, kept by priests who help pilgrims i
 
 People are free to enter Goldwood and to work in it. Loggers cut the golden-barked trees along the northern edges for furniture and ritual implements. The wood is prized for its color and durability, and the Temptari consider anything made from it auspicious for an elderly owner.
 
-The forest also provides game, nuts, and medicinal plants. Avalon's priests declare every child's path in life at age eight, and those declared for forestry train in Promisewood. Many are sent to Goldwood for their first work once they have finished, and use here what they learned about taking from a forest without diminishing it.
+The forest also provides game, nuts, and medicinal plants. Avalon's priests declare every child's path in life at age eight, and those declared for forestry train in Promisewood. Many take their first jobs in Goldwood, where they cut only what will grow back.
 
 ### Location
 

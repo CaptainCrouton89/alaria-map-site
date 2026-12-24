@@ -25,7 +25,7 @@ An ancient elephant spirit protects the Groves. It is real and active, no figure
 
 The spirit actively repels intruders. Those who enter the Groves without welcome find themselves turned around, walking in circles, suddenly convinced they should leave. Those who persist face more direct intervention: fallen trees blocking paths, sudden floods, the ground itself becoming treacherous. Those who still don't take the hint encounter the spirit directly, and that rarely ends well.
 
-The goblins of the Jinxz Plains have learned through generations of loss that the Elephant Groves are not to be entered. They raid the forest edges for resources, fallen wood and herbs growing at the boundary, but they never go deep. Something in there doesn't like them, and goblins who venture too far don't return.
+The goblins of the Jinkz Plains have learned through generations of loss that the Elephant Groves are not to be entered. They raid the forest edges for resources, fallen wood and herbs growing at the boundary, but they never go deep. Something in there doesn't like them, and goblins who venture too far don't return.
 
 #### The Pool of Knowledge
 
@@ -58,3 +58,6 @@ The Elephant Groves offer several potential hooks:
 - **Border defense**: Helping the Eloweir or United Free Nations deal with something that emerged from the Groves
 - **The goblin problem**: The spirit tolerated a goblin incursion for mysterious reasons. What are they after, and why did the Groves allow it?
 - **Lost history**: Tolarian ruins might exist somewhere in the Groves, predating even the loxodon, but finding them means convincing the spirit to cooperate
+
+<!-- author-notes -->
+- Jinkz is the painted spelling. The page used to have Jinxz.

@@ -31,7 +31,7 @@ When a marshbog kills, Mire-silt arrives quickly and breaks down the remains bef
 ### Hooks
 *The crossing that keeps slipping.* A family in Snakemarsh keeps three reed bridges between its tree platforms, and the old man who tends them swears that all three hold. One by one they fail, and only when he leaves them alone. The marshbog uses those lurch lines to drag one runner at a time.
 
-*The drowned messenger.* Two families who rarely deal with each other send a runner between their platforms through one of the shallow corridors. The runners used to wade the whole way. Now they have to swim a long stretch without their feet touching firm ground, a sign that the marshbog has taken the route and remade the current, and the last runner has not come back.
+*The drowned messenger.* In the dry season a messenger can usually wade between two families' platforms. A marshbog has churned the mud out of one stretch of the channel until it is too deep to wade. The last messenger tried to swim it and never arrived.
 
 *The bell at the edge.* Families on the platforms can hear a low thump when a marshbog runs close, but only some nights. One grandfather says the sound is a warning from spirits under the mud. It is the marshbog's chest bell; if they miss the first thump, they miss the second.
 

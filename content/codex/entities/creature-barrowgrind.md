@@ -34,7 +34,7 @@ The Barrowgrind eats all of them when they come too close. It has no preference 
 
 The warning is a millstone hum underfoot. After that comes dust lifting in still air, then hairline cracks racing ahead of the sound. A party that runs straight back the way it came often dies in the first sag, because the floor behind them is already more hollow than the floor ahead. Cave-guides who know the sign run crosswise to the hum, aiming for wall roots and worked pillars, any structure that bites deeper than the burial floor.
 
-Killing a Barrowgrind is possible and rarely useful in the moment it becomes necessary. The body is armored above and mouth-dangerous below. Flooding can drive one down. Iron wedges hammered into the side plates can jam the grind long enough for a retreat. The old Vaelthyr crews prefer bait: a wagon-load of salt blocks and shattered grave tile dumped in a side throat, enough vibration and mineral stink to turn the animal away from a route people need more than they need revenge.
+Killing a Barrowgrind is possible and rarely useful in the moment it becomes necessary. The body is armored above and mouth-dangerous below. Flooding can drive one down. Iron wedges hammered into the side plates can jam the grind long enough for a retreat. The old Vaelthyr crews prefer bait: a cargo of salt blocks and shattered grave tile, landed by boat and dumped in a side throat, enough vibration and mineral stink to turn the animal away from a route people need more than they need revenge.
 
 ### Hooks
 
@@ -53,3 +53,5 @@ GM answers:
 - Edges: culture/originatedIn -> manual-mplrjh9o-1lpps (Vaelthyr Hollows) and cosmology/attunedTo -> magic-void, both verified in wave13-canon-ids.md. One direction only.
 - Name/head: Barrowgrind uses locked head -grind. Grep of creature name lines found no existing -grind head use; slug and stat id collision checks were clean. Barrow- signals tomb-floor ecology; -grind signals mouth and sound.
 - Beat/weight: CR10 lurker megafauna/aberration, major. No death-residue section; no banned resolution beat. Counterplay is reroute, jam, flood, or bait. The entry does not close on a kill-cycle.
+
+CHANGED FACT. The bait is a cargo landed by boat, because the Vaelthyr Hollows are pinned in the open sea and no wagon can reach them.

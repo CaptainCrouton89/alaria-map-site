@@ -11,4 +11,7 @@ relations:
 ---
 Population: ~800
 
-The southernmost town of significance, Tirenthar sits near the coast where the Rabbit River empties into the Void. It functions as Tangiern's primary port—though "port" oversells it. The coastline is rocky and treacherous, and most trade still moves overland.
+The southernmost town of significance, Tirenthar stands on the Rabbit River, about 28 miles above the place where it empties into the Void. It functions as Tangiern's primary port—though "port" oversells it. The coastline is rocky and treacherous, and most trade still moves overland.
+
+<!-- author-notes -->
+- The town is painted about 28 miles upriver. The page used to put it near the coast.

@@ -27,6 +27,6 @@ There are no built roads. Travelers follow the riverbanks, and boats sail along 
 Roule is the nearest strong power and the largest customer. Its merchants fill the harbor at Mjelnigar, and its navy has wanted the beach at Tuskagröm for forty years. The clans sell to the merchants and refuse the navy. They disagree about how much Roulean business they can accept before Roule begins to give the orders.
 
 <!-- author-notes -->
-The old page put Ulkevolm in the Luquihn. The painted map puts it west of the Mendari, on the far side of the Sandreach. The dune belt is spelled Daugstrom Avedja on the map; its own page still says Aveja.
+The old page put Ulkevolm in the Luquihn. The painted map puts it west of the Mendari, on the far side of the Sandreach.
 The Mendari page says that desert has no permanent settlements. Ulkevolm's towns all stand on rivers west of it, so both pages hold.
 The yearly meeting of clan heads extends daemon-vrak-nik, where the price-keepers' rolls are read at the year-turning.

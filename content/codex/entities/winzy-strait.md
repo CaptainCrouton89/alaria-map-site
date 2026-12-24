@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Upoceax.md#L1033"]
 ---
 A narrow passage of water between Eskiloko and the north coast of Petrona Septia Island. The strait is named for an old word meaning "wind-path": the passage funnels air currents into unpredictable gusts that make sailing tricky and swimming inadvisable.
 
-Merchant ships use Winzy Strait to go around the reefs of Scatter Sound. Few of them stop, because the only harbors nearby are Ugna and Mkoto, two small places on the Eskiloko shore at the eastern end. Fishing boats and Tuktuk boats use the strait too.
+Merchant ships use Winzy Strait to go around the reefs of Scatter Sound. Few merchant ships stop. Vitruk is the hill people's main harbor on Eskiloko. Farther east, crews trade at Ugna or land on the beach at Mkoto. Fishing boats and Tuktuk boats use the strait too.
 
 #### Character
 
@@ -20,7 +20,7 @@ The shores on both sides are sparsely populated. The Eskiloko shore to the north
 
 #### Unwatched water
 
-No power patrols the strait or charges a toll there, because ships only pass through.
+No one controls the strait, so no one patrols it or collects a toll.
 
 People who want to move unnoticed use it for that reason. One more boat among the passing merchant ships draws no attention, and nobody asks where it is going. They come in small numbers, but steadily enough that the local Tuktuk have learned not to ask questions about the occasional unfamiliar boat.
 

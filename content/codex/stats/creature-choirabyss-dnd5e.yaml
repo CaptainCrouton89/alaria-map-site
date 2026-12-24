@@ -22,7 +22,7 @@ languages: ["telepathy 120 ft."]
 cr: 11
 traits:
   - name: "Amphibious"
-    text: "The choirabyss can breathe air and water, though its broadcast carries only through water or through creatures currently submerged in water connected to its lair-depth."
+    text: "The choirabyss can breathe air and water, and its broadcast travels through the water above its lair. It reaches crews through the hulls of their ships."
   - name: "The Broadcast"
     text: "Each hostile creature that starts its turn in water within 120 feet of the choirabyss and can be heard by it must succeed on a DC 16 Wisdom saving throw or have disadvantage on the next Wisdom saving throw it makes before the start of its next turn. A creature that succeeds on this save is immune to The Broadcast for 24 hours."
   - name: "Deep Court"
@@ -41,4 +41,4 @@ bonusActions:
     text: "The choirabyss chooses one allied aquatic creature within 120 feet that can understand its telepathic commands. That creature can immediately move up to half its swim speed without provoking opportunity attacks, or make one weapon attack against a target the choirabyss can sense."
 regionalEffects:
   - name: "The Song in Claimed Water"
-    text: "The choirabyss's broadcast reaches crews sailing over the water it has claimed, however deep it lies. Each creature aboard a ship in that water must make a DC 16 Wisdom saving throw at the end of each day. On a failed save, the creature makes small mistakes and has disadvantage on ability checks to sail, navigate, or handle lines. After three failed saves, it also tries to steer the ship for the deepest water it can reach. These effects end when the ship leaves the claimed water or the choirabyss dies."
+    text: "The choirabyss's broadcast reaches crews sailing over the water it has claimed, however deep it lies. Each creature aboard a ship in that water must make a DC 16 Wisdom saving throw at the end of each day. On a failed save, the creature makes small mistakes and has disadvantage on ability checks to sail, navigate, or handle lines. After three failed saves, it also tries to steer the ship for the deepest water it can reach. These effects end for a creature when it leaves the claimed water or the choirabyss dies."

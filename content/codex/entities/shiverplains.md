@@ -20,7 +20,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Coherent on-theme Scalawag-goblin grassland lore. Geography matches map: Bygone Hills NE (470), Jinxz Plains S/SE (624), Azawahasi/Plains of Eregnar E (752), Eloweir NW (no entity pin). Sachi Plains = northern section (Sarih Plains 755 pin). No member settlement pins (semi-permanent camps, none placed)."
+  notes: "Coherent on-theme Scalawag-goblin grassland lore. Geography matches map: Bygone Hills NE (470), Jinkz Plains S/SE (624), Azawahasi/Plains of Eregnar E (752), Eloweir NW (no entity pin). Sachi Plains = northern section (Sarih Plains 755 pin). No member settlement pins (semi-permanent camps, none placed)."
 ---
 The Shiverplains are a vast grassland in the central interior, with Glediwyn Forest to the north, the Glass Forest to the southwest, and the Elephant Groves to the south. The name comes from the tall grass, which ripples in the wind as if the ground were shivering. Dozens of Scalawag goblin broods live here. They fight each other over land and food, and they raid the peoples on their borders.
 
@@ -44,7 +44,7 @@ The northwestern part of the grassland is called the Sarih Plains. It lies close
 
 The Shiverplains broods occasionally raid Eloweir settlements to the northwest. The elves strike back quickly and effectively, but the raids continue.
 
-The Jinxz Plains to the southeast belong to other Scalawag broods, who have rivalries of their own. The Shiverplains broods treat them as enemies, and small raids cross between the two grasslands all the time. No one has ever fixed a border there.
+The Jinkz Plains to the southeast belong to other Scalawag broods, who have rivalries of their own. The Shiverplains broods treat them as enemies, and small raids cross between the two grasslands all the time. No one has ever fixed a border there.
 
 To the east is Azawahasi, the homeland of the lion-folk called the Sharabha. Most broods think twice before raiding people that dangerous. A few still try it, though far less often than they attack other goblins.
 
@@ -52,4 +52,5 @@ The broods stay out of the Bygone Hills to the northeast, because too many gobli
 
 <!-- author-notes -->
 - The northern section was called the "Sachi Plains" here. The painted map and the page for pin 755 both read "Sarih Plains," so the name was corrected. The map letters it northwest of the Shiverplains, beside the Eloesi border, so "northern" became "northwestern."
-- The Jinxz Plains were placed to the south. The map letters them to the southeast, which matches the border note in this page's frontmatter.
+- The Jinkz Plains were placed to the south. The map letters them to the southeast, which matches the border note in this page's frontmatter.
+- Jinkz is the painted spelling. The page used to have Jinxz.

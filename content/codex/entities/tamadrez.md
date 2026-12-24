@@ -28,7 +28,7 @@ Tamadrez pays Gorath a tribute, and part of the tribute is people. The headmen a
 
 > The levy comes due at Pelaka the week after the long tides. The reeve's clerk reads the count from a slate, and the headmen who are short stand at the back and do not meet each other's eyes. No one has ever rioted on a levy day. Everyone has done the arithmetic that says it is better the man beside you than the man in your own house.
 
-The rest of the tribute is service. The northern harbors provision the slaver fleet without ever seeing it, because Agtakkeri keeps Gorathi ships out of northern waters. They send rope, salt fish and ship's timber over the mountain passes to the ports of the Slaver's Coast, and ask no questions about the cargo loaded there. This is the bargain that keeps the legions out: be useful enough to be worth more standing than razed, and poor enough that razing earns nothing.
+The rest of the tribute is service. The northern harbors provision the slaver fleet without ever seeing it, because Agtakkeri keeps Gorathi ships out of northern waters. Porters carry their rope and salt fish over the passes to the ports of the Slaver's Coast. The villagers ask no questions about the cargo loaded there. This is the bargain that keeps the legions out: be useful enough to be worth more standing than razed, and poor enough that razing earns nothing.
 
 #### The navigation-fee economy
 

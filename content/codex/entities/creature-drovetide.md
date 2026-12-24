@@ -27,7 +27,7 @@ When the herd shies from the line, the drovetide watches which way it turns. It 
 
 A drovetide takes a herd where predators already hunt. It may push the animals against a cut bank where steppe lions are lying up, or out onto the salt-flat where the great raptors take the stragglers. In a box draw, one big predator can hold the mouth and feed for a week. The drovetide eats last. It swarms over what the killers leave and can strip a carcass to clean bone in a night.
 
-The large hunters of the Aziirn grass have learned that a moving drovetide is bringing them meat, and they gather when they notice one. This is what makes it so dangerous to travelers. By itself a drovetide can panic a party and scatter it. It bites anyone who stays in the middle of the line, but a party that keeps moving gets clear of it. The steering is the greater danger. By the time the drovetide goes quiet, it may have spent three hours pushing the party toward the predators it feeds.
+The large hunters of the Aziirn grass have learned that a moving drovetide is bringing them meat, and they gather when they notice one. This is what makes it so dangerous to travelers. By itself a drovetide can panic a party and scatter it. It bites anyone who stays in the middle of the line, but a party that keeps moving gets clear of it. By the time it goes quiet, though, it may have spent three hours steering the party toward the predators it feeds.
 
 ### How to break a drive
 

@@ -1,6 +1,7 @@
 ---
 id: "3539"
-name: "Inglingi Eror"
+name: "Eglingi Eror"
+aliases: ["Inglingi Eror"]
 entityType: wilderness
 blurb: "Hills within Illron."
 coordinates: [51, 449]
@@ -15,3 +16,6 @@ Hills within Illron.
 TODO
 
 Sounds of children's laughter can be heard from the hills. Elven witches live there.
+
+<!-- author-notes -->
+- Eglingi Eror is the painted spelling. The page used to have Inglingi Eror.

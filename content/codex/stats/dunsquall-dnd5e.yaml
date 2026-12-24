@@ -6,8 +6,8 @@ subtitle: "Gargantuan elemental, unaligned"
 defense:
   ac: 16
   acSource: "natural armor (driven sand turns the blow)"
-  hp: 190
-  hitDice: "20d12 + 60"
+  hp: 189
+  hitDice: "14d20 + 42"
   speed: { fly: 60, hover: true }
 abilities: { str: 20, dex: 14, con: 16, int: 6, wis: 14, cha: 10 }
 saves: { con: 8, wis: 7 }

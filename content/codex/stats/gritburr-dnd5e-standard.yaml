@@ -22,7 +22,7 @@ traits:
     text: "The gritburr senses the warmth and footfall of a living creature through the ground within 30 feet, even when it cannot see it. A creature surprised by the gritburr's first attack takes an extra 2 (1d4) piercing damage."
 actions:
   - name: "Latch"
-    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one creature. *Hit:* 3 (1d4 + 1) piercing damage, and the gritburr attaches to the target. While attached, the gritburr moves with the target, makes no further Latch attacks, and at the start of each of the target's turns the target takes 2 (1d4) piercing damage as the gritburr feeds, and the gritburr regains that many hit points. The gritburr can detach as part of its movement. A creature can use its action to make a DC 12 Strength check, prying the gritburr off on a success."
+    text: "*Melee Weapon Attack:* +3 to hit, reach 5 ft., one creature. *Hit:* 3 (1d4 + 1) piercing damage, and the gritburr attaches to the target. While attached, the gritburr moves with the target, makes no further Latch attacks, and at the start of the target's next turn and once each day thereafter the target takes 2 (1d4) piercing damage as the gritburr feeds. The gritburr regains that many hit points. If only one gritburr is attached, its feeding cannot reduce the target below 1 hit point. The gritburr can detach as part of its movement. A creature can use its action to make a DC 12 Strength check, prying the gritburr off on a success."
 bonusActions:
   - name: "Spring"
     text: "The gritburr leaps up to 15 feet, landing on or beside a creature it can sense. It doesn't provoke opportunity attacks with this movement."

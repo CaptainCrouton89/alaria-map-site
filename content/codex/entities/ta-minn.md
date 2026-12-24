@@ -28,7 +28,7 @@ West of the Crags of Geth (Griselia), with the Browtheil Hills to the east, abov
 
 #### Ta Akikis
 
-Western city, closer to the coast and the border with Thespia.
+Hills in the far west, above the head of the inlet that separates Ta Minn from Thespia. The great chiefs of Ta Minn are buried here.
 
 #### Kanüli Daha Plains
 
@@ -42,3 +42,4 @@ The strait along Ta Minn's southwestern coast, separating the mainland from isla
 
 <!-- author-notes -->
 - The Browtheil Hills are painted on the coast to the east. The page used to put them to the north and spell them Browthiel.
+- Ta Akikis is painted as hills. The page used to call it a city.

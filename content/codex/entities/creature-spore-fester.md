@@ -26,7 +26,7 @@ Its spores do not drift for show. They coat the face and tongue. A host can feel
 
 ### Pale congregation and wendmold in contrast
 
-A pale-congregation is built from dead bodies raised as walking masks from corpse-spawned flesh. A spore-fester takes live minds and bends them into a narrow route. That keeps control clean, visible, and quickly gone.
+The Pale Congregation is a single fungus that grows through drowned corpses and makes them walk. A spore-fester takes live minds and bends them into a narrow route. That keeps control clean, visible, and quickly gone.
 
 A Wendmold's spores bend a person's path a few degrees at a step, so slowly that the victim never notices the drift. Spore-Fester gives prey one narrow instruction, like an invisible leash. You still know the direction you are moving, even if you cannot trust the reason.
 

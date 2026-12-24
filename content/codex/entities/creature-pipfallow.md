@@ -19,7 +19,7 @@ A pipfallow is a sparrow-sized flier that feeds on grace, the oath-light pilgrim
 
 Almost everything on the fallow that can catch a pipfallow eats it. Bierashes lie still among the pyre-ash, looking like part of it, and take the ones that drift too low. Searpenances, the winged husks of burned pilgrims, snatch them in passing while hunting living travelers for the light they carry. The pipfallow's only defense is speed, and it bolts at any sudden shadow. Pipfallow feed in loose flocks that lift and resettle across a field. When a whole flock lifts and does not come back down, a careful traveler takes it as the first warning of a predator.
 
-The way-wardens, who gather and burn the dead along the pilgrim roads, watch the pipfallow for this reason. If pipfallow fed on a stretch of road yesterday and none are there today, something with a bigger appetite has taken the grace. If they vanish from a long stretch all at once, a hostlapse has probably settled there. A hostlapse is a mass of dead pilgrims' prayers that acts as one mind and draws travelers to their deaths.
+The way-wardens, who gather and burn the dead along the pilgrim roads, watch the pipfallow for this reason. If pipfallow fed on a stretch of road yesterday and none are there today, something with a bigger appetite has taken the grace. If they vanish from a long stretch all at once, a hostlapse has probably settled there. A hostlapse is a mass of dead pilgrims' prayers that acts with a single purpose and draws travelers to their deaths.
 
 A tracker hired to learn why a pilgrim road has gone quiet can therefore follow the pipfallow up the pass until they stop. Whatever is emptying the road is in the bare, cold stretch just beyond.
 

@@ -38,7 +38,7 @@ The giants worship mountain spirits and their own ancestors. They raise standing
 
 ### Lowlanders in the basin
 
-Humans and other small folk are here only because the giants allow it. A few mines operate with the giants' permission and pay tribute in refined metal. Traders sometimes come to the edge of the basin, but they need a giant escort to go any deeper. Crosswend attacks travelers who try to cross the open pasture without its leave. The Güli teach its true name only to their children. A giant escort speaks the name and bargains with the wind for the whole party to pass.
+Humans and other small folk are here only because the giants allow it. A few mines operate with the giants' permission and pay tribute in refined metal. Traders sometimes come to the edge of the basin, but they need a giant escort to go any deeper. Crosswend attacks travelers who try to cross the open pasture without its leave. The Güli teach its name only to their children. A giant escort speaks the name and bargains with the wind for the whole party to pass.
 
 Most giants think of lowlanders as useful insects, occasionally amusing and not worth the effort of exterminating. A giant who takes offense can turn violent very quickly and remembers the insult for a long time.
 

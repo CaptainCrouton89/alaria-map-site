@@ -20,7 +20,7 @@ Old Dengar, the halflings of Phirexes, say the voices belong to people who drown
 
 The mangroves are the last barrier for anyone fleeing Phirexes by way of the southern shore. The roots grab at boats and pull them into dead-end channels. The whispers grow louder the deeper a boat goes, until they sound like screaming, and few people who enter unprepared ever find their way out. Those who do reach open water still have a dangerous voyage ahead. The shore to the east leads around to the Crocodile Coast, where the sea is full of monsters.
 
-Smugglers have learned safe passages through the maze. The roots leave boats alone on these routes, perhaps because the mangroves hate the queen too. The smugglers use them to bring supplies to the Dengar refugees who have escaped her rule, and the refugees have no other link to the outside world.
+Smugglers have learned safe passages through the maze. The roots leave boats alone on these routes, perhaps because the mangroves hate the queen too. The smugglers use them to bring supplies to the Dengar refugees who have escaped her rule, and the refugees' only other link to the outside world is the smugglers who work the Crocodile Coast.
 
 <!-- author-notes -->
 - Map correction: the page used to say the mangroves meet the Crocodile Coast, and the blurb put them on the eastern edge of Phirexes. The painted label and the pin [330, 303] are both on the south coast, at its western end, facing the Sea of Seven Snakes. The Crocodile Coast is painted along the eastern shore, so the body now places it around the coast to the east.

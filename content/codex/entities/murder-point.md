@@ -2,7 +2,7 @@
 id: "3415"
 name: "Murder Point"
 entityType: ruins
-blurb: "A rocky headland on a small eastern island of Iqes, north of the Golem's Teeth, where the rulers of Iqes have their enemies thrown into the sea."
+blurb: "A headland on a small island of Iqes, north of the Golem's Teeth, where ring-holders have their enemies thrown into the sea."
 coordinates: [56.45, 288.28]
 zoomLevel: 5
 tags: ["poi", "landmark", "history"]

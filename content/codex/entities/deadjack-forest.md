@@ -14,7 +14,7 @@ Deadjack Forest is a dense woodland in southeastern Kadroka, positioned between 
 
 #### Geography
 
-The forest covers approximately 60 miles east-west and 75 miles north-south, filling a basin between the Fury Hills to the west and the Haunted Hills to the southeast. The terrain is uneven, with rocky outcrops breaking through the forest floor and seasonal streams that flood during the wet season.
+The forest covers approximately 55 miles east-west and 70 miles north-south, filling a basin between the Fury Hills to the west and the Haunted Hills to the southeast. The terrain is uneven, with rocky outcrops breaking through the forest floor and seasonal streams that flood during the wet season.
 
 #### The Trees
 

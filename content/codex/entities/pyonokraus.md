@@ -12,4 +12,4 @@ relations:
 A city-state built into the skull of a dead titan. See the full state entry for details on its curse and inhabitants.
 
 <!-- author-notes -->
-- Now within the Zelidia Peninsula. It is a city-state and was wrongly set within the state of Zelidia.
+- Now within the Zelidi Peninsula. It is a city-state and was wrongly set within the state of Zelidia.

@@ -11,9 +11,9 @@ relations:
   - { rel: spatial, kind: within, target: "3346" }
   - { rel: culture, kind: inhabitedBy, target: "race-splinkreen" }
 ---
-A city-state on Petrona Septia Island in the Seacleft Coast region. Located north/northeast of Ios and southeast of Moigos, Rilyn sits within the forest of Puma Wood on the northeastern side of the Screech Peaks (Ios lies on the southwestern side of the range).
+A city-state on Petrona Septia Island in the Seacleft Coast region. Located north/northeast of Ios and southeast of Moigos, Rilyn sits within the forest of Pumawood on the northeastern side of the Screech Peaks (Ios lies on the southwestern side of the range).
 
-Home to the Splinkreen — woodland people whose souls were transplanted from mighty trees into humanoid forms. Their bark-like skin ranges from smooth birch white to rough oak brown, and the forested environment of Puma Wood suits them perfectly.
+Home to the Splinkreen — woodland people whose souls were transplanted from mighty trees into humanoid forms. Their bark-like skin ranges from smooth birch white to rough oak brown, and the forested environment of Pumawood suits them perfectly.
 
 #### The City
 
@@ -40,3 +40,6 @@ The Splinkreen maintain correct relations with their neighbors without being dee
 **With Moigos**: Minimal contact. The Kappa have nothing the Splinkreen want, and the Splinkreen have nothing worth the Kappa's manipulation. The two peoples ignore each other with mutual satisfaction.
 
 **With outsiders**: Rilyn receives occasional visitors — scholars studying the Splinkreen, merchants hoping to find unique goods, travelers seeking the Eastern Traverse through the Screech Peaks. The Splinkreen are hospitable in their fashion, offering shelter and guidance. They just take their time about it.
+
+<!-- author-notes -->
+- Pumawood is the painted spelling. The page used to have Puma Wood.

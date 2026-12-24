@@ -2,7 +2,7 @@
 id: "1707"
 name: "Satyr Wood"
 entityType: wilderness
-blurb: "Dense woodland about 125 miles from west to east and 50 miles deep, between Falsehaven Bay and the Fyrsan Al Troikas mountains, ruled by the Greater Satyr."
+blurb: "The Greater Satyr rule this wood, about 125 miles across and 50 miles deep, between Falsehaven Bay and the Fyrsan Al Troikas mountains."
 coordinates: [246, 461]
 zoomLevel: 4
 tags: ["forest", "geography", "satyr lands"]
@@ -59,7 +59,7 @@ Three lakes lie in the open country west and south of Satyr Wood, each serving a
 
 Noso Lake sits near the coast, fed by streams running down from the forest interior. The western shore touches the edge of Falsehaven Bay's coastal wetlands. This is where satyrs who deal with the outside world, rare as that is, conduct their business. The war-bands here are considered slightly tainted by contact with non-satyrs, but also more worldly and better supplied.
 
-Pirison Lake lies in open country west of the forest, on the Blueras River about ten miles east of Noso Lake. It is the largest of the three, the political center of the satyrs and the site of the great seasonal gatherings. When the moons align properly, roughly twice per year, war-bands from across Satyr Wood converge here for ceremonies that combine worship, politics, and ritualized violence. Challenges between Pipe-Lords are settled at Pirison. Alliances are forged and broken. The lake's shores have seen more satyr blood than any battlefield.
+Pirison Lake lies in open country west of the forest, on the Blueras River about ten miles east of Noso Lake. The largest of the three lakes is also the political center of the satyrs. They hold their great seasonal gatherings here. When the moons align properly, roughly twice per year, war-bands from across Satyr Wood converge here for ceremonies that combine worship, politics, and ritualized violence. Challenges between Pipe-Lords are settled at Pirison. Alliances are forged and broken. The lake's shores have seen more satyr blood than any battlefield.
 
 Pythol Lake, in open ground south of the wood, is the oldest ritual site, surrounded by standing stones that predate satyr habitation. The satyrs didn't build these stones, and they don't know who did, but they've incorporated them into their ceremonies regardless. The rites performed at Pythol are darker than those elsewhere: blood sacrifices, communion with things the satyrs don't name openly, rituals that even other satyrs find unsettling.
 

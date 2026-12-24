@@ -12,7 +12,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Hako Lake: NE interior largest freshwater, source of Hanli River. Coord [101,383] matches N interior. Consistent."
+  notes: "Hako Lake: NE interior, smaller and deeper than Eselemez, with no river touching it. Coord [101,383] matches N interior. Consistent."
 ---
 Hakö is a clear, cold lake in Roule's northeastern interior. Fishing villages dot its shores, and wealthy halflings keep summer estates on the southern bank, where the views are best. Every attempt to measure the lake's depth has failed to find the bottom. Local folklore holds that something lives down there.
 

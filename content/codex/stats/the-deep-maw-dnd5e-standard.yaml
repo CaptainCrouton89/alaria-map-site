@@ -6,22 +6,18 @@ subtitle: "Gargantuan monstrosity, unaligned"
 defense:
   ac: 16
   acSource: "thick hide"
-  hp: 229
-  hitDice: "17d20 + 51"
+  hp: 175
+  hitDice: "13d20 + 39"
   speed: { walk: 30 }
 abilities: { str: 22, dex: 8, con: 16, int: 8, wis: 15, cha: 6 }
 saves: { str: 10, con: 7 }
 skills: { perception: 6 }
-damageResistances:
-  - "bludgeoning, piercing, slashing"
 conditionImmunities:
   - "blinded, charmed, deafened, exhaustion, frightened, prone"
 senses: { blindsight: 120, passivePerception: 16 }
 languages: ["—"]
 cr: 9
 traits:
-  - name: "Legendary Resistance (3/Day)"
-    text: "If the deep maw fails a saving throw, it can choose to succeed instead."
   - name: "Pressure Sense"
     text: "The deep maw can sense any creature that moves or makes vibrations within 1 mile of it, provided both the deep maw and the creature are in contact with the same body of earth or stone."
   - name: "Blind Apex"
@@ -42,13 +38,3 @@ actions:
 reactions:
   - name: "Reactive Bite"
     text: "When a creature the deep maw can sense within 10 feet moves or makes an attack, the deep maw can make a bite attack against that creature."
-legendaryCount: 3
-legendary:
-  - name: "Move"
-    text: "The deep maw moves up to its speed."
-  - name: "Crush Attack"
-    text: "The deep maw makes one crush attack."
-  - name: "Pressure Sense"
-    text: "The deep maw senses all creatures within 1 mile that are in contact with stone or earth and pinpoints the location of those it is aware of."
-  - name: "Swallow (Costs 2 Actions)"
-    text: "The deep maw uses Gulp if one creature is grappled by it."

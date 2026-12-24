@@ -26,4 +26,4 @@ Facts changed in the plain-prose rewrite:
 
 - The page said travelers keep "their oldest long-term memories and events from the past year," and also that recent memories are lost first. Cut the past-year exception. event-torn-hour.md and murth.md both have the newest memories going first.
 - The page said Eranes lost her love "when the plains were cursed and split by ancient magic," and also that her grief is far younger than the curse. Kept the later date, which event-torn-hour.md supports. The husband's name comes from person-queen-eranes.md. How he died is not recorded anywhere.
-- "Murth (a state in Tarkhon)" became a state that pays tribute to Tarkhon. The painted border runs southeast of Murth and leaves it outside the empire; murth.md calls it technically part of the empire and a tributary.
+- "Murth (a state in Tarkhon)" became a state that pays tribute to Tarkhon. The painted border runs southeast of Murth and leaves it outside the empire; murth.md says the same.

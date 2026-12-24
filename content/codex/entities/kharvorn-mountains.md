@@ -64,7 +64,7 @@ The ruins of Nedgar's Castle stand on the western slopes of the Egül Mountains,
 
 When Nedgar died, the castle collapsed, as if his will alone had held the structure together. Now the ruins are inhabited by animated stone beings: golems, statues, and fragments of architecture that aimlessly walk the halls, endlessly performing tasks for a master who no longer exists.
 
-The animated stone guardians will not permit anyone who lacks stone attunement to enter the ruins. Those who try are crushed by falling masonry or torn apart by stone hands. However, for those rare geomancers with stone attunement, the ruins are accessible—and within lie multiple earth-stones, crystals of concentrated geomantic power that Nedgar collected during his lifetime.
+The animated stone guardians will not permit anyone who lacks stone attunement to enter the ruins. Those who try are crushed by falling masonry or torn apart by stone hands. However, for those rare earthshapers with stone attunement, the ruins are accessible—and within lie multiple earth-stones, crystals of concentrated earth magic that Nedgar collected during his lifetime.
 
 #### Desert of One Million Shards
 
@@ -137,3 +137,4 @@ The largest concentration of giants lives at the southwestern end of the Ngül, 
 <!-- author-notes -->
 - The Egül are east of the basin, Camaran and Adron are south of the Ngül, and Gülheim is at the southwestern end of the Ngül, as on the map.
 - Aqueandrekons and Gymlstik are now spelled as painted (were Aquendrakons and Gymelstik).
+- Earthshapers move stone and geomancers only feel it (magic-earth.md), so Nedgar's Castle admits earthshapers. The page used to say geomancers.

@@ -13,7 +13,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Extolmni Furis forested central hills where Ver Pes cuts through; matches central placement. Keep."
+  notes: "Extolmni Furis forested central hills; the Ver Pes goes around their western side; matches central placement. Keep."
 ---
 The Extolmni Furis are forested hills in the central part of Rakite. They rise between the Ektolmni Grif to the west and the open plains of Tyror Weklis to the east, and the Ver Pes river bends around their western side. "Furis" means "hidden" in Rakiten. The woods are so dense that sound does not carry and nobody can see far through the trees.
 
@@ -21,7 +21,7 @@ The Extolmni Furis are forested hills in the central part of Rakite. They rise b
 
 The Ektolmni Grif is mostly open hill country, but old-growth oak, beech, and maple cover the slopes here. The ground is less broken than in the western hills. The forest still makes it hard to find a way through, because paths give out and the trees hide every landmark. Even experienced Rakiten hunters get lost.
 
-The only reliable route past the hills is the valley of the Ver Pes, since the forest is too thick to cross. The river comes down from the Vokas Pendi in the south, turns north along the western edge of the hills, and runs on to Kro Shiik. Tribes moving between Tyror Miig and Tyror Weklis follow it, and they do not stop for long beside the woods.
+The only reliable route past the hills is the valley of the Ver Pes, since the forest is too thick to cross. The river comes down from the Vokas Pendl in the south, turns north along the western edge of the hills, and runs on to Kro Shiik. Tribes moving between Tyror Miig and Tyror Weklis follow it, and they do not stop for long beside the woods.
 
 ### The hidden groves
 
@@ -38,6 +38,7 @@ The hunting in the Extolmni Furis is excellent. Deer are plentiful in the season
 Hunting parties enter at dawn and leave before dusk. They keep to the river valley and go into the deeper woods only to follow wounded game. They never camp under the trees or light a fire there, and they leave as soon as they have the meat they need. The Rakiten do not ask why the game is so plentiful.
 
 <!-- author-notes -->
-- River course corrected in the prose pass. The page had the Ver Pes flowing through a narrow valley that cut the hills in half. The painted map draws it rising in the Vokas Pendi, running west and then north around the western side of the hills, and reaching Kro Shiik north of them. The reliable route is now the river valley along the western edge.
-- ver-pes.md and rakite.md still describe the river as running through the hills.
+- River course corrected in the prose pass. The page had the Ver Pes flowing through a narrow valley that cut the hills in half. The painted map draws it rising in the Vokas Pendl, running west and then north around the western side of the hills, and reaching Kro Shiik north of them. The reliable route is now the river valley along the western edge.
+- ver-pes.md still describes the river as running through the hills.
 - What sleeps at the furis-keth has no recorded answer on any page.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

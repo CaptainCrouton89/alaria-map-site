@@ -38,13 +38,13 @@ The Troikan Strait carries almost no trade. Ios, on Petrona Septia Island, is on
 
 ### The three elven kingdoms
 
-The settled elven kingdoms begin south of the Vokas Pendi mountains. Lenora, Illron, and Deo Esari have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
+The settled elven kingdoms begin south of the Vokas Pendl mountains. Lenora, Illron, and Deo Esari have been bound together by the Three Kingdoms Treaty since they signed it at Laeroth Esori about 4,000 years ago.
 
 #### Lenora
 
 Lenora occupies the fertile lowlands and coastal forests, and its farms feed the whole confederation. It has the largest population of the three kingdoms, about 400,000, and is governed by the Landsmeet, a council of landholders.
 
-Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendi and runs to the coast through Elorshin Grera, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
+Three rivers water it. The Kilgre Kevi, in the north, rises in the Vokas Pendl and runs to the coast through Elorshin Grera, a coastal forest with river towns and a working timber trade. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital, Jien Asari. The Kilgre Thovrys, in the south, runs to the port of Imyena Edhil.
 
 Elves who let a dead person's true name be forgotten are exiled to Imyena Edhil, the City of the Grieving, in southern Lenora. Its walls keep them in. Visitors arrive by river or sea, since no road reaches the city.
 
@@ -80,7 +80,7 @@ Rakite is the plains country northwest of the Kelder Mountains. The Rakiten who 
 
 #### The rivers
 
-The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises on the northern slopes of the Vokas Pendi and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
+The Ver Kanis flows east from the Vokas Enrisikna mountains to the Bejeweled Sea. Farther south, the Ver Pes rises on the northern slopes of the Vokas Pendl and feeds Kro Shiik. The Ver Neles drains the lake toward the eastern coast. These rivers are the closest thing Rakite has to roads. By Rakiten custom anyone may drink from a river or cross it, but fouling one is the gravest crime a Rakiten can commit. Colonists from Roule, who have built villages in the east, break that law every day with their dams and the runoff from their farms.
 
 #### Kro Shiik
 
@@ -93,7 +93,7 @@ At each convocation the tribes can see smoke from the Roule villages on the east
 <!-- author-notes -->
 Changes made in the prose pass:
 
-- "Seacliff" is now "Seacleft," the name on the region's own page (seacleft-coast.md). "Vokas Pendl" is now "Vokas Pendi," per vokas-pendi.md.
+- "Seacliff" is now "Seacleft," the name on the region's own page (seacleft-coast.md).
 - The page said titan bone "never leaves the confederation except through defectors." That contradicts the supply of about 95% of the world's titan bone. Per deo-esari.md and kelder-mountains.md, the priesthood releases bone by its own measure and hunts defectors.
 - The page said no one knows whether the southern contamination has faded. The cause and its permanence now follow deo-esari.md, kelder-mountains.md and event-titan-contamination.md.
 - The page put contaminated zones in the Mathavia Mountains. They are in the southern Kelder foothills, per deo-esari.md and the four district pages.
@@ -105,5 +105,6 @@ Changes made in the prose pass:
 - Length and wilderness follow the painted map: about 1,000 miles from the Troikan Strait to the Peleletra Hills, with about 220 miles of empty country north of the Ver Kanis. The text had 600 miles and two-thirds.
 - The confederation decides by majority: one vote for each kingdom, and two of the three carry a question.
 - The coastal forest in Lenora is Elorshin Grera, as on the map and its own page. It was "Elorshianod" here.
-- The Ver Pes rises on the northern side of the central Vokas Pendi, as painted. The page used to put its source where the two ranges meet, about 80 miles farther west.
+- The Ver Pes rises on the northern side of the central Vokas Pendl, as painted. The page used to put its source where the two ranges meet, about 80 miles farther west.
 - Kro Shiik is painted about four and a half miles by three and a half. The page used to call it long.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

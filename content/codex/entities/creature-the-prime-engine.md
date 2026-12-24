@@ -50,7 +50,7 @@ Severing the anchor is the only cut that sends the demon back to Malstaris and u
 
 Once freed, the demon keeps the glass shell it labored in and uses it to kill. It goes for any living person within reach, without pausing and without offering a bargain.
 
-The disaster would be regional. The Ederhi hauled this demon across the boundary by hand at ruinous cost, and it cannot easily cross back. It has no way to call other demons after it. The Jahazai and the country around it would face one demon.
+The disaster would be regional. The Ederhi hauled this demon across the boundary by hand at ruinous cost, and it cannot easily cross back. It has no way to call other demons after it. The Jahazzi and the country around it would face one demon.
 
 The kingdom's only standing answer is King Salomor's ring, which summons a lesser demon of its own. That demon is a separate shadow-native, which the Ederhi called up and bound by the same lost craft into a human-scaled shell of the same dark glass. It is much the smaller of the two.
 

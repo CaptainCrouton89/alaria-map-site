@@ -19,7 +19,7 @@ The southern grasslands of Rakite—winter territory where the herds shelter fro
 
 #### Character
 
-Tyror Weklis is harder country than the north. The Vokas Pendi mountains block the southern horizon, and their foothills create broken terrain where the plains meet the rock. The grass grows shorter here—four to five feet in summer—and the soil is thinner, strewn with stones pushed up by ancient glaciers.
+Tyror Weklis is harder country than the north. The Vokas Pendl mountains block the southern horizon, and their foothills create broken terrain where the plains meet the rock. The grass grows shorter here—four to five feet in summer—and the soil is thinner, strewn with stones pushed up by ancient glaciers.
 
 But the mountains also provide shelter. When winter storms howl across Tyror Miig, Tyror Weklis lies in a rain shadow. Snow falls lighter here, and the south-facing slopes catch enough sun to keep patches of grass accessible even in deep winter. The buffalo know this. So do the Rakiten.
 
@@ -31,17 +31,17 @@ The tribes converge in Tyror Weklis as autumn ends, gathering in the river valle
 
 **The Bone Fields**: A stretch of plains south of Kro Shiik littered with buffalo skeletons—the remains of generations of winter kills. The Rakiten consider it sacred ground. The bones are never disturbed; the spirits of the dead buffalo are believed to guide the living herds.
 
-**Pendi's Foot**: The transition zone where the plains meet the Vokas Pendi foothills. Hunting parties range into the mountains for elk and bear, returning with meat and stories of what lives higher up.
+**Pendl's Foot**: The transition zone where the plains meet the Vokas Pendl foothills. Hunting parties range into the mountains for elk and bear, returning with meat and stories of what lives higher up.
 
 #### The Drakwald taboo
 
-The Drakwald Forest, a dense woodland that the Rakiten avoid, lies far from the winter camps. It is about 180 miles to the west, at the other end of the Vokas Pendi. The grass doesn't grow under those trees. The buffalo don't enter. The tribes have learned not to either.
+The Drakwald Forest, a dense woodland that the Rakiten avoid, lies far from the winter camps. It is about 180 miles to the west, at the other end of the Vokas Pendl. The grass doesn't grow under those trees. The buffalo don't enter. The tribes have learned not to either.
 
 Rakiten oral tradition speaks of a time when hunters chased game into the Drakwald and didn't return. Not killed—just gone, their trails ending at the treeline as if they'd walked into another world. The taboo against entering has held for generations.
 
 #### The Roule Frontier
 
-The eastern edge of Tyror Weklis includes the peninsula where Roule colonists have established their villages. This was always marginal territory—the grass thinner, the game sparser, the land less valuable than the central plains.
+The northeastern edge of Tyror Weklis includes the peninsula where Roule colonists have established their villages. This was always marginal territory—the grass thinner, the game sparser, the land less valuable than the central plains.
 
 Now it's the front line.
 
@@ -51,3 +51,5 @@ They've been counseling patience for twenty years.
 
 <!-- author-notes -->
 - The Drakwald used to border Tyror Weklis on the southwest. The painted map puts it 179 miles west.
+- Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
+- The peninsula with the Roule villages is at the northeastern edge, as painted. The page used to say eastern.

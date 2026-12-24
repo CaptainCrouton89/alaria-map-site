@@ -2,7 +2,7 @@
 id: "3158"
 name: "Agorf Island"
 entityType: region
-blurb: "The island of Kosko, the Bogie state, south of Pesalolo across the Torgan Passage. Slave ships bound for Azantir sail past it and do not land."
+blurb: "Kosko, the Bogie state, occupies this island across the Torgan Passage from Pesalolo. Slave ships bound for Azantir pass without landing."
 coordinates: [240, 353]
 zoomLevel: 3
 tags: ["island", "geography"]

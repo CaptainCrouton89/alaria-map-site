@@ -24,7 +24,7 @@ traits:
   - name: "False Appearance"
     text: "While the snagheap remains motionless, it is indistinguishable from an ordinary heap of storm-fallen timber and brush."
   - name: "Loose Tangle"
-    text: "The snagheap is a heap of dead wood, not a solid body. Piercing and slashing weapons and nonmagical missiles pass through the tangle and deal reduced damage to it, but fire catches in the dry deadfall and burns fast."
+    text: "The snagheap is a heap of dead wood, not a solid body. Blades and arrows pass through the tangle and deal reduced damage to it, but fire catches in the dry deadfall and burns fast."
 actions:
   - name: "Multiattack"
     text: "The snagheap makes two slam attacks. If it has a creature smothered, it can use Smother in place of one slam."

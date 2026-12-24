@@ -62,7 +62,7 @@ RESIDUE. NONE (deliberately — keeps batch residue ≤2: brennox + skarrow carr
 
 RESOLUTION BEAT. None of the four banned beats. Resolution is a clean kill (burn the crown — it does NOT regrow from roots, deliberately AVOIDING beat (i)'s "clearing buys a season"); the scale problem is "too many patches to burn them all," a logistics lever, not a self-renewal beat. No rescue-clock, no corpse-seeds-next.
 
-FOOD-WEB (highland cluster): takes what lies down — the ox calves and travelers that the altitude, the cold, the faintleech (creature-faintleech), or a skarrow's harrying have already worn to exhaustion; it is the plateau's patient bottom-feeder on everything the high country wears out. Cross-referenced with creature-faintleech, creature-skarrow.
+FOOD-WEB (highland cluster): takes what lies down — the ox calves and travelers that the altitude and the cold have already worn to exhaustion; it is the plateau's patient bottom-feeder on everything the high country wears out.
 
 STATBLOCK: sweetfold-dnd5e.yaml, CR4. mods/saves(con5)/skills(stealth3 expertise, perc3)/HP(76≈9d10+27)/passive(13)/Lure DC13(=8+2+3 CON)/grapple DC14(=8+2+4 STR), fire vulnerability, computed by hand; statlint --strict clean.
 

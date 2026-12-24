@@ -107,9 +107,8 @@ Unlike the other kingdoms, Wadiyah's military isn't defensive. It's built to att
 
 **With Gissemari**: Cold. Prince-Consort Vhelan's artistic focus seems frivolous to Khalira. She has no use for beauty that doesn't serve the cause.
 
-**With Tarkhon**: Khalira does not accept the human dynasty as legitimate. She is cutting back direct contact with Tarkhetan as she prepares to break from the empire, and few contacts remain. Wadiyah still pays tribute and deals with the empire through the Council of Four Flames, but it keeps no merchants in the capital's markets and no representative at court.
+**With Tarkhon**: Khalira has cut back direct contact with Tarkhetan. Wadiyah still pays tribute and deals with the empire through the Council of Four Flames, but it keeps no merchants in the capital's markets and no representative at court.
 
 <!-- author-notes -->
 - The cathedral of the Evertorch stands beyond Kisne, where the flame is painted, about 31 miles from the painted capital. This page used to put it in Tarkhetan.
 - The eastern side is mountains on the map (the Kana Jakel range), not coast.
-- Wadiyah keeps a few contacts with Tarkhetan, and Khalira is reducing them (person-khalira). The page used to say there was no relationship at all.

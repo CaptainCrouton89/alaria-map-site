@@ -21,7 +21,7 @@ The fungus grows as a tall pale stalk with a swollen spore-head on top, its skin
 
 ### Where it fruits
 
-Melody-rot builds up wherever a bellcanticle has drowned its victims. It also builds up along any stretch of fen held by a soddendirge, the wraith that can form over such a place and command the drowned there. The song's magic keeps working in the soured ground and half-loosened tissue, and battenstipes root straight into them.
+Melody-rot builds up wherever a bellcanticle has drowned its victims. It also builds up along any stretch of fen held by a soddendirge, the singing column of water that can form over such a place and command the echoes of the drowned there. The song's magic keeps working in the soured ground and half-loosened tissue, and battenstipes root straight into them.
 
 As they feed, they break down the remains, and in time they turn the drowned stretch back into open ground. They also carry the rot outward. Each burst of spores can start new stalks where it lands, provided there is residue there to feed them, and the bodies of the creatures it kills supply more. One battenstipe soon becomes a stand, and the stand extends along the channels a stalk at a time.
 

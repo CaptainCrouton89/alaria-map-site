@@ -6,8 +6,7 @@ blurb: ""
 coordinates: [42.8, 292.28]
 zoomLevel: 5
 relations:
-  - { rel: spatial, kind: within, target: "3390" }
-  - { rel: spatial, kind: borders, target: "3391", note: "west" }
+  - { rel: spatial, kind: within, target: "3391" }
 review:
   aiWritten: true
   archetype: ai-ok
