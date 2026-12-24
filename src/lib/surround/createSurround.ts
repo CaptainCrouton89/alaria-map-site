@@ -1,21 +1,21 @@
 import L from 'leaflet';
 import daemonStars from './daemonStars.json';
 import { drawFrame, frameWidth, type WorldRect } from './frame';
+import { CHOIR, FORGE, FORGE_LINES, GRAVES } from './lore';
 import { SKY_FRAGMENT, SKY_VERTEX, STAR_FRAGMENT, STAR_VERTEX } from './shaders';
-import { AURIS_DAYS, NYXARA_DAYS, brynPath, brynX, moonDay, moonOrbit, moonPhase, weekday } from './sky';
+import { AURIS_DAYS, NYXARA_DAYS, brynPath, brynX, choirSong, moonDay, moonOrbit, moonPhase, weekday } from './sky';
 
 const REFLECTION_URL = '/surround/world.webp';
 // The sky changes slowly, so while the map is still it is drawn at this rate.
 const IDLE_FRAME_MS = 40;
 const HOVER_PX = 13;
-// Room a name card needs above or below its star
-const CARD_HEIGHT = 136;
 // A point drawn outside the window
 const HIDDEN = [-1000, -1000, 1, 0];
 
 type Point = { x: number; y: number };
 // Star position in world widths: 0 to 1 is the world, and stars lie outside it.
 type Star = Point & { place: Point; size: number; vary: number };
+type Lit = '' | 'lost' | 'forge' | 'rift' | 'wall' | 'choir';
 
 const within = (rect: WorldRect, p: Point, edge: number) =>
   p.x >= rect.x - edge && p.y >= rect.y - edge && p.x <= rect.x + rect.size + edge && p.y <= rect.y + rect.size + edge;
@@ -42,8 +42,9 @@ function compile(gl: WebGL2RenderingContext, vertex: string, fragment: string): 
 
 /**
  * The scene around the world: the sky and its moons, the daemons' stars, Celestia's mirror image,
- * Bryn's light, and the engraved border. It sits above the tiles and below the pins, and stops
- * drawing once the map fills the window. A star or moon opens its codex entry through `openEntry`.
+ * Bryn's light and the choir that sings to it, the lost moon, the Fornace, the wall of the planar
+ * stack, and the parchment border. It sits above the tiles and below the pins, and stops
+ * drawing once the map fills the window. Whatever can be named opens its codex entry through `openEntry`.
  * `fitDrop` is how far below the window's middle the world sits when it is fitted. Returns a cleanup function.
  */
 export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () => number, fitDrop: number, openEntry: (path: string, newTab: boolean) => void): () => void {
@@ -70,9 +71,14 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   let size = map.getSize();
   let ratio = 1;
   let room = { x: 0, y: 0 };
+  let rift = { x: 0, y: 0 };
   let fit = 0;
   let sunPath = 0;
-  let stars: Star[] = [];
+  let stars: (Star | undefined)[] = [];
+  // In world widths, like the stars
+  let forge = { x: 0, y: 0, size: 0 };
+  let stack = { x: 0, y: 0, a: 1, b: 1 };
+  let lit: Lit = '';
   let zooming = false;
   let hovered = -1;
   let frame = 0;
@@ -83,7 +89,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
 
   // --- WebGL ---
   const image = new Image();
-  const starData = new Float32Array((daemonStars.length + AURIS_DAYS + NYXARA_DAYS) * 4);
+  const starData = new Float32Array((daemonStars.length + FORGE.length + AURIS_DAYS + NYXARA_DAYS + 1) * 4);
   const setUp = (gl: WebGL2RenderingContext) => {
     const sky = compile(gl, SKY_VERTEX, SKY_FRAGMENT);
     const star = compile(gl, STAR_VERTEX, STAR_FRAGMENT);
@@ -96,8 +102,8 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 255]));
     return {
       gl, sky, star, corners, starBuffer: gl.createBuffer(),
-      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'bryn', 'brynPath', 'light', 'reflection', 'border', 'orbits', 'moons']),
-      starAt: at(star, ['view', 'ratio', 'time', 'lit']),
+      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'bryn', 'brynPath', 'light', 'reflection', 'border', 'orbits', 'moons', 'lost', 'stack', 'rift']),
+      starAt: at(star, ['view', 'ratio', 'time', 'lit', 'choir']),
     };
   };
   let scene: ReturnType<typeof setUp> | null = null;
@@ -154,7 +160,31 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     fit = fitZoom();
     const worldPx = worldUnits * 2 ** fit;
     sunPath = brynPath(size.x / (worldUnits * 2 ** Math.min(fit, map.getMinZoom())));
-    room = { x: Math.max((size.x / worldPx - 1) / 2, 0.08), y: Math.max((size.y / worldPx - 1) / 2, 0.08) };
+    const left = (size.x - worldPx) / 2;
+    const top = (size.y - worldPx) / 2 + fitDrop;
+    const bottom = size.y - top - worldPx;
+    room = { x: left / worldPx, y: bottom / worldPx };
+    // The wall runs just inside the window's edges, and cuts its corners.
+    const inset = size.x < 640 ? 5 : 8;
+    stack = {
+      x: 0.5, y: (size.y / 2 - top) / worldPx,
+      a: (size.x / 2 - inset) / worldPx, b: (size.y / 2 - inset) / worldPx,
+    };
+    // In a square window the bottom corner of the parchment hides the bend in the wall.
+    const corner = 0.5 ** 0.125;
+    const rx = (corner * stack.a - 0.5) * worldPx < frameWidth(worldPx) + 8 ? 0.67 : corner;
+    rift = { x: stack.x + stack.a * rx, y: stack.y + stack.b * (1 - rx ** 8) ** 0.125 };
+    // The Fornace stands to the lower left, or below the map where there is no room beside it.
+    const wide = room.x >= room.y;
+    const broken = lostMoon();
+    const belowMoon = top + (broken.y + 1.7 * broken.r) * worldPx + 16;
+    const aboveKey = size.y - (wide || size.x >= 640 ? 112 : 54);
+    const forgePx = Math.min(wide ? left * 0.36 : bottom * 0.42, aboveKey - (wide ? belowMoon : top + worldPx + 22), 130);
+    forge = forgePx < 44 ? { x: 0, y: 0, size: 0 } : {
+      x: ((wide ? left * 0.5 : size.x * 0.27) - left) / worldPx,
+      y: ((wide ? Math.min(top + worldPx * 0.76, aboveKey - forgePx / 2) : top + worldPx + 22 + forgePx / 2) - top) / worldPx,
+      size: forgePx / worldPx,
+    };
     const places = daemonStars.map(({ x, y }) => ({ x: x / worldUnits, y: y / worldUnits }));
     const spots = scatter(daemonStars.length, worldPx);
     // Each daemon takes the free spot closest to its place, the shortest reach first.
@@ -167,9 +197,10 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       spotOf.set(i, spots[j]);
       used.add(j);
     }
-    stars = daemonStars.map(({ daemon, place }, i) => ({
-      ...spotOf.get(i)!, place: places[i], size: 26 + 20 * vary(place + daemon), vary: vary(daemon),
-    }));
+    stars = daemonStars.map(({ daemon, place }, i) => {
+      const spot = spotOf.get(i);
+      return spot && { ...spot, place: places[i], size: 26 + 20 * vary(place + daemon), vary: vary(daemon) };
+    });
   };
 
   /**
@@ -179,10 +210,18 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   const scatter = (count: number, worldPx: number): Point[] => {
     const left = (size.x - worldPx) / 2;
     const top = (size.y - worldPx) / 2 + fitDrop;
-    const gap = frameWidth(worldPx) + 12;
+    // A nearly square window has only a narrow strip of sky between the paper and the wall.
+    const tight = Math.max(room.x, room.y) < 0.16;
+    const gap = frameWidth(worldPx) + (tight ? 5 : 12);
     const phone = size.x < 640;
+    const broken = lostMoon();
     const free = (p: Point) => {
       if (p.x > left - gap && p.x < left + worldPx + gap && p.y > top - gap && p.y < top + worldPx + gap) return false;
+      const q = { x: (p.x - left) / worldPx, y: (p.y - top) / worldPx };
+      if (wallAt(q) * worldPx > (tight ? -5 : -12)) return false;
+      if (Math.hypot(q.x - broken.x, q.y - broken.y) * worldPx < broken.r * worldPx * 1.7 + 8) return false;
+      if (forge.size && Math.max(Math.abs(q.x - forge.x), Math.abs(q.y - forge.y)) * worldPx < (forge.size * worldPx) / 2 + 14) return false;
+      if (inRift(q, worldPx)) return false;
       if (p.y < 58 && (phone || p.x > size.x - 830)) return false;
       if (p.x < 60 && p.y < 130) return false;
       return !(p.x < 250 && p.y > size.y - 100);
@@ -190,16 +229,17 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     const spots: Point[] = [];
     for (let i = 0, n = 0; i < count; i++) {
       // The steps fill the window evenly; of several free spots, take the one furthest from the rest.
-      let best: Point = { x: 14, y: size.y / 2 };
+      let best: Point | undefined;
       let most = -1;
       for (let tries = 0; tries < 5; ) {
         const p = { x: 14 + ((n * 0.7548776662) % 1) * (size.x - 28), y: 14 + ((n * 0.5698402910) % 1) * (size.y - 28) };
-        if (++n > count * 400) break;
+        if (++n > count * 800) break;
         if (!free(p)) continue;
         tries++;
         const away = Math.min(1e6, ...spots.map((q) => Math.hypot(p.x - q.x, p.y - q.y)));
         if (away > most) { most = away; best = p; }
       }
+      if (!best) break;
       spots.push(best);
     }
     return spots.map((p) => ({ x: (p.x - left) / worldPx, y: (p.y - top) / worldPx }));
@@ -219,11 +259,35 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   };
 
   const orbits = () => [moonOrbit(room, 0.46, 0.35), moonOrbit(room, 0.76, 0.46)];
+  // The third moon rode between the other two.
+  const lostOrbit = () => moonOrbit(room, 0.61, 0.405);
+  const moonRadius = () => Math.min(0.041, Math.max(room.x, room.y) * 0.24);
+  const lostMoon = () => {
+    const tight = Math.max(room.x, room.y) < 0.1;
+    const p = lostOrbit().at(tight ? (room.x >= room.y ? 0.5 : 0.57) : 0.585);
+    return { x: 0.5 + p.x, y: 0.5 + p.y, r: moonRadius() * 0.82 };
+  };
+  // Signed distance in world widths, using the local slope just as in the sky shader.
+  const wallAt = (p: Point) => {
+    const x = (p.x - stack.x) / stack.a;
+    const y = (p.y - stack.y) / stack.b;
+    const f = (x ** 8 + y ** 8) ** 0.125;
+    return (f - 1) * f ** 7 / Math.hypot(x ** 7 / stack.a, y ** 7 / stack.b);
+  };
+  const inRift = (p: Point, scale: number) => {
+    const dx = (p.x - rift.x) * scale, dy = (p.y - rift.y) * scale;
+    if (Math.hypot(dx, dy) > 100) return false;
+    const nx = ((p.x - stack.x) / stack.a) ** 7 / stack.a;
+    const ny = ((p.y - stack.y) / stack.b) ** 7 / stack.b;
+    const across = (dy * nx - dx * ny) / Math.hypot(nx, ny);
+    return wallAt(p) * scale < 18 && Math.abs(across) < 30;
+  };
+  const song = () => (still.matches ? 1 : choirSong(seconds(), sunPath));
   const moonsOn = (rect: WorldRect) => {
     const t = seconds();
     // One trip around the map takes a minute for each day of the moon's cycle.
     const turns = [0.955 + t / (AURIS_DAYS * 60), 0.545 + t / (NYXARA_DAYS * 60)];
-    const radius = Math.min(0.041, Math.max(room.x, room.y) * 0.24);
+    const radius = moonRadius();
     return orbits().map((orbit, i) => {
       const p = orbit.at(turns[i]);
       return {
@@ -233,6 +297,8 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     });
   };
   const onScreen = (rect: WorldRect, p: Point): Point => ({ x: rect.x + p.x * rect.size, y: rect.y + p.y * rect.size });
+
+  const forgeOn = (rect: WorldRect) => FORGE.map(([x, y]) => onScreen(rect, { x: forge.x + (x - 0.5) * forge.size, y: forge.y + (y - 0.5) * forge.size }));
 
   // --- Drawing ---
   const drawSky = (rect: WorldRect, light: number) => {
@@ -260,28 +326,48 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.uniform1f(at.light, light);
     gl.uniform1f(at.reflection, reflection);
     gl.uniform1f(at.border, frameWidth(rect.size));
-    gl.uniform2fv(at.orbits, paths.flatMap(({ rx, ry }) => [rx * rect.size, ry * rect.size]));
+    gl.uniform2fv(at.orbits, [...paths, lostOrbit()].flatMap(({ rx, ry }) => [rx * rect.size, ry * rect.size]));
     gl.uniform4fv(at.moons, moons.flatMap((m) => [m.x, m.y, m.r, m.phase]));
+    const broken = lostMoon();
+    const pieces = onScreen(rect, broken);
+    gl.uniform4f(at.lost, pieces.x, pieces.y, broken.r * rect.size, lit === 'lost' ? 1 : 0);
+    const middle = onScreen(rect, stack);
+    gl.uniform4f(at.stack, middle.x, middle.y, stack.a * rect.size, stack.b * rect.size);
+    const crack = onScreen(rect, rift);
+    gl.uniform3f(at.rift, crack.x, crack.y, lit === 'rift' ? 1 : 0);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
 
+    // A star goes out as a moon passes in front of it.
+    const uncovered = (p: Point) => Math.min(...moons.map((m) => (Math.hypot(m.x - p.x, m.y - p.y) - m.r) / 12), 1);
     stars.forEach((star, i) => {
+      if (!star) { starData.set(HIDDEN, i * 4); return; }
       const p = onScreen(rect, star);
-      // A star goes out as a moon passes in front of it.
-      const clear = Math.min(...moons.map((m) => (Math.hypot(m.x - p.x, m.y - p.y) - m.r) / 12), 1);
+      const clear = uncovered(p);
       starData.set(clear > 0 ? [p.x, p.y, star.size * clear, star.vary] : HIDDEN, i * 4);
     });
     // One mark on a moon's path for each day of its cycle
     let next = stars.length * 4;
+    forgeOn(rect).forEach((p, i) => {
+      const fire = i === FORGE.length - 1;
+      const clear = forge.size ? uncovered(p) : 0;
+      const width = (fire ? 40 : 21 + 9 * ((i * 0.618) % 1)) * (lit === 'forge' ? 1.35 : 1);
+      starData.set(clear > 0 ? [p.x, p.y, width * clear, (fire ? 3 : 2) + ((i * 0.37) % 1)] : HIDDEN, next);
+      next += 4;
+    });
     const edge = frameWidth(rect.size) + 3;
     paths.forEach((path, i) => {
       const days = i ? NYXARA_DAYS : AURIS_DAYS;
       for (let day = 0; day < days; day++, next += 4) {
         const at = path.at(day / days);
-        const p = onScreen(rect, { x: 0.5 + at.x, y: 0.5 + at.y });
-        const seen = !within(rect, p, edge) && moons.every((m) => Math.hypot(m.x - p.x, m.y - p.y) > m.r + 2);
+        const mark = { x: 0.5 + at.x, y: 0.5 + at.y };
+        const p = onScreen(rect, mark);
+        const seen = wallAt(mark) * rect.size < -2 && !within(rect, p, edge) && moons.every((m) => Math.hypot(m.x - p.x, m.y - p.y) > m.r + 2);
         starData.set(seen ? [p.x, p.y, 4, -1 - i] : HIDDEN, next);
       }
     });
+    const choir = onScreen(rect, { x: CHOIR.x / worldUnits, y: CHOIR.y / worldUnits });
+    const singing = song() * light;
+    if (singing > 0) starData.set([choir.x, choir.y, Math.min(Math.max(rect.size * 0.17, 74), 150), -3], next);
     gl.enable(gl.BLEND);
     gl.blendFuncSeparate(gl.ONE, gl.ONE, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
     gl.useProgram(starProgram);
@@ -294,7 +380,13 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.uniform1f(starAt.ratio, ratio);
     gl.uniform1f(starAt.time, time);
     gl.uniform1f(starAt.lit, hovered);
-    gl.drawArrays(gl.POINTS, 0, starData.length / 4);
+    gl.uniform1f(starAt.choir, singing * (lit === 'choir' ? 1.3 : 1));
+    gl.drawArrays(gl.POINTS, 0, next / 4);
+    if (singing > 0) {
+      // Only the choir sits over translucent map light. Adding RGB here could exceed alpha.
+      gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+      gl.drawArrays(gl.POINTS, next / 4, 1);
+    }
   };
 
   const drawLines = (rect: WorldRect) => {
@@ -302,32 +394,68 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     lines.clearRect(0, 0, size.x, size.y);
     drawFrame(lines, rect, size, fontFamily, !scene);
 
+    if (lit === 'forge') {
+      const points = forgeOn(rect);
+      lines.strokeStyle = 'rgba(176, 206, 255, 0.55)';
+      lines.lineWidth = 1.1;
+      for (const path of FORGE_LINES) {
+        for (let i = 1; i < path.length; i++) {
+          const [p, q] = [points[path[i - 1]], points[path[i]]];
+          // Each line stops short of the stars it joins.
+          const gap = Math.min(6 / Math.hypot(q.x - p.x, q.y - p.y), 0.4);
+          lines.beginPath();
+          lines.moveTo(p.x + (q.x - p.x) * gap, p.y + (q.y - p.y) * gap);
+          lines.lineTo(q.x + (p.x - q.x) * gap, q.y + (p.y - q.y) * gap);
+          lines.stroke();
+        }
+      }
+    }
+    if (lit === 'lost') {
+      const from = onScreen(rect, lostMoon());
+      const text = Math.min(Math.max(rect.size * 0.021, 11), 16);
+      const places = GRAVES.map(({ x, y }) => onScreen(rect, { x: x / worldUnits, y: y / worldUnits }));
+      for (const to of places) reachTo(from, to, 6, '190, 226, 230');
+      lines.font = `italic 600 ${text}px ${fontFamily}`;
+      lines.textAlign = 'left';
+      lines.textBaseline = 'middle';
+      lines.lineJoin = 'round';
+      lines.lineWidth = 3.5;
+      lines.strokeStyle = 'rgba(14, 14, 22, 0.82)';
+      lines.fillStyle = 'rgb(226, 242, 244)';
+      GRAVES.forEach(({ name }, i) => {
+        lines.strokeText(name, places[i].x + 11, places[i].y);
+        lines.fillText(name, places[i].x + 11, places[i].y);
+      });
+    }
     const star = stars[hovered];
-    if (!star) return;
-    const from = onScreen(rect, star);
-    const to = onScreen(rect, star.place);
+    if (star) reachTo(onScreen(rect, star), onScreen(rect, star.place), 9, '255, 226, 160');
+  };
+
+  /** A line from something in the sky to a ring around its place on the map. */
+  const reachTo = (from: Point, to: Point, ring: number, colour: string) => {
     const line = lines.createLinearGradient(from.x, from.y, to.x, to.y);
-    line.addColorStop(0, 'rgba(255, 226, 160, 0.15)');
-    line.addColorStop(1, 'rgba(255, 226, 160, 0.95)');
+    line.addColorStop(0, `rgba(${colour}, 0.15)`);
+    line.addColorStop(1, `rgba(${colour}, 0.95)`);
     lines.strokeStyle = line;
     lines.lineWidth = 1.5;
-    const gap = 9 / Math.max(Math.hypot(to.x - from.x, to.y - from.y), 9);
+    const gap = ring / Math.max(Math.hypot(to.x - from.x, to.y - from.y), ring);
     lines.beginPath();
     lines.moveTo(from.x, from.y);
     lines.lineTo(to.x + (from.x - to.x) * gap, to.y + (from.y - to.y) * gap);
     lines.stroke();
-    lines.strokeStyle = 'rgba(255, 226, 160, 0.95)';
+    lines.strokeStyle = `rgba(${colour}, 0.95)`;
     lines.beginPath();
-    lines.arc(to.x, to.y, 9, 0, Math.PI * 2);
+    lines.arc(to.x, to.y, ring, 0, Math.PI * 2);
     lines.stroke();
   };
+
+  // Day and night belong to the whole-world view; closer in, the map keeps its own colours.
+  const lightAt = (rect: WorldRect) => 1 - Math.min(Math.max(Math.log2(rect.size / worldUnits) - fit - 0.5, 0), 1);
 
   let shown = true;
   const draw = (withLines = true) => {
     const rect = worldRect();
-    const zoom = Math.log2(rect.size / worldUnits);
-    // Day and night belong to the whole-world view; closer in, the map keeps its own colours.
-    const light = 1 - Math.min(Math.max((zoom - fit - 0.5) / 1, 0), 1);
+    const light = lightAt(rect);
     const covered = rect.x <= 0 && rect.y <= 0 && rect.x + rect.size >= size.x && rect.y + rect.size >= size.y;
     const show = light > 0 || !covered;
     if (show !== shown) {
@@ -366,19 +494,29 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   const card = L.tooltip({ className: 'pin-tooltip', direction: 'auto', offset: [14, 0], opacity: 1 });
   const cardHtml = (name: string, kind: string, text: string) =>
     `<div class="pin-tip"><span class="pin-tip-name">${name}</span><span class="pin-tip-type">${kind}</span><div class="pin-tip-blurb">${text}</div><span class="pin-tip-hint">Open entry &rarr;</span></div>`;
-  const showCard = (at: Point, html: string, dir: 'left' | 'right' | 'top' | 'bottom', gap: number) => {
-    card.options.direction = dir;
-    card.options.offset = dir === 'left' ? [-gap, 0] : dir === 'right' ? [gap, 0] : [0, dir === 'bottom' ? gap : -gap];
+  const showCard = (at: Point, html: string, gap: number, rect: WorldRect) => {
     card.setLatLng(map.containerPointToLatLng([at.x, at.y])).setContent(html).openOn(map);
-    // The card slides along to stay in the window and clear of the page's top bar; its arrow stays on the star.
     const element = card.getElement()!;
+    element.style.maxWidth = `${Math.min(360, size.x - 16)}px`;
+    const w = element.offsetWidth, h = element.offsetHeight;
+    const top = 52;
+    const bottom = size.y - (at.x < 250 + w / 2 ? 100 : 8);
+    const space = gap + 6; // Leaflet's arrow
+    // Prefer the side away from the map so the card doesn't cover the line to a place.
+    const left = at.x - space - w >= 8, right = at.x + space + w <= size.x - 8;
+    const above = at.y - space - h >= top, under = at.y + space + h <= bottom;
+    let dir: 'top' | 'bottom' | 'left' | 'right';
+    if (left && at.x < rect.x) dir = 'left';
+    else if (right && at.x > rect.x + rect.size) dir = 'right';
+    else if (above || under) dir = under && (!above || at.y > rect.y + rect.size / 2) ? 'bottom' : 'top';
+    else if (left || right) dir = right ? 'right' : 'left';
+    else dir = at.y > size.y / 2 ? 'top' : 'bottom';
     const upright = dir === 'top' || dir === 'bottom';
-    const half = (upright ? element.offsetWidth : element.offsetHeight) / 2 + 8;
     const slide = upright
-      ? Math.min(Math.max(at.x, half), size.x - half) - at.x
-      : Math.min(Math.max(at.y, half + 52), size.y - half) - at.y;
+      ? Math.min(Math.max(at.x, w / 2 + 8), size.x - w / 2 - 8) - at.x
+      : Math.min(Math.max(at.y, h / 2 + top), size.y - h / 2 - 8) - at.y;
     element.style.setProperty('--slide', `${slide}px`);
-    if (!slide) return;
+    card.options.direction = dir;
     card.options.offset = upright ? [slide, dir === 'bottom' ? gap : -gap] : [dir === 'left' ? -gap : gap, slide];
     card.update();
   };
@@ -387,7 +525,39 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   // What was named when the press began. A mouse names a star before it clicks; a finger's first tap
   // only names it, and the second opens it.
   let pressed = '';
-  const onPress = () => { pressed = named; };
+  let finger = false;
+  const onPress = (e: PointerEvent) => { pressed = named; finger = e.pointerType === 'touch'; };
+  /** What is under the pointer in the sky when no moon or daemon's star is. */
+  const nameOther = (rect: WorldRect, p: Point, q: Point, reach: number) => {
+    const none = { found: '' as Lit, where: null as Point | null, gap: 14, html: '', path: '' };
+    const away = (q: Point) => Math.hypot(q.x - p.x, q.y - p.y);
+    const half = (forge.size * rect.size) / 2;
+    const fire = onScreen(rect, forge);
+    if (half && Math.max(Math.abs(fire.x - p.x), Math.abs(fire.y - p.y)) < half + 6) {
+      return { ...none, found: 'forge' as Lit, where: fire, gap: half + 14, path: '/codex/creature-fornace',
+        html: cardHtml('The Fornace', 'Engine of the Star Forges', 'The Vyko walked out of their star foundry an age ago. Its core has never gone cold.') };
+    }
+    if (inRift(q, rect.size)) {
+      return { ...none, found: 'rift' as Lit, where: onScreen(rect, rift), gap: 84, path: '/codex/artifact-the-cage#where-the-lock-runs-thin',
+        html: cardHtml('The Ezz Rift', 'A Crack in the World', 'Melera’s song broke the wall here twelve million years ago. It has never sealed.') };
+    }
+    const broken = lostMoon();
+    const pieces = onScreen(rect, broken);
+    const r = broken.r * rect.size;
+    const { rx, ry } = lostOrbit();
+    const k = { x: (p.x - rect.x - rect.size / 2) / (rx * rect.size), y: (p.y - rect.y - rect.size / 2) / (ry * rect.size) };
+    const offPath = Math.abs(k.x ** 2 + k.y ** 2 - 1) / (2 * Math.hypot(k.x / (rx * rect.size), k.y / (ry * rect.size)));
+    const onPieces = away(pieces) < r * 1.6 + 4;
+    if (wallAt(q) <= 0 && (onPieces || offPath < reach * 0.6)) {
+      return { ...none, found: 'lost' as Lit, where: onPieces ? pieces : p, gap: onPieces ? r * 1.6 + 8 : 14, path: '/codex/plane-stars-suns-and-moons#the-lost-third-moon',
+        html: cardHtml('The Third Moon', 'Lost in the Ezz Rift', 'Its true name is gone too. Any of these places may be its grave.') };
+    }
+    if (Math.abs(wallAt(q)) * rect.size < reach * 0.7) {
+      return { ...none, found: 'wall' as Lit, where: p, path: '/codex/plane-the-cosmos',
+        html: cardHtml('The Edge of the Stack', 'Azus’s Seal', 'All six planes of Alaria lie inside this bubble. Outside is the open Ezz.') };
+    }
+    return none;
+  };
   const point = (e: L.LeafletMouseEvent) => {
     const rect = worldRect();
     const p = e.containerPoint;
@@ -399,9 +569,11 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     let where: Point | null = null;
     let gap = 14;
     let moon = -1;
+    let found: Lit = '';
     if (!inside && shown) {
-      const reach = click ? HOVER_PX * 1.7 : HOVER_PX;
-      const moons = scene ? moonsOn(rect) : [];
+      const reach = click && finger ? HOVER_PX * 1.7 : HOVER_PX;
+      const q = { x: (p.x - rect.x) / rect.size, y: (p.y - rect.y) / rect.size };
+      const moons = scene && wallAt(q) <= 0 ? moonsOn(rect) : [];
       moon = moons.findIndex((m) => Math.hypot(m.x - p.x, m.y - p.y) < m.r + 4);
       if (moon >= 0) {
         const { day, face } = moonDay(moon ? NYXARA_DAYS : AURIS_DAYS);
@@ -414,14 +586,25 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       } else if (scene) {
         let best = reach;
         stars.forEach((s, i) => {
-          const q = onScreen(rect, s);
-          const away = Math.hypot(q.x - p.x, q.y - p.y);
-          if (away < best) { best = away; star = i; where = q; }
+          if (!s) return;
+          const at = onScreen(rect, s);
+          const away = Math.hypot(at.x - p.x, at.y - p.y);
+          if (away < best) { best = away; star = i; where = at; }
         });
         if (star >= 0) {
           html = cardHtml(daemonStars[star].daemon, 'Daemon', `Looks down on ${daemonStars[star].place}.`);
           path = `/codex/${daemonStars[star].id}`;
+        } else {
+          ({ found, where, gap, html, path } = nameOther(rect, p, q, reach));
         }
+      }
+    } else if (inside && scene && shown && song() * lightAt(rect) > 0.25) {
+      const choir = onScreen(rect, { x: CHOIR.x / worldUnits, y: CHOIR.y / worldUnits });
+      if (Math.hypot(choir.x - p.x, choir.y - p.y) < (click && finger ? 24 : 18)) {
+        found = 'choir';
+        where = choir;
+        html = cardHtml('Enuau Kemjallb', 'The House of the Sun', 'Its own sect of the Order of Bryn sings as the sun comes up.');
+        path = '/codex/1555';
       }
     }
     if (click && html && html === pressed) {
@@ -433,20 +616,15 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     named = html;
     namedMoon = moon;
     container.style.cursor = html ? 'pointer' : '';
-    // Opens away from the world, so it does not cover the line to the daemon's place.
-    const beside = p.x < rect.x || p.x > rect.x + rect.size;
-    const west = p.x < rect.x;
-    const below = p.y > rect.y + rect.size / 2;
-    // Beside the world but near the window's edge, it opens above or below, where there is space.
-    const fits = (west ? p.x > 260 : size.x - p.x > 260) && p.y > 80 && p.y < size.y - (p.x < 520 ? 150 : 40);
-    const y = (where ?? p).y;
-    const above = y - gap - CARD_HEIGHT > 0;
-    const under = y + gap + CARD_HEIGHT < size.y;
-    const dir = beside && fits ? (west ? 'left' : 'right') : (below ? under || !above : under && !above) ? 'bottom' : 'top';
-    if (where) showCard(where, html, dir, gap);
+    // On short phones the name card would cover the three northern graves.
+    if (found === 'lost' && where && where.y < rect.y && where.y + gap + 155 > rect.y + 0.18 * rect.size) {
+      gap = rect.y + 0.30 * rect.size - where.y;
+    }
+    if (where) showCard(where, html, gap, rect);
     else card.close();
-    if (star !== hovered) {
+    if (star !== hovered || found !== lit) {
       hovered = star;
+      lit = found;
       draw();
     }
   };
@@ -455,7 +633,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     namedMoon = -1;
     container.style.cursor = '';
     card.close();
-    if (hovered >= 0) { hovered = -1; draw(); }
+    if (hovered >= 0 || lit) { hovered = -1; lit = ''; draw(); }
   };
 
   const onMove = () => { if (!zooming) draw(); };

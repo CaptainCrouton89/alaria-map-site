@@ -3,26 +3,29 @@
 type Side = 'n' | 'e' | 's' | 'w';
 export interface WorldRect { x: number; y: number; size: number }
 
-// `at` runs along the edge from 0 to 1, left to right or top to bottom, beside the named water.
+// `at` runs along the edge from 0 to 1, left to right or top to bottom, beside the named water
+// and clear of the keys 500 miles either side of the middle.
 const SEAS: { side: Side; at: number; name: string }[] = [
   { side: 'n', at: 0.22, name: 'North Sea' },
   { side: 'n', at: 0.69, name: 'Ocean of Azuros' },
   { side: 'e', at: 0.16, name: 'Norswell Sea' },
-  { side: 'e', at: 0.40, name: 'Sea of Fools' },
+  { side: 'e', at: 0.36, name: 'Sea of Fools' },
   { side: 'e', at: 0.74, name: 'Slumber Deep' },
   { side: 's', at: 0.24, name: 'Frozen Sea' },
-  { side: 's', at: 0.39, name: 'Sea of Daggers' },
+  { side: 's', at: 0.44, name: 'Sea of Daggers' },
   { side: 's', at: 0.74, name: 'Slumber Deep' },
   { side: 'w', at: 0.29, name: 'The Shattered Sea' },
-  { side: 'w', at: 0.42, name: 'Solemn Sea' },
+  { side: 'w', at: 0.44, name: 'Solemn Sea' },
   { side: 'w', at: 0.68, name: 'Ocean of Elorina' },
   { side: 'w', at: 0.86, name: 'Dismar Deep' },
 ];
 const SIDES: Side[] = ['n', 'e', 's', 'w'];
 
-// 640 map units at 5 miles to a hex 1.125 units wide, the scale scripts/codex.mts measures by.
-// The scale bar painted on the map disagrees with its own hexes, so it is not used.
-export const WORLD_MILES = (640 * 5) / 1.125;
+// The painted map is 20480 px wide. Its legend bar is 2000 px for 500 miles and its hexes are 20 px
+// for 5 miles, so both give 4 px to the mile.
+export const WORLD_MILES = 20480 / 4;
+/** Length of each dark or light check along the edge. One check is centred on the middle of each side. */
+export const CHECK_MILES = 100;
 /** The border is this fraction of the world's width, so it grows and shrinks as part of the map. */
 export const BORDER_PARTS = 84;
 /** Width of the border in CSS pixels. Small phones get a little more than its true size. */
@@ -39,7 +42,8 @@ export function drawFrame(ctx: CanvasRenderingContext2D, rect: WorldRect, view: 
   const centre = size / 2;
   // Lettering fades in at the size where it can be read, then grows with the map.
   const ink = clamp((band - 22) / 10, 0, 1);
-  const fineInk = clamp((band - 62) / 20, 0, 1);
+  // Close in, one key per side can be far out of view, so more appear.
+  const moreKeys = clamp((500 * mile - 480) / 150, 0, 1);
 
   ctx.save();
   if (paper) {
@@ -92,20 +96,34 @@ export function drawFrame(ctx: CanvasRenderingContext2D, rect: WorldRect, view: 
       taken.push([a - half, a + half]);
       if (seen(a, half)) text(side, words, a, alpha);
     };
+    // The key brackets one check and gives its length.
+    const key = (a: number, alpha: number) => {
+      const half = (CHECK_MILES / 2) * mile;
+      if (alpha <= 0 || taken.some(([p, q]) => a - half < q && a + half > p)) return;
+      taken.push([a - half, a + half]);
+      if (!seen(a, half)) return;
+      ctx.strokeStyle = `rgba(${INK}, ${0.9 * alpha})`;
+      ctx.lineWidth = Math.max(1, band * 0.025);
+      ctx.beginPath();
+      ctx.moveTo(a - half, -band * 0.15);
+      ctx.lineTo(a - half, -band * 0.31);
+      ctx.moveTo(a + half, -band * 0.15);
+      ctx.lineTo(a + half, -band * 0.31);
+      ctx.moveTo(a - half, -band * 0.25);
+      ctx.lineTo(a + half, -band * 0.25);
+      ctx.stroke();
+      ctx.font = `italic 600 ${band * 0.33}px ${fontFamily}`;
+      ctx.letterSpacing = '0px';
+      text(side, `${CHECK_MILES} miles`, a, 0.95 * alpha);
+    };
+    const keyAt = side === 's' || side === 'w' ? -500 : 500;
+    key(centre + keyAt * mile, ink);
     ctx.font = `italic 600 ${band * 0.42}px ${fontFamily}`;
     ctx.letterSpacing = `${band * 0.05}px`;
     for (const { side: on, at, name } of SEAS) if (on === side) put(name, (side === 's' || side === 'w' ? 1 - at : at) * size, 0.3, 0.9 * ink);
-    const count = (step: number, skip: number, font: number, alpha: number) => {
-      ctx.font = `italic 600 ${band * font}px ${fontFamily}`;
-      ctx.letterSpacing = `${band * 0.012}px`;
-      for (let miles = step; miles < WORLD_MILES / 2; miles += step) {
-        if (skip && miles % skip === 0) continue;
-        const words = `${miles.toLocaleString('en-US')}${miles === 250 ? ' miles' : ''}`;
-        for (const way of [-1, 1]) put(words, centre + way * miles * mile, 0.08, alpha);
-      }
-    };
-    count(250, 0, 0.36, 0.85 * ink);
-    if (fineInk > 0) count(50, 250, 0.19, 0.75 * fineInk);
+    for (let miles = 500; miles < WORLD_MILES / 2 - CHECK_MILES; miles += 500) {
+      for (const way of [-1, 1]) if (way * miles !== keyAt) key(centre + way * miles * mile, moreKeys * ink);
+    }
   }
 
   function star(cx: number, cy: number, r: number) {
