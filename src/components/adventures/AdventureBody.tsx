@@ -59,7 +59,7 @@ function isLoneImageParagraph(node?: HastNode): boolean {
  * `<!-- lead -->` / `<!-- stats -->` sentinels were stripped by the build; lead data lives
  * structured on `scenes[]` and the stat seam stays invisible (§4.3).
  */
-export function AdventureBody({ adventure }: { adventure: Adventure }) {
+export function AdventureBody({ adventure }: { adventure: Pick<Adventure, 'content' | 'scenes' | 'visitsResolved'> }) {
   const sceneMap = useMemo(
     () => new Map<string, AdventureScene>(adventure.scenes.map((s) => [s.id, s])),
     [adventure.scenes],

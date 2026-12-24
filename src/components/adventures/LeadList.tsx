@@ -27,16 +27,20 @@ function LeadTypeBadge({ type }: { type: LeadType }) {
 function LeadRow({
   lead,
   dir,
+  page,
   scenes,
   nameById,
 }: {
   lead: Lead;
   dir: 'out' | 'in';
+  /** The page the list is on; a scene on another chapter's page is linked by its full address. */
+  page?: string;
   scenes: Map<string, AdventureScene>;
   nameById: Record<string, string>;
 }) {
   // Out-leads point at lead.to; in-leads were inverted, so the *other* scene is lead.from.
   const targetScene = dir === 'out' ? lead.to : lead.from;
+  const targetPage = scenes.get(targetScene)?.page;
   const Arrow = dir === 'out' ? ArrowRight : ArrowLeft;
 
   return (
@@ -46,7 +50,7 @@ function LeadRow({
         <span className="inline-flex items-center gap-1">
           <Arrow className="h-3 w-3 shrink-0 text-ink-muted" aria-hidden />
           <Link
-            href={`#scene-${targetScene}`}
+            href={`${targetPage === page ? '' : targetPage}#scene-${targetScene}`}
             className="font-display text-ink transition-colors hover:text-gold"
           >
             {sceneLabel(targetScene, scenes, nameById)}
@@ -74,12 +78,15 @@ function LeadGroup({
   label,
   leads,
   dir,
+  page,
   scenes,
   nameById,
 }: {
   label: string;
   leads: Lead[];
   dir: 'out' | 'in';
+  /** The page the list is on; a scene on another chapter's page is linked by its full address. */
+  page?: string;
   scenes: Map<string, AdventureScene>;
   nameById: Record<string, string>;
 }) {
@@ -93,6 +100,7 @@ function LeadGroup({
             key={`${dir}-${dir === 'out' ? lead.to : lead.from}-${i}`}
             lead={lead}
             dir={dir}
+            page={page}
             scenes={scenes}
             nameById={nameById}
           />
@@ -123,8 +131,8 @@ export function LeadList({
   }
   return (
     <div className="flex flex-col gap-3">
-      <LeadGroup label="Leads out" leads={out} dir="out" scenes={scenes} nameById={nameById} />
-      <LeadGroup label="Leads in" leads={inb} dir="in" scenes={scenes} nameById={nameById} />
+      <LeadGroup label="Leads out" leads={out} dir="out" page={scene.page} scenes={scenes} nameById={nameById} />
+      <LeadGroup label="Leads in" leads={inb} dir="in" page={scene.page} scenes={scenes} nameById={nameById} />
     </div>
   );
 }

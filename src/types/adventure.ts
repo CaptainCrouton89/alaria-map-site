@@ -2,7 +2,7 @@ import type { EntityRef } from '@/types/codex';
 
 /**
  * Published Adventures — the in-app types for the parallel adventure corpus.
- * Source of truth: content/adventures/*.md → compiled by scripts/build-adventures.mts.
+ * Source of truth: content/adventures/ (one file per adventure, one folder per campaign) → compiled by scripts/build-adventures.mts.
  * Mirrors src/types/codex.ts in shape. Generated outputs are never hand-edited.
  */
 
@@ -23,6 +23,8 @@ export interface Lead {
 
 export interface AdventureScene {
   id: string;
+  /** In a campaign, the address of the page this scene is on. Absent when the adventure is one page. */
+  page?: string;
   type: 'location' | 'person' | 'org' | 'event' | 'activity';
   /** Codex id, if this scene is embodied by a codex entity. */
   place?: string;
@@ -35,6 +37,19 @@ export interface AdventureScene {
   encounterIds: string[];
   /** Copied from the `place` codex entity, if any (for the scene map). */
   coordinates?: [number, number];
+}
+
+/** One chapter of a campaign: content/adventures/<campaign>/<slug>.md, shown at /adventures/<campaign>/<slug>. */
+export interface AdventureChapter {
+  slug: string;
+  title: string;
+  /** Sort key within the campaign. Unique; gaps are fine. */
+  position: number;
+  summary: string;
+  playtime?: string;
+  visits: string[];
+  content: string;
+  visitsResolved: EntityRef[];
 }
 
 /** A pointer to an adventure, for index cards + the codex reverse-link ("Adventures here"). */
@@ -80,6 +95,9 @@ export interface Adventure {
   encounterIds: string[];
   /** `visits` ids resolved to {id, name} via the codex byId (for the sidebar). Links to /codex/<id>. */
   visitsResolved: EntityRef[];
+  /** Present only for a campaign, in reading order. `scenes`, `visits` and `visitsResolved` above
+   *  then cover the whole campaign, chapters included. */
+  chapters?: AdventureChapter[];
 }
 
 /** The trimmed, spoiler-free record shipped in public/adventures-search.json. */
