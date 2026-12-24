@@ -26,3 +26,4 @@ Embodies inversion §3.12: the slaver's sea (Agtakkeri's Skinning Grounds) carri
 DEFERRED EDGE (target not on disk): person-achtomo → polity/memberOf → faction-the-moon-road (W6a). §4 backlink owed by W6a (name Achtomo as the Road's ferryman).
 
 - The Wasoo crossing is the Moon Road's main line. The dragon's waters are his other, older route, far to the west.
+- The island is Shanori, as painted. The page used to say Shinori.

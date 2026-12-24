@@ -63,7 +63,7 @@ NAME: "Graveskein" — grave (the grave-field it rises over) + skein (a tangled 
 
 VOICE: no boldface, straight quotes, definitional-adjacent opening (the dead get up as a thought), burstiness, no rule-of-three, no scholar hedges; hooks unnamed quest-givers. Does NOT open on the Psywinds themselves (opens on the grave-field rising); cluster anti-convergence honored.
 
-ROLE/STAT: controller (Swamp of Borrowed Dying — save-or-confused AoE that denies actions/reactions and, sustained, strips a fact of the self; pure tempo/disorientation control). CR 4. Numbers by hand: PB+2; Swamp DC 13 = 8+2+cha3(16); HP 84 = 13×5.5+15, flat 13 = con1×13; standard swarm condition-immunity set; passive 12 = 10+wis2 (no perception skill). Statlint --strict clean.
+ROLE/STAT: controller (Swamp of Borrowed Dying — save-or-confused AoE that denies actions/reactions and, sustained, strips a fact of the self; pure tempo/disorientation control). CR 4. Numbers by hand: PB+2; Swamp DC 13 = 8+2+cha3(16); HP 84 (13×5.5+13 = 84.5, rounded down), flat 13 = con1×13; standard swarm condition-immunity set; passive 12 = 10+wis2 (no perception skill). Statlint --strict clean.
 
 PROSE REWRITE. The body used to have a traveler flinch from a blow that landed on "a man dead a thousand years," with the Massacre Hills as the only field named. That battle was three centuries ago (the-massacre-hills.md, free-isles.md, yibiye.md), so the thousand years now applies to older fields only.
 

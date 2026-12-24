@@ -23,4 +23,4 @@ traits:
     text: "Alone, a Driftnit is a trifle. But against a mind with no other noise in it — a creature that is unconscious, becalmed, or otherwise quiet — the single itch fills the whole of the silence. Such a creature with a Driftnit attached must succeed on a DC 11 Charisma saving throw at the end of each hour or take 2 (1d4) psychic damage and wake or stir, unable to rest, for as long as the nit holds."
 actions:
   - name: "Burrowing Itch"
-    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* 5 (1d4 + 3) psychic damage, and the Driftnit attaches to the target's mind (see Cling)."
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one creature. *Hit:* The Driftnit attaches to the target's mind (see Cling). If the target is unconscious, becalmed, or otherwise quiet, it also takes 5 (1d4 + 3) psychic damage."

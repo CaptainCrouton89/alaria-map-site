@@ -65,6 +65,6 @@ EDGES (two, one direction; reverses compute): culture/originatedIn → region-zy
 
 NAME. "Grafttome" — graft (to insert foreign tissue/text; a surgical/parasitic implant = the false record it grafts on) + -tome (the book/record it writes you into). Head `-tome` locked in both ledgers under W9 Batch 5; grep-0 prior; no sibling Wave-9 clash; not retired/at-2. Slug + stat id grep-clean.
 
-STATBLOCK. grafttome-dnd5e, CR 6 (PB +3). INT 17 → +3: Graft/Call save DC = 8+3+3 = 14; spell-attack/Proboscis +5 (DEX 2 + PB 3). hp 104 = 19d6+38 (avg 104; flat 38 = conMod2·19). passivePerception 15 = 10 + perception 5 (WIS2+PB3). saves int +6 (3+3), wis +5 (2+3). skills deception 6 (CHA3+3), history 6 (INT3+3), insight 5 (WIS2+3), perception 5 (WIS2+3). Statlint clean.
+STATBLOCK. grafttome-dnd5e, CR 6 (PB +3). INT 17 → +3: Graft/Call save DC = 8+3+3 = 14; spell-attack/Proboscis +5 (DEX 2 + PB 3). hp 104 = 19d6+38 (avg 104.5, rounded down to 104; flat 38 = conMod2·19). passivePerception 15 = 10 + perception 5 (WIS2+PB3). saves int +6 (3+3), wis +5 (2+3). skills deception 6 (CHA3+3), history 6 (INT3+3), insight 5 (WIS2+3), perception 5 (WIS2+3). Statlint clean.
 
 PROSE PASS. The old blurb and opening said the parasite fed on certainty. The feeding passage and Feeds on Dissonance (grafttome-dnd5e) specify the strain when facts contradict a false memory. The debt in the first example remains unpaid, though the host remembers repaying it. The later reference to a debt never owed contradicted that example.

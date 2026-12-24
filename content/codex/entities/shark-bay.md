@@ -43,3 +43,4 @@ The Kendor remain neutral in Atriik's internal politics. They trade with all fou
 <!-- author-notes -->
 - The map paints Watalina in Flurin, about 195 miles south of the bay. The page used to put the town itself in the bay; the platforms are now its outpost.
 - Atriik also has about 170 miles of open coast south of the bay. The page used to call the bay its only access to the sea.
+- Watalina is a city on the seabed (watalina). The page used to call it a town.

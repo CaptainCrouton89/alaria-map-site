@@ -30,7 +30,7 @@ Four routes cross the range:
 
 **The Calentia Pass**: The primary route between Moigos and Ios, connecting the town of Calentia to the upper Dipindre valley. This is the easiest crossing, relatively low and well-maintained, used by most legitimate traffic between the states.
 
-**The trail from Hepetas**: A trail running south from Hepetas, on the upper Skraigos River in Moigos, over the western peaks toward Phylos Bay.
+**The trail from Hepetas**: Mule drivers take goods south from Hepetas, the last landing on the Skraigos River in Moigos, over the western peaks to Phylos Bay.
 
 **The Eastern Traverse**: A higher, more difficult route connecting the Nioplenese valley to the approaches to Rilyn. Rarely used except by those specifically traveling to or from the Splinkreen city-state.
 

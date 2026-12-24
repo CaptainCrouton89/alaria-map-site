@@ -57,3 +57,5 @@ See Divinity Passage for full details.
 <!-- author-notes -->
 - The Moon Wilds are on the mainland, across the Sea of Selagos from Tamadrez. The page put them on the island.
 - Runaways from the mainland enter the Wilds from the east, and some of the freed live on the west coast. Do not name the village or give its position on this page (tovekum).
+- The Torgan Passage is the shorter way east. Sailing around the south of Agorf takes longer (slaver-s-coast, agorf-island).
+- The island is Shanori, as painted. The page used to say Shinori.

@@ -29,4 +29,4 @@ The Moon Road campaign (adv-the-moon-road), evenings 7 and 11. None of the follo
 - The grandsons are Firmino, 22, who signs as a scout and is taken by the Vexlings before day 57, and Tomaz, 16, who signs as a porter.
 - The cutter's timetable is on the campaign's Road sheet. It is in harbor every fourth night: days 38, 42, 46 and so on.
 
-Position: at the head of a painted inlet, where the painted river reaches the sea. The page does not name the river, because the Myublin's own page only says that it joins the system that drains to this coast.
+Position: at the head of a painted inlet, where the painted river reaches the sea. The river is the Myublin, as on myublin-river. The page itself does not name it.

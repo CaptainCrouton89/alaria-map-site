@@ -12,7 +12,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who are all raised together, with no knowledge of which mother is theirs. A brood-father can choose only one queen in his lifetime. Her first-born son becomes the next brood-father.
+Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who in most tribes are all raised together, with no knowledge of which mother is theirs. A brood-father can choose only one queen in his lifetime. Her first-born son becomes the next brood-father.
 
 Most goblins live in communities built around a single lineage. They grow up treating all their neighbors and friends as half-siblings. They bicker often, but very rarely come to outright violence, and many goblins feel a strong camaraderie with their brood-mates.
 

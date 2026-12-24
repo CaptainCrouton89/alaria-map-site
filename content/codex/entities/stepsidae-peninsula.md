@@ -15,8 +15,8 @@ Stepsidae is where the most fervent Xothic live. Away from Umlas's sophisticatio
 
 This reputation isn't entirely fair—Stepsidae has its moderates too—but it's not entirely wrong either. The peninsula produces more than its share of zealots, Theophoroi, and priests who rise high in the Hierophancy. When Xoth needs something done without hesitation or mercy, Stepsidae volunteers.
 
-The Gulf of Xoth lies along the peninsula's western coast, and Fairn Passage separates its southern tip from Roule. The Bay of Lords is farther north, off the northeast coast of Xoth. Fishing villages work both shores of the peninsula. Eos stands at its neck, a few miles from the sea on either side.
+The Gulf of Xoth lies along the peninsula's western coast, and Fairn Passage separates its southern tip from Roule. The Bay of Lords is farther north, off the northeast coast of Xoth. Fishing villages work both shores of the peninsula. Eos stands on the ridge at its neck, eight miles from one shore and ten from the other. Shipwrights from Eos have small yards on the coast, and their vessels carry Xothic goods across the Greenwater Isles.
 
 <!-- author-notes -->
 - The Bay of Lords is painted north of the peninsula, off the mainland. The page used to put it around the peninsula's northern edge.
-- Eos is painted a few miles inland, so it no longer builds ships.
+- Eos is painted inland, on the ridge (eos). The shipyards are on the coast; the page used to put them in the town.

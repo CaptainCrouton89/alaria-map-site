@@ -93,5 +93,5 @@ Outsiders find this exhausting. Atriik nobles consider directness barbaric.
 - Lupuno is on an unlettered seasonal stream. The painted Sha Puniki comes no nearer than about 40 miles. The page used to put the city on it.
 - The hills between Atriik and the desert are lettered Shyalaviin. The page used to call them the Kunagi Hills, which are lettered about 150 miles southeast of Shinii.
 - Atriik has an open coast south of Shark Bay, measured in a straight line from the base of the peninsula at [118.5, 268] to the mouth of the Sha Sonissi. The page used to call the bay its only access to the sea.
-- Watalina is painted in Flurin, about 195 miles south of the bay, and keeps an outpost there (shark-bay). The page did not say where the town was.
+- Watalina is a city on the seabed in Flurin, about 195 miles south of Shark Bay. Its outpost is in the bay (watalina, shark-bay). The page did not say where the city was.
 - The map letters the ruin Urk Nouigas. The page used to have Urk Noulgas.

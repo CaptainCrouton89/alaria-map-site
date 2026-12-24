@@ -26,3 +26,4 @@ The same predictability that makes the circuit efficient is what the escape netw
 
 <!-- author-notes -->
 - The Moon Road's main line is the passes, Wasoo and the boat to the Moon Wilds. The page used to give the dragon's waters as its only way out.
+- The island is Shanori, as painted. The page used to say Shinori.

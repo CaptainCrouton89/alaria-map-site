@@ -49,9 +49,9 @@ Kadroka is relatively densely settled for Central Aboyinzu, with a road network 
 - Ibasaka — Northern river city
 - Arigaska — Frontier city facing Tytheri raids
 
-**Towns:** Dranabaru (garrison town beside the Bloodswamp), Seyezka, Gaku, Eshesei, Skara, Toan, Gomato, Noka, Kandaki, Apuku, Ika, Ichikita
+**Towns:** Dranabaru (garrison town beside the Bloodswamp), Seyezka, Gaku, Eshesei, Skara, Toan, Gomato, Noka, Tonigichi, Kandaki, Apuku, Ika, Ichikita
 
-Tonigichi, in the northern hills, is a pasture where plains herds spend the dry season.
+Herders bring their cattle up from the plains to the pasture at Tonigichi, in the northern hills, for the dry season.
 
 Settlement density decreases sharply toward the south and southwest, where Tytheri raids make permanent habitation dangerous.
 
@@ -77,5 +77,5 @@ For detailed political information, see the state entry for Kadroka in Nations &
 - The map letters the river through Seyezka and Ibasaka Royko River. The page used to call it the Noara. The Moiatai was spelled Molotai.
 - Bwaruta and Sira are gone from the village list. They are Bwarutana and Siraza, painted east of the border.
 - Ibasaka, Sukinada and Arigaska are painted with the city square, and Dranabaru with the triangle of a smaller town. The page used to call Dranabaru a city.
-- The places listed as villages are towns on their own pages, and Tonigichi is a pasture.
+- The places listed as villages are towns on their own pages. The pasture at Tonigichi is described on its page.
 - The courses of the Royko, Sikuri and Lagasuki follow the painted map. The page used to call the Sikuri only a southern tributary.

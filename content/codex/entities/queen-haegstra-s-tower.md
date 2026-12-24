@@ -49,3 +49,4 @@ The elders don't share this knowledge with outsiders. They don't want treasure h
 <!-- author-notes -->
 - The tower is in the western interior, as painted. The page used to say northwestern.
 - The village is Attlu, as painted. The page used to spell it Attla.
+- Attlu is more than a hundred miles from the tower. The elders fear that the burst could reach it; its range is unknown.

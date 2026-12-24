@@ -38,7 +38,7 @@ Temperate woodlands cover much of Bestacia's interior. They'd be lovely if not f
 
 The forests are infested with these undead, remnants of ancient wizard experiments, driven by eternal hunger. A mage named Vakhreon made them more than fifteen thousand years ago to staff his house, and they still keep it. The ghouls hunt travelers, lurk where the canopy closes over the old roads, and raid isolated settlements when they are hungry. The full story is in [[event-the-ghoul-forge]].
 
-The gnomes cannot clear them. A ghoul is difficult to kill without an elemental mage, and the republic has few of those and hardly any soldiers. So Bestacia pays a bounty to passing ghoul hunters, at offices such as the pay-house in [[goza|Goza]], warns travelers off the interior, and hopes the ghouls stay in the deep forest.
+The gnomes cannot clear them. A ghoul is difficult to kill without an elemental mage, and the republic has few of those and hardly any soldiers. So Bestacia pays a bounty to passing ghoul hunters, warns travelers off the interior, and hopes the ghouls stay in the deep forest. At the pay-house in [[goza|Goza]], a strip of gray skin is enough to collect the bounty.
 
 Hunters collect the bounty every year, and there are always as many ghouls as before. The republic has not worked out why.
 

@@ -63,7 +63,7 @@ Nobles are forbidden to go there. Commoners sometimes dive in the ruins to look 
 
 ### Navigation and approach
 
-A foreign ship must stop at a designated anchorage and request a pilot. The commoner pilots guide it through the reef channels and charge a substantial fee.
+A foreign ship must request a pilot before entering the reef channels. The commoner pilots guide it through the reef channels and charge a substantial fee.
 
 The Chargon deliberately leave their waters unmapped, and the available charts show only the approved approach routes. A captain who tries another way in risks the reefs and the currents. There is also a rumor that House Spark has altered some sea creatures to attack intruders.
 

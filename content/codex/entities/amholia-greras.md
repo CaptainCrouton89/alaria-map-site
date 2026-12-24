@@ -55,3 +55,4 @@ If you must enter, bring offerings. Be unfailingly polite. Don't take anything. 
 
 <!-- author-notes -->
 - Porcuni Greranu is the painted name. The text had Poscuni Gretanu.
+- Lenora's farmland runs south of the Starluck Hills to the forest, as on lenora.
