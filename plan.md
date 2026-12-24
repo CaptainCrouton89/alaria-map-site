@@ -1,0 +1,10 @@
+- agrelcrik (40-60 words): painted as a town, at the end of the valley road below the Shrieking Peaks; carters come for roofing slate
+- childers-bay (45): no town and no road over the Gozwin Mountains; ships on the Denrik Sea use it for shelter and fresh water
+- enkriad (70): dragon riders' fortress in the grassland with no road to it; the crown now raises cavalry horses there
+- fazybad-marshes (45), painted Fazyabad: the Shipmarsh yards sink oak logs in the marsh pools to season
+- glasswood (45): named for glassmakers who moved their furnaces through it; now cut for mine props for Chartak and Shier Mines
+- gozwin-mountains (130): the range between the Tanari valley and the Denrik Sea; mines on the west side, uncut forest and no towns on the east
+- inachke-timberlands (45): logs rafted down the river to Hoan for the grass country, raftsmen walk home
+- north-ashwood (40): ash that forks low, cut at Sheimveiril for wheel rims and tool handles
+- south-ashwood (45): cut by the sawmills of Srertak, hauled by oxen in the dry months
+- waterrun-mines (70): lead mine closed sixty years ago when the vein ran out; its mill was driven by the stream
