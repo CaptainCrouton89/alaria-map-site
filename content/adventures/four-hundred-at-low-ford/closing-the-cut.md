@@ -14,7 +14,7 @@ This evening is optional. The mine where the plague began was never closed, and 
 | **Place** | The road north, [[865|Kisko]], [[manual-mph6lcf1-vm67v|Apola]], and the Dnyrrak Cut at [[manual-mph6l3k1-799a4|Lohva]] |
 | **Present** | The players, Dorga Skardak, and [[person-vekka-gromgar|Vekka]] if she is willing. No children |
 | **If Vekka is still with the camp** | She comes. She knows the shaft, and she decides which stone falls |
-| **If she has left the camp, or sold the deed** | She still has the pin, which the contract for the deed does not mention. If the deed was sold she is at Gruvhak. If her household left for another reason it is at Urola. She lends the pin, and comes if she is asked well |
+| **If she has left the camp, or sold the deed** | She still has the pin, which the contract for the deed does not mention. If her household moved to Gruvhak in evening 6, she is there. If her household left for another reason it is at Urola. She lends the pin, and comes if she is asked well |
 | **If the Wardens' Table sits again** | Vekka goes as warden of the Cut. Kisko's officers stand up when she comes in |
 | **If the killings at Gruvhak go on** | Nobody there helps. The group buys its own rope and oil |
 | **If [[person-aldina-corveri|Aldina]] serves the camp** | She offers to come. Her fire is worth ten people on the way out |
