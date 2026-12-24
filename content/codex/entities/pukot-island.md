@@ -14,6 +14,11 @@ review:
   action: keep
   notes: "Corrected: bearing from 'north of Shinori' to 'northeast of Shinori' — Pukot [193,333] is slightly north but substantially east of Shinori [181,339]"
 ---
-A small island northeast of Shinori in the Northern Archipelago, home to a fishing community descended from Tamadrezan settlers who arrived centuries ago. The islanders keep their boats small, their profile low, and their contact with the mainland minimal — a posture refined over generations of living within clear sight of Agtakkeri's hunting grounds.
+Pukot is a forested island northeast of Shinori in the Northern Archipelago. Its fishing community descends from Tamadrezan settlers who arrived centuries ago. The island lies within clear sight of the waters where the dragon Agtakkeri hunts Gorathi ships, and for generations the islanders have tried to avoid attention. They keep their boats small and have as little contact with the mainland as they can.
 
-The community's most distinctive practice is quiet: when survivors appear on makeshift rafts drifting north from Shinori, Pukot's fishermen take them in without questions. They have done so long enough that the settlement has become an unacknowledged waypoint on the escape routes threading north from the Gorathi Slave Coast. Agtakkeri has never attacked the island. The dragon's indifference is the fishermen's most important resource, and they guard it carefully — no flags, no signals, nothing that draws notice to what passes through their harbor.
+Escaped slaves sometimes wash up on Shinori after the dragon attacks a slave ship, then build rafts and drift toward Pukot. The island's fishermen take them in without asking questions. They have done this for so long that Pukot is now a regular stop on the escape routes running north from the Gorathi Slave Coast, though nobody on the island will admit it.
+
+Agtakkeri has never attacked Pukot. The fishermen depend on the dragon continuing to ignore them, so they fly no flags, send no signals, and do nothing else that might draw notice to the people passing through their harbor.
+
+<!-- author-notes -->
+The opening used to call Pukot a small island. The painted map shows it about 120 miles from west to east, wider than Shinori, so "small" was cut. The map also shows it forested. Rafts from Shinori used to drift north; the map puts Pukot to the northeast, so the text now says they drift toward Pukot.
