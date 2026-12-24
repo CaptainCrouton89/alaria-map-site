@@ -36,7 +36,7 @@ The funeral fleet is a civic office, not a private grief. Every coastal town kee
 > Out on the ebb, never the flow. A man who buries his father in the dirt has buried only half of him.
 > — common saying along the Void coast
 
-What the Tangier truly fear is a death far up the Rabbit or the Magrask in deep winter, when the rivers are ice and the coast is a month away. The cold keeps the body fresh, but nobody can move it until the thaw clears the roads, and in the thaw it begins to rot. By the time the family reaches the coast, the fleet may refuse it. What the family does then is not discussed in Nøsen.
+What the Tangier truly fear is a death far up the Mogrask in deep winter, when the river is ice and the coast is a month away. The cold keeps the body fresh, but nobody can move it until the thaw clears the roads, and in the thaw it begins to rot. By the time the family reaches the coast, the fleet may refuse it. What the family does then is not discussed in Nøsen.
 
 ### Timber, fur, and the sea road
 
