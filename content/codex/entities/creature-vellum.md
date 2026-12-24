@@ -2,7 +2,7 @@
 id: "creature-vellum"
 name: "Vellum"
 entityType: creature
-blurb: "A walking registry of fused ledgers, wax, and dead clerks' finger-bones; it enrolls the living and dead into a standing register the labyrinth obeys."
+blurb: "A walking registry of fused ledgers, wax, and clerks' finger-bones; it enrolls the living and dead in a register its stretch of the labyrinth obeys."
 tags: ["creature", "zylogmus", "record-construct", "leader"]
 weight: major
 atmosphere: cursed
@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Vellum is a walking registry in the labyrinth of Zylogmus Eternus. Its body is fused ledger-leaves and dripped wax over a frame of knotted tally-cord, and the finger-bones of clerks who died at their desks inside it are set into the casing like pen-nibs. Vellum enters the true names of the living and the dead in its register. The labyrinth treats whatever the register says as true.
+Vellum is a walking registry in the labyrinth of Zylogmus Eternus. Its body is fused ledger-leaves and dripped wax over a frame of knotted tally-cord, and the finger-bones of clerks who died at their desks inside it are set into the casing like pen-nibs. Vellum enters the true names of the living and the dead in its register. In Vellum's own stretch of the maze, the labyrinth treats whatever the register says as true.
 
 ### The enrolling
 
@@ -28,7 +28,7 @@ Vellum makes its own clerks to help with the filing. These are small constructs 
 
 Each month the labyrinth's death-grid kills one person at random in each grid-square. They die painlessly in their sleep. Burning someone alive in a sacrificial brazier can spare the square that month.
 
-Vellum records who belongs to each square, which sacrifices count toward it and who has been spared. The grid itself chooses and kills the sleeper. Every magistrate, brazier-warden and tithe-broker in Vellum's stretch of the maze has to bargain with it, because a square is only spared if the books show the credit.
+Vellum records who belongs to each square, which sacrifices count toward it and who has been spared. The grid itself chooses and kills the sleeper. Every magistrate, brazier-warden and tithe-broker in Vellum's stretch of the maze has to bargain with it, because a square there is spared only if the books show the credit. In the rest of the labyrinth the grid takes no notice of registers. Burning someone in a brazier spares the square and everyone sleeping in it, whether or not anybody wrote it down.
 
 The register is also the most complete account anywhere of who a great many people are, listed by true name and standing. Vellum's casing is wrapped around it, and Vellum guards it as it would a vital organ. The records are what a party would want to carry away. No clerk's ghost is at work inside the casing, so rites for the dead do nothing to it.
 
@@ -42,15 +42,15 @@ When a tithe goes unpaid or a name is struck without leave, the register sends [
 
 A name can be struck from the register, which ends every claim the register held on that person. Vellum can no longer find them or cite their account against them, and The Distraint loses its writ to pursue them.
 
-They also lose the register's protection. No brazier-sacrifice can be credited to spare someone the books do not list. Even if someone burns for their square, the grid can still choose them that month.
+They also lose the register's protection for as long as they stay in Vellum's stretch of the maze. No brazier-sacrifice there can be credited to spare someone the books do not list. Even if someone burns for their square, the grid can still choose them that month. If they move to another part of the labyrinth, a burning spares them along with everyone else in the square.
 
-Killing Vellum scatters the books and leaves the register inert. Its entries no longer bind the people listed in them, but the records are still valuable. A faction that took the casing intact would own the one complete index of true names and standing for a whole stretch of the maze. There is always a name-cult, a tithe-syndicate or a magistrate who would rather it was not smashed, so a party that brings Vellum down should expect an argument over whether to scatter the books or keep them.
+Killing Vellum scatters the books and leaves the register inert. Every open writ ends, and The Distraint does not form again. The braziers in that stretch of the maze go back to working as they do everywhere else, so a burning spares the square without being entered anywhere. The entries no longer bind the people listed in them, but the records are still valuable. A faction that took the casing intact would own the one complete index of true names and standing for a whole stretch of the maze. There is always a name-cult, a tithe-syndicate or a magistrate who would rather it was not smashed, so a party that brings Vellum down should expect an argument over whether to scatter the books or keep them.
 
 ### Hooks
 
-*The square that fell off the books.* A grieving family pays a delving crew to strike a doomed relative's entry from Vellum's register so The Distraint will stop hunting them. It works. Then the family learns what no one warned them about: a struck name is an unprotected one, and no sacrifice can keep the next grid-death off their relative. They hire the crew back to put the name into the books again before the next monthly culling, which means getting close enough to Vellum to have someone enrolled on purpose.
+*The square that fell off the books.* A grieving family pays a delving crew to strike a doomed relative's entry from Vellum's register so The Distraint will stop hunting them. It works. Then the family learns what no one warned them about: a struck name is an unprotected one, and no sacrifice can keep the next grid-death off their relative. They hire the crew back to put the name into the books again before the next monthly culling, which means getting close enough to Vellum to have someone enrolled on purpose. They could also move the relative out of Vellum's stretch of the maze, but the corridors on the way are held by governments that are always looking for people to burn.
 
-*The intact ledger.* A tithe-syndicate has located Vellum. They mean to disable it and carry the casing out of the maze whole, with every true name and standing intact. Then they can charge the town to have its sacrifices entered in the register. A rival faction hires the party to make sure the register is shattered before it can be lifted. The two crews are after the same register. The town could lose all its records of who has paid and who is protected.
+*The intact ledger.* A tithe-syndicate has located Vellum. They mean to disable it and carry the casing out of the maze whole, with every true name and standing intact. Then they can charge the town to have its sacrifices entered in the register. A rival faction hires the party to make sure the register is shattered before it can be lifted. The two crews are after the same register. If the register is shattered, the town's braziers will spare its squares without it, but the town loses the only record of who its people are.
 
 *The miscount.* Names are vanishing from Vellum's rolls faster than deaths can explain. The rolls no longer match the people living in each square. The brazier-wardens record the sacrifices, but even in squares where someone has burned, a sleeper still dies. Something is eating the register from inside. The party can follow the blots down through the archive to whatever has been at the rolls. They then have to learn whether Vellum can be made to recount before a season's worth of misfiled credits gets a quarter of the settlement killed.
 
@@ -76,3 +76,6 @@ NAME. "Vellum" — a non-compound folk/material name (vellum = prepared writing-
 ROLE/STATBLOCK: leader. vellum-dnd5e CR11 (PB+4), computed by hand, statlint-clean target. The Standing Register (enrolled cannot hide; auto-enroll the dying/dead) + Made of Records (fire vulnerability gates Enroll) + Authority of the File (not-undead). Enroll (Recharge 5–6) sets the living entry; Cite the Entry is the leader's pressure; Direct the Sealwrights operates an apparatus-construct (leader). NO legendary (that is The Distraint only in this batch).
 
 PROSE PASS, FACT CHANGED. Hook "The square that fell off the books" used to have the grid-death take the struck relative and then had the crew re-enroll that same person before the next culling. The relative is now still alive and unprotected when the crew is hired back, so the second job has a point.
+
+FACTS CHANGED. The books decide who is spared only in Vellum's own stretch of the maze; elsewhere the brazier alone does (region-zylogmus-eternus, creature-the-quorum).
+Killing Vellum ends every open writ, and the braziers in its stretch then work without a register (creature-the-distraint).

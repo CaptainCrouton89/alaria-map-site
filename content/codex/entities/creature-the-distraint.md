@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The Distraint collects debts for the register of Zylogmus Eternus, the labyrinth's record of who lives in each grid-square and what they owe. It rises out of the records to seize the person the books say owes a life. Its Huge body is woven from bound ledgers and hardened wax seals stamped with sigils, with tally-cord drawn taut for sinew. The finger-bones of every defaulter it has already collected are set into it like rivets. It is sent after one named person, and it will cross the whole length of the maze to reach them.
+The Distraint collects debts for the register kept by Vellum, a walking registry that records who lives in each grid-square of its stretch of Zylogmus Eternus and what they owe. It rises out of the records to seize the person the books say owes a life. Its Huge body is woven from bound ledgers and hardened wax seals stamped with sigils, with tally-cord drawn taut for sinew. The finger-bones of every defaulter it has already collected are set into it like rivets. It is sent after one named person, and it will cross the whole length of the maze to reach them.
 
 ### What summons it
 
@@ -38,11 +38,13 @@ The Distraint would accept payment in place of the body, if the defaulter had an
 
 Enough force will destroy The Distraint's body. It scatters into loose seals and snapped cord, which the labyrinth soon reclaims, so there is nothing to bury and no trophy to keep. But as long as the entry that summoned it is still open in the register, the writ is served again. Within a few days a new body forms somewhere else in the maze and takes up the same account where the last one left off. This happens however many times it is killed.
 
-The debt is not stored in any single object that a party could find and break. It stands because the register still counts it as owed, so the only way to stop The Distraint for good is to close the account through the registrar, Vellum. There are two ways to do it.
+The debt is not stored in any single object that a party could find and break. It stands because the register still counts it as owed, so stopping The Distraint for good means dealing with the registrar, Vellum. There are three ways to do it.
 
 The first is to settle the account by paying the full arrears recorded in the entry. The writ closes, and the next time the body is scattered it does not come back.
 
-The second is to have Vellum strike the defaulter's entry from the register. This is faster, and it leaves no account for a writ to be served against. It also costs the defaulter the register's protection. Each month one person chosen at random in each grid-square dies in their sleep unless someone is burned alive in a brazier to spare that square. No sacrifice can be credited to spare someone the books no longer list. A struck defaulter is free of a pursuer they could at least run from, and exposed to a monthly death that nobody can buy off for them. For some defaulters that is still the better choice.
+The second is to have Vellum strike the defaulter's entry from the register. This is faster, and it leaves no account for a writ to be served against. It also costs the defaulter the register's protection. Each month one person chosen at random in each grid-square dies in their sleep unless someone is burned alive in a brazier to spare that square. In Vellum's stretch of the maze, no sacrifice can be credited to spare someone the books do not list. A struck defaulter who stays there is free of a pursuer they could at least run from, and exposed to a monthly death that nobody can buy off for them. One who moves elsewhere is covered again by any sacrifice that spares the square they sleep in.
+
+The third is to destroy Vellum. The register goes inert, every open writ ends, and the braziers in that stretch of the maze spare their squares without any books. It also scatters the only record of who a great many people are, and the magistrates and syndicates who profit from that record will try to prevent it.
 
 ### Hooks
 
@@ -55,7 +57,7 @@ The second is to have Vellum strike the defaulter's entry from the register. Thi
 <!-- mechanics -->
 Encounter levers — The Distraint is a legendary brute (CR 16) built around one truth: the fight on the floor is not the win condition. Killing the body resets nothing while the writ stands (trait Re-Served). Run it as a pursuit-and-puzzle, not a slugfest.
 
-- The win condition is OFF the initiative track. The party closes the encounter for good only by closing the account through the registrar ([[creature-vellum|Vellum]]): pay the arrears in full, OR have the defaulter de-enrolled (which voids their grid-protection — the table's choice, mirroring Vellum's §"Striking a name"). Until then, scattering the body buys 1d4 days at most.
+- The win condition is OFF the initiative track. The party ends the pursuit for good only through the registrar ([[creature-vellum|Vellum]]): pay the arrears in full, OR have the defaulter de-enrolled (which voids their grid-protection inside Vellum's stretch of the maze; the table's choice, mirroring Vellum's §"Striking a name"), OR destroy Vellum, which ends every open writ. Until then, scattering the body buys 1d4 days at most.
 - Writ of Distraint makes the named defaulter inescapable (known location, no concealment, advantage to hit) — design the chase around the fact that hiding does not work; the only outs are distance bought by terrain, denying it line-of-grab, or interposing bodies it must break through.
 - Inverted Authority means it ignores the labyrinth's gravity flips — do not let the party win by dropping it down a shaft. It treats walls and ceiling as floor.
 - Seize the Owed (Recharge 5–6) drags toward the nearest brazier or grid-edge: place braziers deliberately on the map; the grab is a positioning threat, not just damage.
@@ -86,3 +88,6 @@ NAME. "The Distraint" — a non-compound definite-article name for a legendary s
 ROLE/STATBLOCK: brute (Huge, STR 24, Ledger-Maul + grab-and-drag Seize the Owed). the-distraint-dnd5e CR16 (PB+5), legendary (3) + lair + regional, computed by hand, statlint-clean target. Re-Served trait = beat (i), the encounter's true win-condition gate. Writ of Distraint = the inescapable-named-defaulter trait. Bound Authority = the not-living/not-undead immunity profile (and the Unsaying-dedup anchor). Inverted Authority = ignores the labyrinth's gravity flips (no drop-it-down-a-shaft cheese). Save DCs: Seize the Owed STR DC 20 = 8+PB5+str7; all other effect DCs DC 18, keyed off the authority it speaks with (CHA, 8+PB5+cha5 = 18) — the WIS-flavored lair saves (Call the Roll) read DC 18 narratively as the register's authority forcing the save, consistent with the CHA-keyed DC; statlint does not evaluate in-text effect DCs, and these are kept internally consistent at 18 (CHA) / 20 (STR).
 
 PROSE PASS. The public body and blurb were rewritten for plain prose with no change to facts. Body phrases quoted in the notes above (the opening line, the residue clause, the "defaulter" and "writ" contrasts) are from the earlier wording. The monthly grid-death and brazier rule is now restated in one sentence, from region-zylogmus-eternus, so the cost of being struck from the register is clear on this page.
+
+FACTS CHANGED. Destroying Vellum is a third way to end a writ (creature-vellum).
+A struck defaulter loses protection only inside Vellum's stretch of the maze.

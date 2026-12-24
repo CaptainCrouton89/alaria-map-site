@@ -15,7 +15,7 @@ review:
   aiWritten: false
   action: keep
 ---
-The sinktap is one of the few things in Zylogmus that does not move for hunger and does not move for fear. It moves for timing. The grid beneath the Slab and above the Under-corridors marks one victim a night, one square, one sacrifice route, and the sinktap keeps that mark in its own hollow where a single square can cost a month of lives.
+The sinktap is one of the few things in Zylogmus that does not move for hunger and does not move for fear. It moves for timing. The labyrinth's grid takes one sleeper a month from each square. The sinktap works faster than that. It settles over one square, hunts there every night, and keeps what it takes in a hollow under its own skin.
 
 ### What it steals
 To most crews, the life-grid is a rumor that keeps the dead count neat. To a sinktap it is a map with handles. It holds itself over one marked square and lets the victims’ rhythm run through it: footsteps, torch changes, short breathing at the edge of a turn, a pulse and another pulse. It does not need to touch bone immediately. It just needs the square, the heat that should still answer to the person, and a line to what the person owes now. In that rhythm it can pull a thread, and the creature below the square goes suddenly hollow.
@@ -49,3 +49,5 @@ EDGE CHOICE — One edge: cosmology/inhabits → region-zylogmus-eternus. This i
 RESOLUTION BEAT — This creature is the one and only D5 member using the “holds-catch-disgorges-on-death” beat. On kill, held catch spills from its body. This beat is explicit in play: some recovered victims can be pulled back if teams act during the spill window, but nothing in the line restores a full guaranteed clean-rest cure. This is the only creature in this batch with that beat.
 
 NO BOUND-FAMILY LITANY used. The closure is local, grid-specific, and a one-creature exception to the batch’s other closes.
+
+FACT CHANGED. The grid kills one person per square per month (region-zylogmus-eternus). The nightly hunt belongs to the sinktap.

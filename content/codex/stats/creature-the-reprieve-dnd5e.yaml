@@ -20,11 +20,11 @@ languages: ["understands Common and Deoric but rarely speaks"]
 cr: 11
 traits:
   - name: "Vault of Stored Deaths"
-    text: "The Reprieve holds a hoard of grid-deaths bought back from the labyrinth by brazier-sacrifice and filed in its body rather than spent. It feeds on them slowly — the deaths it holds are not corpses but deferred ends, kept whole and hungry."
+    text: "The Reprieve holds a hoard of grid-deaths bought back from the labyrinth by brazier-sacrifice and filed in its vault rather than spent. It feeds on them slowly — the deaths it holds are not corpses but deferred ends, kept whole and hungry."
   - name: "Patient as the Vault"
     text: "While it has not moved since its last turn, the Reprieve is indistinguishable from the heaped tablets of its vault (it can attempt to Hide even while observed). Its first attack against a creature that has not yet acted in combat has advantage and deals an extra 14 (4d6) necrotic damage."
   - name: "Disgorgement"
-    text: "When the Reprieve drops to 0 hit points, every death it had stored releases at once. Each creature within 20 feet takes 21 (6d6) necrotic damage (DC 17 Constitution save for half). More to the point, over the next month every grid-square those deaths were bought back from suffers all its deferred deaths together — a GM-facing catastrophe, not a die roll."
+    text: "When the Reprieve drops to 0 hit points, every death it had stored releases at once. Each creature within 20 feet takes 21 (6d6) necrotic damage (DC 17 Constitution save for half). More to the point, before the next dawn every grid-square those deaths were bought back from suffers all its deferred deaths together — a GM-facing catastrophe, not a die roll."
 actions:
   - name: "Multiattack"
     text: "The Reprieve makes two slam attacks, or one slam and uses Spend a Stored Death."

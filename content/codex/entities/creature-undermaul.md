@@ -41,7 +41,7 @@ An Undermaul has no natural predator. Old age or something in the abyss below ma
 
 *The tremor under the holding.* A faction's deep stronghold has begun to shake on a slow rhythm. The oldest people there have heard it before, and they know it means an Undermaul is hauling toward them through the rock. They have a season, maybe less, before their walls start grinding shut. They want someone to find the titan, read its heading, and turn it aside by whatever means will work, if anything will.
 
-*The harvesters' guide.* A small trade depends on crews who climb a hauling Undermaul to cut hide-grease and press the grippet-mats for oil, both of which are worth a great deal topside. Few harvesters live long. The crews need a guide who can tell where the titan is and where it is going, and their last one has gone silent somewhere on its back. Whoever takes the contract will work on a moving animal above the long fall to Malstaris, hunted by the same gallowstrides that come for the grippets.
+*The harvesters' guide.* A small trade depends on crews who climb a hauling Undermaul to cut hide-grease and press the grippet-mats for oil, both of which are worth a great deal topside, where smugglers carry them through cracks in the slab. Few harvesters live long. The crews need a guide who can tell where the titan is and where it is going, and their last one has gone silent somewhere on its back. Whoever takes the contract will work on a moving animal above the long fall to Malstaris, hunted by the same gallowstrides that come for the grippets.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -63,3 +63,5 @@ NAME — "Undermaul" = under (the underside it hauls along) + maul (its crushing
 STATLINT (by hand) — CR 15, PB +5. str +9, con +7, wis +1. bite/slam +14 (9+5); grapple/Slam-save DC 22 (8+5+9 str); Sunder/regurgitate DC 20 (8+5+7 con); saves str +14, con +12, wis +6; skills perception +6; passive 16; HP 15d20+105 = 262.5 → 262, flat 105 = conMod 7 × 15; legendaryCount 3; lair + regionalEffects present (canon for a legendary lair monster). Lair/regional DCs are free text (lint-blind) and kept in the 15–18 band. VOICE: definitional opening, no boldface, straight quotes, burstiness, no rule-of-three, hook quest-givers unnamed.
 
 FACT CHANGE (prose pass) — the labyrinth's extent was "all the thousand miles"; now "thousands of miles", matching region-zylogmus-eternus.md.
+
+FACT ADDED. The grease and oil reach the surface through the smugglers' cracks in the slab (region-zylogmus-eternus).

@@ -27,7 +27,7 @@ Most of the animal is gut. Its legs have thinned to struts that barely carry the
 
 The quirelouse attacks by spitting a clot of slurry. The clot carries the record-blight, a rot that keeps spreading on its own after it lands. Parchment and ink turn to slime, and tanned leather slumps into wet ruin.
 
-The blight also eats the flesh of anyone who handles an infected document. The true-name records the louse fed on were written in Deoric, a magic that costs life to use. Their charge has gone bad inside the gut, and it still takes that price from whoever touches the rot. A clerk who picks up a blighted roll begins to rot as the roll does, and he passes the blight to whatever he touches next. One clot can spread through a gallery this way while the louse stays where it is.
+The blight also eats the flesh of anyone who handles an infected document. The true-name records the louse fed on were written in Deoric, a magic that costs life to use. Their charge has gone bad inside the gut, and it still takes that price from whoever touches the rot. A clerk who picks up a blighted roll begins to rot as the roll does, and he passes the blight to whatever he touches next. One clot can spread through a gallery this way while the louse stays where it is. Restoration magic clears the blight from a living person if a healer reaches them in time. It does nothing for a document, and a blighted roll has to be burned.
 
 ### The apex of the stacks
 
@@ -76,4 +76,7 @@ EDGES (two — a major apex earns connectivity):
 
 NAME — "Quirelouse": quire (a gathering of leaves / the unit of the stacks) + louse (the vermin it is). Folk-name head (-louse), per the locked spread. Ledger-appended in both naming-head ledgers (Batch 4 block). Slug + name grep-clean.
 
-STATBLOCK (quirelouse-dnd5e, CR 10, PB +4): Large monstrosity, AC 16, HP 152 (16d10+64), poison immunity / necrotic+acid resistance / poisoned immunity, Record-Blight + Blight-Gut traits, Multiattack (Mandibles + Spit Blight), Spit Blight (Recharge 4–6, DC 16 Dex, 6d8 necrotic + contagion). NO legendary, NO lair (not legendary). Statlint target: clean.
+STATBLOCK (quirelouse-dnd5e, CR 10, PB +4): Medium monstrosity, AC 16, HP 153 (18d8+72), poison immunity / necrotic+acid resistance / poisoned immunity, Record-Blight + Blight-Gut traits, Multiattack (Mandibles + Spit Blight), Spit Blight (Recharge 4–6, DC 16 Dex, 6d8 necrotic + contagion). NO legendary, NO lair (not legendary). Statlint target: clean.
+
+FACTS CHANGED. The statblock is Medium, to match an animal the size of a hog. It was Large.
+The page now gives the cure for people that the statblock already had.

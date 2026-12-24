@@ -22,7 +22,7 @@ The Drovenomen is an aberration that runs a flooded records-vault deep under the
 
 Anyone who speaks a creature's true name with even a little Deoric magic can drive that creature like a puppet. Most things that know this can manage one name at a time, forced out of a victim and held with effort. The drovenomen has a census. It can use any name cut into its vault whenever it likes, without meeting the person or even seeing them. Someone who was filed years ago may learn of it only when their own body obeys an order they never gave, in a settlement they thought was free.
 
-The drovenomen always knows the direction and rough distance to everyone in its census, anywhere in the maze. When it takes hold of one of them, it controls the whole body. The victim walks, kneels, opens a door or strikes someone, and watches it happen without being able to stop. Once released, they remember none of it.
+The drovenomen always knows the direction and rough distance to everyone in its census, anywhere in the maze. When it takes hold of one of them, it controls the whole body. The victim walks, kneels, opens a door or strikes someone, and watches it happen without being able to stop. In a fight its hold on a person lasts a minute at most. With an hour to read names from the stone, it can take hold of hundreds of people and keep them for weeks. Once released, they remember none of it.
 
 Some of its names come from the fens, where a [[creature-wryledger|wryledger]] files people under names that are slightly wrong. A victim left with a half-changed name is easy for a drovenomen to claim. It enters the name correctly in its own census, and from then on it can drive that person too.
 
@@ -34,13 +34,13 @@ A drovenomen never fights alone. It keeps a court of thralls drawn from its own 
 
 Killing the drovenomen releases everyone at once. Within the same hour, across its whole stretch of the maze, every person it was driving goes slack and then comes to, often in a corridor they do not remember walking into.
 
-The release is temporary if the census-stone stays in the maze with names still on it. The drovenomen's existence depends on the records, and over a week or so a new one forms out of them and takes hold of the same people again, one by one. To end it for good, someone has to shatter the census-stone, carry it out of the maze, or erase every name cut into it. Any of these permanently frees everyone the drovenomen has filed, living and dead.
+The release is temporary if the census-stone stays in the maze with names still on it. The drovenomen's existence depends on the records, and over the next seven days a new one forms out of them and takes hold of the same people again, one by one. To end it for good, someone has to shatter the census-stone, carry it out of the maze, or erase every name cut into it. Any of these permanently frees everyone the drovenomen has filed, living and dead.
 
 Shattering or erasing the stone also destroys the only intact register of who a great many people truly are. Leaving it whole has its own danger, because necromancers and name-cults would cross the labyrinth to own that many true names. Whoever kills a drovenomen has to decide whether to smash the stone or keep it, and somebody nearby will always have a reason to want it kept.
 
 ### Hooks
 
-*The hour the city went slack.* A delving company kills a drovenomen without knowing what it was. For one hour an entire quarter of the labyrinth-settlement above goes limp. Hundreds of people drop in the middle of whatever they were doing and come to in the street with no memory of the last week. The company has roughly six days to find the census-stone, somewhere down in the flooded vaults, before a new drovenomen finishes forming and takes the quarter back. The settlement's own priests had a working arrangement with the old one, and they would rather the stone stayed where it is.
+*The hour the city went slack.* A delving company kills a drovenomen without knowing what it was. For one hour an entire quarter of the labyrinth-settlement above goes limp. Hundreds of people drop in the middle of whatever they were doing and come to in the street with no memory of the last week. The company has seven days to find the census-stone, somewhere down in the flooded vaults, before a new drovenomen finishes forming and takes the quarter back. The settlement's own priests had a working arrangement with the old one, and they would rather the stone stayed where it is.
 
 *The clean deeds.* A magistrate notices a run of property transfers with perfect paperwork. The signatures look oddly lifeless, and the people whose names appear on the deeds have no memory of signing them. A broker has learned to lead targets within the drovenomen's reach and have them filed. Each one is driven through a single transaction and then let go. Proving it means going down to the vault to read the census, and the broker means to have the magistrate's name cut into the stone first.
 
@@ -70,3 +70,6 @@ ROLE/STATBLOCK: leader (Command the Court reaction operates a thrall; The Census
 MEMORY OF BEING DRIVEN. A victim is aware while driven and remembers nothing once released. The earlier text showed both halves (watching from behind their own eyes; waking in a corridor they do not remember; deeds nobody remembers signing) without stating the rule. The body now states it.
 
 PROSE PASS. The earlier account said that all three ways to end the drovenomen destroyed the register. Carrying the stone beyond the labyrinth frees its victims while leaving the inscriptions intact, as the name-cult hook requires (Re-files, drovenomen-dnd5e).
+
+FACTS CHANGED. A new drovenomen forms in seven days, in the page and the statblock (which had 1d10 days). It senses filed people anywhere in the maze, where the statblock had the same plane.
+The Long Hold (drovenomen-dnd5e) is a new rule for control outside a fight. It explains how a whole quarter lost a week in the first hook.

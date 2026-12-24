@@ -18,7 +18,7 @@ review:
 ---
 The Quorum preys on people in Zylogmus who have escaped the census. It makes them feel safe and counted again, and they walk back to the braziers on their own.
 
-Once a month, one person chosen at random in each square of the labyrinth's grid dies in their sleep, unless someone has been burned alive in a brazier to spare the square. The governments of the grid keep rolls of who lives in each square and draw their sacrifices from pools of registered people. Anyone who flees a pool, or was never registered, or runs from the square that had them on its rolls, is called uncounted. The uncounted cannot be drafted to a brazier. They live in the margins of the maze without friends or protection. The grid can still choose them, and no one will burn anyone in their place.
+Once a month, one person chosen at random in each square of the labyrinth's grid dies in their sleep, unless someone has been burned alive in a brazier to spare the square. The governments of the grid keep rolls of who lives in each square and draw their sacrifices from pools of registered people. Anyone who flees a pool, or was never registered, or runs from the square that had them on its rolls, is called uncounted. The uncounted cannot be drafted to a brazier. They live in the margins of the maze without friends or protection. The grid can still choose them, because nobody burns a sacrifice to spare the squares they sleep in.
 
 A Quorum never has to chase these people. When one comes within its range, a warm feeling rises in them that they were never really uncounted. They feel safe, sure that they belong somewhere, and head back to where the registered people gather.
 
@@ -80,3 +80,6 @@ STATLINT (by hand) — CR 11, PB +4. cha 20 (+5), wis 18 (+4), con 18 (+4). All 
 PROSE PASS. The page used to call being uncounted freedom from "the cull". region-zylogmus-eternus says the monthly death takes a random person from within the square, with no mention of the rolls, so the page now says the uncounted escape the sacrifice pools and are still exposed to the monthly death. The summary of the monthly death and the braziers in the opening comes from that region page.
 
 PROSE PASS. Faesong comes from Melera; a creature feels it as rightness when the world is in balance (magic-faesong, Nature). The proof in the last hook concerns the current rolls, since some of the uncounted fled squares that once listed them.
+
+FACTS CHANGED. A sacrifice spares everyone in the square, listed or not, outside Vellum's stretch of the maze; the uncounted are exposed because nobody burns for the squares they sleep in.
+In the statblock, plain proof now ends the Bound condition outright. It used to allow another save.

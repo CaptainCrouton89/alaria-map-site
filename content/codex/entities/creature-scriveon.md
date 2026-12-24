@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A scriveon is a parasite that lives in a town's written records and changes them. It arrives as a single infested entry in a ledger shipped up out of Zylogmus Eternus. When a clerk unpacks the ledger, one line of it crawls off the page and into the local books. From then on the scriveon does a clerk's work. It updates the tax rolls, files deeds, posts debts and crosses out names as a clerk would when someone dies. The debts are invented, the deeds transfer land to people who do not exist, and the names it crosses out belong to the living. The entries look like honest clerking, so the town enforces them.
+A scriveon is a parasite that lives in a town's written records and changes them. It arrives as a single infested entry in a ledger that smugglers brought up out of Zylogmus Eternus through a crack in the slab. When a clerk unpacks the ledger, one line of it crawls off the page and into the local books. From then on the scriveon does a clerk's work. It updates the tax rolls, files deeds, posts debts and crosses out names as a clerk would when someone dies. The debts are invented, the deeds transfer land to people who do not exist, and the names it crosses out belong to the living. The entries look like honest clerking, so the town enforces them.
 
 ### The books it keeps
 
@@ -84,3 +84,5 @@ VOICE. Definitional administrative-inversion opener ("does not break a town's la
 STATBLOCK. scriveon-dnd5e, CR 9 (PB +4, XP 5000). Medium aberration, lawful evil. Re-verified by hand against README: AC 15; HP 135 = 18·4.5 + 54 (=135), flat 54 = conMod(+3)·18 ✓; saves int 8 = int4+PB4, wis 6 = wis2+PB4 ✓; skills history/investigation 8 = int4+PB4, deception/perception 6 = (cha2/wis2)+PB4 ✓; passivePerception 16 = 10+6 ✓; control DC 16 = 8+PB4+int4, Ink-Lash/Deoric attack +8 = PB4+int4 ✓; Ink-Lash 4d6+4 = 18 psychic ✓. Controller signature = Enter a Name (Recharge 5–6): INDEBTED (geas-like) or UNNAMED (struck from the rolls — loses identity-dependent aid). Body of Record (true self = index-leaf; the visible form re-extrudes, only the leaf ends it; not undead/turnable) + Forgery + Lawful by Proxy traits. Misfile reaction. NO legendary (legendary is B5 only). Statlint target 0.
 
 PROSE PASS. The earlier hook implied that burning the local books made recovery impossible. Destroying the index-leaf restores legal standing within the hour, even if that leaf survived the fire in a duplicate, as described in The leaf that is its body.
+
+FACT ADDED. The ledger leaves the labyrinth by way of the smugglers' cracks in the slab (region-zylogmus-eternus).

@@ -35,7 +35,7 @@ traits:
   - name: "Bound Authority"
     text: "The Distraint is a verdict given mass — a writ, not an organism. Effects that target a mind or a living metabolism find nothing in it to grip, and no plea or compulsion turns it from the collection it was served to make."
   - name: "Re-Served"
-    text: "If The Distraint is destroyed while the entry that summoned it still stands open in a register, its body sloughs into loose seals and cord — and it is served again, re-coalescing elsewhere in the labyrinth within 1d4 days to resume collection. The writ ends, and only then can the body be destroyed for good, when the debt is settled in full or the entry is struck from the register (de-enrolled) by the registrar that holds it."
+    text: "If The Distraint is destroyed while the entry that summoned it still stands open in a register, its body sloughs into loose seals and cord — and it is served again, re-coalescing elsewhere in the labyrinth within 1d4 days to resume collection. The writ ends, and only then can the body be destroyed for good, when the debt is settled in full, when the registrar that holds the entry strikes it from the register (de-enrolls it), or when that registrar is destroyed."
   - name: "Inverted Authority"
     text: "Gravity inversion in the labyrinth does not impede The Distraint. It treats walls and ceiling as firm ground for movement and for positioning its attacks."
 actions:

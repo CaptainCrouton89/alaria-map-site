@@ -28,7 +28,7 @@ traits:
   - name: "Shadow Stealth"
     text: "While in dim light or darkness, the Gridfast can take the Hide action as a bonus action. Anywhere its brazier casts a shadow within 30 feet, the Gridfast can be treated as occupying that shadow."
   - name: "Sunlight Powerlessness"
-    text: "While in bright light, the Gridfast has disadvantage on attack rolls, ability checks, and saving throws. (The eternal braziers throw only firelight; bright light is rare in the labyrinth.)"
+    text: "While in bright light, the Gridfast has disadvantage on attack rolls, ability checks, and saving throws. (The braziers throw only firelight; bright light is rare in the labyrinth.)"
   - name: "Ambusher"
     text: "On the first round of combat, the Gridfast has advantage on attack rolls against any creature it has surprised, and a hit against a surprised creature is a critical hit."
 actions:

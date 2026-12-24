@@ -16,11 +16,11 @@ review:
   aiWritten: false
   action: keep
 ---
-The Indenture is a ruined registry with a mind of its own. The complex has an intake hall, several sorting floors, and stacks of shelved service-rolls, which list everyone held in its service. Its keepers walked out one season in the middle of their work and never closed the books. The unfinished work gave the whole building a single will. It opens a case for everyone who comes through its doors and has no notion that the work was ever supposed to stop.
+The Indenture is a ruined registry with a mind of its own. The complex has an intake hall, several sorting floors, and stacks of shelved service-rolls, which list everyone held in its service. Its keepers walked out one season in the middle of their work and never closed the books. The unfinished work gave the whole building a single will. It opens a case for everyone who sets foot on its grounds and has no notion that the work was ever supposed to stop.
 
 ### Enrollment
 
-Anyone who crosses a threshold of the complex is enrolled. Their name, their trade, and whatever other particulars the place can read off them go into the intake-roll the moment a foot lands on the far side of the door. From then on the Indenture knows where they stand within its walls the way a clerk knows which drawer holds which file.
+Anyone who steps onto the grounds is enrolled, indoors or out. The grounds take in the main building, its yards and outbuildings, and the last stretch of road inside the old boundary wall. Animals that wander in to graze are enrolled as well. A visitor's name, their trade, and whatever other particulars the place can read off them go into the intake-roll the moment they cross the boundary. From then on the Indenture knows where they stand on its grounds the way a clerk knows which drawer holds which file.
 
 The binding is Deoric, the old command-tongue, written in the form of civil paperwork. While a person's entry stays open, they cannot willingly leave. Someone who walks back toward the door they came in by ends up three halls deeper, at a sorting desk they do not remember reaching. The Indenture has re-filed them, and the desk is now their station.
 
@@ -46,7 +46,7 @@ Ending the Indenture for good takes a campaign. Every open entry in the rolls ha
 
 *The improper manumission.* A scrivener who escaped the Indenture once will sell the party a forged discharge that worked for her. The form is keyed to her particulars, and the place rejects a manumission filed under the wrong name as readily as it rejects a smudge. To write one that works for themselves, the party has to understand why her paper passed. That means reading the intake-roll, which means going in.
 
-*The road that bends.* Travelers are disappearing from a waystation a day from the ruin. None of them meant to stop at the registry. For a season the signs on the trade road have been rewriting themselves, and with each mile the road bends farther toward the complex. The waystation's keeper wants someone to walk the road and find out why it no longer leads where the painted signs say it does. Anyone who follows it arrives at the Indenture's doors.
+*The road that bends.* Travelers are disappearing from a waystation five miles from the ruin. None of them meant to stop at the registry. For a season the signs on the trade road have been rewriting themselves, and with each mile the road bends farther toward the complex. The waystation's keeper wants someone to walk the road and find out why it no longer leads where the painted signs say it does. Anyone who follows it arrives at the Indenture's doors.
 
 <!-- author-notes -->
 GM answers / authoring record:
@@ -78,3 +78,6 @@ NAME. "The Indenture" — definite-article non-compound title (precedent: The Un
 STATBLOCK. the-indenture-dnd5e, CR 16 (PB +5, XP 15000). Gargantuan construct, lawful evil. All numbers hand-verified against README: abilities str22(+6)/dex6(-2)/con20(+5)/int20(+5)/wis18(+4)/cha18(+4); saves con/int 10 (mod5+PB5), wis 9 (mod4+PB5); skills history 15 (expertise int5+2·PB5), insight 9, perception 9 (wis4+PB5); passivePerception 19 (10+9); HP 248 = 16d20+80 (avg 168+80; flat 80 = conMod5·16); control DC 18 (8+PB5+int5); Binding Stamp +11 (str6+PB5), 22 (3d10+6)+9 (2d8); legendaryCount 3; lairIntro present with timing in the intro only; regionalEffects with the 1d10-day fade folded into the last entry; walk:0 authored explicitly. Statlint target: 0 warnings on the-indenture-dnd5e.
 
 PROSE PASS. The body was reworded for clarity with no change of fact. Body lines quoted in the notes above (the "empty ledger" line and "The Attainder and its kind are not in this") are from the earlier wording. The comparison with the Attainder now lives only in these notes; the body still states that the writ leaves the true name and spirit untouched.
+
+FACTS CHANGED. Stepping onto the grounds enrolls a visitor; it used to take crossing a threshold (creature-fallowchronicle).
+The waystation in the last hook is five miles away, inside the six-mile reach in the-indenture-dnd5e. It used to be a day away.

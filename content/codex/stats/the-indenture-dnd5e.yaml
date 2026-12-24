@@ -34,7 +34,7 @@ traits:
   - name: "Body of the Hall"
     text: "The Indenture is the ruined complex itself and cannot leave it. Force cannot end it: when it is reduced to 0 hit points, its core falls dormant for 1d10 days and then re-collates from the rolls, intake resuming where it left off. It ends only when its rolls are discharged in full — every open entry closed and every enrolled creature released. It is not undead and was never alive; no death-rite, turning, or exorcism touches it."
   - name: "All Who Enter Are Entered"
-    text: "Any creature that crosses a threshold of the complex is enrolled: its name and particulars are written into the intake-roll. While a creature's entry is open, the Indenture always knows its location within the complex, and the creature can't willingly leave — every exit re-files it back inside — until a valid discharge is entered into the rolls for it. The binding is Deoric civil writ; it holds the creature's body and service and does not touch its true name or spirit."
+    text: "Any creature that enters the grounds of the complex, indoors or out, is enrolled: its name and particulars are written into the intake-roll. While a creature's entry is open, the Indenture always knows its location on the grounds, and the creature can't willingly leave — every exit re-files it back inside — until a valid discharge is entered into the rolls for it. The binding is Deoric civil writ; it holds the creature's body and service and does not touch its true name or spirit."
 actions:
   - name: "Multiattack"
     text: "The Indenture makes two Binding Stamp attacks, or one Binding Stamp attack and uses Conscript the Enrolled."

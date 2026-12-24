@@ -24,7 +24,7 @@ traits:
   - name: "Counterfeit Harmony"
     text: "The Quorum's binding is a forged fragment of false belonging, a manufactured sense that all is in its right place, not a command spoken on a true name. A creature that cannot be charmed is immune to False Quorum and to the Bound condition the Quorum imposes."
   - name: "False Quorum"
-    text: "At the start of each of the Quorum's turns, each uncounted creature within 60 feet that can hear or feel the harmony must succeed on a DC 17 Wisdom saving throw or become Bound. A Bound creature believes it is safely numbered: it treats the Quorum and its flock as trusted companions, will not flee, and at the start of each of its turns moves toward the nearest brazier or registered ground by the most direct route available. A Bound creature repeats the save at the end of each of its turns, whenever it takes damage, and whenever it is shown plain proof that it is uncounted, ending the effect on a success."
+    text: "At the start of each of the Quorum's turns, each uncounted creature within 60 feet that can hear or feel the harmony must succeed on a DC 17 Wisdom saving throw or become Bound. A Bound creature believes it is safely numbered: it treats the Quorum and its flock as trusted companions, will not flee, and at the start of each of its turns moves toward the nearest brazier or registered ground by the most direct route available. A Bound creature repeats the save at the end of each of its turns and whenever it takes damage, ending the effect on a success. If it is shown plain proof that it is uncounted, the effect ends at once with no save."
 actions:
   - name: "Multiattack"
     text: "The Quorum uses Numbering Word twice."

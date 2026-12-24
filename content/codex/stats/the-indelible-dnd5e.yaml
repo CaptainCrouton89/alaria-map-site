@@ -29,7 +29,7 @@ traits:
   - name: "Aura of Total Recall"
     text: "Each creature that starts its turn within 30 feet of the Indelible must succeed on a DC 20 Wisdom saving throw or have every memory it has ever formed surface at once. On a failure, it takes 13 (3d8) psychic damage and cannot take reactions until the start of its next turn. A creature that succeeds is immune to this aura until the start of its next turn."
   - name: "The Record Outlasts the Body"
-    text: "The Indelible is not truly its body but the graven names it has fixed throughout its lair. If it drops to 0 hit points while any record it has pinned remains intact within its lair, it does not die; it disperses and reforms over 1d10 days, drawn back together by the names it will not release, and resumes its work. It can be ended for good only by erasing the records it has fixed (see lore)."
+    text: "The Indelible is not truly its body but the graven names it has fixed throughout its lair. If it drops to 0 hit points while any record it has pinned remains intact within its lair, it does not die; it disperses and reforms over 1d10 days, drawn back together by the names it will not release, and resumes its work. It can be ended for good only by erasing every record it has fixed in its lair before it reforms."
 actions:
   - name: "Multiattack"
     text: "The Indelible makes two Graven Touch attacks, or one Graven Touch attack and one use of Fix in Recall."
@@ -59,4 +59,4 @@ regionalEffects:
   - name: "The Over-Remembered Dead"
     text: "Spirits of the dead within 1 mile cannot fade to their rest, held in persistence against their will. They accumulate, sleepless and unreleased, thickening the air with the dread of a permanence none of them chose."
   - name: "Indelible Ground"
-    text: "No inscription, mark, or written name within 6 miles of the lair can be erased, worn away, or struck out by any ordinary means while the Indelible endures. Should the Indelible be ended for good, these regional effects fade over the course of 1d10 days."
+    text: "No inscription, mark, or written name within 6 miles of the lair can be erased, worn away, or struck out by any ordinary means while the Indelible has a body. Once its body is destroyed, and until it reforms, inscriptions there can be struck out as usual. Should the Indelible be ended for good, these regional effects fade over the course of 1d10 days."

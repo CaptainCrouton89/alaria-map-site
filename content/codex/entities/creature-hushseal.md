@@ -32,7 +32,7 @@ Many of these rolls belong to [[creature-vellum|Vellum]], the walking registry t
 
 ### The stranded
 
-Every month one person chosen at random in each grid-square dies in their sleep. Burning someone alive in a brazier can spare the square, but only if the sacrifice is on record. A hushseal may cover the only proof that a family belongs to the protected square, or the only record that an oath was ever sworn. The people who depend on that document usually find out too late that it is now a blank shell of wax.
+Every month one person chosen at random in each grid-square dies in their sleep. Burning someone alive in a brazier can spare the square. In Vellum's stretch of the maze the burning counts only if it is on record. A hushseal may cover the only proof that a family belongs to the protected square, or the only record that an oath was ever sworn. The people who depend on that document usually find out too late that it is now a blank shell of wax.
 
 Killing the hushseal does not open anything it has already sealed. The wax has set, and it stays set after the creature is dead. The surest remedy is to go to Vellum, the registrar, and have the entry issued again. Failing that, the wax can be chipped loose by force. A party that catches the hushseal still at work can also interrupt it before it covers the line they came for. All of this takes time, and the monthly deaths come on schedule regardless.
 
@@ -40,7 +40,7 @@ The hushseal works only on physical things: writing, doors and throats. It has n
 
 ### Hooks
 
-*The proof under the wax.* A brazier-warden cannot find the credit that protects a family from the next monthly death. Unless the warden sees the record in time, the grid could take one of them. The credit exists. It is in the archive under a hushseal's wax, and has been unreadable since the night the creature came through. The party has until the monthly culling to chip the original loose intact or get Vellum to re-issue the entry, and the hushseal is still nesting somewhere in the stacks between them and the rolls.
+*The proof under the wax.* In Vellum's stretch of the maze, a brazier-warden cannot find the credit that protects a family from the next monthly death. Unless the warden sees the record in time, the grid could take one of them. The credit exists. It is in the archive under a hushseal's wax, and has been unreadable since the night the creature came through. The party has until the monthly culling to chip the original loose intact or get Vellum to re-issue the entry, and the hushseal is still nesting somewhere in the stacks between them and the rolls.
 
 *Sealed in.* A delving crew shelters in a record-vault, and a hushseal seals the only door behind them. It starts dividing the room with walls of wax and biting the crew to stop them calling for help. The crew has to decide whether to break the seal on the door while the hushseal attacks or kill it first. The longer the fight runs, the more of the archive is sealed shut around them.
 
@@ -70,3 +70,5 @@ ROLE/STATBLOCK: controller. hushseal-dnd5e CR6 (PB+3), computed by hand, statlin
 PROSE PASS. The in-body contrast paragraph with creature-graywrit was cut to a short pointer at the end of §"The stranded"; the full dedup reasoning is the DEDUP note above.
 
 PROSE PASS. The grid may kill one member of the family in the first hook, not the whole family (region-zylogmus-eternus). The Graywrit files a spirit when the grid kills someone; their family can still remember their name (creature-graywrit). Killing a hushseal leaves the door sealed, as in The stranded.
+
+FACT CHANGED. A sacrifice has to be on record only in Vellum's stretch of the maze (creature-vellum).

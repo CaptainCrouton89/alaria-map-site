@@ -31,7 +31,7 @@ Herders who run half-feral stock cull the same way. They spook the herd into a m
 
 ### Grazing near the registries
 
-The herds stay close to where the old outposts stood. They crop the long grass over the lesser ruins, where pale, paper-eating dustkeeps nest in the rotting archives. They also graze the approaches to the Indenture, a great registry-hall that has woken into a mind of its own and still keeps its rolls. It enrolls anything that crosses its ground, and the fallowchronicle, bred to be counted, does not resist.
+The herds stay close to where the old outposts stood. They crop the long grass over the lesser ruins, where pale, paper-eating dustkeeps nest in the rotting archives. They also graze the approaches to the Indenture, a great registry-hall that has woken into a mind of its own and still keeps its rolls. It enrolls anything that steps onto its grounds, and the fallowchronicle, bred to be counted, does not resist.
 
 An enrolled animal looks the same as it did before, but it walks the same line each dawn. A drover who counts his stock twice will find names listed against those animals that he never gave them.
 
@@ -39,7 +39,7 @@ An enrolled animal looks the same as it did before, but it walks the same line e
 
 *The thinned herd.* The fallowchronicles along one trade road have grown scarce and skittish. The herders blame wolves, but the kills are too clean and too few for a pack. Something is taking one beast from each muster, the way a person culls. The party has to find out what has learned the drill, and whether hunger is its only reason.
 
-*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the return leg the drover counts the right number of beasts, but the roll gives some of them names nobody chose. Those animals refuse to leave the road to the hall. To get them clear, the party must have them discharged from the hall's rolls, which have no clause for letting anything leave.
+*Counted twice.* A drover hires the party to move a herd past a ruined hall to better grazing and back. On the way out, a few of the animals stray onto the hall's grounds and stay behind. On the return leg they rejoin the herd and the count comes right, but the drover's roll now gives them names nobody chose. Every time they are driven away from the hall, they are back inside its old boundary wall within the hour. To get them clear, the party must have them discharged from the hall's rolls, which have no clause for letting anything leave. Anyone who follows the animals past the wall is enrolled too.
 
 <!-- author-notes -->
 GM answers / authoring record:
@@ -69,3 +69,6 @@ NAME. "Fallowchronicle" — fallow (coat + standing stock) + -chronicle (head pe
 STATBLOCK. fallowchronicle-dnd5e, CR 4 (PB +2, XP 1100). Large beast, unaligned. SRD analog: a giant-elk/aurochs-class charger reflavored to a bred registry-herd grazer. Hand-verified vs README: AC 13 natural; HP 51 = 6d10+18 (avg 6·5.5=33 +18 = 51 ✓; flat 18 = conMod(+3)·6 ✓); skills perception 3 = wis(+1)+PB2 ✓; passivePerception 13 = 10+3 ✓; Gore +6 = str(+4)+PB2 ✓, 13 (2d8+4) = 9+4 ✓; Stamping Hooves +6, 11 (2d6+4) = 7+4 ✓; Charge extra 7 (2d6) = 7 ✓, DC 14 Str save = 8+PB2+str4 ✓. No casting, no spell DC. Roadmap had written the Charge extra as "+9 (2d6)" — corrected to 7 (2d6), the true 2d6 average, per the by-hand re-verify instruction. Statlint target 0 on fallowchronicle-dnd5e.
 
 PROSE PASS. The body now names Zylogmus Eternus, the dustkeep and the Indenture outright, still without links, because a reader could not tell what "the labyrinth", "the pale paper-eaters" and "the great woken registry-hall" were. The grazing paragraph is now its own section. No facts changed.
+
+FACT CHANGED. The Indenture enrolls whatever enters its grounds, so the hook now says how the herd was enrolled and warns that people are caught the same way (creature-the-indenture).
+Enrolled animals that are driven off are back on the grounds within the hour, as enrolled people are.
