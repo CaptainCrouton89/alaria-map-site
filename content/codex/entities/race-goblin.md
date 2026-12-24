@@ -12,7 +12,7 @@ review:
   aiWritten: false
   action: keep
 ---
-Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who in most tribes are all raised together, with no knowledge of which mother is theirs. A brood-father can choose only one queen in his lifetime. Her first-born son becomes the next brood-father.
+Goblins are born in broods, from a single father and up to hundreds of mothers. A single brood-father may sire thousands of goblin children, who are all raised together, with no knowledge of which mother is theirs. A brood-father can choose only one queen in his lifetime. Her first-born son becomes the next brood-father.
 
 Most goblins live in communities built around a single lineage. They grow up treating all their neighbors and friends as half-siblings. They bicker often, but very rarely come to outright violence, and many goblins feel a strong camaraderie with their brood-mates.
 
@@ -38,7 +38,7 @@ A goblin lineage ends abruptly. If a brood-father dies before he has chosen a qu
 - **Darkling** — Pitch-black shadow goblins of Lethos who subsist on rodents and bats, wielding impenetrable darkness that only they can see through. See [[race-goblin-darkling]].
 - **Rudding** — Vengeful, justice-driven goblins of the Copper Hills who practice Deoric enchantment, ride domesticated Desert Mammoths, and prize copper above all. See [[race-goblin-rudding]].
 - **Blitzling** — Electric goblins of the hills on the southwestern edge of the Dunes of Kunagi who accumulate and discharge devastating bursts of static electricity. See [[race-goblin-blitzling]].
-- **Mudzwiti** — Jungle tribes who wear bone piercings and ride utahraptors into battle. Their kings live for centuries, and the tribes build elaborate tombs for them. They live in separate families. See [[race-goblin-mudzwiti]].
+- **Mudzwiti** — Jungle tribes who wear bone piercings and ride utahraptors into battle. Their kings live for centuries, and the tribes build elaborate tombs for them. Unlike other goblins, they live in separate families. See [[race-goblin-mudzwiti]].
 - **Spine Goblin** — Goblins born with the effects of a disease like leprosy that forced their ancestors' bones through their skin. They bind spikes to the exposed bone to use as weapons. See [[race-goblin-spine-goblin]].
 - **Wydling** (Icelings) — Pale blue frost goblins of the frozen north; patient nomadic hunters who track prey across the tundra in small family packs. See [[race-goblin-wydling]].
 - **Stravlar** — Fire-attuned goblin scholars, now scattered. Their raised tattoos record family history in living ink. They fear a scar more than death because it can erase the record. See [[race-goblin-stravlar]].
