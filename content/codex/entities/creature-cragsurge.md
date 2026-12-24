@@ -2,7 +2,7 @@
 id: "creature-cragsurge"
 name: "Cragsurge"
 entityType: creature
-blurb: "A blind sea-stack flyer of the Dragon's Teeth that maps flat water by sound and spits stone at any noise it hears."
+blurb: "A blind flyer that nests on the sea-stacks of the Dragon's Teeth, listens for passing boats, and dives on them spitting stones."
 tags: ["creature", "aberration", "flyer", "coastal"]
 weight: minor
 atmosphere: dangerous
@@ -15,27 +15,31 @@ review:
   aiWritten: false
   action: keep
 ---
-A cragsurge is a flying thing that has never seen the sea it hunts. It is blind — eyeless, in fact, the face under its hooked beak smooth where eyes should sit — and it does not need eyes, because it hunts the one place in the world where sound travels truest. Flat coastal water carries made noise a long way clean: the knock of an oar in its lock, the wheeze of a bilge-pump under strain. The cragsurge hangs on the wind above the Dragon's Teeth listening for exactly those, and when it hears one it folds into a dive and spits.
+A cragsurge is a blind flying creature that hunts boats by sound. It has a hooked beak, and the face beneath is smooth where eyes should be. Flat coastal water carries noise a long way, so a cragsurge riding the wind above the Dragon's Teeth can hear an oar knock in its lock or a bilge-pump wheeze under strain. When it does, it folds its wings, dives at the sound and spits stones.
 
 ### The sound off the water
 
-The Dragon's Teeth are a maze of sea-stacks and reefs where the open ocean breaks up into channels too narrow and too foul for a ship to give them sea-room, so the coasting traffic has to thread close beneath the spires, slow and careful, making the small steady sounds that careful sailing makes. That is the cragsurge's table. It roosts high on the stacks in fouled, guano-white colonies, and it sleeps through the surf and the gulls, which are constant and meaningless to it. What wakes it is a worked rhythm on the water, any pattern alive and busy enough to stand apart from the surf. It can place that sound on the flat surface to within a few feet, the way a man in a dark room can point at a dripping tap.
+The Dragon's Teeth are a maze of sea-stacks and reefs that break the open ocean into narrow, foul channels. Ships working along the coast have no room to stand clear of the rocks. They have to pass close beneath the spires, slowly and carefully, and the crew's work makes small, steady noises the whole way through.
 
-What it does with the fix is throw stone. A cragsurge fills its crop with grit and pebbles from the stacks, grinding them in a hard gizzard into dense rounded shot. It dives on the sound, and at the bottom of the dive it voids the shot in a hammering string, fast enough to crack a skull or stave a plank, aimed by ear at the thing that made the noise. Then it beats back up to the stacks to swallow more grit before the listening starts again. A single cragsurge is a nuisance. A colony over a busy channel is a reason the channel has a worse name than its reefs alone would earn.
+Cragsurges roost high on the stacks in colonies that turn the rock white with guano. They sleep through the surf and the gulls, because those sounds never stop. What wakes them is the rhythm of people working on the water, which stands out from the surf. A cragsurge can place a sound on the flat surface to within a few feet, the way a man in a dark room can point at a dripping tap.
 
-The things it drops do not stay secret long. A cragsurge volley that knocks a sailor into the water or leaves a reef-goat broken at the tide-line calls the wracksextons in after it, those flat reef scavengers that range the warm coasts when a kill is fresh. Fishers who see sextons boiling around the base of a stack do not blame the little scuttlers. They look up, because something above has been feeding loudly enough for the reef to hear.
+It makes its own ammunition. A cragsurge swallows grit and pebbles from the stacks, grinds them into dense round shot in its hard gizzard, and carries the shot in its crop. At the bottom of a dive it spits the whole load in a rapid string at whatever made the noise, hard enough to crack a skull or stave in a plank. Then it flies back up to the stacks, swallows more grit and starts listening again. A single cragsurge is a nuisance. A colony above a busy channel gives that channel a worse name than its reefs would earn alone.
+
+The kills draw scavengers. When a volley knocks a sailor into the water or leaves a reef-goat broken at the tide-line, wracksextons come in to feed on the body. These are flat reef scavengers that range the warm coasts looking for fresh kills. Fishers who see them swarming around the base of a stack look up, because it means there are cragsurges hunting from the top.
 
 ### How you cross its water
 
-The counter is known to every coaster who has survived the Teeth, and it is simple and miserable: you go quiet. A cragsurge cannot find what it cannot hear. A ship that kills its deck-noise and lets the current carry it through the narrows on a slack tide is a ship the colony sleeps through, because to the cragsurge it is no different from a drifting log. The trouble is that going quiet through a reef-maze is the most dangerous way to sail it — no shouted helm orders, only hand-signs and a current that may not be enough — and so the Teeth set every coaster a flat choice between the reef that will hole a silent ship and the colony that will brain a noisy one. Some run it loud and fast and gamble on speed. The safer crews wait for slack water until fear or weather makes waiting impossible.
+Every coaster who has survived the Teeth knows the defense, which is to go quiet. A cragsurge cannot find what it cannot hear. If a ship stops all noise on deck and drifts through the narrows on a slack tide, the colony takes it for a floating log and sleeps on.
+
+Going quiet is also the most dangerous way to sail through a reef. Nobody can shout orders to the helm, so the crew works by hand-signs, and the current may be too weak to carry the ship clear of the rocks. A silent ship may be holed on the reef, and a noisy one will be attacked by the colony. Some captains run it loud and fast and gamble on speed. The safer crews wait for slack water until fear or weather makes waiting impossible.
 
 ### Hooks
 
-*The quiet passage.* A coasting captain has a cargo that cannot wait for the next slack tide and a crew that will not run the Dragon's Teeth loud, and is hunting for someone who can clear or quiet the cragsurge colony on the worst of the stacks before the tide turns. The colony has nested there for a generation and the local pilots have learned to live with it; the captain's deadline has run out of patience for living with it.
+*The quiet passage.* A coasting captain has a cargo that cannot wait for the next slack tide and a crew that refuses to run the Dragon's Teeth loud. The captain wants to hire someone to clear or quiet the cragsurge colony on the worst of the stacks before the tide turns. The colony has nested there for a generation, and the local pilots have learned to live with it.
 
-*The deaf-mute pilot.* A reef-pilot who lost her hearing to a burst eardrum years ago is the only one on the coast who can take a ship through the Teeth loud and live, because she works the rocks by feel and current and never makes the panicked human sounds a hearing crew makes under fire — and rival pilots, undercut and furious, have begun putting it about that she leads ships to the cragsurge on purpose. Someone has to work out whether the accusation is jealousy or a real bargain struck with the colony's owners.
+*The deaf-mute pilot.* A reef-pilot who lost her hearing to a burst eardrum years ago is the only one on the coast who can take a ship through the Teeth loud and live. She steers by feel and by the current, and she never makes the panicked sounds a hearing crew makes under fire. She is taking work from the rival pilots, and they have begun telling people that she leads ships to the cragsurges on purpose. Someone has to work out whether the rivals are only jealous or she has struck a bargain with whoever owns the colony.
 
-*What it could be aimed at.* A wrecker gang on the landward shore has noticed that a cragsurge will dive at any sufficient noise, and has started using drums and horns from cover to bait the colony down onto honest ships at the moment they pass the worst stack, turning a natural hazard into a weapon they can point. The trade houses want the wreckers found; the wreckers want the drummer who can do it kept very well paid.
+*What it could be aimed at.* A wrecker gang on the landward shore has noticed that cragsurges will dive at any loud enough noise. The gang hides near the worst stack with drums and horns, and starts playing as an honest ship goes by, so that the colony comes down on the ship. The trade houses want the wreckers found. One drummer in the gang does this better than anyone, and the wreckers pay well to keep that drummer.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
