@@ -2,7 +2,7 @@
 id: "4153"
 name: "The Blerian Hills"
 entityType: wilderness
-blurb: "Rising from the central tundra, the Blerian Hills provide the only significant elevation change between the Eceraen range and the Whitewall."
+blurb: "Low volcanic hills on the central tundra, the only significant high ground there between the Eceraen Mountains and the Whitewall."
 coordinates: [57, 563]
 zoomLevel: 5
 sources: ["all_sections_formatted/Upoceax.md#L6740"]
@@ -14,10 +14,14 @@ review:
   action: keep
   notes: "Concise, on-theme; sits in Tundra Oblivio per coords. Keep."
 ---
-Rising from the central tundra, the Blerian Hills provide the only significant elevation change between the Eceraen range and the Whitewall. These are not mountains; the highest peaks reach perhaps 1,500 feet above the surrounding plain. But in a country of absolute flatness, they loom large.
+The Blerian Hills rise from the middle of Tundra Oblivio, the frozen plain in northern Venalthier. They are the only significant high ground on the central tundra between the Eceraen Mountains and the Whitewall. The highest peaks reach perhaps 1,500 feet above the plain, but the land around them is so flat that they dominate the view.
 
-The hills are composed of ancient volcanic rock, harder than the surrounding sedimentary plain and resistant to glacial erosion. Their presence creates minor wind shadows on their southern slopes, making them one of the few places on the tundra where snow doesn't immediately scour away. This relative shelter has attracted what little life exists in the region.
+The hills are ancient volcanic rock, harder than the sedimentary rock of the plain, and the glaciers that wore the plain down left them standing. The wind here blows from the south, off the high ice of the Selengreyb Plateau, so the northern slopes are sheltered. Snow settles there, while on most of the tundra the wind scours it away at once.
 
-Lichens grow on the Blerian Hills—the only vegetation in Tundra Oblivio. Small rodents burrow in the rocky soil during summer. Arctic foxes and snow owls hunt the rodents. It's not much of an ecosystem, but it's more than exists anywhere else in the region.
+That shelter supports most of what little life the region has. Lichens grow on the rocks, the only vegetation in Tundra Oblivio. In summer small rodents burrow in the rocky soil, and arctic foxes and snow owls hunt them.
 
-The hills are also rumored to contain ruins—structures buried under ice and rock that predate any known civilization. Expeditions have occasionally reported finding carved stone beneath the permafrost, but the conditions make excavation nearly impossible. Whatever lies buried in the Blerian Hills has remained buried for millennia.
+Expeditions have occasionally reported finding carved stone beneath the permafrost. They take it for the remains of buildings older than any known civilization, buried under ice and rock for millennia. The cold and the frozen ground make excavation nearly impossible, and nobody has dug the ruins out.
+
+<!-- author-notes -->
+- Sheltered side: the earlier text put the wind shadows on the southern slopes. Venalthier's prevailing winds flow downhill from the Selengreyb Plateau, which the map shows to the south, and morya says the northern Blerian Hills get less wind than the open tundra. The sheltered slopes are now the northern ones.
+- What the buried ruins are, and who built them, is not yet decided.
