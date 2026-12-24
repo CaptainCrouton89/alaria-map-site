@@ -2,7 +2,7 @@
 id: "creature-reaverjack"
 name: "Reaverjack"
 entityType: creature
-blurb: "A cackling scavenger-pack of the goblin grass that stampedes herds over broken ground and robs bigger hunters off their kills — a thief, not a courser."
+blurb: "A cackling wild dog of the Shiverplains whose packs stampede herds over broken ground and steal kills from bigger hunters."
 tags: ["creature", "grassland", "scavenger", "pack", "predator"]
 weight: standard
 atmosphere: dangerous
@@ -15,21 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-A reaverjack is a wild dog of the Shiverplains that has built its whole living out of letting other animals do the killing. It is lean and long-legged and built to harry rather than to course, a hand shorter at the shoulder than the great coursing hounds of the southern grass, and it does most of its eating at meals it did not make. A reaverjack pack does not run a herd to ground. It drives, it robs, and it cleans up, and across the broken goblin grass — riddled with old burns, gully-cuts, and Scalawag diggings — it does all three better than any honest hunter could.
+A reaverjack is a wild dog of the Shiverplains that lives mostly on animals it did not kill itself. It is lean and long-legged, and stands a hand shorter at the shoulder than the sicklehounds, the great coursing hounds of the southern grass. Sicklehounds run their prey down over miles. A reaverjack pack stampedes herds, steals carcasses from bigger hunters and eats whatever other predators leave behind. The goblin country of the Shiverplains suits it well, because the grass there is broken up by old burns, gullies and Scalawag diggings where a running animal is likely to fall.
 
 ### How they eat
 
-The reaverjacks have three trades and the killing is none of them. They drive: a pack will work the edge of a herd with its rising, yammering cackle until the herd bolts, and over ground this broken a stampede does the pack's work for it, leaving the lamed and the fallen scattered behind for the jacks to finish at leisure. They rob: where a bigger hunter has made a kill, the pack arrives in numbers and harries it off the carcass — darting, snapping, never closing, never still — until the thing decides its meal is not worth the dozen mouths screaming around it and gives ground. And they clean: whatever the plains predators leave, the reaverjacks find downwind within the hour and strip to bone. A pack times its whole year to other animals' violence, which is why where you find reaverjacks working, something that kills bigger is usually working nearby.
+When a pack finds a herd, it works along the edge with a rising, yammering cackle until the animals bolt. Some of them break a leg or go down in the gullies, and the reaverjacks come along behind to finish off the lamed and the fallen.
 
-The cackle is the thread through all of it. It is how a scattered pack calls itself to a found carcass, how it panics a herd, and how it tells the next pack over that a kill is in dispute. There is no matriarch behind the noise and no leader to kill, only a mob of equals that an opportunist's instinct rather than a chief's command holds together. The Scalawag broods, who admire a good theft more than a good kill, half-claim the reaverjacks as kin in spirit and will sometimes follow a working pack to whatever it has found, and the jacks have learned that a goblin band trailing them is a second set of jaws to share with rather than a thing to fear.
+When a bigger hunter has made a kill, the pack arrives in numbers and harries it off the carcass. The dogs dart in, snap and pull back before it can catch one. Most hunters give up the meal once a dozen reaverjacks are screaming around it. Kills that have already been abandoned are easier. Reaverjacks can smell a carcass from miles downwind, and they usually reach it within the hour and strip it to the bone. Because they depend so heavily on other predators, a working pack is a good sign that something larger is hunting nearby.
+
+The cackle has other uses besides frightening herds. A scattered pack uses it to gather at a carcass, and it tells neighboring packs that a kill is being fought over. No one animal leads. Each reaverjack goes where it sees a chance to eat, so killing the biggest or the loudest does not break up the pack.
+
+The Scalawag broods admire a good theft more than a good kill, and they half-claim the reaverjacks as kin. Goblins sometimes follow a working pack to see what it has found. The reaverjacks have learned to put up with them and will share a carcass with a goblin band that has trailed them to it.
 
 ### Hooks
 
-*The robbed kill.* A hunting party has finally brought down the big plains raptor it was paid to clear, and before it can so much as bleed the carcass a reaverjack pack is on it — forty screaming mouths that will not close and will not leave — and the trophy and the bounty-proof are being dragged off into the gullies a strip at a time. Driving the jacks off the kill means fighting an enemy that simply will not stand and fight back.
+*The robbed kill.* A hunting party has finally brought down the big plains raptor it was paid to clear. Before the hunters can bleed the carcass, forty reaverjacks are on it, tearing off strips and dragging them away into the gullies. The hunters are losing their trophy and the proof they need to collect the bounty. The dogs scatter whenever someone charges them and come back as soon as the charge stops, so the party has to find a way to hold the carcass or move it.
 
-*The driven herd.* A border-camp's cattle have stampeded three nights running and lost beasts each time to lamed legs and broken necks, and the herders blame a curse or a rival until someone works out it is reaverjacks, deliberately spooking the herd onto the worst ground night after night and eating the wreckage. The pack will keep at it until the herd is gone or the ground is denied them, and denying broken country to a thing that lives in it is no small task.
+*The driven herd.* A border camp's cattle have stampeded three nights running, and each time the herders have lost animals to lamed legs and broken necks. They blame a curse or a rival. The real cause is a reaverjack pack that spooks the herd onto the worst ground every night and eats the animals that fall. It will keep coming until the herd is gone or it can no longer use that ground, and the pack knows the gullies far better than the herders do.
 
-*The pack that points the way.* A ranger tracking something far worse across the Shiverplains has realized the reaverjacks are a map: where a working pack is robbing and cleaning, a bigger killer made the kill, and following the jacks downwind has led the ranger to apex after apex without once having to cut a trail. Now the jacks are converging on a stretch of grass from three directions at once, which means something is killing there on a scale that feeds three packs — and the ranger wants to know what before walking up on it.
+*The pack that points the way.* A ranger is tracking something far worse than reaverjacks across the Shiverplains, and has been using the packs as a guide. Following them from carcass to carcass has led the ranger to one large predator after another without having to cut a trail. Now three packs are converging on the same stretch of grass from different directions. Something there is killing enough to feed all of them, and the ranger wants to know what it is before walking up on it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
