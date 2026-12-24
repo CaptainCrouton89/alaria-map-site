@@ -38,7 +38,7 @@ instead — Fork D supports both ("Lamenrae, OR a counselor loyal to her"). If h
 inset reads as performance; as written-canonical (self-deception) it reads as honest and wrong, which
 is the more tragic and the more useful version.
 
-The visions at Murder Creek are echoes of the killings there. Keep Istor's killer unnamed in public prose. Lamenrae is the first woman to claim the throne, through her father. Amrela acted because she thought Istor was about to name Taoinor instead.
+The visions at Murder Creek are echoes of the killings there, not a curse and not divine (see murder-creek.md). Keep Istor's killer unnamed in public prose. Lamenrae is the first woman to claim the throne, through her father. Amrela acted because she thought Istor was about to name Taoinor instead.
 
 EDGES: none authored here. The reverse of `istora ruledBy person-lamenrae` (authored on istora.md by the
 Istora writer, NOT me) surfaces her rulership. The succession-war rivalry is authored ONE direction on

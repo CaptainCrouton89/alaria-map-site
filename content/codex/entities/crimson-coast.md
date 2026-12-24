@@ -42,7 +42,7 @@ Most of the time the war is a standoff, with stretches of open fighting. The vil
 
 ### Tangiern stays out
 
-The Tangier are a seafaring people, and they care more about the Void and its trade than about who wins the elven throne. They once paid the unified elven crown a toll to use its forest passages. The toll lapsed when the kingdom broke, and neither Klevnaf nor Istora is strong enough to demand it again. Both would like Tangier steel or Tangier grain, and neither can force the kingdom to supply them.
+The Tangier are a seafaring people, and they care more about the Void and its trade than about who wins the elven throne. They once paid the unified elven crown a toll to use its forest passages. The toll lapsed when the kingdom broke, and neither Klevnaf nor Istora is strong enough to demand it again. Both would like Tangier steel or Tangier timber, and neither can force the kingdom to supply them.
 
 Tangiern does keep a garrison on the Suftos frontier to stop raiders. King Halvard would rather not pay for it. The longer the war lasts, the more raiders and deserters cross west into his territory, and one bad season there could pull Tangiern into the fighting.
 
@@ -62,7 +62,7 @@ The upper reaches are haunted. Bodies thrown into the river sometimes rise again
 
 #### Pools of Tragedy
 
-The water of these dark lakes is safe to drink but tastes of grief. Travelers who camp beside them dream of losses they never suffered and mourn people they never met. Local stories trace each pool to a massacre, a suicide or a betrayal.
+The water of these dark lakes is safe to drink but tastes of grief. Travelers who camp beside them dream of losses they never suffered and mourn people they never met. After dark, some of the bodies on these shores get up and walk. Local stories trace each pool to a massacre, a suicide or a betrayal.
 
 #### Lake of Rainbows
 
@@ -74,7 +74,7 @@ The Istori can see this large mountain lake from their highlands. They call it t
 
 #### Suftos Hills
 
-Before the split, the Winter Elf nobility hunted in these rocky hills. Scrub, sudden ravines and hidden valleys make it easy to set an ambush. The hills are haunted by those who died in the first years of the war. Most villages are empty, though soldiers and their families live in Avuul again.
+Before the split, the Winter Elf nobility hunted in these rocky hills. Scrub, sudden ravines and hidden valleys make it easy to set an ambush. People who camp there hear the voices of soldiers killed in the first years of the war. Most of the villages are empty.
 
 #### Fragenstor Mielthøn
 
@@ -104,7 +104,7 @@ Kanzekill has ruled and raged in the western mountains for four centuries (drago
 
 Istor XXVI's killer stays open in public prose. The answer is in the author notes of person-istor-xxvi.md.
 
-The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is occupied again (Avuul, village). Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.
+The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is a forest village near Svedlind, as painted, and not in the Suftos Hills. Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.
 
 Changed: the Hag Hills are to the northeast, on the far side of the range, as painted. The page put them on the southern slopes.
 

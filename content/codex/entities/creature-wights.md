@@ -2,7 +2,7 @@
 id: "creature-wights"
 name: "Wights"
 entityType: creature
-blurb: "Corpse-undead that keep a dead person's cunning and spite without their mind, the held shadow having caught more than a skeleton's did."
+blurb: "Walking corpses that keep the dead person's cunning and habits. Necromancers use them as officers, and unbound dead follow them."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-wights/banner.webp
 tags: ["monster"]
 relations:
@@ -11,29 +11,44 @@ relations:
 review:
   aiWritten: false
   action: keep
+role: leader
+statblocks:
+  - { id: wights-dnd5e-standard, system: dnd5e, label: "Standard", cr: 3 }
 ---
-A wight is a corpse that walks with more of its old self than it has any right to. A skeleton is a single shadow strung on dead bone, doing only what it was told. A wight's held shadow caught the spite and the cunning of the person it belonged to. Not the mind. Not the will. The self faded to Celestia at death, the way every self does, and it is gone. What stayed behind in the shadow is the residue of a temperament: the grudges, the low cleverness, the habit of giving orders that the corpse still answers to. A wight remembers how to be dangerous without remembering who it was.
+A line of skeletons walks up a road toward a farmhouse. Behind them comes a wight in a rusted officer's coat. It looks at the house, sends six skeletons round to the back door, and waits until they are in place before it sends the rest to the front.
 
-The wider account of how the dead are held belongs to the Undead. What sets a wight apart is the kind of shadow, not the working that raises it. A shadow sinks toward Malstaris carrying whatever it went into death holding, and the ones thick with secret and hatred persist the longest. Clamp such a shadow back to its body and the thing that stands up rises sharper than the common dead. The same Deoric thread-work that makes a mindless skeleton makes a wight; the difference is whose shadow you used.
+A wight is a corpse moved by its own shadow, like a skeleton. The shadow is one of the two forces that move a living body, and at an ordinary death it leaves for Malstaris, the underworld. But an ordinary walking corpse can't use anything the dead person knew. A wight keeps their cunning and their habits.
 
-Most wights are made on purpose. A thread-binder reaches through the Nethereal overlay in Deoric, the titans' command tongue that takes its price in the caster's own life, and forbids a spiteful shadow the road it was already taking. The result is the one part of a necromancer's host that can be trusted with an order more complicated than walk forward. Wights pass commands the mindless dead cannot parse and enforce them on the bodies that can. They are the field officers of any large host of the dead. Chaal Nazzerox, the necromancer-state that runs its whole economy on held shadows, fields them by the company.
+It is not that person. The person was the spirit, which has gone to Celestia, the plane where the dead live on. A wight may use a dead man's voice and his favorite ambush, but it doesn't miss his children or hate his enemies. A shadow alone feels nothing.
 
-Wights also rise where no one calls them. In the northwestern Crimson Coast the First Dark, the current that should drain spent shadows down into Malstaris, runs slow, and the violently dead pool there instead of leaving. The River of Wights is the pool that earned a name. The shadows that stand up out of its upper reaches owe nothing to any caster, which makes them the worse kind of host: you cannot end them by killing the necromancer who raised them, because none did.
+### Making one
 
-> You do not pull a body from the river after dark. Not for burial, not for the coin in its pockets, not if it wears your brother's face and calls you by your name. Your brother's shadow caught wrong. It has only learned to use his voice.
+Most wights are made on purpose. A necromancer raises a wight as he would raise any corpse, with a command in Deoric, a language that the world itself obeys. It costs more than one life, so he needs victims even if he gives some of his own. What matters is whose body he uses. The best are people whose cunning had become a habit, so that they no longer had to think about it: an old sergeant, a poacher, a smuggler who never took the same road twice. Even then it takes skill. A clumsy necromancer who raises a brilliant general gets a common skeleton. Vazreth Sythrox, who served the empire of Chaal Nazzerox, was known for getting wights out of bodies that others would have wasted.
+
+They are worth the trouble because the ordinary dead can follow only simple orders. A wight can take a complicated order and break it into simple ones that a skeleton understands. Every large army of the dead needs them as officers, and Chaal Nazzerox never has enough.
+
+### Fighting one
+
+A wight obeys whoever has bound it. If that necromancer dies, the wight stays on its feet and keeps carrying out the last order it was given, as all bound dead do. A wight can give orders only to dead whose own binder told them to obey it, and only while that binder is alive. So if the same necromancer bound its skeletons, they also keep to their last order, and the wight can't give them a new one.
+
+Its habits are also its weakness. It fights the way the dead officer fought, every time, and it can't tell that it has become predictable. Someone who served under him may know that he always kept his reserve on the left, or never crossed water after dark. Old comrades and old enemies are worth finding before the battle.
+
+### Wights that nobody made
+
+In the northwest of the Crimson Coast, some of the dead dropped into the River of Wights climb out again without a necromancer. The First Dark, the current that carries shadows down to Malstaris, runs too slowly there to take them away. Most of what gets up is mindless. A few are wights.
+
+Nobody commands these, and they command nobody. But the mindless dead near a wight will walk after it if no one has bound them. One wight walking its old patrol along the bank can gather forty corpses. It can't give them orders. They go where it goes, and they attack anyone who touches them or gets in their way.
+
+> You do not pull a body from the river after dark. Not for burial, not for the coin in its pockets, and not if it wears your brother's face and calls out the way he used to call you in to supper. It has his voice. It is not him.
 > — a rule taught among the lower-river fishers
 
-The river country has produced the rare wight that gives orders instead of only taking them. Mylanor, a Winter Elf lord killed in the early years of the succession war, rose from the upper water with cunning enough left in his shadow to command the dead around him. Both halves of the broken kingdom have tried to put him to use. Neither has managed it.
+The best known of them is Mylanor, a Winter Elf lord killed in the early years of the war over who would rule the Winter Elves. The war split their kingdom in two. He rose from the upper water, and the dead around him began to follow. Both halves of the kingdom have tried to put him to use, and neither has managed it.
 
 <!-- author-notes -->
-Cosmology cross-checked against plane-life-and-death.md: wights hold a SHADOW (malstaric strand, negative energy from Nydus), never spirit. Spirit fades to Celestia at death and ends; the wight is a husk, not the returned person. The "cunning and spite without the mind" framing is canon-locked at creature-undead.md:23. The mechanism for why a wight's shadow caught "more" than a skeleton's: shadows thick with secret/hatred persist longest (plane-life-and-death.md:52, plane-eindumor.md:26) — a spiteful shadow animates sharper. Stated in-text, not withheld.
+A wight holds a shadow, never a spirit. It keeps cunning and habits and has no grudges, spite or hatred. This is settled, so do not explain a wight by the dead person's anger.
 
-All thread-work is Deoric (life-cost + titan material + Nethereal overlay) per scope-magic-systems.md:38-46 and plane-life-and-death.md:62-66. No fifth source, no soul-magic, no exception.
+A wight comes from a person whose cunning had become habit. When one is raised on purpose, it takes a skilled necromancer. The predictable habits follow from the same idea. Both are our invention, and so is the rule that unbound dead follow a wight near them. Following is not obeying: a wight can give orders only to dead whose binder told them to obey it, and only while that binder lives.
 
-Edges authored one-direction on this file: cosmology/inhabits → plane-material-plane (grounding) and cosmology/inhabits → 2441 (River of Wights, the caster-free pool). River-of-wights.md (id 2441, owned by writer B4) supplies the prose back-ref; I did NOT author a reverse edge there.
+Killing the necromancer never brings a wight down, whether it was raised or rose by itself.
 
-Chaal Nazzerox (id 1410) named in prose only — it already carries inhabitedBy → creature-undead, and wights are a kind of undead, so NO parallel inhabitedBy was added (per sub-plan §2.1).
-
-WAVE-1 DEFERRAL: the necromancer-master person is not created until Wave 2. Any necromancer reference here is generic ("a thread-binder," "Chaal Nazzerox") — no specific person-* name or id, so no orphan reference. The wight-lord↔necromancer tie and its reciprocal edge are completed in Wave 2 on the necromancer side.
-
-Mylanor (person-mylanor) is caster-free (risen from the River of Wights), so he carries no necromancer-binding dependency. Provisional name; see person-mylanor.md author-notes.
+Chaal Nazzerox is named in prose only, because it already carries inhabitedBy for the undead. River of Wights (2441) carries the edge from this side.

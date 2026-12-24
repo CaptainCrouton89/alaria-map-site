@@ -18,7 +18,7 @@ review:
   action: keep
   notes: "Klevnaf as western claimant in Winter Elf civil war is well-grounded. Murder Creek/Whitewood geography is specific. Economy section accurately reflects war-time conditions. The sacred-forest-vs-military-needs tension is a strong hook."
 ---
-The western remnant of the once-unified Winter Elf kingdom, Klevnaf claims the throne through Prince Taoinor, uncle to the murdered King Istor XXVI. It holds Murder Creek and the silver-barked Whitewood, and it draws its authority from that ground: the creek where the old kings were killed, the forest where the ancestors still speak. Legitimacy built on cursed water has a price, and Klevnaf pays it daily.
+The western remnant of the once-unified Winter Elf kingdom, Klevnaf claims the throne through Prince Taoinor, uncle to the murdered King Istor XXVI. It holds Murder Creek and the silver-barked Whitewood, and it draws its authority from that ground: the creek where the old kings were killed, the forest where the elves still hear their ancestors speak. Legitimacy built on cursed water has a price, and Klevnaf pays it daily.
 
 #### Geography
 
@@ -48,7 +48,7 @@ The war's founding wound is the accusation. Lamenrae says Taoinor killed her fat
 
 Klevnaf is the conservative half of Winter Elf society. It keeps the old observances, the sacred groves and the ancestral voices and the customs that predate the first human ever seen on the coast, and it treats the Whitewood as the living proof of all of them, a forest where the dead can still be heard in the rustle of silver leaves.
 
-Murder Creek has been folded into that conservatism rather than fled from. Klevnaf's elves did not abandon the cursed ground; they consecrated it. The visions in the water are treated as a hard grace, a painful line of contact with the murdered kings. Some soldiers drink from the creek before a battle, seeking the guidance of Ghy, the oldest king the water remembers, killed on its banks a thousand years before Istor XXVI was born. They go looking for the elder king, not the recent one. What they bring back, they rarely explain.
+Murder Creek has been folded into that conservatism rather than fled from. Klevnaf's elves did not abandon the cursed ground; they consecrated it. The visions in the water are treated as a hard grace, a painful line of contact with the murdered kings. Some soldiers drink from the creek before a battle, seeking the guidance of Ghy, the oldest king the water remembers, killed on its banks more than a thousand years ago. They go looking for the elder king, not the recent one. What they bring back, they rarely explain.
 
 Foxes and snowy owls work as companions and messengers here, a practice older than the split and shared with Istora. The animals have no stake in the war. They still carry messages between the two sides when no one is watching them closely enough.
 

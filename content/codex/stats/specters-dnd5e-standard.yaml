@@ -1,0 +1,43 @@
+id: specters-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Specter"
+subtitle: "Medium undead (stranded soul or shadow), unaligned"
+defense:
+  ac: 13
+  hp: 45
+  hitDice: "10d8"
+  speed: { walk: 0, fly: 50, hover: true }
+abilities: { str: 1, dex: 14, con: 10, int: 8, wis: 12, cha: 10 }
+saves: { wis: 3 }
+skills: { perception: 5 }
+damageResistances:
+  - "acid, cold, fire, lightning, thunder"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "necrotic, poison"
+conditionImmunities:
+  - "charmed"
+  - "exhaustion"
+  - "frightened"
+  - "grappled"
+  - "paralyzed"
+  - "petrified"
+  - "poisoned"
+  - "prone"
+  - "restrained"
+senses: { darkvision: 60, passivePerception: 15 }
+languages: ["understands the languages of its binder; a soul-specter can't speak"]
+cr: 3
+traits:
+  - name: "Incorporeal Movement"
+    text: "The specter can move through other creatures and objects as if they were difficult terrain. It takes 5 (1d10) force damage if it ends its turn inside an object."
+  - name: "Orders and Nothing Else"
+    text: "The specter does exactly what its binder told it, no more. It ignores any creature or event its orders don't cover, raises no alarm it wasn't told to raise, and can't be persuaded, deceived, or bribed; Charisma checks made to influence it automatically fail. A party that learns the wording of its orders can often walk past it."
+  - name: "Stranding Cast"
+    text: "Each specter is one of two kinds, fixed by the plane it was caught in. *Soul-specter (Ethereal):* its Severing Touch deals radiant damage instead of necrotic, it sheds dim light in a 10-foot radius, and it can't be surprised. *Shadow-specter (Nethereal):* a creature that starts its turn within 5 feet of it takes 3 (1d6) cold damage, it can speak only in voices of people its dead owner knew, and a creature holding its binding can compel it to answer questions about secrets its dead owner kept. It answers truthfully and says so when it doesn't know. It stays silent only if its binder has ordered it to. When it has no order to look elsewhere, it turns to face the nearest thing its dead owner hid. The GM chooses up to three important secrets that it holds."
+actions:
+  - name: "Multiattack"
+    text: "The specter makes two Severing Touch attacks."
+  - name: "Severing Touch"
+    text: "*Melee Spell Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 10 (3d6) necrotic damage. The target must succeed on a DC 10 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."

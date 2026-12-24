@@ -1,0 +1,41 @@
+id: wights-dnd5e-standard
+system: dnd5e
+variant: standard
+label: "Wight"
+subtitle: "Medium undead, unaligned"
+defense:
+  ac: 14
+  acSource: "studded leather"
+  hp: 45
+  hitDice: "6d8 + 18"
+  speed: { walk: 30 }
+abilities: { str: 15, dex: 14, con: 16, int: 10, wis: 13, cha: 15 }
+skills: { intimidation: 4, perception: 3, stealth: 4 }
+damageResistances:
+  - "necrotic"
+  - "bludgeoning, piercing, and slashing from nonmagical attacks"
+damageImmunities:
+  - "poison"
+conditionImmunities:
+  - "exhaustion"
+  - "poisoned"
+senses: { darkvision: 60, passivePerception: 13 }
+languages: ["the languages it knew in life"]
+cr: 3
+traits:
+  - name: "Field Officer"
+    text: "Mindless undead that were ordered by their binder to obey the wight add 2 to their attack rolls while they are within 30 feet of it and can hear it, and they can follow orders more complicated than attacking the nearest enemy. If the wight is destroyed, those undead lose this benefit and fall back on their last simple order. If their binder dies, the wight can't give them new orders. Mindless undead that nobody has bound follow the wight while they are within 30 feet of it, but they don't take its orders or gain this benefit."
+  - name: "Old Habits"
+    text: "The wight fights as the dead person always fought. It has advantage on initiative rolls. A creature that knew how the person worked or fought, or that studies what they did in life and succeeds on a DC 13 Intelligence (History) check, learns one of the wight's habits, such as which flank it guards or when it calls a retreat. The first time in an encounter that a creature uses that habit against it, the wight and the undead under its orders have disadvantage on attack rolls until the end of the wight's next turn."
+actions:
+  - name: "Multiattack"
+    text: "The wight makes two longsword attacks, or one longsword attack and one Life Drain attack. It can use a longbow in place of either longsword attack."
+  - name: "Life Drain"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one creature. *Hit:* 5 (1d6 + 2) necrotic damage. The target must succeed on a DC 13 Constitution saving throw or its hit point maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a long rest. The target dies if this effect reduces its hit point maximum to 0."
+  - name: "Longsword"
+    text: "*Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) slashing damage, or 7 (1d10 + 2) slashing damage if used with two hands."
+  - name: "Longbow"
+    text: "*Ranged Weapon Attack:* +4 to hit, range 150/600 ft., one target. *Hit:* 6 (1d8 + 2) piercing damage."
+bonusActions:
+  - name: "Pass the Order"
+    text: "The wight barks a command at one mindless undead within 60 feet that can hear it and was ordered by its living binder to obey the wight. That undead can use its reaction to move up to half its speed and make one weapon attack."

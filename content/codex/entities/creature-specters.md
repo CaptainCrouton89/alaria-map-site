@@ -2,7 +2,7 @@
 id: "creature-specters"
 name: "Specters"
 entityType: creature
-blurb: "A soul or shadow that necromancy stranded mid-transit in the overlay, left without the spirit that gave it will, and bound to serve its maker."
+blurb: "A soul or shadow that a necromancer caught before it could leave the world. It has no body and no will, and it obeys whoever bound it."
 banner: https://pub-2f7d72a936214040b067e1f9ffc82e63.r2.dev/images/creature-specters/banner.webp
 tags: ["monster"]
 sources:
@@ -10,47 +10,46 @@ sources:
 review:
   aiWritten: false
   action: keep
+role: soldier
+statblocks:
+  - { id: specters-dnd5e-standard, system: dnd5e, label: "Standard", cr: 3 }
 ---
-A specter is what a soul or shadow becomes when necromancy strands it in the overlay it should have crossed. How that stranding happens, the cutting of a thread mid-transit so the remnant can neither finish rising nor sink back, belongs to the entry on the specter as a process. The concern here is the thing left behind.
+When a soul is prevented from leaving the material plane, generally by necromantic magic, it becomes a specter. Lacking a spirit, it has no free will, and is therefore easily enslaved by its summoner. A shadow that is caught without its corpse becomes a specter too. A soul that is fixed inside a suit of armor is a souljack instead.
 
-What is left is never the whole of a person. The spirit, the seat of will and self, crosses to Celestia at death and lasts there for as long as a living mind remembers its true name. It has no hold on the parts it left behind. So a specter is a soul or a shadow with nothing standing behind it that wants anything. It has substance enough to act and no will of its own to spend that substance on. The thread-binder who made the cut holds the remnant afterward, and a thing with nothing left in it to refuse is the most obedient servant a necromancer can own.
+The soul and the shadow are the two forces that move a living body. The spirit is the person, and it is not there. It has gone to Celestia, the plane where the dead live on. A specter may have the dead person's shape, but it does only what it is told by the necromancer who bound it.
 
-Specters come in two kinds, and the kinds differ in feel, not in nature. Which one is in front of you depends only on which overlay the death was crossing when the thread was cut.
+It takes its orders literally. A specter told to watch a road will watch it for a hundred years, and it won't raise an alarm unless it was told to raise one. It can't be bribed or persuaded, because it doesn't want anything. The way past one is to find out exactly what it was ordered to do.
 
-### The soul-specter
+### Soul-specters
 
-A soul severed in the Ethereal overlay strands as a soul-specter. It keeps the cast of the strand it was riding. The Ethereal is the lighter of the two overlays, and soul-work done there carries the same luminous, clarifying quality a healer's mending does, so a soul-specter is a pale thing, lit faintly from within, and unnervingly calm. It does not rage. It does not mourn. It stands where it is put and does what it is told with the placid attention of someone who has forgotten there was ever anything else to do.
+A soul-specter is pale and faintly lit from inside, and it is very calm. It stays where it was sent. Its head turns to follow whoever comes near, but it does nothing about them unless its orders say so. It shows no anger, even while it is killing someone. People who have tried to talk one out of its orders say it was like talking to a lamp.
 
-That stillness is the danger of it. A soul-specter set to watch a road will watch the road for a hundred years and raise no alarm it was not instructed to raise, and it will not be bargained with, because there is nothing inside it that wants to live or to be let go. The few who have tried to reason a soul-specter loose of its binding describe the experience as talking to a lamp.
+### Shadow-specters
 
-### The shadow-specter
+The air is cold around a shadow-specter. It is dark even in daylight, and it speaks only in the voices of people the dead person knew.
 
-A shadow severed in the Nethereal overlay strands as a shadow-specter, and it is the colder thing. The Nethereal runs dark with malstaric energy, the layer where secrets and violence leave their deepest marks, and a shadow caught crossing it comes away heavy with whatever it carried into death. A shadow-specter is cold to stand near. It holds what the dead person hid. Necromancers prize the kind taken from someone who died mid-betrayal or mid-confession, because a shadow-specter can be made to give up a secret its living owner would have died to keep, and several of them did.
+A shadow keeps the secrets of the person it belonged to, and a necromancer can order a shadow-specter to tell them. That makes some of the dead worth more than others. A spymaster or a treasurer is in danger of being made into one as soon as he dies.
 
-Where a soul-specter is placid, a shadow-specter is attentive in a way that reads as malice and is not. It has no malice. It has only the residue of a shadow that spent its last moments fixed on a hatred or a fear, and it keeps facing that direction the way a compass keeps facing north.
+A shadow-specter also gives some secrets away without speaking. If the dead person hid something, such as money or a body, the specter turns toward the hiding place whenever it has no order to look elsewhere. If there are several, it turns toward the nearest. When it faces the same corner of a cellar every night, that is the place to dig.
 
-> I asked it three questions. The first two it answered in my mother's voice, which it had no right to, because my mother is alive. The third it would not answer, and I understood then that the binder had not given me a servant. He had given me a thing that knows when it has been told enough.
+> The man who killed my brother was hanged, and a binder caught his shadow. I paid for three questions. It answered two of them in my brother's voice. The third was who had paid him to do it. It said nothing. A shadow that doesn't know the answer says so. It says nothing only when the binder has ordered it to, so now I know which question he is afraid of.
 > — a confession recorded at the edge of Chaal Nazzerox, speaker unnamed
 
-### The craft and its master
+### Making and ending one
 
-Stranding a specter on purpose is the precise end of necromancy, and most necromancers never manage it. The bulk of the trade is coarse work, a shadow clamped back to a corpse to make a laborer or a soldier. Cutting a thread at the exact moment of transit, so the remnant strands clean instead of tearing, takes a thread-binder of rare control. It is Deoric like all such work, the titans' command tongue, and it bills the caster in his own life for every cut.
+Raising a corpse is coarse work beside this. The necromancer has to catch the soul or shadow after it leaves the body and before it is gone from the world. If he misses, it goes on its way, and the life he paid is wasted. Most never learn to do it. Like all necromancy it is done in Deoric, a language that the world itself obeys, and it costs life, his own or a victim's.
 
-The name most attached to deliberate specter-work is Vazreth Sythrox, a thread-binder who served the lich-king Xynoth Azkonor at Chaal Nazzerox and refined the stranding into something close to a method. He is also the cautionary tale of the craft. Sent up the River of Wights to bind the masterless wight-lord Mylanor, he did not come back, and the manner of his not coming back is told on his own page.
+The necromancers of Chaal Nazzerox, an empire of the dead, still do it the way Vazreth Sythrox did. He served their king, the lich Xynoth Azkonor, until he was sent up the River of Wights to bind Mylanor, a wight whom the dead there follow. He did not come back.
+
+If the necromancer dies, his specters keep to the last order they had until someone else binds them. If a specter is destroyed, it is free. A soul rises to the Astral Plane, above the world, and a shadow sinks to Malstaris, the underworld.
 
 <!-- author-notes -->
-Taxonomy locked against plane-life-and-death.md and plane-specter.md: a specter holds a SOUL or a SHADOW stranded mid-transit, NEVER spirit. The spirit (seat of will/self) crosses to Celestia at death and lasts there until no living mind remembers its true name; that absence of will is exactly what makes the remnant bindable. Stated explicitly so no reader infers the person persists in the specter.
+A specter holds a soul or a shadow, never a spirit. The spirit went to Celestia at death and lasts there while someone living knows its true name.
 
-Cosmological distinction CITED, not restated (per sub-plan §2.2): the soul/Ethereal-luminous and shadow/Nethereal-cold framing draws on plane-ethereal-and-nethereal-planes.md:32 (soul-healing luminous/clarifying) and :38,:41 (Nethereal cold/invasive; secrets imprint stronger). The stranding MECHANISM lives in plane-specter.md (forward-refs this creature entry at :18) — I reference it ("the entry on the specter as a process") rather than duplicating it.
+How the catching works is in plane-specter. This entry covers what a specter is like to meet.
 
-All thread-work is Deoric: costs the caster life, needs titan material, routes through the overlay (scope-magic-systems.md:38-46). No fifth source, no "soul magic" as a new system. Specter-stranding = cutting/clamping a thread mid-transit through the overlay.
+Silas's note names only the soul. His other note on specters covers shadows too, so both kinds are his. The facing habit of a shadow-specter, the forbidden third question, the wasted price of a missed catch, and what happens when a specter is destroyed are our inventions.
 
-NO edges authored on this file (per sub-plan §2.2 and task brief):
-- Chaal Nazzerox (id 1410) already declares inhabitedBy → creature-specters at chaal-nazzerox.md:18 — NO parallel edge.
-- plane-specter.md:18 already forward-refs this entry — reciprocity is two-way in prose already; NO edge added.
-- Vazreth Sythrox (person-vazreth-sythrox) is named in prose only; the reciprocal back-ref and the structural edge (memberOf → 1410) are authored on his own file. No specters→person edge (no clean kind; one-direction discipline).
+Whether a shadow can be made to give up a true name is not decided, so do not use one that way.
 
-Soul-specter "clarifying-adjacent residue" and shadow-specter "secret-laden" are the behavior/appearance distinction the explore doc wanted, delivered as two prose sections in ONE file (split decision §2.2) — soul-specters and shadow-specters differ in feel, not in kind.
-
-Inset speaker left unnamed deliberately (a confession at the edge of the necromancer-state); no onomastics commitment needed, no entity implied.
-- The spirit does not end at death. It lasts in Celestia as long as a living mind remembers its true name.
+Chaal Nazzerox already declares inhabitedBy for specters, so no edge is authored here. Vazreth Sythrox is named in prose only.
