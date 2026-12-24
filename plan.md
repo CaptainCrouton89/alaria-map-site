@@ -1,0 +1,26 @@
+# Plan for free-isles
+- liar-s-lake (144 words): market of the Kebuz Bakh carriers; its outflow is a headwater of the Twilight River
+- blue-shalewood (61 words): thin soil over blue shale, so storms knock the trees over; foxes den under the roots
+- ezra-olkanis-s-domain (58 words): the Riin built nothing here, so the end of the ruins warns a traveler that the dragon is close
+- frozen-sea (71 words): pack ice in winter; crews take fresh water from the icebergs
+- ljusan-river (59 words): milky with ground rock; leaves a pale streak in the Wolfmaw
+- mdornik-bay (61 words): Zor's fishing water; an east wind keeps the fleet in harbor
+- the-cairns (54 words): trappers who come by boat piled the cairns to find the way back to the shore
+- twilight-river (117 words): spring and autumn rains wash oak and ironbark down; crews collect the trunks off the mouth
+- etsoia-lake (60 words): herders from several valleys have fixed days at the water in the dry months
+- luquihn-lakes (51 words): caravans water their animals at the two lakes 10 and 20 miles below sacred Esedin
+- luquihn-river (50 words): runs north past Dustforge and sinks into the sand east of Belu Jenari
+- filkins-river (60 words): the few trees at its bend give the centaurs their spear shafts
+- hethkanoord (56 words): the dried fish sold at Pellosyir is caught in its small lake
+- poslekrein (57 words): travelers leave the beach and wade it several miles up, away from the wurms
+- svorinthak (65 words): one of her cave groups; fresh bones below the entrances show that she is there
+- bronzed-bay (59 words): wet sand shines like bronze; centaurs eat the storm seaweed for the salt
+- unsettling-bay (66 words): the tide runs in a circle, so anchored ships turn and sailors get seasick
+- bay-of-merchants (134 words): painted shipping routes; Bonnetaz's salt ships need hired crews because the Isles seize slave ships
+- belter-bay (56 words): Marrovini guard boats turn ships away from the islands at its mouth and will not say why
+- scaley-sea (61 words): tarpon whose clear scales serve as window panes in Kokotintin's poor houses
+- the-spout (105 words): funnel shape: the outgoing tide pours through a 13-mile gap in the south, and ships wait for it to turn
+- traders-strait (53 words): crews see the Torvachi monument on the Massacre Hills
+- bosun-s-bay (52 words): ships waiting for a dock at Hik anchor here in the charge of the bosun
+- gino-s-crypt (56 words): fresh food rots in travelers' packs near the crypt
+- mylentonuri (59 words): round boulders as big as houses; last shade and clean water before the worst of the Wastes
