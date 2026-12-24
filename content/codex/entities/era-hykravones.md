@@ -25,7 +25,7 @@ He came back millions of years later and recognized nothing. The titans were dea
 
 ### The War Against the Gray Prince
 
-Gaea's children led the defense, and several of the older peoples stood with them, including the Vystrilik of that age. The daemons of Celestia sent help, but it came late and in pieces. A daemon pays for its miracles out of the life its worshippers give it in prayer, and each one weighed the cost of spending that reserve against the risk of losing its followers. Most of them held back. By the time they understood that the Gray Prince would leave them no followers at all, the war was already lost.
+Gaea's children led the defense, and several of the older peoples stood with them, including the elves of [[manual-mpjrcf71-vystr|Vystrilik]], which was then one nation with [[3046|Eoga]]. The daemons of Celestia sent help, but it came late and in pieces. A daemon pays for its miracles out of the life its worshippers give it in prayer, and each one weighed the cost of spending that reserve against the risk of losing its followers. Most of them held back. By the time they understood that the Gray Prince would leave them no followers at all, the war was already lost.
 
 The defenders made their last stand at a battle remembered as the Last Line, and Gaea's three children died there. Nagatayora, the First Dragon, fell first, when his body was broken open in the air above the field. Shara Bolasi, the First Lion, held his stretch of the front alone after the rank beside him broke, and was killed where he stood. Ulvma, the Wolf-mother, fought inside the mortal ranks and was the last of the three to fall.
 
@@ -36,6 +36,10 @@ The defenders made their last stand at a battle remembered as the Last Line, and
 The Gray Prince won. He destroyed nearly every civilization and set the world back thousands of years. Nearly every daemon died along with its worshippers.
 
 A daemon lasts only as long as it is remembered. Each prayer carries a little of the worshipper's life across the boundary between planes, and that life keeps the daemon's name alive and pays for everything the daemon does. When the prayers stop for long enough, the daemon is forgotten, and a forgotten daemon is gone for good. The Gray Prince never had to hunt the daemons in Celestia. He killed the people who prayed to them, and the daemons were forgotten.
+
+#### Vystrilik and Eoga
+
+Some of the elves of Vystrilik lived through the war and rebuilt their nation. Others among the survivors were ashamed that they had not died with the humans and the other races. They broke away and founded Eoga.
 
 #### Daemons in stolen bodies
 
@@ -58,7 +62,7 @@ The Naga descend from the mortals struck by Nagatayora's burning blood at the La
 When there was little left worth breaking, the Gray Prince went down into the earth, and he has not risen since. The surface histories say that nobody drove him off, that he chose to sleep, and that he will wake to finish the work. The Trakkozur, cave dwarves of Eoga, say that their ancestors bound him and that they hold him still. The Elves of the Gray Order have spent the age since searching for the place where he lies, because they believe the world is owed his return. The orthodox among them hold that he is resting. Others have begun to believe the dwarves, and they are looking for a prison.
 
 <!-- author-notes -->
-"The Vystrilik of that age" are now reciprocated by the modern Vystrilik nation entity (manual-mpjrcf71-vystr, entityType region), which is framed as named for and claiming descent from them (see its body's third paragraph). The bare prose token "Vystrilik" auto-links to that entity via the build's name-scan; the link is therefore correct, not a collision. Humans predate the Shattering by roughly 490,000 years (person-gaea: humans ~500,000 years ago; Shattering ~13,500 years ago), so a human people standing at the Last Line is coherent.
+Settled from Silas's old notes: the Vystrilik who fought at the Last Line were elves, not humans, and are the same nation as today's Vystrilik (manual-mpjrcf71-vystr). It was one nation with Eoga (3046) until the Eoga left in shame at having survived. Elves date from about 2.5 million years ago (race-elf), long before the Shattering. The bare prose token "Vystrilik" auto-links to the nation's entity via the build's name-scan, and that link is correct.
 The "Last Line" is a coined name for the climactic battle/front, consistent with the existing race prose ("held his stretch of the line alone after the rank beside him broke", race-sharabha). Descriptive, not culture-specific, so no onomastics sheet applies.
 The daemon-survival passage uses the RE-EMBODIMENT model (user ruling 2026-06-01; full derivation in context/decision-reembodiment-model.md and the canon-check context/explore-daemon-reembodiment.md; governed by context/decision-claim2-daemon-races.md). It supersedes the earlier "bound into a song via Deoric" framing, which the user rejected as incoherent. The chain, grounded in the death-cosmology (plane-life-and-death.md, systems/first-death.md, systems/celestia-return.md):
 1. WHAT A DAEMON IS: a spirit (the self, made of Ezz) persisting in Celestia, sustained by worship/remembrance. Soul (Aurus) and shadow (Nydus) are borrowed counterbalances bound to a spirit by astral/malstaric threads; they CYCLE (reused for new lives). Only the spirit is permanent and ends when forgotten.

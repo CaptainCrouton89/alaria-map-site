@@ -42,7 +42,7 @@ A fourth march is being argued in Chimus now. The war-minister, Hollin Emberling
 
 ### The war in Rimihuica
 
-Chimea has been at war with [[manual-mpjrcf71-vystr|Vystrilik]], in eastern Rimihuica, since it invaded in 2900 SD, and it still means to destroy the country. An imperial army fights on the coast between New Chimea and the Vystrilik port of Garum. It used to have the colony's own troops beside it. They have left to fight the Ix'Tyrann of [[3037|Da Trang]], New Chimea's neighbor to the west.
+Chimea has been at war with [[manual-mpjrcf71-vystr|Vystrilik]], in eastern Rimihuica, since it invaded in 2900 SD, and it still means to destroy the country and the [[race-elf|elves]] who live there. An imperial army fights on the coast between New Chimea and the Vystrilik port of Garum. It used to have the colony's own troops beside it. They have left to fight the Ix'Tyrann of [[3037|Da Trang]], New Chimea's neighbor to the west.
 
 The people who govern New Chimea resent taking orders from Chimus, and they still trade with Vystrilik. The court has ordered them to stop. They answer that the money from the trade feeds the imperial army, which is true, and the court cannot afford to feed it any other way.
 
@@ -56,4 +56,5 @@ Miltalie, Kergunyah, and Nugent are the main towns of the jungle interior. Aldav
 
 <!-- author-notes -->
 - The map and the town entries give Aldavilla and Kergunyah for the former Aldaville and Kargunyah. The Blood Mountains run along the west of Chimea to the southwest coast. Bumbaldry is in the foothills, Boggabilla on the coast, and Courangra north of the peaks. The Fieri of Hell Creek are identified in chimus.md, and the exchange of information with Orenna is described in person-toben-ashling.md.
+- Settled from Silas's old notes: the people of Vystrilik are elves, not humans.
 - Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. The position of the imperial army and the reason the court puts up with the trade were made up to fit the crystal trade on other pages.
