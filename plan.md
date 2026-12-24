@@ -1,0 +1,16 @@
+# Plan for joswik
+- gruenki-range (100 words): wet peat bogs in the north, dry limestone with caves in the south; muleteers carry water up from Oysterton
+- dwarfreach (50): ships stop at Oysterton; flat boats bring Shadowfalls cheese down the shallow upper arm on the ebb
+- erin-s-grave (45): herder's cairn north of the Meadow of Laughter; herders count their animals there going in and coming out
+- erwin-s-passage (55): the tide enters by both ends and meets in the middle, so boats ride in on the flood and out on the ebb
+- gulf-of-joswik (85): fishing crews split and dry cod on the western islands because no town stands on the open shore
+- safehaven-inlet (50): long narrow entrance keeps out the swell; ships for Buzukly wait here in a north wind
+- legoff-peninsula (45): Groyza herbalists come out of Swampdeep to dry their plants on firm ground
+- saltlake (50): salt at the swamp end, nearly fresh at the end where the Shystani stream enters, where animals drink
+- mestyra-island, painted Mestrya (55): seals breed there because the coastal Sharabha who hunt them have no boats
+- sarih-plains (55): broods camp close to Brachly and Dematir when they want to trade, and move south after a raid
+- eyetres (50): goblin broods camp well back from the water because a camp on the bank is always raided
+- twoneid (45): goblins dig orange clay for face paint before festivals
+- redwood (50): huge trees far apart, no undergrowth, so Sharabha hunt here though they avoid the Esperanza
+- false-passage (60): looks like a strait to the west and ends in grassland
+- jackal-creek (45): goblins leave the jackals' dens alone because the barking warns a camp of raiders
