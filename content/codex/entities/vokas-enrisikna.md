@@ -2,7 +2,7 @@
 id: "3653"
 name: "Vokas Enrisikna"
 entityType: wilderness
-blurb: "The western mountain barrier of Rakite—a rugged north-south range separating the plains from the Jeh Bli wilderness beyond."
+blurb: "The grey mountain range along the western edge of Rakite, separating the Rakiten plains from the coast of the Ocean of Elorinia."
 coordinates: [36, 390]
 zoomLevel: 4
 tags: ["mountains", "geography", "rakite", "farlands"]
@@ -15,28 +15,30 @@ review:
   action: keep
   notes: "Vokas Enrisikna western mountain barrier of Rakite vs Jeh Bli beyond; matches W placement. Keep."
 ---
-The western mountain barrier of Rakite—a rugged north-south range separating the plains from the Jeh Bli wilderness beyond. The name means "grey wall" in Rakiten, and the description is apt: the mountains present a uniform face of grey stone and sparse vegetation, discouraging passage in either direction.
+Vokas Enrisikna is the mountain range along the western edge of Rakite. It runs roughly north to south and separates the plains from the coast of the Ocean of Elorinia. The name means "grey wall" in Rakiten. From either side the mountains look much the same along their whole length, grey stone with sparse vegetation, and few travelers try to cross them.
 
-#### Character
+### The range
 
-Vokas Enrisikna is not a dramatic range. The peaks are modest—rarely exceeding six thousand feet—and the slopes are more grinding than spectacular. But the mountains are wide, the valleys few, and the passes treacherous. There's no good route through.
+The peaks are modest and rarely exceed six thousand feet. Crossing is hard because the range is wide, with few valleys and treacherous passes. There is no good route through.
 
-The eastern slopes descend gradually into the Ektolmni Grif hills before giving way to the plains. This transition zone provides hunting grounds for Rakiten parties willing to venture into the broken terrain—deer, mountain goats, and the occasional bear.
+The eastern slopes descend gradually into the Ektolmni Grif hills, which give way to the plains. Rakiten parties willing to enter this broken country hunt deer, mountain goats, and the occasional bear.
 
-The western slopes drop into the wilderness around Jeh Bli and the Butterfly Forest. No Rakiten goes there. The Xi'ivrach orcs occasionally appear on the mountain ridges, watching the plains, but they never descend into Rakite territory. The two peoples are aware of each other and mutually uninterested.
+The western slopes drop to the ocean coast. To the north, the high ground continues toward the orc city of Jeh Bli, with the Butterfly Forest farther on. No Rakiten goes into the country west or north of the range. The Xi'ivrach orcs of Jeh Bli occasionally appear on the ridges and watch the plains, but they never come down into Rakite. Each people knows the other is there and takes no interest in it.
 
-#### The Ver Kanis Source
+### The Ver Kanis source
 
-The Ver Kanis river begins high in Vokas Enrisikna, fed by snowmelt and mountain springs. The headwaters are inaccessible for most of the year—steep terrain, unstable rock, and winter snow make the upper valleys impassable.
+The Ver Kanis begins high in Vokas Enrisikna, fed by snowmelt and mountain springs. For most of the year nobody can reach the headwaters, because the upper valleys are steep, the rock is unstable, and winter snow blocks the way.
 
-In late summer, Rakiten hunting parties sometimes venture into the lower canyons where the Ver Kanis descends. The fishing is excellent, and the valleys shelter game that's migrated up from the plains. But no one stays long. The mountains feel watched in ways the open plains don't.
+In late summer, Rakiten hunting parties sometimes enter the lower canyons, where the river comes down toward the plains. The fishing is excellent, and the valleys shelter game that has moved up from the grassland. The hunters never stay long. They feel watched in the mountains in a way they do not on the open plains.
 
-#### What Lives There
+### What lives there
 
-The mountains host the usual alpine wildlife—elk, mountain goats, marmots, eagles. Nothing unusual, nothing dangerous beyond what you'd expect from wilderness terrain.
+Elk, mountain goats, marmots, and eagles live in the range. The wildlife is ordinary, and no more dangerous than in any other mountains.
 
-Except for the sounds.
+The noises at night are harder to explain. Rakiten hunters report voices echoing off the canyon walls, speaking languages that do not sound like Orcish, Elvish, or anything else they recognize. They also hear drumming that seems to come from inside the mountains. Occasionally they see light on distant peaks where no fire should be burning.
 
-Rakiten hunters in Vokas Enrisikna report hearing things at night. Voices echoing off canyon walls, speaking languages that don't sound like Orcish or Elvish or anything recognizable. Drumming that seems to come from inside the mountains. Occasionally, light glimpsed on distant peaks where no fire should be burning.
+The orcs call the mountains *keth-vorai*, "stone that remembers." The Rakiten call them *enris-weklis*, "grey sleep." Neither people has tried to find the source of the sounds.
 
-The orcs claim the mountains are *keth-vorai*—"stone that remembers." The Rakiten have their own word: *enris-weklis*, "grey sleep." Neither people investigates further. Some things are better left unknown.
+<!-- author-notes -->
+- Position corrected in the prose pass. The page and its blurb had the range separating the plains from the Jeh Bli wilderness, with the western slopes dropping toward Jeh Bli and the Butterfly Forest. The map draws the ocean coast directly west of the range, and both Jeh Bli and the Butterfly Forest to the north. The ocean's name is from farlands.md.
+- No page records what causes the voices, drumming and lights. The author notes of jeh-bli.md and drakwald-forest.md identify the makers of the *keth-vorai* ruins in the Sunset Mountains, but do not mention this range.
