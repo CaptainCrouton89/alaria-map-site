@@ -1,7 +1,7 @@
 ---
 id: "manual-mph63agp-n05hb"
 name: "Pyaal Faras"
-entityType: city
+entityType: town
 blurb: ""
 coordinates: [242.79, 443.84]
 zoomLevel: 5

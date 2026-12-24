@@ -1,7 +1,7 @@
 ---
 id: "manual-mphbbma7-tn01q"
 name: "Prozny"
-entityType: city
+entityType: town
 blurb: ""
 coordinates: [292.29, 481.65]
 zoomLevel: 5

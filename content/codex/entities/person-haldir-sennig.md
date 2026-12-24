@@ -2,7 +2,7 @@
 id: "person-haldir-sennig"
 name: "Haldir Sennig"
 entityType: person
-blurb: "The Moon Road's best guide through the Moon Wilds. He reads the Vexling broods the way other men read weather, and knows the one brood that lets his columns pass."
+blurb: "The Moon Road's best guide through the Moon Wilds. He reads the Vexling broods the way other men read weather, and knows the one brood that watches his columns safely through."
 tags: ["npc", "drasnian", "moon-road"]
 review:
   aiWritten: false

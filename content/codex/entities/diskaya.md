@@ -25,5 +25,5 @@ The arrangement makes the guilds curious about each other's business. Every memb
 A trader who is ruined honestly is given a new stall and a small stock to begin again, once. These stalls have green awnings, and shoppers make a point of buying something there.
 
 <!-- author-notes -->
-- The three goods come from the old bestiary page creature-diskaya, which is about this city: "Markets in Salt, Dyes, Scents/Perfumes".
+- The three goods come from an old bestiary page about this city, since deleted: "Markets in Salt, Dyes, Scents/Perfumes".
 - Tykos salt is set here. The boycott is on the Tykos page.

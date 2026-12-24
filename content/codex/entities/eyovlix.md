@@ -1,7 +1,7 @@
 ---
 id: "manual-mphazhcw-cuf08"
 name: "Eyovlix"
-entityType: city
+entityType: town
 blurb: ""
 coordinates: [266.3, 422.26]
 zoomLevel: 5

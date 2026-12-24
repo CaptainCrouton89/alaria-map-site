@@ -47,7 +47,7 @@ Migration (authoring-plan §4): received the `### Moon Wilds` geography, `#### T
 §4 backlink added: "the escape route that runs through the Wilds" — the Moon Road (faction-the-moon-road, W6), framed as the paradoxically-safe route (inversion §3 item 9). Drauso (person-drauso, W2) and Olivar (person-olivar, W1) named in prose.
 
 Mysteries-must-have-answers — GM-facing answers (PROVISIONAL; flag for Silas; deliberately withheld from players in-text):
-  • The lights are the mercy-broods. Tranced humans kept and changed the way Olivar's brood keeps him still tend fires by half-remembered habit; the lights move because the broods move and because tranced keepers die and new ones are taken. This ties the lights to the Olivar inversion and to "where the tranced go."
+  • The lights are fires kept by tranced people in several broods. They still tend them by half-remembered habit; the lights move because the broods move and because tranced keepers die and new ones are taken. This ties the lights to the Olivar inversion and to "where the tranced go."
   • The ruins are a pre-Gorathi humanoid people who lived in the Wilds long before the empire and were swallowed by it; the earliest tranced came from them. The hive's recent coordination (the Argent Mother) is connected to that older presence being disturbed. Left open per Silas's lock that the Vexling origin is unexplained (lore-decisions §Fork A) — do NOT hard-canonize a Vexling origin; this is a GM seed, not asserted lore.
 
 Edges: spatial/within → 3178 (Gorath) preserved from stub. inhabitedBy → creature-vexlings authored via `codex.mts edge add` (one direction; reverse computed on creature-vexlings).

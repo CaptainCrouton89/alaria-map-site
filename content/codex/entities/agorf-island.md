@@ -18,6 +18,5 @@ Gorathi slave ships have sailed past Agorf for three centuries. They load captiv
 <!-- author-notes -->
 Kosko is on this island, as painted. The page used to leave it out.
 
-Route length: pesalolo says the Torgan Passage is longer than sailing around Agorf. The map and slaver-s-coast support this page, where going around is the longer course.
 
 Villages: Enkasar, Galbuko, and Ngriil are painted about 9 to 16 miles from the sea in forest. The page used to call them fishing villages.

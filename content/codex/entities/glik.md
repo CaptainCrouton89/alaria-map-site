@@ -22,7 +22,7 @@ The tunnels out are guarded by [[creature-coilshale|coilshales]], blind armored 
 
 ### The silk-halls
 
-Tapestries in the great halls show the surface kingdoms that the Lyzine say they once ruled. The weavers add a panel for each year of Thessivara's reign and have now hung about 180. Visitors from other queens are led past all of them on the way to the throne, which takes most of an hour. Every queen who has lost a war to her has had to send a daughter to live at her court. The daughters are treated well and may not leave.
+Tapestries in the great halls show the surface kingdoms that the Lyzine say they once ruled. The weavers add a panel for each year of Thessivara's life and have now hung about 180. Visitors from other queens are led past all of them on the way to the throne, which takes most of an hour. Every queen who has lost a war to her has had to send a daughter to live at her court. The daughters are treated well and may not leave.
 
 ### The queen's shedding
 

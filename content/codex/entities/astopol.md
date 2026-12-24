@@ -1,7 +1,7 @@
 ---
 id: "manual-mphbcocp-dmw95"
 name: "Astopol"
-entityType: city
+entityType: town
 blurb: ""
 coordinates: [279.08, 472.82]
 zoomLevel: 5
