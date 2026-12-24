@@ -8,7 +8,7 @@ zoomLevel: 5
 tags: ["ruins", "poi", "ve", "krell"]
 sources: ["all_sections_formatted/Ve.md#L3163"]
 relations:
-  - { rel: spatial, kind: within, target: "114" }
+  - { rel: spatial, kind: within, target: "376" }
 ---
 The burial complex of King Theoron III, last ruler of the Kingdom of Theoron, lies in the Winger Mountains, one of the few locations within the Krell Lands where the insects maintain visible interest without apparent purpose. Workers patrol the tomb's perimeter endlessly, circling but never entering.
 
@@ -80,3 +80,11 @@ What these warnings mean is unclear. The refugees refuse to elaborate, insisting
 What is known: every expedition that has confirmed entry to the tomb has disappeared. No bodies recovered. No equipment found. No explanation offered.
 
 The tomb keeps its secrets.
+
+<!-- author-notes -->
+The tomb is within the Winger Mountains (376), at the southwestern end of the range, where the map paints it.
+
+Possible answers: Why do Krell workers circle the Tomb of Theoron?
+The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
+The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
+The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.

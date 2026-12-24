@@ -8,7 +8,7 @@ zoomLevel: 4
 tags: ["swamp", "geography", "ve", "krell"]
 sources: ["all_sections_formatted/Ve.md#L406"]
 relations:
-  - { rel: spatial, kind: within, target: "71" }
+  - { rel: spatial, kind: within, target: "211" }
 ---
 A caustic wetland near the western edge of the Krell Lands, where geothermal activity creates bubbling pools of acidic water that nothing, not even the Krell, can tolerate. The swamp marks the border between Krell territory and Chimea's eastern claims.
 
@@ -42,7 +42,7 @@ It's possible, barely, to cross the swamp rather than going around it. The route
 - Perfect timing: crossing during thermal surges is suicide
 - Speed: the longer you're in the swamp, the worse the cumulative damage
 
-A few expeditions have used this route to reach Jaipon from Chimean territory, avoiding the Krell-patrolled approaches from the north. Most failed. The successful ones report that the crossing took hours, cost them equipment, and left survivors with chemical burns that took months to heal.
+A few expeditions have used this route to reach Jaipon from Chimean territory, avoiding the Krell-patrolled approaches from the north. The city is more than twenty miles beyond the swamp, across open hills. Most failed. The successful ones report that the crossing took hours, cost them equipment, and left survivors with chemical burns that took months to heal.
 
 Why bother? Because whatever Jaipon contains is supposedly worth it. The fortress-city was the seat of a confederacy that once rivaled Theoron in wealth. If its vaults remain intact, the treasures inside could make a small army rich.
 
@@ -51,3 +51,6 @@ Why bother? Because whatever Jaipon contains is supposedly worth it. The fortres
 Local legend speaks of figures who walk through Blisterswamp unharmed, robed shapes that appear in the steam, deliver cryptic messages to those nearby, then vanish. Chimean border guards have reported these sightings; so have Krell-watchers from Yuki.
 
 Most dismiss the stories as heat-induced hallucination. A few scholars theorize the geothermal activity has created some kind of planar weakness, the steam serving as a medium for communication from elsewhere. No one has investigated seriously, because investigating would require entering the swamp.
+
+<!-- author-notes -->
+The parent changed from Chimea to the Krell Lands.

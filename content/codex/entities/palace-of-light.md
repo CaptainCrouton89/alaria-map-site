@@ -2,7 +2,7 @@
 id: "262"
 name: "Palace of Light"
 entityType: fortress
-blurb: "A fortress-monastery built directly over the point where the light leyline surfaces, located in the high Widebarrow Mountains on the border between Dern and Thorum."
+blurb: "A fortress-monastery built directly over the point where the light leyline surfaces, located in the high Widebarrow Mountains between Dern and Thorum."
 coordinates: [535.39, 240.07]
 zoomLevel: 5
 sources: ["all_sections_formatted/Ve.md#L2287"]
@@ -10,7 +10,7 @@ relations:
   - { rel: spatial, kind: within, target: "3" }
   - { rel: cosmology, kind: channels, target: "magic-light" }
 ---
-The Palace of Light is a fortress-monastery in the high Widebarrow Mountains, on the border between Dern and Thorum. It stands on the western shore of Lake Splendor, directly over the point where the light leyline surfaces, and the religious order that holds it keeps the leyline under control. The original structure dates to the late Second Eon. Over the millennia since, it has been rebuilt, expanded, and partially destroyed multiple times.
+The Palace of Light is a fortress-monastery in the high Widebarrow Mountains, in the unclaimed peaks between Dern and Thorum. It stands on the western shore of Lake Splendor, directly over the point where the light leyline surfaces, and the religious order that holds it keeps the leyline under control. The original structure dates to the late Second Eon. Over the millennia since, it has been rebuilt, expanded, and partially destroyed multiple times.
 
 ### Architecture
 
@@ -47,4 +47,13 @@ Older Luminars, the ones going blind, have begun reporting disturbing visions. T
 <!-- author-notes -->
 The answer to the Luminars' visions is on `creature-the-effulgence`: they are seeing the Effulgence as it drifts through the Astral, and they are wrong about the direction. They also mistake the light of the Effulgence itself for something that consumes light.
 
-The story of the lantern gives one account of the loss of the Third Moon. Its destruction is confirmed only in the author notes of plane-stars-suns-and-moons.md, which do not confirm the lantern. The Palace’s western shore location follows lake-splendor.md, and the cost of the Luminars’ magical sight follows creature-the-effulgence.md.
+The story of the lantern gives one account of the loss of the Third Moon. That the moon shattered in the Ezz Rift is stated openly on selengreyb-plateau.md and confirmed in the author notes of plane-stars-suns-and-moons.md. Neither page mentions the lantern. The Palace’s western shore location follows lake-splendor.md, and the cost of the Luminars’ magical sight follows creature-the-effulgence.md.
+- Dern and Thorum do not share a border on the map. The Palace stands in the unclaimed peaks between them.
+
+Possible answers: Is the lantern of the third moon real?
+
+It is real. Its pane is a shard of the moon's celestial glass, still lit. Anything seen by its light looks as it did at the instant the moon broke, so a person carrying it through old ruins can see what stood there 12 million years ago. The Order denies having it because the Moonwatchers would come for it.
+
+It is a forgery. A head of the Order made it centuries ago by sealing leyline light in a mirrored lamp, and used it to draw donations during a poor decade. The Order's leaders found out from her papers. They deny the lantern because the truth would ruin their name for truth-sight.
+
+It was real, and it is empty. The Order opened it during the Sunless Vigil to keep the valley alive, and the last of the moon's light was spent. The empty lantern is still in the vault. It will hold any light put into it without fading, which makes it the one safe container for a surge from the seam.

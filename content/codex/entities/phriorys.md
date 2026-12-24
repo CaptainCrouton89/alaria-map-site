@@ -10,7 +10,6 @@ sources: ["all_sections_formatted/Ve.md#L2357"]
 relations:
   - { rel: spatial, kind: within, target: "1" }
   - { rel: spatial, kind: borders, target: "71", note: "NW" }
-  - { rel: spatial, kind: borders, target: "315", note: "E" }
   - { rel: culture, kind: inhabitedBy, target: "race-lizardfolk-ixmeglyakuk" }
 review:
   aiWritten: true
@@ -40,7 +39,7 @@ Along the border with the jungle, forest predators come out to hunt in the open 
 
 ### Pyaganos's rule
 
-Pyaganos has held Phriorys for over eight centuries, longer than any other dragon in Ve has held a territory without a break. His sister Draphilir, who rules Blyss to the east, stays hidden in her jungle. Pyaganos wants to be seen. He roosts on hilltops in plain view and sometimes circles for hours before he strikes. He also collects his tribute in person. The Ix'Meglyakuk of Phriorys go about their days knowing that he may be watching.
+Pyaganos has held Phriorys for over eight centuries. Only his sister Draphilir, who rules Blyss to the east, has held a territory in Ve for as long. She stays hidden in her jungle. Pyaganos wants to be seen. He roosts on hilltops in plain view and sometimes circles for hours before he strikes. He also collects his tribute in person. The Ix'Meglyakuk of Phriorys go about their days knowing that he may be watching.
 
 #### The favored tribes
 
@@ -56,7 +55,7 @@ Pyaganos lairs in *Thyrak-Vor*, a limestone hill in the central region that rise
 
 Anyone who wants to reach the caves has to cross open ground, and Pyaganos can see them coming from miles away. Sometimes he lets them arrive. The caves are trapped and patrolled, and he visits them often.
 
-The upper caves are trophy galleries, where he has carefully arranged the skulls and bones of his most notable kills. The chambers below hold eight centuries of treasure: gold, gems, artifacts, and a few keepsakes whose importance to him he refuses to explain. The caves run down to underground rivers, which periodically flood the deepest chambers. The main hoard lies past the rivers in an air pocket.
+The upper caves are trophy galleries, where he has carefully arranged the skulls and bones of his most notable kills. Below them the caves run down to underground rivers, which flood the deepest chambers. An air pocket past the flooded chambers holds eight centuries of treasure: gold, gems, artifacts, and a few keepsakes whose importance to him he refuses to explain.
 
 Pyaganos rests on the summit more often than in the caves, because he wants everyone to see that he fears nothing. Centuries of his landings have worn it clear of vegetation. He sometimes makes visitors climb up to him for an audience. The climb is exhausting, and he watches them the whole way.
 
@@ -87,4 +86,5 @@ The Gathering Stones are a formation of standing stones on a hilltop in eastern 
 Pyaganos and Draphilir have not fought in forty years, but both are now ranging closer to their borders and demanding more tribute. A war would devastate Phriorys and Blyss alike. It would also keep both dragons busy, and anyone who wants something from either territory would have a better chance of taking it.
 
 <!-- author-notes -->
-- The Three Repulsions describes the burning of the work parties, the escape of a few men from the first column and the length of the third hunt. The description of the stones comes from the-gathering-stones.md. The two descriptions of Thyrak-Vor on this page put treasure in the deep chambers and the hoard in an air pocket past the rivers. The account in pyaganos.md puts the hoard in flooded chambers.
+- The Three Repulsions describes the burning of the work parties, the escape of a few men from the first column and the length of the third hunt. The description of the stones comes from the-gathering-stones.md. The hoard is in an air pocket reached through the flooded chambers, here and on pyaganos.md.
+- The border with the Bone Fields (315) was removed, because the Raptor Hills lie between them on the map.

@@ -2,7 +2,7 @@
 id: "303"
 name: "Pyaganos"
 entityType: poi
-blurb: "A green dragon who has ruled the Phriorys hills and the northwestern Dygon Beastlands for over eight centuries, the longest any dragon has continuously held a territory in Ve."
+blurb: "A green dragon who has ruled the Phriorys hills and the northwestern Dygon Beastlands for over eight centuries. Only his sister Draphilir has held a territory in Ve for as long."
 coordinates: [529, 285]
 zoomLevel: 4
 tags: ["dragon", "creature", "ve", "green"]
@@ -15,7 +15,7 @@ review:
   action: keep
   notes: "Pyaganos green dragon, longtime ruler of Phriorys hills. Coherent on-theme; coord [529,285] inside region. Very long (~10.6k chars)—candidate for light trim but substantive lore."
 ---
-Pyaganos is a green dragon who has ruled the Phriorys hills and the northwestern Dygon Beastlands for over eight centuries. No other dragon in Ve has held a territory for so long without a break. He is vain and theatrical, and he is certain that nobody can remove him. His clutch-sibling Draphilir hides in her jungle, but Pyaganos hunts and punishes in the open, where his subjects can watch.
+Pyaganos is a green dragon who has ruled the Phriorys hills and the northwestern Dygon Beastlands for over eight centuries. Only his clutch-sibling Draphilir has held a territory in Ve for as long. He is vain and theatrical, and he is certain that nobody can remove him. She hides in her jungle, but Pyaganos hunts and punishes in the open, where his subjects can watch.
 
 ### Appearance
 
@@ -43,7 +43,7 @@ Pyaganos breathes green-tinged fire. The ash it leaves glows faintly for weeks, 
 
 He controls his fire far better than most fire-breathing dragons do. He can torch a single target and leave everything around it untouched, or he can cover square miles in flame. He likes to show this off by burning intricate patterns into hillsides, and when a tribute displeases him he may incinerate it one piece at a time.
 
-Soil he has burned stays sterile. Nothing has grown in the Burned Valley for two centuries, and smaller burned patches across Phriorys are just as bare. This may be a natural property of his breath or something he has learned to add to it.
+Soil he has burned stays sterile. Nothing has grown in the Burned Valley for more than a century and a half, and smaller burned patches across Phriorys are just as bare. This may be a natural property of his breath or something he has learned to add to it.
 
 ### The lair
 
@@ -59,7 +59,7 @@ The upper caves hold the skulls and bones of his most treasured kills, each one 
 
 #### The deep hoard
 
-Below the trophy caves, flooded chambers hold the wealth he has gathered over eight centuries. He guards it jealously and knows where every piece lies. He can also give the history of any item and explain how he came to own it, so the hoard doubles as a record of his reign.
+Below the trophy caves, underground rivers fill the deepest chambers. The wealth he has gathered over eight centuries lies past them, in an air pocket that can only be reached through the flooded passages. He guards it jealously and knows where every piece lies. He can also give the history of any item and explain how he came to own it, so the hoard doubles as a record of his reign.
 
 ### Relationships
 
@@ -85,13 +85,13 @@ Pyaganos and Draphilir hatched together roughly eight hundred fifty years ago an
 
 #### The Claiming
 
-Around 2,530 SD the siblings traveled south together to find territories in the Beastlands, where game was abundant. Pyaganos chose Phriorys because its open hills would let everyone see him rule. His sister took the jungle, and he dismissed the choice as weakness.
+Around 2,550 SD the siblings traveled south together to find territories in the Beastlands, where game was abundant. Pyaganos chose Phriorys because its open hills would let everyone see him rule. His sister took the jungle, and he dismissed the choice as weakness.
 
 #### The wars
 
 They have fought six wars in the eight centuries since. Pyaganos won the early engagements. He pushed into Blyss, burned swaths of jungle, and hunted Draphilir through her own territory, but he could never finish her. She retreated deeper, struck back from directions he did not expect, and held out until his fury was spent.
 
-In the last war, from 3,201 to 3,219 SD, he pushed farther into Blyss than ever before and came within twenty miles of his sister's lair. Then she counterattacked, and her rot began to spread through his troops. Pyaganos decided that victory would cost more than it was worth. He withdrew, burned the valley behind him so that she could not follow, and agreed to a truce.
+In the last war, from 3,201 to 3,219 SD, he pushed farther into Blyss than ever before and came within twenty miles of his sister's lair. Then she counterattacked, and her rot began to spread through his troops. Pyaganos decided that victory would cost more than it was worth. He withdrew, burned the valley behind him so that she had no cover to follow him through, and agreed to a truce.
 
 The current peace dates from 3,336 SD and has lasted an uneasy forty years. Pyaganos has used the time to tighten his hold on Phriorys, strengthen his favored tribes, and plan his next move. He is convinced that the next war will be the decisive one, and that he will destroy his sister and take all of the Beastlands.
 
@@ -125,3 +125,8 @@ The standing stones in eastern Phriorys have drawn researchers who want to study
 
 <!-- author-notes -->
 - The Ix'Meglyakuk hold councils on neutral ground at the Gathering Stones (the-gathering-stones.md). The Three Repulsions records three Chimean assaults before the one now being planned.
+- The siblings claimed their lands around 2,550 SD, the same year as on draphilir.md.
+- The hoard is in an air pocket past the flooded chambers, as on phriorys.md.
+- The Burned Valley dates from the end of the last war in 3,219 SD, about 157 years ago.
+- Unsettled: the last war ended in 3,219 SD and the truce dates from 3,336 SD. Nothing covers the 117 years between.
+- He shares the record for the longest-held territory with Draphilir, because both claimed their lands around 2,550 SD.

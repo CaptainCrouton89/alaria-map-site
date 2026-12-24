@@ -9,4 +9,7 @@ sources: ["all_sections_formatted/Ve.md#L639"]
 relations:
   - { rel: spatial, kind: within, target: "72" }
 ---
-The major river system running through South Suki, navigable for much of its length. Aldaville and Frowat control key points along its course. The river serves as the primary transportation route for jungle products heading to market.
+The major river system running through South Suki, navigable for much of its length. Aldavilla and Frowat control key points along its course. The river serves as the primary transportation route for jungle products heading to market.
+
+<!-- author-notes -->
+- Aldavilla is spelled as on the map.

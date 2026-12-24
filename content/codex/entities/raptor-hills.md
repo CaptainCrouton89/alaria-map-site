@@ -14,7 +14,7 @@ The Raptor Hills are the southeastern corner of the Krell Lands, where the dense
 
 ### Geography
 
-The Raptor Hills occupy perhaps sixty square miles where the Krell Lands meet the coast and the border of the Dygon Beastlands. Jungle canopy gives way to scattered trees, then to open grassland broken by rocky outcrops and dry ravines.
+The Raptor Hills stretch about a hundred miles from west to east and sixty from north to south, where the Krell Lands meet the coast and the border of the Dygon Beastlands. Jungle canopy gives way to scattered trees, then to open grassland broken by rocky outcrops and dry ravines.
 
 The hills themselves are gentle rises. The dense undergrowth that covers most of the Krell Lands disappears here, replaced by tall grasses and thornbush that offer little concealment. From a hilltop a traveler can see for miles.
 
@@ -34,7 +34,7 @@ The Krell have tried to colonize the Raptor Hills repeatedly. Small hives settle
 
 No hive has survived more than a few years in the hills. On open ground the Krell lose the advantage of their numbers, and without dense vegetation they have trouble communicating. The raptors also single out Krell scouts, as if they've learned to recognize the insects as a threat.
 
-The hills therefore separate the main Krell Lands from the Dygon Beastlands and keep the insects from expanding southward. This is one of the few boundaries the Krell haven't crossed. It may not hold forever, because the Krell do adapt, slowly, and they haven't stopped trying.
+The hills therefore separate the main Krell Lands from the Dygon Beastlands and keep the insects from expanding southward. This is one of the few boundaries the Krell are not known to have crossed on the surface. It may not hold forever, because the Krell do adapt, slowly, and they haven't stopped trying.
 
 ### Human presence
 
@@ -42,12 +42,11 @@ Humans don't live in the Raptor Hills, because the dinosaurs attack them as read
 
 The risk is acceptable for a group that sticks to the hilltops, travels in daylight, and keeps a constant watch. The raptors hunt primarily at dawn and dusk, so crossing open terrain at midday reduces the danger but doesn't eliminate it.
 
-The hills are also an alternate route to [[78|Chitin Cove]] that avoids the deep jungle and the Krell who live there. It's longer and more exposed, but some traders would rather risk the dinosaurs than the insects.
-
 ### Value
 
 Raptor kills leave behind dinosaur hide, bones, and organs with alchemical properties, all of which are worth collecting. No one controls the hills. They're too dangerous for a permanent settlement, and neither the Krell nor the dinosaurs have managed to claim all of them.
 
 <!-- author-notes -->
-- Unsettled: the page gives the hills "perhaps sixty square miles." At 8 miles per pin unit, the map draws them many times larger, tens of miles across. The figure is unchanged.
-- Unsettled: the hills are called an alternate route to Chitin Cove, but the map puts the cove about 225 miles north of them, with Krell jungle along the coast between.
+- The size was "perhaps sixty square miles." The painted hills measure about 100 by 60 miles.
+- The route to Chitin Cove was removed, because the cove is about 225 miles north with Krell jungle along the coast between.
+- The boundary is now about crossing on the surface, because one possible origin on the Krell Lands page has the Krell coming north through tunnels under these hills.

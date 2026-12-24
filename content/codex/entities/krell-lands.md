@@ -28,7 +28,7 @@ The fallen realms included Theoron, Valifax, and the Jaipon Confederacy. Written
 
 ### Geography
 
-The Krell Lands stretch about two hundred miles from the Suki Hills to the eastern coast, and about the same distance from north to south, between the edge of Shyona's jungle and the border of the Dygon Beastlands.
+The Krell Lands stretch about two hundred miles from the Suki Hills to the eastern coast, and about two hundred and sixty miles from north to south, between the edge of Shyona's jungle and the border of the Dygon Beastlands.
 
 The Hardshell Mountains run diagonally across the north. Thick mineral deposits give the peaks the look of a shell. Several hives are carved into these mountains, and their tunnels extend for miles underground.
 
@@ -50,7 +50,7 @@ This is the largest known hive, with an estimated population of more than 200,00
 
 #### The Burrower
 
-The Burrower's hive is in the southern Hardshells, but her tunnels run far beyond the land she holds on the surface. They may already reach beneath the Suki Hills. Yuki's burner teams spend most of their time collapsing her exploratory tunnels before they can come up inside the city's perimeter.
+The Burrower's hive is at the northwestern end of the Hardshells, closer to Yuki than any other major hive. Nobody has a reliable count of her Krell. The hive itself is about seventy-five miles from the city, but her tunnels run far beyond the land she holds on the surface. They may already reach beneath the Suki Hills. Yuki's burner teams spend most of their time collapsing her exploratory tunnels before they can come up inside the city's perimeter.
 
 #### The Clutch Sisters
 
@@ -58,7 +58,7 @@ Three smaller queens share the southern Hardshells and cooperate, an unusual arr
 
 #### Ironjaw
 
-Ironjaw is a northern queen with about 80,000 Krell. Her soldiers grow enlarged mandibles that can sever a limb, and she defends her territory fiercely. She claims the ruins of Jaipon and posts guards around the old city walls, but her Krell never go inside.
+Ironjaw's hive is in the southwest, in the jungle around Jaipon, and has about 80,000 Krell. Her soldiers grow enlarged mandibles that can sever a limb, and she defends her territory fiercely. She claims the ruins of Jaipon and posts guards around the old city walls, but her Krell never go inside.
 
 #### The Hollow Queen
 
@@ -82,7 +82,7 @@ The Sculptor's workers build spires and domes out of chewed wood and a secreted 
 
 #### The Pale Tide
 
-The soldiers of this coastal hive have bleached, almost white carapaces. The queen controls land along the eastern shore, including the approaches to Chitin Cove. Her swarmings keep time with the tides. They are most frequent at the new moon and nearly stop at the full moon, and the border-watchers have not worked out why.
+The soldiers of this coastal hive have bleached, almost white carapaces. The queen controls land along the eastern shore, including the approaches to Chitin Cove. Her raids keep time with the tides. They are most frequent at the new moon and nearly stop at the full moon, and the border-watchers have not worked out why.
 
 ### Smaller hives
 
@@ -104,7 +104,7 @@ People survive here too. A few hundred refugees and their descendants live on pl
 
 The Krell have no interest in destroying the cities, fortresses, and monuments of the old kingdoms. The buildings stand empty and are slowly decaying. Treasure hunters occasionally risk the swarms to raid them.
 
-Jaipon is a fortress-city near Blisterswamp and was once the seat of the Jaipon Confederacy. Its walls still stand, and its towers show above the canopy. No one has entered the city and returned in over a century.
+Jaipon is a fortress-city near Blisterswamp and was once the seat of the Jaipon Confederacy. Its walls still stand, and its towers show above the canopy. There are old claims of people getting in and out again, but none has been proven, and nobody has even made the claim in over a century.
 
 The Tomb of Theoron is in the Winger Mountains. It is the burial complex of King Theoron III, the last ruler of the kingdom of Theoron, and it is supposed to hold the wealth his dynasty gathered over three centuries. Krell workers patrol its perimeter, which is unusual for them, but they do not seem to go in.
 
@@ -119,12 +119,35 @@ Krell scouts constantly probe westward. Now and then a small hive tries to estab
 Chitin Cove is the only safe landing on the coast of the Krell Lands. It is named for the shells that wash up on its beaches, which are exoskeletons the Krell shed when they molt. Ships occasionally anchor here to trade with the coast-dwellers, who have survived by moving often and keeping watch on the treeline.
 
 <!-- author-notes -->
-- Width corrected from "roughly three hundred miles" to "about two hundred." At 8 miles per pin unit the map puts the Suki Hills pin about 210 miles from the east coast at the same latitude. The north-south figure is unchanged.
+- Width corrected from "roughly three hundred miles" to "about two hundred." At 8 miles per pin unit the map puts the Suki Hills pin about 210 miles from the east coast at the same latitude. The north-south figure is about 260 miles, measured from Meadow Sound to the southern Raptor Hills.
 - Survivors: the page used to treat all survivors inside the Krell Lands as unverifiable rumor. Snakemarsh counts a few hundred refugees and their descendants there. The old realms included elvish enclaves, and elves live five times as long as humans (race-elf.md), so the dates do not rule out living refugees. The rumors cover other communities.
 - "The swamps shelter their own ecosystems" now names only Snakemarsh, because the Blisterswamp page says almost nothing lives there.
 - The Clutch Sisters' "southern mountains" are the southern Hardshells, per the Hardshell Mountains page.
 - The page used to say no expedition had survived long enough to check the stone that burns. The Winger Mountains page says several have returned, so this page now says none has brought back proof.
 - The page used to say both that the hives cooperate as much as they compete and that the queens never coordinate. It now says they fight constantly, with the Clutch Sisters as the exception.
 - The idea that the Sculptor is recreating something from the Krell's origin was credited to unnamed scholars. It now belongs to the border-watchers.
-- Unsettled: Ironjaw is called a northern hive but claims Jaipon, which the map puts in the southwest, about 150 miles from the Hardshells. The Chitin Cove page says the cove is far from major hive territory, while this page gives its approaches to the Pale Tide.
-- No answer is recorded yet for where the Krell came from before 3100 SD, why the Pale Tide follows the moon, what the stone that burns is, or why workers patrol the Tomb of Theoron.
+- Ironjaw's hive moved from the north to the southwest, because she claims Jaipon, about 150 miles from the Hardshells.
+- The Burrower's hive moved to the northwestern Hardshells, the end of the range nearest Yuki and the Shell Road.
+- Unsettled: the Chitin Cove page says the cove is far from major hive territory, while this page gives its approaches to the Pale Tide.
+
+Possible answers: Where did the Krell live before 3100 SD?
+Deep under the same jungle. Dozens of hives had lived in caves below the Hardshells since long before the human kingdoms, and the miners of Irongate broke into one. The queens came up because their caves had been opened to flooding and smoke.
+In the far south, below the Dygon Beastlands. Dozens of old colonies lived there underground, and the raptors and the Ix'Meglyakuk killed any that settled on the surface. Over many years the colonies dug a route north beneath the Raptor Hills, and their queens came up in the jungle beyond within a few years of each other. Groundwater then flooded the route behind them, and Krell drown easily. The old nests are on the far side of the Raptor Hills, and the only way back is over open ground, so the hives keep trying to settle the hills.
+On an island beyond the Sea of Fools. The sea had flooded dozens of hives there, and each queen had sealed herself in a cocoon with her mate. A collector in the Jaipon Confederacy paid a salvage crew for forty of the cocoons, believing that everything inside was dead. The queens woke in his storehouse and escaped into the deep forest. The archives at Jaipon date the purchase to the confederacy's first century. The hives had grown there unseen for some three hundred years before the first attack.
+
+Possible answers: Which moon does the Pale Tide follow, and why?
+Auris, on its eleven-day cycle. The queen fears drowning above all else and reads the bright moon as a sign of high water, so she sends her raiders out only when it is dark. A lamp bright enough to pass for a full moon would hold them in the hive.
+Nyxara, on its twenty-three-day cycle. The hive's pale shells come from generations spent near a place where the boundary with Malstaris is thin. A full Nyxara brings shadows out of it, and the soldiers stay home to guard the queen.
+Both. White shells show up on open beaches in any moonlight, so the raiders cross them only when neither moon is up. An ordinary raid comes at the new moon of Auris and keeps under the trees, because Nyxara may still be bright. The largest raids cross the open beaches, and they come only on Hollownight, when both moons are new together every 253 days. The watchers at Yuki have not compared their records with Nyxara's cycle. The next Hollownight can be calculated, and the coast-dwellers do not know it matters.
+
+Possible answers: What is the stone that burns?
+A mineral salt that the vents deposit on the red rock. It eats through the waxy layer that keeps a Krell's shell from drying out, so a Krell that walks on it dies within a day. Humans get only a rash. A sack of it would be worth more to Yuki than any trap it owns.
+Rock charged by a small fire leyline that surfaces under the range. The heat scrambles the pheromones the Krell use to speak, and a Krell cut off from its hive panics and flees. Carried out of the mountains, the rock loses its charge within weeks, which is why nobody has brought back proof.
+A ward cut into the shrines of the old Kingdom of Theoron. Each shrine holds a red stone that grows hot when Krell come near. Several have been pried out by treasure hunters, and the Krell already come a little farther up those slopes.
+
+Possible answers: Why do Krell workers circle the Tomb of Theoron?
+The Crown of Binding is still working. Theoron III lies in the vault as an undead king and orders his guards to keep watch. The Krell near the tomb hear the command and obey it, but the order never told them to enter.
+The Krell are keeping something in. A queen lost a whole column of workers in the tomb during the Consumption, and they came back out dead and walking. The patrols kill whatever emerges, and they have stopped it from reaching a hive.
+The stone that repels them runs through the tomb's northern wall. A queen has ordered the workers to find a gap in it, and they walk the edge of the painful ground every day to test whether it has moved.
+- The Pale Tide's regular attacks are now raids. A swarming is a queen's migration to found a colony, which happens once in centuries (race-krell).
+- Each possible origin of the Krell now starts from dozens of queens, because one queen's line could not have produced this many hives since 3100 SD.

@@ -8,7 +8,7 @@ zoomLevel: 4
 tags: ["swamp", "geography", "ve", "krell"]
 sources: ["all_sections_formatted/Ve.md#L3020"]
 relations:
-  - { rel: spatial, kind: within, target: "71" }
+  - { rel: spatial, kind: within, target: "211" }
 ---
 Snakemarsh is a vast wetland in the western Krell Lands, fed by streams descending from the Hardshell Mountains. The Krell avoid deep water, which makes the marsh one of the few refuges within their territory. It is named for its serpents, and they can be as dangerous to a traveler as the Krell are.
 
@@ -56,3 +56,4 @@ Expeditions seeking the Tomb of Theoron or other sites in the southern Krell Lan
 
 <!-- author-notes -->
 - The Consumption began around 3100 SD, 276 years before the present. The Krell Lands included elvish enclaves, and elves live five times as long as humans (race-elf.md). The dates therefore do not rule out the original account of living refugees and their descendants.
+- The parent changed from Chimea to the Krell Lands.

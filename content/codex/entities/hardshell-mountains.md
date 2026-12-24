@@ -28,7 +28,7 @@ The largest hive occupies the central Hardshells and has an estimated population
 
 #### The Burrower
 
-This queen's hive specializes in tunneling. Her workers have dug a network that extends well beyond the mountains and may reach as far as the Suki Hills, where the city of Yuki guards the border. Yuki's burner teams, who clear Krell tunnels with fire, have collapsed dozens of hers over the years.
+This queen holds the northwestern end of the range, nearest the Suki Hills. Her hive specializes in tunneling. Her workers have dug a network that extends well beyond the mountains and may reach as far as the Suki Hills, where the city of Yuki guards the border. Yuki's burner teams, who clear Krell tunnels with fire, have collapsed dozens of hers over the years.
 
 #### The Clutch Sisters
 
@@ -54,7 +54,7 @@ Irongate was the largest settlement in the mountains before the Krell came, a mi
 
 Metalite is prized for its resonance. Alloys made with it hold enchantments longer and more stably than ordinary metals do, so the makers of magical items pay extraordinary prices for it. A single pound of Hardshell metalite is worth more than most laborers earn in a year.
 
-The Krell don't mine metalite or use metal of any kind, but the mineral has ended up in their hives. It threads through many of the tunnel walls, and some soldiers have carapaces with a metallic sheen. No outsider has learned whether the Krell absorb it by accident or on purpose.
+No outsider has seen the Krell smelt ore or carry a metal tool, but metalite has ended up in their hives. It threads through many of the tunnel walls, and some soldiers have carapaces with a metallic sheen. No outsider has learned whether the Krell absorb it by accident or on purpose.
 
 ### Approaching the Hardshells
 
@@ -67,5 +67,15 @@ The eastern approaches are rarely used. The terrain is worse there and the hives
 <!-- author-notes -->
 - Streams: the page used to say they feed Snakemarsh to the south "and eventually" reach Meadow Sound. The map puts Meadow Sound north of the range and Snakemarsh south of it, so the page now has streams running to each.
 - The wars between the hives were called "ancient." The Krell Lands page dates the Krell's arrival to around 3100 SD, under three centuries ago, so they are now "old."
-- No answer is recorded yet for what is behind Irongate's closed gates, or whether the Krell take in metalite on purpose.
+- The Burrower's hive is placed at the northwestern end of the range, as on krell-lands.md.
+
+Possible answers: What is behind Irongate's closed gates?
+The people of Irongate, or their descendants. They sealed the gates and moved down into the deepest mine, where they farm fungus by lamplight. They have dug for two centuries without breaking into a hive, and they believe everyone outside is dead.
+The dead garrison and a full season's metalite. The defenders blocked the ventilation shafts to keep the Krell out and suffocated. The ingots are stacked by the gate, ready for a caravan that never came.
+A sleeping queen. A princess reached the mine during the siege and was walled in with her workers. The Krell outside have never opened the gates because the Mother of Shells wants no rival woken.
+
+Possible answers: Do the Krell take in metalite on purpose?
+Yes. The Mother of Shells feeds powdered rock to the grubs chosen as soldiers, and the metal in their shells makes them hard to enchant. Her workers dig where the mineral is thickest.
+No. It comes in with the dust and the water. It is slowly poisoning the oldest hives, and the soldiers with the brightest shells die youngest.
+It began by accident, and one hive has learned from it. The metal carries pheromone signals farther, and the Clutch Sisters now line their shared tunnels with it. That is how three queens manage to cooperate.
 - The original gave the range a northeast to southwest axis. The map shows the peaks running northwest to southeast through the Hardshell Mountains pin (552, 259).

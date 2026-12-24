@@ -29,9 +29,7 @@ The hills transition gradually into the Dunes of Evioli to the east, the rocky t
 
 ### The Cydoris River
 
-The **Cydoris River** flows through the southwestern Hills of Dolor, emerging from springs in the high ground and cutting a winding path northeast toward the Golden River system. The Cydoris is seasonal—a rushing torrent during the rains, a trickle or dry bed during the long dry season. Its banks support the only significant vegetation in the western hills.
-
-The **Marshal River** joins the Cydoris from the south, draining the northern slopes of the Widebarrows. Together, they eventually feed the Golden River that flows through Gnotobi.
+The **Cydoris River** rises in the Widebarrow Mountains far to the southeast and enters the Hills of Dolor from the east. It winds past Keshwindi, then turns north to its own mouth on Droughd Sound. The Cydoris is seasonal—a rushing torrent during the rains, a trickle or dry bed during the long dry season. Its banks support the only significant vegetation in the hills.
 
 **Cydorite Bluff** rises along the Cydoris's course, a dramatic cliff formation where the river has carved through layers of colored stone over millennia. The bluff is visible for miles and serves as a navigation landmark for travelers crossing the hills.
 
@@ -73,3 +71,6 @@ Few enter the Hills of Dolor by choice. Those who do are typically:
 - Prospectors hoping to find copper or other minerals worth the effort of extraction
 
 The journey from Shyona's western borders to Keshwindi takes roughly two weeks on foot, longer if you don't know where the wells are. Many don't make it.
+
+<!-- author-notes -->
+The Cydoris follows the map: it passes Keshwindi and reaches Droughd Sound by its own mouth. The Marshal is a tributary of the Golden River and does not enter these hills.
