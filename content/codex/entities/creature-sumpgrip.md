@@ -15,9 +15,13 @@ review:
   aiWritten: false
   action: keep
 ---
-A sumpgrip is an ooze of the flooded cave-seams that lies as a film over wet rock and holds what touches it. Seepcurds wait in upland springs and troughs to drown drinking stock; a sumpgrip belongs to the flooded caves, an Earth-attuned cave-seam film whose danger is reading the rock before it eats straps, soles, and hands. It has no shape of its own and barely a body — a sheet of clear heavy slime spread across the stone at the lip of a cave-spring, indistinguishable from standing water or a wet film until something wades in and the film grips, flows over the limb, and begins to dissolve it where it lies. It does not chase. It cannot; it creeps the rock at a crawl and lives wherever the water pools longest, in the leyline-fed sinks like the Crystal Caverns where the wet stone never dries. What it has is patience and acid: a thing caught in a sumpgrip is held fast and eaten slowly, gear and flesh together, while the ooze itself spends nothing it does not have to. People who work flooded caves learn the sign — a stretch of rock too evenly slick, a pool whose edge is somehow furred — and keep their hands and their boots off it, because a sumpgrip taken by surprise grips before you know the water was alive, and a thing it has gripped does not come loose by pulling.
+A sumpgrip is an ooze that lies as a film over wet rock in flooded caves and holds on to whatever touches it. It is a sheet of clear, heavy slime with no shape of its own, spread across the stone at the lip of a cave-spring, and it looks like standing water. When something wades in, the film grips the limb, flows over it, and begins to dissolve it. The acid eats straps and boot soles as readily as hands.
 
-*The drowned cache.* A cave-diver who hid a strongbox in a dry niche of a flooded cavern has gone back for it and found the niche slimed over and the box's leather straps eaten through, and now needs someone who knows what film not to put a hand into to bring the contents up before the acid reaches them.
+Sumpgrips form where Earth magic from a leyline seeps into wet stone. They live in leyline-fed caves such as the Crystal Caverns, wherever the water pools longest and the rock never dries. A sumpgrip moves only at a crawl, so it cannot chase prey. It lies still until something touches it, then holds its catch in place and digests it slowly.
+
+People who work flooded caves learn to spot one before they step on it. They watch for a stretch of rock that is too evenly slick, or a pool whose edge looks furred, and they keep their hands and boots off both. Anyone who misses the signs is caught before they realize the water is alive, and pulling will not free them.
+
+*The drowned cache.* A cave-diver hid a strongbox in a dry niche of a flooded cavern. On going back for it, the diver found that a sumpgrip had spread over the niche and eaten through the box's leather straps. The diver now needs someone who can tell the ooze from ordinary water to bring up the contents before the acid reaches them.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
