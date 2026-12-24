@@ -84,7 +84,7 @@ The Ix'Tyrann of Evurcluuh throw enemy dead into the [[nuodyak|Nuodyak]], which 
 
 #### The man who came back
 
-At the start of the rains a pack on Tora Mazîl took in an Ulvsjael man. He challenged its strongman, Oskedr. Some of the older people knew him. He had left the jungle many years before. Oskedr took wolf form and charged. The man stayed in human shape and did not touch him, and Oskedr was thrown to the ground from ten feet away and could not get up until he was allowed to.
+At the start of the rains a pack on Tora Mazîl took in an Ulvsjael man. He challenged its strongman, Oskedr. Some of the older people recognized the newcomer, who had left the jungle many years before. Oskedr took wolf form and charged. The man stayed in human shape and did not touch him, and Oskedr was thrown to the ground from ten feet away and could not get up until he was allowed to.
 
 The pack had about 80 people then. It now has about 250, the most anyone in Qet Yemani can remember in one pack, and others join every few days. Oskedr stayed and hunts for him. The man is generous. He gives away more beads in a month than most strongmen do in a lifetime, and he has not said where he got them. When people ask where he has been, he says that he will tell them when there are enough of them to hear it.
 
