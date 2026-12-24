@@ -74,7 +74,7 @@ The Istori can see this large mountain lake from their highlands. They call it t
 
 #### Suftos Hills
 
-Before the split, the Winter Elf nobility hunted in these rocky hills. Scrub, sudden ravines and hidden valleys make it easy to set an ambush. People who camp there hear the voices of soldiers killed in the first years of the war. Most villages are empty, though soldiers and their families live in Avuul again.
+Before the split, the Winter Elf nobility hunted in these rocky hills. Scrub, sudden ravines and hidden valleys make it easy to set an ambush. People who camp there hear the voices of soldiers killed in the first years of the war. Most of the villages are empty.
 
 #### Fragenstor Mielthøn
 
@@ -104,7 +104,7 @@ Kanzekill has ruled and raged in the western mountains for four centuries (drago
 
 Istor XXVI's killer stays open in public prose. The answer is in the author notes of person-istor-xxvi.md.
 
-The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is occupied again (Avuul, village). Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.
+The historical split along Murder Creek is kept as in Istor XXVI. The present border on the painted map runs east of both the creek and the Suftos Hills label. Avuul is a forest village near Svedlind, as painted, and not in the Suftos Hills. Murder Creek distinguishes the ancient haunting from its current spread, and Hildaneir names Hilda as the keeper in public.
 
 Changed: the Hag Hills are to the northeast, on the far side of the range, as painted. The page put them on the southern slopes.
 
