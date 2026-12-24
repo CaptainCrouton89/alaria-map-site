@@ -2,7 +2,7 @@
 id: "3859"
 name: "Malo Kon Greikh"
 entityType: region
-blurb: "The dominant giant nation in the southern Giant Lands, comprising a loose confederation of city-states along the Xcraya River Valley and surrounding highlands."
+blurb: "The dominant giant nation of the southern Giant Lands, a loose confederation of city-states in the Xcraya River Valley and the highlands around it."
 coordinates: [95, 460]
 zoomLevel: 3
 tags: ["state", "nation", "giants"]
@@ -16,78 +16,50 @@ review:
   action: keep
   notes: "Good detail on giant confederation structure, 12 city-states named with distinct identities. Xcraya River Valley geography is coherent. Prisoner Hills and Xcraya Pallir features add depth."
 ---
-The dominant giant nation in the southern Giant Lands, comprising a loose confederation of city-states along the Xcraya River Valley and surrounding highlands. Unlike the savage hill giants of Triuci, the giants of Malo Kon Greikh have built a civilization—crude by human standards, but sophisticated enough to maintain cities, conduct trade, and engage in politics beyond simple violence.
+Malo Kon Greikh is the dominant giant nation of the southern Giant Lands, a loose confederation of twelve city-states in the Xcraya River Valley and the highlands around it. Its people, the [[race-giant-greikh|Greikh]], maintain cities, trade, and practice politics as well as war. Their civilization is crude by human standards, but the savage hill giants of [[3840|Triuci]] have nothing like it.
 
-#### Geography
+### Geography
 
-Malo Kon Greikh sprawls across the fertile Xcraya River Valley and the hills on either side. The Xcraya River provides water, transportation, and the agricultural base that supports the giant population. The northern border is loosely defined by the Xeltri Plateau; the eastern edge runs along the Gezzeri River where it marks the boundary with the Drystone Mountains.
+The nation covers the valley floor and the hills on either side of it. To the north it runs up against the [[3888|Xeltri Plateau]], where the border is only loosely defined. To the east it stops at the Gezzeri River, across from the [[3820|Drystone Mountains]].
 
-#### Political Structure
+#### Xcraya River Valley
 
-Each city-state in Malo Kon Greikh is ruled by a chief or council, and each considers itself sovereign. The "nation" of Malo Kon Greikh is really a network of alliances, feuds, and trade relationships that shifts constantly. Wars between city-states are common but rarely genocidal—the giants understand that destroying rivals completely just creates opportunities for outsiders.
+The Xcraya River and its tributaries water the fields and carry traffic between the city-states. The valley is fertile, and everything the giants raise in it is built to their scale: huge varieties of grain, orchards with trees so large that one orchard would pass for a forest elsewhere, and pastures of enormous cattle. These farms feed the giant population.
 
-When external threats arise, the city-states can coordinate, but slowly and grudgingly. A true unified response requires a threat significant enough to make the chiefs set aside their rivalries—which hasn't happened in living memory.
+#### Gezzeri River
 
-##### Morgrad
+The Gezzeri flows south from the [[3832|Hills of Gezzeri]] and forms the eastern boundary. Giants live on the west side. [[3799|Breia]] and other human settlements lie to the east. Both sides regularly cross the river to raid each other.
 
-The largest and most politically significant of the giant city-states, positioned at the confluence of the Xcraya River and its major tributaries. Morgrad's chief claims precedence over the other cities—a claim most ignore, but which gives Morgrad outsized influence in regional politics.
+#### Prisoner Hills
 
-##### Zord Oshbag
+This rough hill country lies in the west, just south of Ulbrizil. It is named for the captives kept there. Giants who take prisoners in raids hold them in camps scattered through the hills, to be ransomed, put to work, or eventually eaten. A captive who slips out of a camp is still in trouble, because the hills are easy to get lost in and safety lies on the far side of giant territory.
 
-A northern city-state near the Xeltri Plateau border. Zord Oshbag's giants have taken to looting the ruined ogre cities, and the settlement has become a hub for trading recovered ogre artifacts.
+#### Xcraya Pallir
 
-##### Vrommol
+The Xcraya spreads out here into a broad, marshy floodplain before it reaches the southern lowlands. The land floods seasonally. The city-states have no effective control beyond it, so it marks the southern limit of Malo Kon Greikh.
 
-An eastern city-state along the Gezzeri River, positioned to trade with (and raid) the settlements of Breia.
+### Politics
 
-##### Kregkard
+A chief or a council rules each city-state, and each city considers itself sovereign. They are tied together by alliances, feuds, and trade agreements that change constantly. Wars between them are common, but the winner rarely destroys the loser, because the giants know that an emptied city is an opening for outsiders.
 
-A prosperous city-state in the eastern valley, known for its metalworkers who produce giant-scale weapons and tools.
+The city-states can act together against an outside threat, though they do it slowly and grudgingly. Uniting all of them would take a danger large enough to make every chief set aside his rivalries, and that has not happened in living memory.
 
-##### Kebuz Bakh
+### The city-states
 
-A southern city-state with access to lowland trade routes.
+[[3880|Morgrad]] is the largest city-state and the most politically powerful. It stands on a tributary north of the Xcraya, upstream of the place where the two rivers meet. Its chief claims precedence over all the other cities. Most of them ignore the claim, but Morgrad still has more influence over the region's politics than any other city. [[3851|Bragkur]], in the central valley, is frequently its ally. When rival cities agree to negotiate, they meet at [[3899|Zeror Gokh]], a central city-state that stays neutral.
 
-##### Zeror Gokh
+[[3900|Zord Oshbag]] is in the north, near the border with the Xeltri Plateau. Its giants loot the ruined ogre cities on the plateau, and buyers now come to Zord Oshbag for the ogre artifacts they bring back. [[3885|Vrommol]], on the Gezzeri River in the east, both trades with the settlements of Breia and raids them. [[3858|Kregkard]] is a prosperous city in the eastern valley, known for metalworkers who make weapons and tools for giant hands.
 
-A central city-state that serves as a neutral meeting ground for inter-city negotiations—when such negotiations occur.
+Two southern city-states look outward for trade. [[3856|Kebuz Bakh]] has access to the lowland trade routes, and [[3884|Vog Dridril]], on the Xcraya, deals with regions further south.
 
-##### Bragkur
+[[3898|Xhodon]], in the western valley, herds the massive cattle that are the basis of the giants' diet. [[3854|Egzahd]] lies in the hill country of the southwest, and [[3857|Khurgril]] is in the west near the [[3576|Mathavia Mountains]]. [[3882|Ulbrizil]] is the westernmost of the twelve, built where the valley meets the mountains.
 
-A city-state in the central valley, frequently allied with Morgrad.
+<!-- author-notes -->
+Changes made against the painted map during the plain-prose rewrite:
 
-##### Vog Dridril
+- Prisoner Hills: the page put them in the east. The map label and pin are in the far west, just south of Ulbrizil.
+- Morgrad: the page put it at the confluence of the Xcraya and its major tributaries. The map draws it on a northern tributary, upstream of the confluence.
+- Vog Dridril: the page put it near the valley's end. The map draws it midway along the river.
+- Xhodon: the page put it in the upper valley. The Xcraya runs west to the sea, so Xhodon is downstream of most of the cities. The page now says only "western valley".
 
-A southern city-state near the valley's end, trading with regions further south.
-
-##### Xhodon
-
-A western city-state in the upper valley, known for herding the massive cattle that form the base of giant diet.
-
-##### Egzahd
-
-A southwestern city-state in the hill country.
-
-##### Khurgril
-
-A western city-state near the Mathavia Mountains.
-
-##### Ulbrizil
-
-The westernmost city-state, positioned where the Xcraya River Valley meets the mountains.
-
-##### Xcraya River Valley
-
-The fertile heart of Malo Kon Greikh, where the Xcraya River and its tributaries provide water for agriculture and transportation between city-states. The valley floor is cultivated with giant-scale crops—massive grain varieties, orchards of trees that would be forests elsewhere, and pastures for the enormous cattle the giants raise.
-
-##### Gezzeri River
-
-The eastern boundary of Malo Kon Greikh, flowing south from the Hills of Gezzeri through the borderlands between giant territory and the Drystone Mountains. The river marks a rough frontier—giants on the west, Breia and other human settlements on the east. Both sides raid across the river regularly.
-
-##### Prisoner Hills
-
-A region of rough hill country in the eastern part of Malo Kon Greikh, named for the tradition of keeping captives there. Giants who take prisoners in raids—whether for ransom, labor, or eventual consumption—hold them in camps scattered through these hills. Escape is theoretically possible but practically difficult; the terrain is disorienting, and escapees must cross giant territory to reach safety.
-
-##### Xcraya Pallir
-
-The broad floodplain where the Xcraya River spreads out before reaching the southern lowlands. This marshy, seasonally flooded region marks the southern extent of Malo Kon Greikh's effective control.
+Unsettled: the map draws the Xcraya Pallir label along the mountain range south of the valley, while this page describes a floodplain and the Xcraya Pallir entity is typed as water.
