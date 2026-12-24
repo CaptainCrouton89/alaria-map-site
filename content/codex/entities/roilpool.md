@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5mu9l-auq67"
 name: "Roilpool"
-entityType: wilderness
+entityType: water
 blurb: "A patch of boiling sea southwest of the Pindolin Islands, where the Water and Fire leylines cross."
 coordinates: [534, 560]
 zoomLevel: 5
