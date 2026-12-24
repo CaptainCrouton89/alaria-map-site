@@ -330,6 +330,6 @@ For you only: the choice decides which side they fight on in evenings 3, 4 and 6
 - **Red's voices:** 12.
 - **What each character did in the bout,** in a few words. The optional evening in Hik uses it, and so does anyone who tells the story later.
 - **What was in the letter home,** if Donato wrote one.
-- **Which family has the berth.** It matters only to the families, and they will wave to the players or not.
+- **Which family has the berth,** and how the players treated both. Either of them may lend the players a net or a grapnel in evening 3.
 
 Go on to [evening 2](/adventures/the-empty-seat/the-three-touches).
