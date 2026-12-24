@@ -83,4 +83,7 @@ M'Svyla is old growth, the kind of forest that remembers when different creature
 
 The forest thins as it stretches east, transitioning gradually from dense woodland to scattered copses to the open savanna of interior Aboyinzu. The western edge presses against the Crystal Mountain foothills, where mountain streams feed into the forest's river network. Xia Lake sits in the south-central forest, a broad shallow body of water ringed by some of the oldest Ix'Lorett settlements.
 
-The Esosa River flows down from the north, cutting through the forest's eastern reaches before continuing south into the grasslands. Smaller tributaries web through the woodland, and the Ix'Lorett have built their villages along these waterways for as long as anyone can remember.
+A river comes down from the Crystal Mountains and crosses the north of the forest, then runs east into the grasslands. Smaller tributaries web through the woodland, and the Ix'Lorett have built their villages along these waterways for as long as anyone can remember.
+
+<!-- author-notes -->
+- The page used to have an Esosa River here, flowing south. The map paints the Esasa River on the other side of the mountains, in Chaal Nazzerox, and gives the river in the north of this forest no name.
