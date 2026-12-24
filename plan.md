@@ -1,0 +1,26 @@
+- quiyintes (50): barges stop for the autumn floods and the crews wait in Thetin
+- skraigos (55): Ragusa's posts leave room for one boat at a time
+- dipindre-river (70): soil from abandoned fields silts the harbor at Methons
+- naplonese, painted Nioplenese (45): no shelter at the mouth, so boats are carried up the beach
+- sunset-mountains (110): landslides move the hunters' paths; orcs keep to the foothills
+- shallow-hills (50): rain lies in the hollows, so the path from Vitruk to Ugna keeps to the crests
+- ver-bittl (45): waded in late summer; the snowmelt stops the ferry at Wiserin
+- ver-sunn (50): quick and cold in the grass, slow in the forest, where the crayfish are
+- chykos-strait (55): nearly 70 miles at the narrowest; a night's crossing, few make it
+- bay-of-lords (45): shoals in the north, so ships reach Iphikrates from the south
+- byrnscrunk (45): a sandbank in the open sea that South Reach boats fish
+- expation-river (50): reaches the sea outside Deadwater Bay, so its villages still have fish
+- freolian-river (65): boats turn round at the last trading post above the dead bay
+- maun-river (45): instruments go down by boat because carts shake them
+- merthon, painted Merthan (45): chestnuts, ground for flour
+- myestrones (45): directions given by counting streams
+- prelapon-river (50): farmhouses on the hillside above the flood, fields below
+- pteyalune-river (45): fishing camps keep moving upstream
+- thyogres-river (90): barges to the foot of the pass, pack animals over it
+- vyandrik-river (50): Wister cider goes down in the wet season
+- gulf-of-xoth (110): one ship lane, from Sicule'os to Fairn Passage; shallows at Pisxes; tunny
+- miclaenius-river (110): course and towns; ditches take the water in dry months and boats carry half loads
+- shrine-of-the-sphynx (60): roofless pre-covenant shrine; shepherds took the roof stones; the statue is a seamark
+- siddaneas-river (55): pilgrims who land at Sicule'os follow it up to Umlas
+- tipholes (60): last fresh water before the Dunes of Tithonius
+- shriyan-passage (55): three ship lanes join in it; keep to the Urok side of Demonwatch
