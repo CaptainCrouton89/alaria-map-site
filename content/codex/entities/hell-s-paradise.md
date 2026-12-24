@@ -17,6 +17,8 @@ The wealth does not belong to the road. It belongs to the two ends of it. Chimey
 
 Garum's trade is separate. The crystals New Chimea lands at its leased dock there go out by sea to foreign buyers and never touch this road.
 
+The road stays open in spite of a war. The empire of Chimea is fighting Vystrilik, but on the coast, more than a hundred miles to the east. Its colony, New Chimea, has given up that fight and lives partly on this trade. The colony's own troops are west of the corridor, at war with Da Trang. Haulers are waved across the Vystrilik border as long as no soldiers travel with them.
+
 > The Carry will make you rich. Three things stand between you and that. The jungle wants to eat you, the rock you're hauling wants to go off in your hands, and the Kendor want the rock to never arrive. Decide which one you're least afraid of. It won't be the one that gets you.
 > — advice given to first-season haulers at Oswald
 
@@ -52,3 +54,4 @@ Cross-file edges wanted but NOT authored (targets read-only this wave) — flag 
 - The last stop before the corridor moved from Smokestack to Oswald, because Smokestack is about 100 miles east of the corridor on the map.
 - Loaded caravans go this far west to reach the first ford that can take them, which is also why the Oraendor wait there. The name comes from the beauty and danger of the place, as on new-chimea.
 - The page was filed under the Emerald Coast and bordered New Chimea. The map paints it inside New Chimea, west of the mountains, so New Chimea is now its parent.
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. The rule about soldiers was made up to explain why the caravans still cross.

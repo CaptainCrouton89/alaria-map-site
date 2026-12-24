@@ -19,6 +19,12 @@ relations:
 ---
 New Chimea is a colony of the empire of Chimea in the northeastern corner of the Jungles of Godahi. Its long coastline and command of the shipping lanes set it apart from the other four jungle nations. Vystrilik also has a port on the ocean, at Garum, but most of the sea trade goes through New Chimea. The nation spans the Seawatch Mountains, with settlements scattered across both the jungle interior and the coastal lowlands.
 
+#### Two wars
+
+The empire is at war with Vystrilik, and New Chimea was its base for the fighting. The colony has given up on that war. It has moved its own troops, most of them poorly trained conscripts, to the western border and is trying to take land from the Ix'Tyrann of Da Trang. An imperial army still fights Vystrilik on the coast south of Cayor.
+
+The people who govern the colony feel slighted by the empire and want to run the country themselves. They have an understanding with Vystrilik: neither attacks the other, and the crystal trade goes on. The trade pays for the war against Da Trang. It also buys food for the imperial army, so the court in Chimus has forbidden it without ever forcing it to stop.
+
 #### Geography
 
 New Chimea's territory covers roughly 160 miles of coastline and reaches about 140 miles inland at its deepest, across the Seawatch Mountains. Its position gives it natural advantages:
@@ -47,3 +53,4 @@ A settlement on the slopes of the Smokestack volcano, specializing in sulfur ext
 - Measured on the map: the coast is about 160 miles end to end (it was 120), and the southwestern corner is about 140 miles inland (it was 80). The ocean is to the north and Vystrilik holds the coast east of Cayor.
 - Loaded crystal wagons avoid Smokestack, as on hell-s-paradise. The town has its own section because the volcano is 102 miles east of Hell's Paradise on the map.
 - The page now says New Chimea is a colony of Chimea, as on innerrim, chimea and rimihuica.
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead. The colony's rulers want independence, which is also from his notes. The understanding with Vystrilik was made up to explain why the crystal trade goes on. The imperial army is on the coast so that the crystal road, far to the west, stays out of the fighting.

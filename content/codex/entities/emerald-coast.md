@@ -54,7 +54,7 @@ The Emerald Coast occupies the eastern seaboard of Rimihuica, a verdant strip of
 
 ### Political Climate
 
-The coastal strip has no overarching authority—just a scatter of small harbor settlements, river-mouth landings, and waypoints, each surviving on its own niche of mountain passes, river mouths, or specialized exports. The dominant maritime power on these waters lies just up the coast: neighboring New Chimea, an Innerrim nation whose deepwater anchorages command the bulk of ocean trade along this stretch. Phirexes at the southeastern edge is a law entirely unto itself, its gorgon queen having bound the local Dengar population to the swamp through fog-addiction rather than force.
+The coastal strip has no overarching authority—just a scatter of small harbor settlements, river-mouth landings, and waypoints, each surviving on its own niche of mountain passes, river mouths, or specialized exports. The dominant maritime power on these waters lies just up the coast: neighboring New Chimea, an Innerrim nation whose deepwater anchorages command the bulk of ocean trade along this stretch. New Chimea is a colony of the empire of Chimea, whose army is fighting Vystrilik on the coast north of Garum. The colony takes no part in that war and still trades with Vystrilik. Phirexes at the southeastern edge is a law entirely unto itself, its gorgon queen having bound the local Dengar population to the swamp through fog-addiction rather than force.
 
 ### What Will Go Wrong
 
@@ -77,3 +77,4 @@ A treacherous region of unstable terrain in Eoga. See Eoga for details.
 <!-- author-notes -->
 - The Slumber Deep section was removed. The map puts the trench under the Slumbering Abyss, east of Aboyinzu, about 1,870 miles from this coast.
 - Kyagos is a peninsula on the map, not an island.
+- Settled from Silas's old notes: the empire of Chimea is still at war with Vystrilik. Its colony, New Chimea, has given up on Vystrilik and is fighting the Ix'Tyrann of Da Trang instead.
