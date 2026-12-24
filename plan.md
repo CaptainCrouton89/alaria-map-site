@@ -1,0 +1,17 @@
+- flizi-island (45): treeless island in God's Bathtub; ships gather in its northern inlet to cross the Strait of Curses in convoy
+- spad-lakes (36): two small lakes on Flizi Island; wild geese nest there, sailors collect the eggs
+- nosa-lake (50), painted Noso: the tidal channel lets a boat in from Falsehaven Bay only at high water; satyrs meet outsiders here
+- pirison-lake (69): each satyr war-band has its own camping ground on the shore; the best can change hands after a duel
+- untouched-sea (60): long gulf with no port on it, which is the reason for the name
+- minas-river (50): clear, sour water with nothing living in it; Safeway Passage caravans carry their own
+- madrellis (47): people escaping Pyaal Faras by boat land here and walk up it into the Cowardly Mountains
+- pythol-lake (42): standing stones older than the satyrs; between rites no war-band camps in sight of them
+- pythol-river (45): shallow enough to wade near the sea except after heavy rain
+- veryl-creek (45): chain of pools and wet ground; satyrs cut reeds for their pipes here
+- sokorgu-l (59): its peninsula shelters Bluesong Bay; storm-bound ships anchor on this side and cut firewood
+- horan-s-hut (76): fortress on the Safeway Passage; answers to no country, tariff pays for clearing rockfalls
+- satyr-lands (170): two forests with open grass between them; no ruler over the war-bands; goblins hold the mountains
+- kygus-river (45): boats can go up from the Untouched Sea only to the meeting of its two branches; fallen trees above
+- tuitheen-river (49): last forty miles divide Korgul from open grass; travelers keep to the grass side, away from the satyrs
+- lazarai-river (46): Tytheri patrols turn back where the Penor joins it and the forest begins
+- penor-river (50): comes out of the hidden valley Phaerhom; the pixies' illusions turn back people who follow it up
