@@ -156,7 +156,7 @@ Norrun speaks last. He will accept what they decide.
 |---|---|
 | **He stays, and Corin goes on hearing from him** | Norrun suggests this himself. A letter left for the salt drivers reaches Corin in five days. He writes that seven of the nine died on the mountain, and that he is waiting in a northern village for word of others. The pen is repaired if it was damaged, and on [evening 10](/adventures/the-moon-road/sixty) Corin will believe one false report from him. He stays in Wasoo |
 | **He stays, and that is all** | He sails with the others. He cooks. Nobody has to forgive him, and some never do |
-| **They send him away** | He goes back over the pass, to Corin, still hoping. He reports what he has seen, which is Nelitza, Tuxaro and the river. He does not know the name of the village. Nelitza can no longer go to the summit |
+| **They send him away** | He goes back over the pass, to Corin, still hoping. He reports what he has seen, which is Nelitza, Tuxaro and the river. He does not know the name of the village. Nelitza has to keep away from the summit for some weeks |
 | **They want him dead** | Ask who will do it. Let whoever answers say it to him |
 
 ## Down the river
@@ -274,7 +274,7 @@ If dusk comes and there is no answer, Matanu goes into the shed with four fisher
 
 Stop there and turn to the escapees, by name. They can step forward, or refuse, or run. The party can fight. Four fishermen who hate what they are doing will not stand long against armed people. But Wasoo is closed to the Road after that, and Kishuntar, who has seen it all, has to report it.
 
-If two are taken, Kishuntar writes them down as recaptured runaways and not as Wasoo's levy. He complains that this means more work. It means that they go to Slavewatch and not to a ship, and that they can be reached on [evening 3](/adventures/the-moon-road/the-price-of-weather).
+If two are taken, Kishuntar writes them down as recaptured runaways and not as Wasoo's levy. He complains that this means more work. The two soldiers from the river are sent for, and they walk the prisoners up to the fortress the next day. It means that these two are kept at Slavewatch and not put on a ship, and that they can be reached on [evening 3](/adventures/the-moon-road/the-price-of-weather).
 
 ## The net-mender
 
@@ -326,7 +326,7 @@ End there.
 | **The village refused** | Wasoo is open, and prouder than it has been for years. The report reaches Slavewatch at about day 75. From day 78 the leg is damaged, unless [[person-kishuntar|Kishuntar]] is brought a hundred marks before then, or lookouts are posted on the river and the point |
 | **She took two** | Wasoo is damaged. Matanu will not meet anyone's eyes, and somebody in the village is ashamed enough to talk. Two people are at Slavewatch. The leg can be mended with a free week and any of the other answers |
 | **There was a fight** | Wasoo is closed until the party has done something for the village that it cannot ignore |
-| **Yolutan and Perizu were saved** | Yolutan has a boat and a debt to the party. Perizu will take any work at all, and she is not afraid of fire. If they were not saved, they sail with Kishuntar on the morning of day 13 |
+| **Yolutan and Perizu were saved** | Yolutan has a boat and a debt to the party. Perizu will take any work at all, and she is not afraid of fire. If they were not saved, they are taken to Pelaka on the reeve's boat on the morning of day 13. Kishuntar stays behind to hire his porters, and he does not watch it leave |
 
 ## Changes to the Road sheet
 
@@ -338,4 +338,4 @@ End there.
 - **Free time:** days 13 to 19. The party can forge papers with Vorra, or settle the levy if it is still open. It leaves Wasoo with Kishuntar on day 17, so either job has to be fitted into the days before that, and Vorra can finish hers alone.
 - **Keep a note of these:** how Nelitza was treated, what Vorra said to Norrun, who saw the mark inside the lid, and what each party member told Mireth when she asked why.
 
-**Where people are.** Nelitza is in Shlek, and goes on meeting groups at the summit unless Norrun was sent back. Matanu is in Wasoo. Sigvar is in his warehouse on the quay, with Hallum on his mind. Hallum is on the way to [the hidden camp across the sea](/adventures/the-moon-road/a-small-boat). Renzo is safe, and nobody at the fortress has looked at him twice.
+**Where people are.** Nelitza is in Shlek, and goes on meeting groups at the summit. If Norrun was sent back she stays away until about day 60. Matanu is in Wasoo. Sigvar is in his warehouse on the quay, with Hallum on his mind. Hallum is on the way to [the hidden camp across the sea](/adventures/the-moon-road/a-small-boat). Renzo is safe, and nobody at the fortress has looked at him twice.
