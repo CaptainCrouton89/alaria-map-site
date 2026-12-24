@@ -1,0 +1,18 @@
+# Plan: iylovia-1 (12 towns of northwestern Iylovia: the coast by Krania, the River of Smiles, the lower Gwyrdyr River and the road to Polistari)
+
+Names: the Gyv naming sheet covers personal names. They have one or two syllables, always contain a v, and often end in -v, -l or -yl. Painted town names stay as they are. Names used here: Govyn, Ilva, Ruvo, Yevra, Marivel, Tavil, Sovyl, Noval, Myev, and the Silzar ogre Zelgar. The other two Iylovia writers should use other names of the same kind.
+
+| Town | Why it is there | Kind | Particular fact | Problem |
+|---|---|---|---|---|
+| Polistari | end of the road, on the Silwyn border | problem | ambushers have captured a Silzar cannon, which its owner must win back or die trying | the captain keeps it as bait; the headwoman wants it dragged out to the Scar for him to collect |
+| Talanda | where the forest road turns south toward the border | problem | foresters who cut firebreaks against the Silzar burnings | the only line they can finish before the dry season leaves Limanarion on the burning side |
+| Limanarion | on a stream between Talanda and Polistari | short | burned more than once by raiders, so every house keeps its valuables, and even its carved door, ready to be sunk in the stream when smoke is seen | none |
+| Mega Kalitsi (painted name; was Mega Kaitsi) | road from the Gwyrdyr River meets the River of Smiles | lasting | Gyv come here to be Marked, which ends their power of persuasion; its shopkeepers are Marked, so people bargain aloud | ambush companies complain that young people are Marked to escape fighting |
+| Tristenon | meadow in the bend of the River of Smiles | short | geese guard the town, since nobody can talk a goose round; their quills supply a country that does its business in writing | none |
+| Sotiras | road junction between Ammudharion, Orion and Tristenon | short | every inn posts a list of all that the host wants from a guest besides money | none |
+| Ammudharion | long beach at the mouth of the River of Smiles; used to matter more | lasting | seaside villas of powerful families now house people from burned villages, but magically binding leases keep them for the owners two weeks each summer, when everybody moves into the dunes | none |
+| Krania | walled port and fortress in the north | problem | guards draw lots for their posts at the start of every watch | the commander wants to ask the Nemo of Eros for help; her quartermaster refuses to supply the mission, because nobody can tell what the Nemo would want |
+| Stennerira | farm town on the road from Krania to Kana Panapouli | short | a loaded wagon at every door; the whole town can be on the road to Krania before a loaf bakes | none |
+| Kana Panapouli | where the River Sorrow, coming out of Eros, squeezes through a gap in the rock | lasting | dead trees from the haunted forest jam the gap and must be hauled out; the town stacks them and will not burn or sell them | refugees short of firewood want to use them |
+| Kumidaina | largest town on the lower Gwyrdyr River, where supplies leave the boats for the western road | lasting | rival ambush companies file sealed plans; the registrar may only answer "choose another day", so that they do not ambush each other or learn each other's plans | companies resent it and guess from the answers |
+| Ambelokipoi | vineyards on a bend of the Gwyrdyr River | problem | two Gyv who each resist the other's persuasion have a Tested Bond, the only friendship they trust | a husband has admitted that his wife failed the test before they married. He wants to give back her vineyard; she does not want it; her sister says that is the persuasion talking and has sent for an arbiter from Mega Kalitsi |
