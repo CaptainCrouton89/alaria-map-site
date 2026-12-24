@@ -24,7 +24,7 @@ An order binds him if he understands it and knows it is meant for him. It can be
 
 Questions and statements have no hold on him. People who know this ask him things. "Would you move the bench?" leaves him free to say no, and he sometimes says it only because he can.
 
-If he is ordered to kill, his body will try, and he will die in the attempt. He also dies if he knows that someone is in mortal danger and does nothing about it. He has pulled two opponents out of trouble in the middle of a bout, and the crowd took it for showmanship.
+If he is ordered to kill, his body will try, and he dies the moment he has killed someone. He also dies if he knowingly lets someone die. He has pulled two opponents out of trouble in the middle of a bout, and the crowd took it for showmanship.
 
 ### In the arena
 

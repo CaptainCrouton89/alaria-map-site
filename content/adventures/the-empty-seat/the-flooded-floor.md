@@ -220,7 +220,7 @@ An open hand above the water is a yield, so nobody may strike him, and he is out
 
 - **Whoever pulls him out** moves his word one step toward friend. If he already is one, he holds on to their collar and will not let go until somebody unfastens his fingers. The seats have stopped laughing.
 - **If nobody goes,** Tarz'ik drops the galley, the ladder or the person she is holding, and wades. She gets there in time. His word stays as it was.
-- **If Livio sees it,** he goes in at once, whichever side he is on. A Craven who knows that somebody may die and does nothing dies himself.
+- **If Livio sees it,** he goes in at once, whichever side he is on. If Nello drowned while he knowingly did nothing, he would die too.
 - **If a player threw him in on purpose,** after he had told them that he could not swim, his word moves one step toward enemy. If they pull him out again themselves, it stays where it was.
 
 If the players have made sure that he is somewhere dry, he does not fall. Somebody else does, and only swallows some water. Nello watches it from the top of a tower with both arms around the pole.

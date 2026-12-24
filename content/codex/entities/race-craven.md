@@ -15,7 +15,7 @@ review:
 ---
 The Craven were built as servants. Human handmagicians set out to make an intelligent, obedient race and made instead a people clever enough to turn terrible cruelty back against the very bindings meant to hold them. These crow-headed humanoids with their clawed hands and feet possess brilliant minds trapped within bodies compelled to obey any direct command, unless they have somehow broken free of this curse.
 
-Created through dark magic that bound their souls to servitude, the Craven cannot directly or knowingly kill any living thing—attempting to do so results in their own instant death. However, centuries of slavery have taught them to work within these constraints with horrifying creativity. Those still enslaved dream of freedom while carrying out their masters' commands with perfect obedience. Those who have broken free, the "Unchained," often become masters of indirect violence and psychological torture.
+Created through dark magic that bound their souls to servitude, the Craven cannot directly or knowingly kill any living thing—if they do, they die instantly themselves. However, centuries of slavery have taught them to work within these constraints with horrifying creativity. Those still enslaved dream of freedom while carrying out their masters' commands with perfect obedience. Those who have broken free, the "Unchained," often become masters of indirect violence and psychological torture.
 
 Their corvid features—black feathers, sharp beaks, and glittering dark eyes—combined with their reputation make them feared across Alaria. Even freed Craven struggle to find acceptance, as their appearance immediately marks them as either dangerous slaves or vengeful Unchained.
 

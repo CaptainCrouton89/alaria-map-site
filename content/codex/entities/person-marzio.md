@@ -2,7 +2,7 @@
 id: "person-marzio"
 name: "Marzio"
 entityType: person
-blurb: "The star of Yibiye's Theater of Blood, a Shaper who can take any face and has never bowed to an audience with his own."
+blurb: "The star of Yibiye's Theater of Blood, a Shaper who can take any face he has seen and has never bowed to an audience with his own."
 weight: standard
 atmosphere: civilization
 tags: ["npc", "free-isles", "yibiye", "shaper", "gladiator"]

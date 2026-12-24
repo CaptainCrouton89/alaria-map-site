@@ -63,7 +63,7 @@ Word came up the road: a dig in the deep Jahazzi is hiring hands and guards for 
 
 GM-facing. The buried Engine is the lever every power in the adventure reaches for, and the dig is cutting the widest of three ways down to it. Three fronts compete for the circle; two world-forces set the pace. Portents are possibilities, not a railroad — tick them from the fiction. Clocks name the obstacle and the segment count only; how fast they tick is the table's concern, not the body's.
 
-### The Unbinding  [[faction-the-unbinding]]
+### The [[faction-the-unbinding|Unbinding]]
 Impulse — Free the chained thing the kingdom stole, and let the reckoning the desert is owed come up out of the sand.
 
 Grim portents:
@@ -91,7 +91,7 @@ Stakes — Does the throne pass to a man who can make it answer, and should it? 
 
 Clock: The Re-Keying (4 segments).
 
-### The Canyon Covenant  [[faction-the-canyon-covenant]] (through [[person-nyka-vyntheryx]])
+### The [[faction-the-canyon-covenant|Canyon Covenant]] (through [[person-nyka-vyntheryx]])
 Impulse — End the sacrilege. A shadow-native chained to labor among the living, held past its hour and denied its home, is the one true abomination; it has lain open under the sand long enough.
 
 Grim portents:
