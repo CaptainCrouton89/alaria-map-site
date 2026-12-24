@@ -2,25 +2,25 @@
 id: "4403"
 name: "The Firespine"
 entityType: wilderness
-blurb: "A jagged fissure tears through the Nekanzi Jungle from north to south, following the path of the Yolus fire leyline where it runs close to…"
+blurb: "A burning fissure that splits the Nekanzi Jungle from north to south along the Yolus fire leyline. Fire spirits climb out of it, and the Neka gnomes bargain with them."
 coordinates: [108, 334]
 zoomLevel: 4
 sources: ["all_sections_formatted/Greenwater_Isles.md#L423"]
 relations:
   - { rel: spatial, kind: within, target: "4446" }
 ---
-A jagged fissure tears through the Nekanzi Jungle from north to south, following the path of the Yolus fire leyline where it runs close to the surface. The Neka call it the Firespine because it resembles exactly that—the exposed vertebrae of something colossal and long-dead, glowing with residual heat.
+The Firespine is a jagged fissure that splits the Nekanzi Jungle from north to south. It follows the Yolus fire leyline, which runs close to the surface here. The Neka, the gnomes who hold the jungle, gave it the name because it looks like the exposed backbone of something colossal and long dead, still glowing with heat.
 
-The fissure varies in width from a few feet to gaps wide enough to swallow a house. Smoke seeps from the narrower sections. The wider gaps exhale gouts of flame at irregular intervals, and the rock along the edges glows dull red even in daylight. The temperature near the Firespine runs twenty degrees hotter than the surrounding jungle, and the air tastes of sulfur and hot stone.
+In some places the fissure is only a few feet wide, and in others it could swallow a house. Smoke seeps from the narrow sections. The wide gaps throw out gouts of flame at irregular intervals, and the rock along their edges glows dull red even in daylight. The air near the Firespine is twenty degrees hotter than in the surrounding jungle and tastes of sulfur and hot stone.
 
-Fire spirits emerge here. Not constantly, but frequently enough that the Neka have developed an entire tradition around managing them. Most are minor elementals—flickering humanoid shapes, serpents of living flame, floating motes of malicious heat. Occasionally something larger pulls itself from the fissure. The Neka don't discuss those incidents with outsiders.
+Fire spirits emerge from the fissure often enough that the Neka have built a whole tradition around managing them. Most are minor elementals: flickering humanoid shapes, serpents of living flame, or floating motes of malicious heat. Occasionally something larger pulls itself out. The Neka don't discuss those incidents with outsiders.
 
-The leyline's power makes fire magic significantly more potent within a mile of the Firespine. Neka fire-speakers can accomplish workings here that would exhaust them elsewhere. Foreign pyromancers who've visited (the few who were permitted) describe it as intoxicating—and dangerous. The power comes easily, but it doesn't want to stop.
+Fire magic is much stronger within a mile of the Firespine because of the leyline. Neka fire-speakers, who bargain with the spirits and draw on the leyline's power, can perform workings here that would exhaust them elsewhere. The Neka have let only a few foreign pyromancers visit. Those few describe the power as intoxicating and dangerous, because it comes easily and then resists being stopped.
 
-#### The Buried Serpent
+### The buried serpent
 
-Neka oral tradition holds that the Firespine is literally what it appears to be: the spine of a titanic fire-serpent struck down in the first age of the world. They call it Yolu-Kazyn, the Burning One Who Fell. Whether this is mythology, corrupted history of an actual entity, or simply a convenient explanation for the leyline's existence, the Neka treat it as foundational truth.
+Neka oral tradition says the Firespine really is a spine. It belongs to a titanic fire-serpent struck down in the first age of the world, whom they call Yolu-Kazyn, the Burning One Who Fell. The story could be a myth, a garbled memory of a real creature, or an explanation invented for the leyline. The Neka hold it as true, and much of what they believe about fire rests on it.
 
-According to the stories, Yolu-Kazyn was neither good nor evil—it simply was, as fire simply is. It burned across the world until something (the stories vary: a rival titan, a coalition of gods, its own hubris) brought it low. It fell into the sea and the land rose around it, but it never truly died. Its spine still glows. Its blood still burns. And its children—the fire spirits—still emerge from the wound, confused and hungry, looking for their parent.
+In the stories, Yolu-Kazyn was neither good nor evil, any more than fire is. It burned its way across the world until something brought it low. Some versions blame a rival titan, others a coalition of gods or the serpent's own hubris. It fell into the sea and the land rose around it, but it never fully died. Its spine still glows and its blood still burns. The fire spirits are its children, and they climb out of the wound confused and hungry, looking for their parent.
 
-The Neka see themselves as inheritors of this legacy. They didn't slay Yolu-Kazyn; they weren't even born yet. But they've made peace with its remains, learned to speak to its children, and earned the right to carry fire in their blood.
+The Neka consider themselves the heirs of Yolu-Kazyn. They had no part in striking it down, which happened before there were any Neka. They say they have made peace with its remains and learned to speak to its children, and that this earned them the right to carry fire in their blood.
