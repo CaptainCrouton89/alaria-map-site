@@ -38,7 +38,6 @@ The Emerald Coast occupies the eastern seaboard of Rimihuica, a verdant strip of
 #### Major Rivers
 
 - **Vortek River**: Flows east to the sea at Garum. The main route connecting the interior to the eastern coast.
-- **Cascades of Ygg**: Dramatic waterfall feature on the western edge of the coastal strip, marking the transition toward the interior.
 
 #### Coastal Waters
 
