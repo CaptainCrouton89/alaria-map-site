@@ -2,7 +2,7 @@
 id: "creature-driftthistle"
 name: "Driftthistle"
 entityType: creature
-blurb: "A wind-sown wandering bloom that owns a pasture for one season, then fires barbed seed-heads at anyone who comes to clear it."
+blurb: "A large thistle carried from pasture to pasture by strong winds. It holds the ground for one season and fires barbed seed-heads at anyone who comes close."
 tags: ["creature", "plant", "air", "migratory", "artillery"]
 weight: standard
 atmosphere: nature
@@ -15,27 +15,37 @@ review:
   aiWritten: false
   action: keep
 ---
-A driftthistle owns a pasture for one season and is gone the next, a bloom that rode in on a gale, took the ground it was dropped on, and will be carried off by the next strong wind to take somewhere else. It puts down no lasting roots. It belongs to no field. It is wherever the last big wind set it, which is the whole trouble with it, because the wind does not consult the people who graze the ground it chooses.
+A driftthistle is a large barbed plant that travels on the wind. A gale drops it on a pasture, where it holds the ground for a season and fires barbed seed-heads at anything that comes too close. Then another strong wind carries it off to a different field. Herders cannot predict where one will land, and while it stays they lose the grazing around it.
 
-### The season it owns
+### A season in the pasture
 
-A driftthistle is a great barbed sphere of a plant, taller than a man when it has fed, a tangle of grey-green runners and pale spined seed-heads that from a distance reads as a clump of dead brush a flood or a fire left behind. That likeness is the first of its defenses; a herder rides past a settled one a dozen times before the day it decides he has come close enough. It anchors itself loosely with grasping runners rather than true roots, drinks what the ground offers, and ripens a crown of seed-heads through the season, and while it ripens it holds its ground by killing whatever tries to take the ground back. Stock will not graze near one once it has shown what it does. The grass goes long and rank in a ring around it, ungrazed, which is the second tell — a fat green circle of refused pasture with a clump of dead-looking brush at the center.
+A fed driftthistle is a sphere taller than a man, a tangle of grey-green runners and pale, spined seed-heads. From a distance it looks like a clump of dead brush left behind by a flood or a fire. A herder may ride past a settled one a dozen times before the day he comes close enough for it to attack.
 
-It crosses every kind of country because the wind does. A gale that lifts a ripe driftthistle off a steppe will set it down on a dune, a salt-flat, a mountain meadow, a ploughed field, and the plant takes hold of whatever it lands on with equal indifference. This is why no one biome claims it and every open one suffers it. It chokes a season's grazing on the Steppe of Aziirn, and the same wind that clears it from the grass drops it on a farmer's fallow forty miles on, and neither of them ever sees the same plant twice. The field it leaves recovers on its own once the barbed sprouts die back, which is the one mercy in it.
+The plant has no true roots. It grips the ground loosely with its runners, drinks what moisture it finds there, and ripens a crown of seed-heads through the season. It attacks any animal or person that tries to use the ground around it, and stock that have seen this will not graze nearby. The grass they avoid grows long and rank, so a settled driftthistle can be recognized by a ring of thick green pasture with what looks like dead brush at the center.
 
-### How it throws
+Driftthistles turn up in every kind of open country because they can take hold wherever the wind drops them. A gale that lifts a ripe one off a steppe may set it down on a dune, a salt-flat, a mountain meadow, or a ploughed field. One plant can ruin a season's grazing on the Steppe of Aziirn, then blow onto a farmer's fallow forty miles away. The field it leaves is choked with barbed sprouts, but these die back without help and the pasture recovers.
 
-The danger of a driftthistle is range, which is why the people who fight one learn to fear it before they reach it. A ripe plant fires its seed-heads. It snaps a runner like a sling and casts a barbed seed a long bowshot, and the seed is built to stick: it drives in through cloth and hide, and it carries an irritant in the barb that swells the wound and sets it itching past bearing, so that a struck animal bolts and a struck man can think of nothing but the burning. A driftthistle that has decided a thing is too close will keep up that fire as fast as it can load, and it loads from a crown of hundreds. Get inside its range and the runners themselves come into it, a thicket of barbed whips that lash and cling and hold a man in place while the seed-heads work him over at arm's length.
+### How it fights
 
-The worst of it is the burst. A plant pressed hard will split a fully ripe head at point-blank, a cough of barbed seed and choking pollen in a hard cone, and the pollen is the thing that closes a pasture as surely as the barbs — it fouls the lungs, sets a whole party coughing and streaming and half-blind, and seeds the ground it settles on with the next year's growth. The one reliable answer to all of it is fire. The driftthistle is dry standing brush by late season and it burns like it, fast and total, and a burned plant fires nothing and seeds nothing. The clans that know it do not try to cut a driftthistle, which only scatters seed and earns a faceful of barbs; they wait for a still day and they burn it where it stands, and they burn it before the wind that would carry it off arrives.
+A ripe driftthistle attacks from a distance. It snaps a runner like a sling and throws a barbed seed-head as far as a long bowshot. The barbs drive through cloth and hide and stick there, and they carry an irritant that makes the wound swell, burn, and itch unbearably. A struck animal bolts, and a struck man can think about little except the pain. The plant keeps throwing as fast as it can load, from a crown of hundreds of seed-heads.
+
+Anyone who gets close has to deal with the runners as well. They lash and cling like barbed whips, and they can hold a man in place while the plant fires seed-heads into him at arm's length.
+
+When it is hard pressed, the plant splits a fully ripe head at point-blank range and sprays a cone of barbed seed and choking pollen. The pollen fouls the lungs and can leave a whole party coughing and half-blind, with their eyes streaming. The burst also seeds the ground where it settles with the next year's growth.
+
+### Clearing one
+
+The reliable way to destroy a driftthistle is to burn it. By late season it is as dry as dead brush, and it burns fast and completely. A burned plant fires no seed-heads and leaves no seed behind.
+
+Clans that know the plant do not try to cut it down, because cutting scatters the seed and puts the cutters within reach of the barbs. They wait for a still day and burn it where it stands. They have to do this before the next strong wind arrives and carries it away.
 
 ### Hooks
 
-*The refused pasture.* A grazing clan has lost the best of its summer range to what looks like a stand of dead brush the stock will not go near, and they have already lost two riders who went to clear it and learned what it does at range. They want it gone before the herd starves on the grass it cannot reach — and the only safe way to take it is fire on a still day, in a season of dry grass, on range they cannot afford to burn over.
+*The refused pasture.* A grazing clan has lost the best of its summer range to what looks like a stand of dead brush. The stock will not go near it, and the clan has already lost two riders who went to clear it and did not know its range. The clan wants it gone before the herd starves. The only safe method is to burn it on a still day, but the grass is dry this season and the clan cannot afford to lose the range to a wildfire.
 
-*Downwind.* A border-lord whose fallow fields lie downwind of a stretch of driftthistle country has worked out that every bad season for him follows a big westerly, and he means to do something about the source rather than the symptom. Hiring on means going up into the open country where the plants ripen, in the windy season, to burn out a thing that fires back and that the next gale will only reseed from somewhere over the horizon.
+*Downwind.* A border-lord's fallow fields lie downwind of open country where driftthistles ripen. He has worked out that each of his bad seasons follows a big westerly, and he is hiring people to go up there and burn the plants at the source. The work has to be done in the windy season, against plants that fire back. Even if it succeeds, the next gale can bring new seed from beyond the horizon.
 
-*The pollen in the pass.* A mountain trade-pass has been closed by a driftthistle that a freak gale carried up and dropped square in the throat of it, and a caravan that tried to push through came back coughing blood and short two mules. The pass cannot wait for the season to turn and kill the thing on its own, and burning it in a dry mountain pass is its own kind of disaster — so whoever takes the job has to get close to a ripe, cornered plant in a place where there is nowhere to stand back.
+*The pollen in the pass.* A freak gale has dropped a driftthistle in the narrowest part of a mountain trade-pass and closed it. A caravan that tried to push through came back coughing blood and short two mules. The traders cannot wait for the season to turn and kill the plant, and a fire in the dry pass could be a disaster of its own. Whoever takes the job will have to work close to a ripe, cornered plant with no room to stand back.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
