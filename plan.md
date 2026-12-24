@@ -1,0 +1,16 @@
+# Plan for nektuna
+- cherrywood-forest (45 words): the king's; bears come down from the Wurn Mountains for the ripe cherries, so pickers work in groups
+- kerekas-valley (45): summer cattle pasture; almost no trees, so herders carry the roof poles of their huts up each spring
+- teroudjer (100): course and towns; the river drops its sand at Kubuna and keeps the inlet there shallow
+- the-rash (45): strip of low nettles on the border of Nektuna and Al G'hesh; water-merchants wrap their animals' legs
+- nerakha-river (50): rises fast with the snowmelt; Khemposouk raises the banks of its carp ponds
+- shekal-river (120): course and towns; farmers flood the meadows below Akpe in late winter for early grass
+- zaru, fortress (55): watches the channel between the mainland and Pyris; its letters go to the other Zaru first
+- edju (40): the grain road keeps beside it, so carters water their oxen or horses there
+- great-istorus (110): course and towns of the whole river; boats tie up at Tanumar because the last stretch bends
+- tarkhon-passage (100): north shore has the ports, nobody lands on the Eros side
+- tonolepas (45): nobody hunts in it; many tame deer, few seedlings
+- spruiz (45): fallen oaks from Incarceri lie across it, so no boat gets up it
+- pebble-islands (45): round stones taken as ballast, some end in the breakwater of Kubuna
+- goropale (45): fire is forbidden, so travelers camp on the grass between forest and sea
+- phelenheim (40): bare hills; ships' crews gather gull eggs in spring
