@@ -38,6 +38,15 @@ On the water, Camaran is the coast's workshop. Its tools and clockwork reach eve
 
 The statutes draw no line between life-spending Deoric and the elemental schools that spend none, and the law keeps that line erased by force. To say in any official forum that some magic is harmless is itself the career-ending offense, whatever the clerks privately know. The generation now rising through the magistracy learned the Blight as history rather than memory, and some of them have begun to press the point that their elders will not say aloud. The clearest of these arguments is a petition filed by a junior magistrate named Renaro Tovellin, which has lain unanswered on Selmari's desk for eight months. The careful clerks have stopped reading that silence as indecision. The republic remembers what became of Padrin Olveri, who made the same case more softly years ago and now keeps a notary's bench in a river town, struck from the rolls. In Camaran the ban is not enforced only against magicians. It is enforced, hardest of all, against the people who can prove it is incoherent.
 
+#### The Ubrik frontier
+
+Camaran's border with [[864|Ubrik]] runs through the hills in the southwest and reaches Rathscar Bay about seven miles west of the capital. The republic has fortified it against the silvertongues and closed it to the dwarves who are running from them. Six hundred Uline refugees are kept outside the timber wall of Ennington, the first Camaran town on the track from Ubrik.
+
+South of the bay the republic has gone further. In 3374 SD it landed a company of 120 soldiers at [[manual-mph6m4h9-gkhng|Taluskylä]], an Ubrik port that faces [[478|Rathscar]] across the water, and announced that the town was under its protection. The company is still there. It enforces the magic ban on dwarves who never voted for it, among them people whose sense for stone was born in them, and Rathscar's newer maps draw the border south of the town. Ubrik has no government strong enough to object.
+
 #### Foothills and Farmland
 
 Most of Camaran is temperate farmland and rolling hills, fed by rivers flowing down from the Kharvorn. Small towns dot the countryside, supplying food and raw materials to the manufacturing centers. The climate is continental—cold winters, warm summers, reliable rain.
+
+<!-- author-notes -->
+"The Ubrik frontier" was added for the campaign Four Hundred at Low Ford. The painted border leaves the whole south shore of Rathscar Bay to Ubrik. The refugees at Ennington follow that town's page.
