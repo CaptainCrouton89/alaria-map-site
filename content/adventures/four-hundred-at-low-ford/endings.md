@@ -109,7 +109,7 @@ Use only the ones your players will ask about.
 - **Sweeper** is still hungry. If the names were read again at Newlight, a birch broom is found the next morning, leaning on the camp's gate or left on the last doorstep in Goza. It is a good one, and nearly new.
 - **[[person-zephryx-sandelyx|Zephryx Sandelyx]]** has finally found a case that matters, and there are four hundred people in it. She has learned most of their names. The Madero have received her resignation, with footnotes.
 - **[[person-zadrik-gradmar|Zadrik Gradmar]]** keeps honest books. If they were used against him, he corrected two figures in the evidence before he signed it.
-- **Hodrak** sat on Embrik's stool and opened his mouth, if the nail test reached Gruvhak. If it did not, he still turns his face away when he laughs.
+- **Hodrak**, if he is alive, sat on Embrik's stool and opened his mouth once the nail test reached Gruvhak. If it did not, he still turns his face away when he laughs.
 - **[[person-lucerin-santori|Lucerin Santori]]** has asked for her company to be brought home, in writing, for the ninth time. If the camp came to Taluskylä, her soldiers are not in such a hurry any more.
 - **[[person-mirwen-tollen|Mirwen Tollen]]** works with the shutters open, if the players met her. If not, she has three thousand people to feed and is still doing the sum.
 - **[[person-oxwen-amberyskos|Oxwen Amberyskos]]** has cleared out a drawer, or has bought a lock for it.
