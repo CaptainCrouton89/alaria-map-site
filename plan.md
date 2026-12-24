@@ -1,0 +1,24 @@
+- totonang (45 words): goat herds at Fansang's market foul it, so Yava fills ships' casks between markets
+- megasa (45): washes down the black sand of Yayabodo's beach, where the ground birds bury their eggs
+- nogapa (50): two months of cloud and rain drive the sea fish out of Kanghalo's stone traps, so Kanghalo buys Tanid's smoked pig
+- suna (45): nearly dry below Lila for a week or two while the terraces are filled; Balaoit's shipyard stores water
+- toto-island (55): grassland without trees or a river; big tortoises; no region
+- foost, Foosi (50): Gillykin ride down on rafts of cut reed, and the reed mends the houses of Manghanoy
+- loanung (50): ducks go to Sodunala by cart, because of the crocodiles on the lower river
+- matang (45): floods and leaves silt on the taro ground at Hangka
+- soo-river (90): no path above Kaab; runaways walk in the stream bed, in dry weather only
+- babas (50): people of Sodunala come over in boats to strip bark for rope
+- yoosa (45): biting flies, so boats travel early and late
+- uunod-kayoo (45): sago palms in the swamp feed Shakasa and Kataoo when the rice fails
+- pyag (50): storm floods spill into the swamp of Uunod Kayoo, so Tataoo's boats can still row up it
+- tetua (85): fouled by the dogs of Mofang; Chasalang gives the water to its captives
+- sodong-river (50): silt caught behind the old Gorathi quay is Shakasa's rice land
+- gepanda-river (50): charcoal comes down to Soso on bamboo rafts, and Difasa buys the bamboo
+- nogang (50): sunken trunks; raiders need rowers from Savaka who know where they lie
+- shinini (50): crews freeing stuck rattan do not step ashore for anybody who calls (monkin)
+- foyong (45): Gillykin bring prawns to Pelaka and are paid at once
+- wapang (90): water from Inikaya's root tanks kills the fish below, so Jakas buys cockles from Balakpapan
+- fodo-kayoo (60): blood monkeys follow the wild pigs, so pig tracks are a warning
+- ibak (50): deep enough for new canoes below Blem; rice for Embok goes up the track
+- suinong (80): soil from the cleared banks of the plantations filled the harbor of Balakpapan
+- sea-of-selagos (130): bounds; no port on the north shore; Gorathi ships stay out of the west because of the dragon; no region
