@@ -12,7 +12,7 @@ relations:
 review:
   aiWritten: true
 ---
-The Vaelthyr Hollows are caves inside a drowned mountain in the open ocean, nearly 300 miles west of the nearest of the [[2306|Pindolin Islands]]. The mountain's top is a bare rock too small for most charts. The way in is a shaft there, and everything a party needs has to be landed there by boat. [[magic-void|Void]] seeps into the caves from a breach in the main chamber. Near it, sounds stop short, torches burn dim and the stone crumbles.
+The Vaelthyr Hollows are caves inside a drowned mountain in the open ocean, about 300 miles west of the [[2306|Pindolin Islands]]. The mountain's top is a bare rock too small for most charts. The way in is a shaft there, and everything a party needs has to be landed there by boat. [[magic-void|Void]] seeps into the caves from a breach in the main chamber. Near it, sounds stop short, torches burn dim and the stone crumbles.
 
 Most people who come are surveyors, or cutters after the black crust of dead [[creature-seamcreep|Seamcreep]], which thieves buy because it silences a door. The living mats grow in the small side passages and imitate voices. In the lower caves the largest known [[creature-barrowgrind|Barrowgrinds]] sleep under the floor, and a hum in the stone means that one of them is awake.
 

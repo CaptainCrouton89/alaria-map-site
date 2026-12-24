@@ -12,4 +12,4 @@ relations:
 review:
   aiWritten: true
 ---
-A bay in [[1817|L'Coth D'Hari]]. It cuts eastward for about 110 miles, with [[1848|Eriyen]] inland of its northern shore and [[1821|the Apelands]] along its southern one. Fog lies on the water and there is seldom any wind, so a ship that sails in has to be rowed out again.
+A bay in [[1817|L'Coth D'hari]]. It cuts eastward for about 110 miles, with [[1848|Eriyen]] inland of its northern shore and [[1821|the Apelands]] along its southern one. Fog lies on the water and there is seldom any wind, so a ship that sails in has to be rowed out again.

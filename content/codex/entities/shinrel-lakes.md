@@ -10,4 +10,4 @@ relations:
 review:
   aiWritten: true
 ---
-One of the Shinrel Lakes, on the eastern edge of [[2345|The Glog]], is [[2273|Shimmer Lake]], where the dragon [[2305|Pelera]] has her lair. The others are ordinary forest lakes with plenty of fish. They all lie within about 15 miles of hers, and travelers on the Glog Road do not leave it to fish them.
+One of the Shinrel Lakes, on the eastern edge of [[2345|The Glog]], is [[2273|Shimmer Lake]], where the dragon [[2305|Pelera]] has her lair. The others are ordinary forest lakes with plenty of fish, but they are in her territory too, and travelers on the Glog Road do not leave it to fish them.

@@ -12,4 +12,4 @@ relations:
 review:
   aiWritten: true
 ---
-An inlet in [[1817|L'Coth D'Hari]]. It runs south for about 150 miles between the two main lobes of the peninsula and narrows to a creek at its head. The [[race-elf-gamori|Gamori]] of both shores gather shells on its beaches, and the best ones are set into the skin of people who have earned a mark.
+An inlet in [[1817|L'Coth D'hari]]. It runs south for about 150 miles between the two main lobes of the peninsula and narrows to a creek at its head. The [[race-elf-gamori|Gamori]] of both shores gather shells on its beaches, and the best ones are set into the skin of people who have earned a mark.
