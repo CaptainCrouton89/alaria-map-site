@@ -1,0 +1,11 @@
+# Plan for old-tolaria
+- torleen-forest (45 words): coast forest between the Iylovian border and Urchin Bay; boats from Andigonos carry their own firewood past it because crews will not land
+- elderwood (45): elder thicket on both banks of the Grand Twindle; starlings eat the berries, and turn to Mandhanissa's plums when the berries fail
+- tronklack (45): small wood east of the Elephant Groves; ordinary elephants cross over to strip bark and leave broken trees and wide paths
+- aarus (80): river from Elderran past the Plains of Taussig to Cirsin; the Cirsin wardens' chain and net closes it to boats from Alacayir
+- valley-of-echos (45), painted Valleys of Echos: a shout comes back from several walls, so parties signal by sight; the Long Rapids rise here
+- deadwood (45): on the Twindle; the trees are alive but stand bare through the dry season, and Chule cattle eat the fallen leaves
+- plains-of-chule (110): Chule cattle herders; the herds go east to the Twindle or west to the springs of the Spotted Forest in the dry season
+- mighty-mountains (80): watershed: west side drains by the Twindle to Urchin Bay, north and east sides by the Aarus and the Alacayir river to Cirsin Sound
+- emyrron-the-vile (40): the dragon's ridge, south of Ekadriel; can be seen from the top of Mount Tolaria
+- long-rapids (45): shallow and fast, can be waded in dry weather; joins the Twindle
