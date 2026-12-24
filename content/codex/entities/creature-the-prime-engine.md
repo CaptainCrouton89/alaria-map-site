@@ -26,7 +26,7 @@ The Unbinding, a cult among the dig's laborers, believes the demon is a chained 
 
 Around the kneeling shell the Ederhi laid a circle of titan-bone and wrote a statement into it in absolute Deoric, the titans' command-tongue and the language reality was built from. A creature can refuse a demand made in that tongue, but it cannot refuse a true account of its own nature, so the statement holds the demon where a wall or a fetter would fail. The craft is called demon-binding. The School of Summoning still teaches it over circles of titan-blood, though no living binder can match the scale or permanence of this one.
 
-The statement has two clauses. The first clause, the anchor, describes the demon as a being of shadow native to Malstaris and held here past the time it should have returned. This clause keeps it in the living world. The second is the yoke, which names what the demon must do: haul the stone and turn the screws, for the Ederhi. What happens when someone alters the circle depends on which clause they touch.
+The statement has two clauses, and each is a finished command that carries its own charge. The first clause, the anchor, describes the demon as a being of shadow native to Malstaris and held here past the time it should have returned. This clause keeps it in the living world. The second is the yoke, which names what the demon must do: haul the stone and turn the screws, for the Ederhi. What happens when someone alters the circle depends on which clause they touch.
 
 The Ederhi finished the circle in absolute Deoric before the Blight made the first step of summoning lethal. That step, called communion, uses the Psywinds to reach the demon. The finished circle needs no further contact. Titan-bone holds a Deoric charge without decaying, so no one spends any more life to maintain the binding. The circle has held untended since the Glassing closed the hall, for as long as the desert has lain over it.
 
@@ -62,7 +62,7 @@ Salomor's ring is a finger-sized key cut from the binding that holds the colossu
 
 The titan-bone is still charged, and it kills anyone who cuts it wrongly. A laborer at the dig has already died this way. When he broke the stroke, its Deoric force discharged into his body, and he was carried up half-turned to dark glass, as the shapers in the Towers were when their workings turned on them. The demon did not touch him and is still bound. The glass does not spread from the body to anyone else. It takes only the person who makes the cut, at the place where the cut is made, so the next person to try faces the same danger.
 
-Reading the circle damages it too. A finished Deoric text turns to ash once anyone but its author has read it, and the authors of this one are long dead. The strokes burn away in the order they are read. The yoke faces the way into the ring, so a reader comes to it first, and losing it frees the demon.
+Reading the circle can destroy it too. A finished Deoric text turns to ash once anyone but its author has read it through, and the authors of this one are long dead. Each clause burns separately. The yoke faces the way into the ring, so a reader comes to it first. Even with one stroke broken it still carries its charge, and anyone who reads it through burns it and frees the demon before starting on the anchor. Recognizing a stroke, or studying a copy that holds no charge, burns nothing.
 
 <!-- mechanics -->
 The stat block is reserved and left unset; the adventure's stat pass fills it. Run the Prime Engine from the lore above on two registers at once. As a monster: an animate colossus of dark Ederhi glass that strikes to kill, slow and immensely strong, telegraphing its weight — the king's lesser glass servant scaled up to the size of the work it was built for. As a puzzle: the one circle and its three cuts — free (break the yoke), re-key (rewrite the yoke), send it home (sever the anchor) — with every botched, hurried, or violent cut defaulting to free. No numbers are set here by design.
@@ -95,4 +95,4 @@ The Engine in Chains, The Drowned Hall, places the broken stroke in the yoke. Th
 
 CHANGED FACTS:
 - The pick broke the inscription, which is titan-bone paste set into the ring. Intact titan-bone cannot be scratched by steel (magic-titan-blood-bones.md).
-- Reading the finished circle burns it, starting with the yoke (magic-deoric.md). The three cuts are made by recognizing strokes learned elsewhere.
+- The yoke and the anchor are separately finished, charged commands. Reading one through burns that one only, and a reader comes to the yoke first (magic-deoric.md). The three cuts are made by recognizing strokes learned elsewhere.

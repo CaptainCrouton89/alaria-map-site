@@ -30,11 +30,11 @@ The binder begins with communion, the slow mental contact through the Psywinds t
 ### The circle and the sentence
 The binder writes a statement in absolute Deoric inside a closed circle of titan-bone or titan-blood. It says what the demon is and what it must do. A creature can refuse a demand, but it cannot refuse a true account of its own nature written in the language reality was built from, so the statement holds a demon that would break through a wall.
 
-The statement has two clauses. The first is the anchor, which names what the demon is: a being of shadow native to Malstaris, held in the living world beyond the time it should have returned. The anchor keeps the demon on Material ground. If it is removed, the demon returns to Malstaris.
+The statement has two clauses. The binder finishes and charges each one as a command of its own. The first is the anchor, which names what the demon is: a being of shadow native to Malstaris, held in the living world beyond the time it should have returned. The anchor keeps the demon on Material ground. If it is removed, the demon returns to Malstaris.
 
 The second clause is the yoke, which names the demon's work and its master. It might order the demon to haul, turn, or carry. The yoke is the reason the binder called the demon up in the first place.
 
-Damage to a circle is worse than a failed spell. A spell that fails does nothing. A wrong stroke in the circle makes the statement untrue, and it lets go of whatever it was holding. Binders are taught that one bad stroke is more dangerous than a working that never takes effect.
+Damage to a circle is worse than a failed spell. A spell that fails does nothing. A wrong stroke in a clause can make that clause untrue, and it lets go of whatever it was holding. Binders are taught that one bad stroke is more dangerous than a working that never takes effect.
 
 ### The three cuts
 There are three ways to cut a finished binding. The result depends on which clause is changed.
@@ -46,7 +46,7 @@ Once the yoke is broken, the demon no longer has to work. The anchor still holds
 A binder can leave the anchor alone and replace the yoke with one that names a new master. The work needs generative Deoric, which means composing new statements instead of reciting fixed ones. It also needs titan-blood paste and the original statement to copy from. Even a binder who has all three will barely manage it. Done cleanly, it gives the new master a weapon. If a stroke is smudged, the yoke goes false and the demon is free.
 
 #### Send it home by severing the anchor
-Without the anchor, nothing holds the demon on Material ground, and it sinks back to Malstaris. The yoke is still written in the circle, but it only ever compelled labor and cannot keep the demon here. This is the hardest and most exact of the three cuts. The anchor is harder to find than the yoke, and a mistake while cutting it is more likely to kill. Whoever makes the cut must know which strokes belong to which clause before they reach the circle, because a finished Deoric text turns to ash once anyone but its author has read it. They learn the strokes from an uncharged copy or from someone who knows them, and then recognize them on the floor.
+Without the anchor, nothing holds the demon on Material ground, and it sinks back to Malstaris. The yoke is still written in the circle, but it only ever compelled labor and cannot keep the demon here. This is the hardest and most exact of the three cuts. The anchor is harder to find than the yoke, and a mistake while cutting it is more likely to kill. Whoever makes the cut must know which strokes belong to which clause before they reach the circle, because a finished Deoric text turns to ash once anyone but its author has read it through. Each clause burns separately, and burning the yoke frees the demon. They learn the strokes from an uncharged copy or from someone who knows them, and then recognize them on the floor.
 
 ### Why demons are rare
 Very few people can bind a demon. Mortals hold only a fragmentary reconstruction of Deoric, and in any age only a few binders can compose a true two-clause statement. The circle has to be big enough to ring the demon, and titan-bone and titan-blood are the scarcest materials in the mortal economy. The binder also spends life on the working, and holding it frays the threads that keep their own soul, spirit, and shadow together.
@@ -101,4 +101,4 @@ PROSE PASS, FACTS CHANGED:
 
 CHANGED FACTS:
 - Permanent bindings ended because their makers died without teaching the craft. The mechanics used to say the Blight closed the window.
-- The anchor strokes have to be learned before anyone reaches the circle, because reading a finished circle burns it (magic-deoric.md).
+- The anchor strokes have to be learned before anyone reaches the circle, because reading a finished clause through burns it (magic-deoric.md). The yoke and the anchor are separate finished commands, so reading one leaves the other in place.

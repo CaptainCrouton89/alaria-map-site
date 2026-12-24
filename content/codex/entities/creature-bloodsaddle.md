@@ -31,9 +31,9 @@ When the host drops, the Bloodsaddle comes off the carcass ravenous and looks fo
 
 ### Cutting it out
 
-The parasite can be cut free while the host still lives. Pry or burn it off the spine early enough, and over the following weeks the beast regains its strength. By then it is wild and furious again. A war-beast saved this way is worth a fortune. If the drain has gone too far, the host will not recover even with the parasite gone, and the rescuers have to put it down and kill a well-fed parasite as well.
+The parasite can be cut free while the host still lives. The drug wears off about an hour after the parasite is off the spine, and the beast is wild and furious again. If it was freed early enough, it regains its strength over the following weeks. A war-beast saved this way is worth a fortune. If the drain has gone too far, the host will not recover even with the parasite gone, and the rescuers have to put it down and kill a well-fed parasite as well.
 
-The Bloodsaddle defends its place with a ring of goring barb-limbs and lashes at anyone who comes near the anchor-mouths. The host is too heavily drugged to react, and stands placidly while the parasite is carved off its back.
+The Bloodsaddle defends its place with a ring of goring barb-limbs and lashes at anyone who comes near the anchor-mouths. The host is too heavily drugged to react unless someone attacks it, and stands placidly while the parasite is carved off its back.
 
 At least one clan of the deep flats has stopped killing the parasite. They bleed the Bloodsaddle, feed it and limit by hand how much blood it takes from its host. They can keep a war-beast alive and docile for years this way. The clan never discusses whether its riders exploit the animal as much as the parasite does.
 
@@ -66,8 +66,9 @@ EDGE (one, one direction): culture/originatedIn -> manual-mpkmfw20-zmzyd (the Wa
 
 NAME. "Bloodsaddle" — blood (the drain) + saddle (it humps onto the host's back like a saddle, and the host is ridden, even literally by raiders). Head "-saddle": grep-clean, 0 prior corpus use; not retired or at-2. Ledger-appended.
 
-STATBLOCK: bloodsaddle-dnd5e-standard, CR12, role lurker. Medium monstrosity. Buried Ambush (surprise/advantage round one), Saddle Anchor (attaches to a Medium or larger host on Anchor-Maw hit; half cover while attached; DC 17 Str to pry, provoking Goring Lash), Sedating Draught (DC 17 Con or the host goes lethargic and stops resisting — the docility engine; a poison effect), Season-Long Drain (the HPmax reduction doesn't recover while attached; the rescue-clock made mechanical), Multiattack (Anchor-Maw + Goring Lash), Blood Drain (necrotic + HPmax reduction + self-heal, unfelt by the drugged host). All mods/saves/skills/HP/passive/DC computed by hand; statlint-clean target. (Con-save DC 17 = 8 + PB4 + Con +5; attack +9 = Str +5 + PB4.)
+STATBLOCK: bloodsaddle-dnd5e-standard, CR12, role lurker. Medium monstrosity. Buried Ambush (surprise/advantage round one), Saddle Anchor (attaches to a Medium or larger host on Anchor-Maw hit; half cover while attached; DC 17 Str to pry, provoking Goring Lash), Sedating Draught (the host is docile without a save, and makes a DC 17 Con save each turn only while it is itself fighting; the drug lasts 1 hour after detachment; a poison effect), Season-Long Drain (the HPmax reduction doesn't recover while attached; the rescue-clock made mechanical), Multiattack (Anchor-Maw + Goring Lash), Blood Drain (necrotic + HPmax reduction + self-heal, unfelt by the drugged host). All mods/saves/skills/HP/passive/DC computed by hand; statlint-clean target. (Con-save DC 17 = 8 + PB4 + Con +5; attack +9 = Str +5 + PB4.)
 
 CHANGED FACTS.
 - Home is Al G'hesh, with the Barrowtusk it rides. The page used to put it in the Wastes under the world (region-the-wastes).
 - The statblock is now Medium and can ride Medium hosts. A freed host recovers over as many weeks as it was ridden, and does not recover if it has lost more than three quarters of its hit point maximum.
+- A drugged host stays docile while it travels, grazes or is treated. It rolls to resist only while it is fighting. The drug wears off 1 hour after the parasite comes off.

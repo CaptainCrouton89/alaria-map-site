@@ -17,7 +17,7 @@ review:
   aiWritten: false
   archetype: ai-ok
   action: keep
-  notes: "Geography matches map: south of Glorin, SW of Zintacas (652 at 205,178; Zintacas NE). Coastal desert kingdom on Middle Sea. Subhead leads (Dygalva, Buffalo Islands, Porizzon) all map-confirmed. Coherent, specific, on-theme. Note: 'Seneka' subhead name has no matching pin (Yalami at 206,174 is the likely intended northern river settlement)."
+  notes: "Geography matches map: south of Glorin, SW of Zintacas (652 at 205,178; Zintacas NE). Coastal desert kingdom on Middle Sea. Subhead leads (Dygalva, Buffalo Islands, Porizzon) all map-confirmed. Coherent, specific, on-theme. Note: 'Seneka' has its own pin (199.2,172.77). Yalami is not on the river."
 ---
 A desert kingdom on the southern Middle Sea coast, ruled by King Salomor and his legendary summoning ring. Famous for producing the finest glass in Alaria. A rigid caste system keeps the nobility wealthy and the laborers trapped.
 
