@@ -194,7 +194,7 @@ Don Jacopo thanks the players on the rock. "I should have done this in the first
 An heir who has been named still needs one other patrón to accept them. Don Emilio will challenge in any case. The players can ask late on the 12th, when the ships are back, or on the morning of the 13th.
 
 - **Don Aurelio** accepts if the council was full and he is told of Tommasa's part. He keeps it to himself.
-- **[[faction-gattorini|Donna Serephina]]** accepts an heir who promises in writing to go on paying a fifth of the 60,000 marks every year. Caterina signs at once, and Corrado after he has read it three times. If the players turned the animal away in evening 5, she owes them one favor, and they can use it for this. She then sends no company to the last bout. Don Emilio can still challenge, and the 60,000 marks are still owed. If they threaten her with the dragon's demand, she agrees and becomes an enemy.
+- **[[faction-gattorini|Donna Serephina]]** accepts an heir who promises in writing to go on paying a fifth of the 60,000 marks every year. Caterina signs at once, and Corrado after he has read it three times. If the players turned the animal away in evening 5, she owes them one favor, and they can use it for this, unless they told Don Aurelio about the dragon. She then sends no company to the last bout. Don Emilio can still challenge, and the 60,000 marks are still owed. If they threaten her with the dragon's demand, she agrees and becomes an enemy.
 - **Don Emilio** does not accept anyone.
 
 If the party spent an optional evening in Hik, they may hold Donna Seraveth's sealed letter. It proposes that the four families inspect ships together, with a Velathi at each inspection and a tenth of the tariff for Hik. Any patrón who reads it keeps it for the 13th.
