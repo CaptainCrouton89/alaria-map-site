@@ -115,7 +115,7 @@ Tell them the truth, or let them work it out. Then they decide what they will do
 
 **Do we wait for Pasik?** Staying past the night of day 82 means being found here. Some of them want to go tonight. Tarrum says that a man who hid them should not come home to an empty barn and soldiers. Berrum knows how guards think, and if somebody asks him he says, "They'll keep him awake. It takes three days. I've seen it take two."
 
-**Which way do we go?** Someone should notice the trap. Berrum can see it, and so can [[person-vorra-haldekan|Vorra]] or anyone who has read Helmo's ledger: *if they've matched the dates, then the night we paid for is the one night they'll be there.*
+**Which way do we go?** Someone should notice the trap. Berrum can see it, and so can [[person-vorra-haldekan|Vorra]], if she has come with the party, or anyone who has read Helmo's ledger: *if they've matched the dates, then the night we paid for is the one night they'll be there.*
 
 | Way | What it means |
 |---|---|
@@ -262,7 +262,7 @@ If he flees, he goes with the thirty-one, at the back. Someone gives him the end
 
 The nine are in the lower cells, and Renzo has the key or knows who does. With him or without him, a party that goes down can take them out through the drains and the hall. If Fennum Hallekan, the well-digger, is still among them, he has his hands open again. "Is it the ships?" he asks. If any of them are people the players have spoken for, those players answer.
 
-If they go, there are forty people to take over the mountains, and Volso has none. Three boats hold thirty-six, so four will have to wait in Wasoo until day 98.
+If they go, there are forty people to take over the mountains, and Volso has none. Three boats hold thirty-six, so four will have to wait in Wasoo until day 97.
 
 ## The hall of names
 

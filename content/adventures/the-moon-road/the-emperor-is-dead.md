@@ -39,7 +39,9 @@ It is the morning of day 92 in [[manual-mphdwfwf-2xx6w|Wasoo]], and it is rainin
 They have got to the ninth verse of the song about the crab. A sailor you don't know is sitting at the near end with a bowl in his lap. He came in on the net-buyer's boat, and he is being fed like anybody else. "They'll have to change the coins now," he says to his neighbor. "With the emperor dead." He goes on eating. At the far end they haven't heard, and the song goes on for a line and a half. Then it stops, and every needle in the shed has stopped too, and you can hear the rain.
 ```
 
-Go round the table. Ask each player what the hired character does with his or her hands, and what the escapee does. Then somebody laughs, somebody starts to cry, and everyone talks at once.
+Go round the table. Ask each player what the hired character does with his or her hands, and what the escapee does. Then somebody laughs, somebody starts to cry, and everyone talks at once. The ore-buyer Sigvar stands up and walks out into the rain without his hat.
+
+A player whose first escapee is across the sea speaks for the same person as on [evening 8](/adventures/the-moon-road/one-link).
 
 ## GM secrets
 
@@ -55,7 +57,7 @@ The correction arrives on day 107. Nobody in Wasoo can know the truth before the
 
 ### The five clues
 
-Any three are enough to make a careful person doubt the news. Each can be found without a roll by someone who goes there and asks.
+Any three are enough to make a careful person doubt the news. Xaluna will say that the palace is hiding his death. It might. That changes nothing, because the plan depends on the officers being called away, and they haven't been. Each can be found without a roll by someone who goes there and asks.
 
 | Clue | Where |
 |---|---|
@@ -65,12 +67,12 @@ Any three are enough to make a careful person doubt the news. Each can be found 
 | Nobody at [[3306|Slavewatch]] has been called away | Nelitza, at the canoe landing at noon on day 94 |
 | [[person-helmo|Helmo]] is doing business for next year | A letter that Nelitza brings for [[person-kishuntar|Kishuntar]] |
 
-If Wasoo is damaged there is a sixth. Two soldiers come on day 93 to look in at the shed. They have been paid as usual, they have heard nothing, and they would like some soup.
+If Wasoo is damaged there is a sixth. Two soldiers come on day 93 to look in at the shed. They have been paid as usual, they have heard nothing, and they would like some soup. Xaluna wants them locked up too. Matanu puts needles in their hands, and after that nobody may ask them anything or do anything to them.
 
 ### Who is here
 
 - **Belchior, 31, a sailor.** He wants a second bowl, and he doesn't want to be asked anything.
-- **Xaluna, 23.** She leads the impatient half of Ixchanil's people, and forty of them will follow her tonight. She is clever, and her sister went in the levy four years ago.
+- **Xaluna, 23.** She leads the impatient half of Ixchanil's people. Forty of them will follow her. A few live in Wasoo, and the rest come in by canoe as the news spreads. She is clever, and her sister went in the levy four years ago.
 - **Ixchanil.** She pulls teeth for a living, which gets her into every house on the coast. She has said "not yet" for so long that she can't tell any more whether she is wise or only used to it. She arrives on day 93.
 - **Sigvar.** For the first time that anyone has seen, he is happy.
 - **Hallum Tovekan, 27.** He has slept on the crates since day 70, with a wooden peg from the village in his pocket.
@@ -133,11 +135,11 @@ The big dwarf has got the lid off the first crate. He is on his knees in the str
 
 Sigvar will tell them everything. He is tired of not telling people. The iron goes over the mountains with whoever will carry it. Torven breaks open the pen at Paktala, and then the one at [[manual-mphdxasg-s6po8|Penlang]]. Trømgar will hear of it in a month and will send ships, or so he has always been told. He wants Hallum to lead, because people look at Hallum when he comes into a room.
 
-**The black cloth.** If anyone asks who was supposed to tell him, he stops humming. He has a man in Azantir, a draper. On the day Veramus dies, the draper is to send him an order for forty bolts of black cloth. It would come by the fastest ship there is. It hasn't come. "It'll be the weather," says Sigvar. He looks at the rows on his coat. He was so happy, and he knew this the whole time, and he would have gone on not saying it if they hadn't asked.
+**The black cloth.** He keeps his orders on a row of nails beside the door, with a label under each. The first nail is empty, and its label says *black cloth*. If anyone asks about it, or asks who was supposed to tell him the news, he stops humming. He has a man in Azantir, a draper. On the day Veramus dies, the draper is to send him an order for forty bolts of black cloth. It would come by the fastest ship there is. It hasn't come. "It'll be the weather," says Sigvar. He looks at the rows on his coat. He was so happy, and he knew this the whole time, and he would have gone on not saying it if they hadn't asked.
 
 He will repeat it to the shed only if somebody he respects asks him to. Hallum can. So can anyone who tells him that these people are owed the truth by the person who is handing out the iron.
 
-**If the village sent a list** on [evening 6](/adventures/the-moon-road/tovekum), it is nailed up beside the door. He wants to call everybody on it. Someone should count the days. A boat, the walk through the jungle and the walk back take three weeks. The list was never going to be any use to him in the week when he needed it. Xaluna has already made a copy.
+**If the village sent a list** on [evening 6](/adventures/the-moon-road/tovekum), it is nailed up beside the door. He wants to call everybody on it. Someone should count the days. A boat, the walk through the jungle and the walk back take three weeks. The list was never going to be any use to him in the week when he needed it. Xaluna has already made a copy. If nobody stops him, he gives the call to Achtomo anyway, and it reaches the village at about day 104. On evening 12 Orlum, whose name is at the top, has had a bundle packed for three weeks.
 
 **If the village sent volunteers,** they are here with Hallum. Each of them gave a name, and each can still say no.
 
@@ -154,7 +156,7 @@ He will go with whoever is going. Telling him to wait makes him go sooner. He ca
 
 On the evening of day 92 Atzelo and five friends take the reeve by the arms and lock him in the salt house. They are very polite about it, because they have never done anything like this before. If the emperor is dead, nobody has to be afraid of his reeve. Xaluna wants to hang him on the quay, so that the rising starts with something everybody has seen.
 
-Mireth stands in the path with her mouth open to say something. Kishuntar looks at her, and complains about the state of the floor, and she shuts it again. She comes to the party afterward. He won't let her tell them, she says. She asks them to talk to him. Sigvar knows as well. He has given the reeve his word that he won't tell, and he can't look at her.
+Mireth stands in the path with her mouth open to say something. Kishuntar looks at her, and complains about the state of the floor, and she shuts it again. She comes to the party afterward. He won't let her tell them, she says. She asks them to talk to him. Sigvar knows as well, and he has given the reeve his word not to tell.
 
 ### Inside
 
@@ -171,14 +173,14 @@ Do not cut this scene. It is the scene of ordinary life, and it interrupts the l
 The window faces the shed. People are lighting the lamps over there, and the children have pushed two benches together. They have waited years to do this in front of everybody and not on a roof. No one has remembered that he can see it. Nobody at the nets ever looks at that window.
 
 ```read-aloud
-A boy of about nine comes out along the bench with one shoe on. He has a cushion up his shirt. "Is it FISH?" he says, and sixty people fall about. A little girl walks behind him hugging a chopping board. He trips over nothing. He complains to the nothing. Then he sits down at the net and starts to count, licking his finger every time. "Twenty-eight. Twenty-nine. Thirty." He looks round to see if anyone is watching him. He pats the same net again, very gently. "Thirty," he says.
+A boy of about nine comes out along the bench with one shoe on. He has a cushion up his shirt. "Is it FISH?" he says, and sixty people fall about. A little girl walks behind him hugging a chopping board. He trips over nothing. He complains to the nothing. Then he sits down at the net and starts to count, licking his finger every time. "Twenty-eight. Twenty-nine. Thirty." He looks round to see if anyone is watching him. He pats the same net again, very gently. "Thirty-one," he says.
 ```
 
 The shed howls. Behind the party there is no sound at all.
 
 They have always known. The children saw that he counts wrong in Wasoo's favor, and worked it into the act, because it was funny. Give the players time. If they turn round, he is standing close to the window with his hand flat on the wall. "I never licked my finger," says Kishuntar.
 
-Now ask the players who speak for escapees. They are in the shed, watching. Who is laughing? Who sees what the joke means? Ochela was laughing more than anyone. Then she stops. She has three years of that count in her ledger, and she corrected him every time. She doesn't say a word to anybody. In the morning, if she is asked, she says that she has found some errors, and that they are all hers.
+Now ask the players who speak for escapees. They are in the shed, watching. Who is laughing? Who sees what the joke means? Ochela was laughing more than anyone. Then she stops. She has a year of those counts in her ledger, and she corrected him every time. She doesn't say a word to anybody. In the morning, if she is asked, she says that she has found some errors, and that they are all hers.
 
 ### Supper
 
@@ -224,7 +226,7 @@ Then a canoe comes down the river, and it is full of cheese.
 
 Nelitza has come on her own. She was at the fortress on day 91, as she is every tenth day. She has a letter, a loaf and a great deal to say. If somebody was hard on her on [evening 2](/adventures/the-moon-road/the-north-side), she gives everything to another person and doesn't look at that one.
 
-**What she saw.** All the boots were there. She knows them. The Tribune was in his room, complaining about an egg. Nobody had gone anywhere, and nobody was packing. Letters had come from Azantir the night before, five days old, so they were written after the emperor fell. The soldiers were furious, because the letters were about boots. There aren't going to be any until the spring. If Captain Queiros is in command, he hasn't been sent for either, and he had the whole garrison drink the emperor's health that evening, in water.
+**What she saw.** All the boots were there. She knows them. Nobody had gone anywhere, and nobody was packing. If Volso is in command, he was in his kitchen, complaining about an egg. Letters had come from Azantir the night before, five days old, so they were written after the emperor fell. The soldiers were furious, because the letters were about boots. There aren't going to be any until the spring. If Captain Queiros is in command, he does everything by the regulations, and that evening he had the whole garrison drink the emperor's health, in water.
 
 **The letter** is for the reeve, from Helmo. It is four lines long. He offers the reeve clear nights for the next four quarters at the present price, with five in the hundred off for payment in advance. If Queiros is in command, it says instead that the book is closed by the captain's order, in the emperor's name. *I note for your information,* Helmo adds, *that this is not a closing of the kind I once described to you. On that occasion there was no one to sign.*
 
@@ -255,7 +257,7 @@ She speaks first, and she is good. Give her the best of it.
 > Say that he's only ill. All right! Then every marshal he's got is standing round that bed, looking at the others. When would you like to do it? When he's better? You've been telling me for six years that there'll be a day. I had a sister when you started.
 > — Xaluna, to Ixchanil
 
-Nobody is a fool here. She may be right that no better day will come. She is wrong about one thing, which is that the garrisons are leaderless, and only the clues can show it.
+If somebody mentions the red flag or the letters, she says that of course they are hiding it. She may be right that no better day will come. She is wrong about one thing. She thinks that the garrisons have no orders, and only the clues can show that they do.
 
 ### How it is decided
 
@@ -265,21 +267,20 @@ Nobody is a fool here. She may be right that no better day will come. She is wro
 - **Each freed person who gets up to go** brings five others to their feet. These are the people it is supposed to be for.
 - **Twenty or more left standing** means that they go tonight. With fewer, they don't.
 
-Mireth says that a rising that fails will close every way out. If anyone from Tovekum is here, somebody asks who gave her the right to say so. She thinks about that. "Nobody," she says. "It's still true." She sits down. It changes no numbers.
+Mireth says that a rising that fails will close every way out. If anyone from Tovekum is here, somebody asks who gave her the right to say so. She thinks about that. "Nobody," she says. "It's still true." She sits down. It doesn't change the numbers.
 
-Ixchanil speaks last. If three clues have been shown, she says "not yet", and it costs her something to say it. If not, she says that she doesn't know, and that she won't stop anybody.
+Ixchanil speaks last. If three clues have been shown, she says "not yet", and it costs her something to say it. If not, she says that she doesn't know, and that she won't stop anybody. This doesn't change the numbers either. People have made up their minds by then.
 
 ### Ask them by name
 
 The party can speak, and it can't decide. Turn to the players and ask for each escapee who is in Wasoo, one after another: **are you getting up?** Then let somebody in the shed ask why. When you speak for them yourself:
 
-- **Hallum** is already standing. If somebody has asked him to help bring out the sixty, he looks at Tarrum, or at whoever asked, and sits down. It is the hardest thing that he has ever done, and he does it quite loudly.
+- **Hallum** is already standing. If somebody has asked him to help bring out the sixty, he looks at Tarrum, or at whoever asked, and sits down. It is the hardest thing that he has ever done, and he does it quite loudly. Five people sit down with him.
 - **[[person-ruvek-sollekan|Ruvek]]** stays on the bench if Tavia is beside him. If she is still at Penlang, he gets up before the question is finished.
 - **[[person-vorra-haldekan|Vorra]]** says how many people are in each of the pens. She says how many soldiers are at Slavewatch. She doesn't add anything. She stays sitting.
 - **[[person-norrun-tessekan|Norrun]]** gets up when Xaluna speaks and sits when Ixchanil does. Don't count him.
-- **Marrun** will not do a thing that can't be undone.
 - **Berrum** is asked what the guards will do. "If they've got their officers? Six days, and they'll be back with the whole garrison." He won't say what anyone ought to do about it.
-- **Fennum Hallekan,** if he was freed, gets up. He has been in that cell, and he knows who is in the next one.
+- **Fennum Hallekan,** if he was freed, gets up. He says that he has been in that cell, and that it won't stay empty.
 - **Tarrum** gets up. **Ennum** is up before him.
 
 ```gm
@@ -294,7 +295,7 @@ The party can speak, and it can't decide. Turn to the players and ask for each e
 
 ### They rise
 
-They leave at midnight, with the iron in fish baskets. They go by whichever way over the mountains is still usable, travel light, and come to Paktala on the night of day 98. If Torven's message was read to them, they know that he hasn't asked for this. He opens the pen all the same, because forty armed people at the fence leave him no other way of keeping anybody alive. Penlang is broken open the next night. The garrison of Slavewatch marches on day 103.
+They leave at midnight, with the iron in fish baskets. They go by whichever way over the mountains is still usable, travel light, and come to Paktala on the night of day 98. If Torven's message was read to them, they know that he hasn't asked for this. He opens the pen all the same, because armed people at the fence leave him no other way of keeping anybody alive. Some of them take the fishing boats along the coast, and Penlang is broken open two nights later. The garrison of Slavewatch marches on day 103.
 
 **Kishuntar.** Before they go, Xaluna and a dozen others come for him with a rope. Matanu is in front of the door with the empty bowl. Nobody is taken out of there except by her, she says, and she has taken out quite enough. She can hold them for about a minute. What do the players do?
 
@@ -307,7 +308,7 @@ If it is Ochela in there, nobody has the heart for it, and Matanu lets her out.
 
 **If the party or a player's escapee goes with them,** play the night of day 98 as one short scene. The board stands on the quay with all its pegs to the right, because everyone is at home. The fence comes down in the time it takes to say it. People run out, and then they stop, because there is nothing to run from yet, and they stand in the road in the dark. An old woman asks who is in charge. Everyone looks at Hallum. Ask his player, or ask the player whose escapee is nearest to him, what is said. Corin and his guards lock themselves in the stone offices. The next two days are spent finding food. Then go to the box called "After a rising" on [evening 10](/adventures/the-moon-road/sixty).
 
-People were hurt that night. None of those the players speak for died unless a player was there to see it.
+People are hurt that night, and some are killed. If one of them is somebody the players speak for, it happens in this scene, with that player at the table to answer for him or her.
 
 ### They wait
 
@@ -339,11 +340,10 @@ The party leaves at dawn on day 96. Kishuntar comes too, with the silver for the
 
 - **If the party traded the thirty-one,** Wasoo has heard about it from [[manual-mphdxtwk-r7c9d|Kuloo]]. Nobody makes room for the party on the bench. Hallum asks them for the names, all of them, and he waits. Leave out "The boats". Xaluna starts with sixty standing instead of forty, because she can say that this is what the Road does with people. A clue makes ten sit down only if someone who isn't in the party shows it.
 - **If [[person-renzo|Renzo]] is here,** he is on the end of a bench in a borrowed shirt, and he has not got up in case he is asked. He left the fortress before the emperor fell, so he can't say what has happened there since. He does know what a garrison does when an emperor dies: the Tribune is sent for first, and the letters are not about boots. If he gets up and says so beside Nelitza, five more people sit down.
-- **If the players let the news stand** and tell people to go, they go. Don't punish the players for it with anything beyond what is written here.
 
 ## In the eight-evening version
 
-Play the opening, the sailor, Ochela on the quay, the salt house and the council, in about an hour and a half. Sigvar opens his crates in the shed on the last evening. The boats leave without a scene, but ask each player if his or her escapee was on one. Matanu tells the story of the last succession.
+Play the opening, the sailor, Ochela on the quay, the salt house and the council, in about an hour and a half. Sigvar carries his crates into the shed for the council, and the label for the black cloth is still stuck to one of them. Nelitza runs in halfway through with the letter and the loaf, so everybody hears both at once. The boats leave without a scene, but ask each player if his or her escapee was on one. Matanu tells the story of the last succession.
 
 ## How it can turn out
 
@@ -359,7 +359,7 @@ Play the opening, the sailor, Ochela on the quay, the salt house and the council
 - **The pass** keeps its state from evening 8. If Kishuntar was hanged or everyone knows about him, nobody carries the fee, and a pass that has to be paid for is damaged. The party can prevent that by taking sixty marks to Helmo's clerk Belmar at the landing in Kuloo. A pass that is free or closed does not change.
 - **The pen:** after a rising, see evening 10. Otherwise it keeps its state.
 - **Wasoo** is open if Xaluna's people are keeping watch. If Kishuntar was hanged, it is damaged. Otherwise it keeps its state.
-- **The boat** is open.
+- **The boat** keeps its state.
 - **People moved:** write in how many of the third group sailed on day 93.
 - **Torven's date:** the party has to be at Paktala on day 100.
 
@@ -371,5 +371,5 @@ Play the opening, the sailor, Ochela on the quay, the salt house and the council
 - **Kishuntar** is on the road with the party, or in hiding, or dead. Ochela carries on.
 - **Ixchanil** is in Wasoo. Xaluna is on the point with a lamp, or at Paktala, looking after the harbor lights.
 - **Mireth** is in Wasoo. She will cross when the sixty have.
-- **Nelitza** has gone home to [[manual-mphe05mn-qgp4i|Shlek]] with an empty canoe. On the night of day 104 she will be waiting at the summit of [[eykoo-pass]], or at the northern end of the tunnel.
+- **Nelitza** goes up the river with the party on day 96, and home to [[manual-mphe05mn-qgp4i|Shlek]]. On the night of day 104 she will be waiting at the summit of [[eykoo-pass]], or at the northern end of the tunnel.
 - **Tarrum and Ennum** are at Paktala, or with the party, or over the sea.
