@@ -9,6 +9,7 @@ tags: ["citystate", "city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3381"]
 relations:
   - { rel: spatial, kind: within, target: "3725" }
+  - { rel: polity, kind: ruledBy, target: "faction-gattorini" }
   - { rel: culture, kind: inhabitedBy, target: "creature-bathemiel" }
 review:
   aiWritten: true
@@ -24,7 +25,7 @@ Mpehi spreads from the coast of a volcanic island onto a cluster of islets joine
 
 The streets are narrow and winding because they were laid out centuries ago to confuse invaders. The old fortifications now hold pleasure houses and gambling dens, where customers watch the crowds below through the arrow slits. The harbor is smaller than Kokotintin's and heavily defended. Its watchtowers are always manned, and chain booms can seal it in minutes.
 
-Bathemiel sleeps in caverns that are older than any human settlement here. People in the city notice the dragon as warmth rising through the stones and a faint vibration late at night. Now and then a tremor rattles the gold-plated fixtures. The Gattorini palazzo, called the Golden Seat, stands directly above the main cavern. One way down is under the palace, and another opens about thirty miles to the north on the same island. The family keeps both sealed.
+Bathemiel sleeps in caverns that are older than any human settlement here. People in the city notice the dragon as warmth rising through the stones and a faint vibration late at night. Now and then a tremor rattles the gold-plated fixtures. The Gattorini palazzo, called the Golden Seat, stands directly above the main cavern. The caverns run the whole length of the island. One way down is under the palace, and the other is the caverns' northern mouth, about thirty miles from the city. The family keeps both sealed.
 
 ### The Gattorini family
 
@@ -38,7 +39,7 @@ Her enforcers are the *Mani d'Oro*, the Golden Hands. They wear gilded masks and
 
 ### The arena
 
-Mpehi's coliseum is the *Fossa d'Oro*, the Golden Pit. It is smaller than Kokotintin's and more brutal. Fewer gladiators survive their bouts here, and the crowds prefer a fight that ends decisively. Before each match the sand is sprinkled with gold dust, which makes it glitter and leaves it slick underfoot.
+Mpehi's coliseum is the *Fossa d'Oro*, the Golden Pit. It is smaller than Kokotintin's and more brutal. Fewer gladiators survive their bouts here, and the crowds prefer a fight that ends decisively. Before each match the sand is sprinkled with gold dust, which makes it glitter and leaves it slick underfoot. A fighter yields by laying a palm flat on the sand, but here the Donna may refuse the yield and order the fighter to stand up again. She does this only to fighters who have bored her.
 
 Gladiators who please the Donna receive weapons and armor of solid gold. A blade of pure gold bends in a fight, but the champions prize it as a mark of the Donna's favor. She sometimes offers a champion a choice between a fortune in gold and one touch of her bare hand on an object the champion names. Most take the fortune, but a champion who chooses the right object could get more gold from a single touch.
 
@@ -70,6 +71,6 @@ She has told no one in her family about the dreams or the demand, and she is hid
 
 - The original treats the contents of the family crypt as a report. The possible value of a champion's choice is an inference, not a guarantee from the Donna.
 
-- Added: the painted Bathemiel mark, 33 miles north of the city, is a second entrance to the caverns.
+- Added: the painted Bathemiel mark, 33 miles north of the city, is the northern mouth of the caverns, which run the whole length of the island (approved by Silas, 24 December).
 
 - Changed: the family keeps the seals and has not gone down since Don Vittore. The page said it tended the caverns and kept the chains sound.

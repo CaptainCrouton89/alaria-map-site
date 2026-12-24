@@ -40,7 +40,7 @@ Killing a Barrowgrind is possible and rarely useful in the moment it becomes nec
 
 *The floor that hums.* A mapped Vaelthyr chamber holding survey gear begins to hum every dusk, and the chalk grid on the floor no longer lines up with the walls by morning. The crew thinks the void-breach is shifting. The Barrowgrind below is widening its bed, and the next survey day will put the whole party over the mouth.
 
-*The chain tremor.* Under Mpehi, the sealed descents to the Chained Caverns have started carrying a low grinding through the stone. The Gattorini cannot open the way without breaking their oldest rule, and they cannot ignore a sound that might be moving toward Bathemiel's chains. A Barrowgrind has found the warm mineral seam above the prison and is following it down.
+*The chain tremor.* Under Mpehi, the sealed descents to the Chained Caverns have started carrying a low grinding through the stone. The Gattorini cannot open the way without breaking their oldest rule, and they cannot ignore a sound that might be moving toward Bathemiel's chains.
 
 *The bought collapse.* A claimant to a disputed barrow wants proof that the chamber under it is empty before rivals arrive with witnesses. Someone has offered a faster proof: wake the Barrowgrind and let the floor fall. The rival bones, the true grave goods, and everyone standing on the wrong side of the hum will go down together.
 

@@ -9,6 +9,7 @@ tags: ["city", "state", "nation", "free-isles"]
 sources: ["all_sections_formatted/Upoceax.md#L3285"]
 relations:
   - { rel: spatial, kind: within, target: "3725" }
+  - { rel: polity, kind: ruledBy, target: "faction-valdrossi" }
   - { rel: culture, kind: inhabitedBy, target: "race-human" }
 review:
   aiWritten: true
@@ -64,11 +65,11 @@ This is the commercial center of the city, full of warehouses, trading houses, a
 
 #### The Canals
 
-The Canals is the lowest part of the city, down at the waterline. Its markets, taverns, fighting pits, and pleasure houses are packed in among the cramped homes of the working poor. Refugees usually end up here, and so do people working off a debt. It is also where people go missing.
+The Canals is the lowest part of the city, down at the waterline. Its markets, taverns, fighting pits, and pleasure houses are packed in among the cramped homes of the working poor. Refugees usually end up here, and so do people working off a debt. It is also where people go missing. The Valdrossi passage-debt office is a counter on one of the canals here, open for one hour a day. [[person-donato-brandi|Donato Brandi]] keeps it, and newcomers who owe the family money are sent to him first.
 
 #### The Coliseum Quarter
 
-The quarter around the Grand Coliseum holds the gladiator schools, betting houses, and weaponsmiths. It is rowdy whenever there are games.
+The quarter around the Grand Coliseum holds the gladiator schools, betting houses, and weaponsmiths. It is rowdy whenever there are games. The [[faction-ferrani-school|Ferrani school]] trains about forty fighters here, most of them working off passage debts. It has three floors around a sand yard, and a tunnel leads from it to the Grand Coliseum.
 
 #### The Floats
 
@@ -83,7 +84,7 @@ Locals think it odd to miss the evening bout at the Coliseum.
 Debts are enforced here, and nobody should borrow more than they can repay. Help offered to refugees is a kind of debt too. The city says that refugees are welcome, but it expects them to work for what they are given, so they should ask about the terms before accepting anything.
 
 <!-- author-notes -->
-The Valdrossi rule the city and stamp their own silver; Gattorini appears only as a mention (their page is carried inside mpehi.md). Do not author standalone pages for either.
+The Valdrossi rule the city and stamp their own silver. They and the Gattorini have pages of their own (faction-valdrossi, faction-gattorini). The Valdrossi took the city from the Cavarra family in 3262 SD, which fits the four generations given here.
 
 Reframe done: the Economy section now denominates in the weighed-silver mark (canon source: currency.md §The southern reckoning), and the one literal "gold" currency line in the Coliseum section was changed to silver. Colloquial wealth phrasing elsewhere ("fortunes change hands") left untouched.
 
