@@ -42,6 +42,45 @@ export function FullHeightHero({ entry, visual }: { entry: CodexEntry; visual: A
   );
 }
 
+/** `layout: illustrated` — a wide banner, then one centred column whose pictures run wider than the text. */
+export function IllustratedPage({ entry, visual, infobox, children }: { entry: CodexEntry; visual: AtmosphereVisual; infobox: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <>
+      <HeroFrame
+        entry={entry}
+        visual={visual}
+        gradient="linear-gradient(rgba(15,13,10,0.75), transparent 20%, transparent 40%, rgba(15,13,10,0.93))"
+        flourishes={false}
+        initialPosition={entry.bannerPosition ?? '50% 45%'}
+        defaultPosition="50% 45%"
+        initialHeight={entry.bannerHeight ?? 540}
+        defaultHeight={540}
+      >
+        <div className="absolute inset-x-0 top-0 z-10 mx-auto max-w-6xl px-6 pt-14 sm:pt-5">
+          <Breadcrumb entry={entry} />
+        </div>
+        <div className="relative z-10 mx-auto w-full max-w-[67rem] px-6 pb-8 pt-36">
+          <h1 className="font-display text-[clamp(2.2rem,4.5vw,3.5rem)] font-semibold leading-[1.08] text-ink break-words" style={{ textShadow: '0 2px 16px rgba(0,0,0,0.95)' }}>
+            {entry.name}
+          </h1>
+          {entry.blurb && (
+            <p className="mt-4 max-w-[40rem] font-serif text-lg italic leading-snug text-ink text-pretty sm:text-[1.3rem]" style={{ textShadow: '0 1px 10px rgba(0,0,0,0.95)' }}>
+              &ldquo;{entry.blurb}&rdquo;
+            </p>
+          )}
+        </div>
+      </HeroFrame>
+      <div className="illustrated-page mx-auto max-w-[67rem] px-6 py-12">
+        <main>{children}</main>
+        <aside className="mx-auto mt-10 max-w-[42rem]">
+          {infobox}
+          <TagLinks tags={entry.tags} />
+        </aside>
+      </div>
+    </>
+  );
+}
+
 /** `layout: portrait` — an upright banner beside the text; above the title on narrow screens. */
 export function PortraitPage({ entry, infobox, children }: { entry: CodexEntry; infobox: React.ReactNode; children: React.ReactNode }) {
   return (

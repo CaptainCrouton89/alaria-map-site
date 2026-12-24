@@ -6,7 +6,7 @@ import { getAdventuresForLocation } from '@/lib/adventures-data';
 import { calculateEntryWeight } from '@/lib/entry-weight';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { EntityHero } from '@/components/codex/EntityHero';
-import { FullHeightHero, PortraitPage, TagLinks } from '@/components/codex/PageLayouts';
+import { FullHeightHero, IllustratedPage, PortraitPage, TagLinks } from '@/components/codex/PageLayouts';
 import { CodexBody } from '@/components/codex/CodexBody';
 import { CodexChrome } from '@/components/codex/CodexChrome';
 import { Infobox } from '@/components/codex/Infobox';
@@ -191,6 +191,8 @@ export default async function EntryPage({ params }: PageProps) {
 
       {layout === 'portrait' ? (
         <PortraitPage entry={entry} infobox={infobox}>{article}</PortraitPage>
+      ) : layout === 'illustrated' ? (
+        <IllustratedPage entry={entry} visual={visual} infobox={infobox}>{article}</IllustratedPage>
       ) : (
         <>
           {layout === 'full-height'

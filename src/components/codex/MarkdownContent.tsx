@@ -51,14 +51,16 @@ const components: Components = {
     if (typeof src !== 'string') return null;
     const caption = typeof alt === 'string' ? alt : '';
     return (
-      <figure className="my-8 not-prose mx-auto" style={{ maxWidth: '560px' }}>
-        <img
-          src={src}
-          alt={caption}
-          loading="lazy"
-          decoding="async"
-          className="block w-full h-auto rounded border border-border/60"
-        />
+      <figure className="codex-figure my-8 not-prose mx-auto max-w-[560px]">
+        <div className="codex-figure__picture">
+          <img
+            src={src}
+            alt={caption}
+            loading="lazy"
+            decoding="async"
+            className="block w-full h-auto rounded border border-border/60"
+          />
+        </div>
         {caption && (
           <figcaption className="mx-auto mt-3 max-w-[34rem] text-center font-serif italic text-base leading-relaxed text-[color-mix(in_srgb,var(--ink)_82%,var(--parchment))]">
             {caption}
