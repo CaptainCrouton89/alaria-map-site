@@ -22,11 +22,11 @@ languages: ["—"]
 cr: 5
 traits:
   - name: "Debtdriver"
-    text: "A seamstalker can mark a creature with a debt line as a reaction when it takes damage. Marked creatures have disadvantage on initiative while they remain marked and must spend their first movement toward the seam when they start their turn."
+    text: "When a creature damages the seamstalker, it can use its reaction to mark that creature with the scent of a blood debt for 1 minute. A creature marked with the scent, whatever left it there, has disadvantage on initiative and must spend its first movement each turn going back toward the seamstalker's bend. The scent is not a debt, and a Debtpurge ignores it."
   - name: "Tunnel Lunge"
     text: "The seamstalker gains a 10-foot bonus to its movement when moving toward a marked target."
 actions:
   - name: "Multiattack"
     text: "The seamstalker makes two Seam Bite attacks."
   - name: "Seam Bite"
-    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage, and the target is marked for 1 minute."
+    text: "*Melee Weapon Attack:* +6 to hit, reach 10 ft., one target. *Hit:* 10 (2d6 + 3) piercing damage, and the target is marked with the scent of a blood debt for 1 minute."

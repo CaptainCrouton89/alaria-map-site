@@ -21,6 +21,6 @@ actions:
   - name: "Multiattack"
     text: "The seamleech makes two Drain Suck attacks."
   - name: "Drain Suck"
-    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage, and the target becomes marked for 1 minute. A marked creature cannot take the Help action."
+    text: "*Melee Weapon Attack:* +5 to hit, reach 5 ft., one target. *Hit:* 5 (1d4 + 3) piercing damage, and the target is marked with the scent of a blood debt for 1 minute. A creature marked this way cannot take the Help action, and seamstalkers hunt it. The scent is not a debt, and a Debtpurge ignores it."
   - name: "Debt Glide"
     text: "*Melee Weapon Attack:* +5 to hit, reach 10 ft., one creature. *Hit:* 6 (1d6 + 3) bludgeoning damage, and the seamleech can move 10 ft. without provoking opportunity attacks."

@@ -2,7 +2,7 @@
 id: "creature-sinktap"
 name: "Sinktap"
 entityType: creature
-blurb: "A Zylogmus denizen that hangs above a grid square, steals the life-rhythm of the doomed, and keeps a half-taken cache beneath its own skin."
+blurb: "A Zylogmus denizen that hangs above a grid square, steals the life-rhythm of the doomed, and keeps one living captive in a hollow under its own skin."
 tags: ["creature", "abyssal remnants", "zylogmus", "aberration", "leader"]
 weight: major
 atmosphere: dangerous
@@ -15,25 +15,25 @@ review:
   aiWritten: false
   action: keep
 ---
-The sinktap is one of the few things in Zylogmus that does not move for hunger and does not move for fear. It moves for timing. The labyrinth's grid takes one sleeper a month from each square. The sinktap works faster than that. It settles over one square, hunts there every night, and keeps what it takes in a hollow under its own skin.
+The sinktap is one of the few things in Zylogmus that does not move for hunger and does not move for fear. It moves for timing. The labyrinth's grid takes one sleeper a month from each square. The sinktap works faster than that. It settles over one square, hunts there every night, and keeps one captive at a time in a hollow under its own skin.
 
 ### What it steals
 To most crews, the life-grid is a rumor that keeps the dead count neat. To a sinktap it is a map with handles. It holds itself over one marked square and lets the victims’ rhythm run through it: footsteps, torch changes, short breathing at the edge of a turn, a pulse and another pulse. It does not need to touch bone immediately. It just needs the square, the heat that should still answer to the person, and a line to what the person owes now. In that rhythm it can pull a thread, and the creature below the square goes suddenly hollow.
 
 ### What happens in the holding phase
-A captured being does not die the first round. It slows, goes quiet, and then stays. The sinktap does this for one creature at once, never for many. It does not devour everything at once, because its power is not appetite, it is debt. If a strike team finds the sinktap while it is mid-hold, the held prey is still there. The creature under it does not breathe like a corpse and does not rise like a survivor.
+A captured being does not die the first round. It slows, goes quiet, and then stays. The sinktap does this for one creature at once, never for many. Most nights it catches nobody. When it does take another, often more than a week later, it lets the first one go, weak but alive. It does not devour everything at once, because its power is not appetite, it is debt. If a strike team finds the sinktap while it is mid-hold, the held prey is still there. The creature under it does not breathe like a corpse and does not rise like a survivor.
 
 ### Why this place
 A sinktap hunts where the condemned pass on their way to a brazier. It feels their footsteps through the stone and can tell when a rescue party follows them. Its kills never spare the square.
 
 ### What a slain sinktap gives back
-When a sinktap dies, the fold of skin opens and drops its one captive. A rescue party can catch the victim, who may still be alive. Killing the sinktap does nothing to heal the damage it has already done.
+When a sinktap dies, the fold of skin opens and drops its one captive. The captive is alive, but the fall can kill, so a rescue party needs someone below to catch them. Killing the sinktap does nothing to heal the damage it has already done.
 
-*The square that must hold.* A family in the lower stacks loses the same worker every ninth day. Not from combat, and not from disease. He is seen, unhurt, on his way to the brazier and then found later in a shaft with his hands still locked on the railing. The sinktap that sits over the square wants the second worker at that hour, and the only chance to break the pattern is to cut the square’s rhythm without feeding it a clean second beat.
+*The square that must hold.* A family in the lower stacks loses a worker every ninth day. Not from combat, and not from disease. He is seen, unhurt, on his way to the brazier. Nine days later he is found alive in a shaft with his hands locked on the railing, and by then another of the family is missing. The sinktap that sits over the square lets one go when it takes the next. The latest has been gone for eight days. The family is arguing over who should walk to the brazier tomorrow to get her back, and the only way to break the pattern is to kill the sinktap and catch her when it dies.
 
 *The rival that should arrive.* A Tithewarden patrol's circuit crosses the squares where the sinktap feeds. The two do not cooperate. The Tithewardens want people alive for the brazier, and the sinktap drains them slowly in its own hold. A party can force them against each other, but only by showing the patrol what has been taking its people first.
 
-*The rescue ledger.* A rescue team has two choices after a capture: kill the sinktap immediately and risk a spill the team cannot move with, or wait for the sinktap to hold, hoping for enough of a body trail to pull one victim back before the next square claim. A clean kill is not always clean victory when the square is already loaded.
+*The rescue ledger.* A rescue team has two choices after a capture: kill the sinktap and catch the captive as the fold opens, or send a second person into the square as bait. The first choice puts someone directly underneath the fight. The second frees the captive the moment the sinktap takes the bait, and then the team has the same rescue to make for somebody else. A marked person has a few seconds to pull away before the sinktap draws them in.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
@@ -46,8 +46,10 @@ DEDUP — Distinct from Tithewarden (fiend/demon, sacrificial ideology, differen
 
 EDGE CHOICE — One edge: cosmology/inhabits → region-zylogmus-eternus. This is the clean geographic anchor for a grid-lane predator. No second edge is added to avoid over-fitting.
 
-RESOLUTION BEAT — This creature is the one and only D5 member using the “holds-catch-disgorges-on-death” beat. On kill, held catch spills from its body. This beat is explicit in play: some recovered victims can be pulled back if teams act during the spill window, but nothing in the line restores a full guaranteed clean-rest cure. This is the only creature in this batch with that beat.
+RESOLUTION BEAT — This creature is the one and only D5 member using the “holds-catch-disgorges-on-death” beat. On kill, the one captive drops from its body, alive, and can be caught. It also lets a captive go when it takes a new one. Neither release heals what the captive has already lost. This is the only creature in this batch with that beat.
 
 NO BOUND-FAMILY LITANY used. The closure is local, grid-specific, and a one-creature exception to the batch’s other closes.
 
 FACT CHANGED. The grid kills one person per square per month (region-zylogmus-eternus). The nightly hunt belongs to the sinktap.
+
+FACT CHANGED. The sinktap holds one captive, alive, until it takes another or dies. The family hook used to lose the same worker again and again. The statblock used to stun a marked target and ask it to move; the target now has until the end of its next turn to spend half its movement and break the mark.

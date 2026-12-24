@@ -2,7 +2,7 @@
 id: "creature-debtpurge"
 name: "Debtpurge"
 entityType: creature
-blurb: "A corridor enforcer that locks debt-marked prey in place and enforces payment through forceful extraction."
+blurb: "A corridor enforcer that hunts the debtors marked in a shrine's ledger, chains them and drags them away."
 tags: ["creature", "phlethageros", "zylogmus", "enforcer", "soldier", "construct"]
 weight: standard
 atmosphere: cursed
@@ -19,9 +19,9 @@ review:
 ---
 ### How it catches a debtor
 
-A sealed signal from a shrine summons a Debtpurge into the passages of Zylogmus Eternus. The construct follows the mark of an unpaid debt. It catches the debtor in a chain and pulls them toward a dead end, where a trap waits. While the mark holds, the debtor cannot escape by teleporting.
+A sealed signal from a shrine summons a Debtpurge into the passages of Zylogmus Eternus. The construct hunts a person whose unpaid debt is marked in the shrine's ledger. It catches the debtor in a chain and pulls them toward a dead end, where a trap waits. While the mark holds, the debtor cannot escape by teleporting.
 
-A tithewarden drives condemned people to a brazier. The Debtpurge follows only the mark in the ledger, regardless of who has been condemned.
+A tithewarden drives condemned people to a brazier. The Debtpurge follows only the mark in the ledger, regardless of who has been condemned. It ignores the scent that a seamleech's bite or a Bloodpact's lash leaves on a traveler, because the scent is not a debt.
 
 ### Counterplay
 Cutting the string that carries the shrine's signal buys time to move a debtor down a different passage. To stop the pursuit, free a captive and restore the checkpoint before the Debtpurge reaches the next marker.
@@ -38,3 +38,5 @@ DEDUP CHECK. Public text distinguishes Debtpurge from hushbloom/wanspit/gloamhar
 EDGE DECISION. Three canonical outward edges encode creation and habitat.
 
 HEAD ACCOUNTING. Ledger delta consumed: -purge. ROLE/STAT. frontmatter role soldier with `creature-debtpurge-dnd5e-standard` CR7.
+
+FACT CHANGED. There are two kinds of mark. A bite or a lash leaves the scent of a blood debt, which fades and draws hunters. The mark in a shrine's ledger names a debtor, and it is the only one a Debtpurge follows. No bite puts anyone in debt. The statblock used to need a mark that none of its actions made.
