@@ -3,6 +3,8 @@ import { crackFrom, distanceTo, type Shard } from './crack';
 import daemonStars from './daemonStars.json';
 import { drawFrame, frameWidth, type WorldRect } from './frame';
 import { CHOIR, FORGE, FORGE_LINES, GRAVES } from './lore';
+import { type PlaneId, wayTo } from '../planes';
+import { CLOUD_FRAGMENT, PLANE_FRAGMENT, PLANE_NUMBER, THREAD_FRAGMENT, THREAD_STEPS, THREAD_VERTEX } from './planeShaders';
 import { SKY_FRAGMENT, SKY_VERTEX, STAR_FRAGMENT, STAR_VERTEX } from './shaders';
 import { AURIS_DAYS, NYXARA_DAYS, brynPath, brynX, choirSong, moonDay, moonFace, moonOrbit, weekday } from './sky';
 
@@ -13,13 +15,31 @@ const HOVER_PX = 13;
 // How long the glow takes to spread around the window's edge, and to draw back
 const RIM_IN_MS = 1900;
 const RIM_OUT_MS = 1100;
+// How long the cloud between planes takes to roll in, and to roll off
+const CLOUD_IN_MS = 750;
+const CLOUD_OUT_MS = 1100;
+const CLOUD_TINT: Record<PlaneId, [number, number, number]> = {
+  material: [0.50, 0.46, 0.40], celestia: [0.80, 0.77, 0.84], ethereal: [0.34, 0.45, 0.57], nethereal: [0.075, 0.055, 0.105],
+  astral: [0.78, 0.80, 0.84], malstaris: [0.19, 0.19, 0.20], phlethageros: [0.26, 0.15, 0.11],
+};
 // A point drawn outside the window
 const HIDDEN = [-1000, -1000, 1, 0];
 
 type Point = { x: number; y: number };
 // Star position in world widths: 0 to 1 is the world, and stars lie outside it.
 type Star = Point & { place: Point; size: number; vary: number };
-type Lit = '' | 'lost' | 'forge' | 'rift' | 'choir';
+type Lit = '' | 'sun' | 'lost' | 'forge' | 'rift' | 'choir';
+
+export interface Surround {
+  /**
+   * Passes through cloud to another plane. `ready` settles when its art has loaded; `swap` changes the
+   * map beneath the cloud and settles when the new one can be seen. A later call replaces an earlier one.
+   */
+  flipTo(plane: PlaneId, ready: () => Promise<unknown>, swap: () => Promise<unknown>): void;
+  /** The settlements whose threads show in the Ethereal and Nethereal Planes: x and y in world widths, and strength. */
+  setThreads(places: [number, number, number][]): void;
+  remove(): void;
+}
 
 const within = (rect: WorldRect, p: Point, edge: number) =>
   p.x >= rect.x - edge && p.y >= rect.y - edge && p.x <= rect.x + rect.size + edge && p.y <= rect.y + rect.size + edge;
@@ -49,9 +69,9 @@ function compile(gl: WebGL2RenderingContext, vertex: string, fragment: string): 
  * Bryn's light and the choir that sings to it, the lost moon, the Fornace, the Ezz Rift
  * at the window's edge, and the parchment border. It sits above the tiles and below the pins, and stops
  * drawing once the map fills the window. Whatever can be named opens its codex entry through `openEntry`.
- * `fitDrop` is how far below the window's middle the world sits when it is fitted. Returns a cleanup function.
+ * `fitDrop` is how far below the window's middle the world sits when it is fitted. The other planes have skies of their own.
  */
-export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () => number, fitDrop: number, openEntry: (path: string, newTab: boolean) => void): () => void {
+export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () => number, fitDrop: number, openEntry: (path: string, newTab: boolean) => void): Surround {
   const still = window.matchMedia('(prefers-reduced-motion: reduce)');
   const container = map.getContainer();
   const pane = map.createPane('surround');
@@ -93,6 +113,14 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   let reflection = 0;
   let reflectionLoadedAt = 0;
   let disposed = false;
+  let plane: PlaneId = 'material';
+  // 0 is clear, 1 is all cloud, and it is clear again at 2.
+  let cloud = 0;
+  let cloudGoal = 0;
+  let cloudWay: [number, number] = [0, 1];
+  let cloudTint = CLOUD_TINT.material;
+  let onCloud: (() => void) | null = null;
+  let threads = new Float32Array(0);
 
   // --- WebGL ---
   const image = new Image();
@@ -109,9 +137,33 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([0, 0, 0, 255]));
     return {
       gl, sky, star, corners, starBuffer: gl.createBuffer(),
-      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'bryn', 'brynPath', 'light', 'reflection', 'border', 'orbits', 'moons', 'lost', 'shards', 'widths', 'rift', 'closer', 'rim']),
+      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'bryn', 'brynPath', 'light', 'reflection', 'border', 'orbits', 'moons', 'lost', 'shards', 'widths', 'rift', 'closer', 'rim', 'measured']),
       starAt: at(star, ['view', 'ratio', 'time', 'lit', 'choir']),
+      planes: null as ReturnType<typeof setUpPlanes> | null,
     };
+  };
+  // Built on the first flip, so the opening view does not wait for it.
+  const setUpPlanes = (gl: WebGL2RenderingContext) => {
+    const at = <T extends string>(program: WebGLProgram, names: T[]) =>
+      Object.fromEntries(names.map((name) => [name, gl.getUniformLocation(program, name)])) as Record<T, WebGLUniformLocation | null>;
+    const sky = compile(gl, SKY_VERTEX, PLANE_FRAGMENT);
+    const cloud = compile(gl, SKY_VERTEX, CLOUD_FRAGMENT);
+    const thread = compile(gl, THREAD_VERTEX, THREAD_FRAGMENT);
+    return {
+      sky, cloud, thread, threadBuffer: gl.createBuffer(), sent: null as Float32Array | null,
+      skyAt: at(sky, ['view', 'ratio', 'world', 'time', 'reflection', 'border', 'orbits', 'moons', 'measured', 'plane', 'sun', 'moonAt']),
+      cloudAt: at(cloud, ['view', 'ratio', 'time', 'way', 'cover', 'tint']),
+      threadAt: at(thread, ['view', 'world', 'time', 'sinks']),
+    };
+  };
+  const planeScene = () => {
+    if (!scene) return null;
+    try {
+      return (scene.planes ??= setUpPlanes(scene.gl));
+    } catch (error) {
+      if (!scene.gl.isContextLost()) console.error('The other planes could not be drawn', error);
+      return null;
+    }
   };
   let scene: ReturnType<typeof setUp> | null = null;
   // Without WebGL the page's own dark background shows, inside the same border.
@@ -228,7 +280,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       if (inRift(q, worldPx)) return false;
       if (p.y < 58 && (phone || p.x > size.x - 830)) return false;
       if (p.x < 60 && p.y < 130) return false;
-      return !(p.x < 250 && p.y > size.y - 100);
+      return !(p.x < 290 && p.y > size.y - 104);
     };
     const spots: Point[] = [];
     for (let i = 0, n = 0; i < count; i++) {
@@ -300,7 +352,83 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
 
   const forgeOn = (rect: WorldRect) => FORGE.map(([x, y]) => onScreen(rect, { x: forge.x + (x - 0.5) * forge.size, y: forge.y + (y - 0.5) * forge.size }));
 
+  // Aurus and Nydus never rise or set. Each hangs where the third moon lies in the Material Plane's sky.
+  const planeSun = (rect: WorldRect) => {
+    const { x, y } = lostMoon();
+    return { ...onScreen(rect, { x, y }), r: moonRadius() * 1.25 * rect.size };
+  };
+  // Auris rides the Ethereal Plane and Nyxara the Nethereal.
+  const moonOf = () => (plane === 'ethereal' ? 0 : plane === 'nethereal' ? 1 : -1);
+  const hasSun = () => plane === 'astral' || plane === 'malstaris';
+
   // --- Drawing ---
+  const drawCorners = (gl: WebGL2RenderingContext, program: WebGLProgram, corners: WebGLBuffer | null) => {
+    gl.bindBuffer(gl.ARRAY_BUFFER, corners);
+    const corner = gl.getAttribLocation(program, 'corner');
+    gl.enableVertexAttribArray(corner);
+    gl.vertexAttribPointer(corner, 2, gl.FLOAT, false, 0, 0);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  };
+  const drawPlane = (rect: WorldRect) => {
+    const planes = planeScene();
+    if (!scene || !planes) return;
+    const { gl, corners } = scene;
+    const { sky, thread, threadBuffer, skyAt: at, threadAt } = planes;
+    const time = seconds();
+    const sun = planeSun(rect);
+    gl.viewport(0, 0, skyCanvas.width, skyCanvas.height);
+    gl.disable(gl.BLEND);
+    gl.useProgram(sky);
+    gl.uniform2f(at.view, size.x, size.y);
+    gl.uniform1f(at.ratio, ratio);
+    gl.uniform3f(at.world, rect.x, rect.y, rect.size);
+    gl.uniform1f(at.time, time);
+    gl.uniform1f(at.reflection, reflectionLoadedAt ? 1 : 0);
+    gl.uniform1f(at.border, frameWidth(rect.size));
+    gl.uniform1f(at.measured, plane === 'celestia' || plane === 'ethereal' || plane === 'nethereal' ? 1 : 0);
+    gl.uniform2fv(at.orbits, [...orbits(), lostOrbit()].flatMap(({ rx, ry }) => [rx * rect.size, ry * rect.size]));
+    gl.uniform4fv(at.moons, moonsOn(rect).flatMap((m) => [m.x, m.y, m.r, m.phase]));
+    gl.uniform1i(at.plane, PLANE_NUMBER[plane]);
+    gl.uniform1i(at.moonAt, moonOf());
+    gl.uniform4f(at.sun, sun.x, sun.y, sun.r, lit === 'sun' ? 1 : 0);
+    drawCorners(gl, sky, corners);
+
+    if (moonOf() < 0 || !threads.length) return;
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    gl.useProgram(thread);
+    gl.bindBuffer(gl.ARRAY_BUFFER, threadBuffer);
+    if (planes.sent !== threads) {
+      gl.bufferData(gl.ARRAY_BUFFER, threads, gl.STATIC_DRAW);
+      planes.sent = threads;
+    }
+    const place = gl.getAttribLocation(thread, 'thread');
+    gl.enableVertexAttribArray(place);
+    gl.vertexAttribPointer(place, 4, gl.FLOAT, false, 0, 0);
+    gl.vertexAttribDivisor(place, 1);
+    gl.uniform2f(threadAt.view, size.x, size.y);
+    gl.uniform3f(threadAt.world, rect.x, rect.y, rect.size);
+    gl.uniform1f(threadAt.time, time);
+    gl.uniform1f(threadAt.sinks, plane === 'nethereal' ? 1 : 0);
+    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, (THREAD_STEPS + 1) * 2, threads.length / 4);
+    gl.vertexAttribDivisor(place, 0);
+  };
+  const drawCloud = () => {
+    const planes = planeScene();
+    if (!scene || !planes) return;
+    const { gl, corners } = scene;
+    const { cloud: program, cloudAt: at } = planes;
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    gl.useProgram(program);
+    gl.uniform2f(at.view, size.x, size.y);
+    gl.uniform1f(at.ratio, ratio);
+    gl.uniform1f(at.time, seconds());
+    gl.uniform2f(at.way, ...cloudWay);
+    gl.uniform1f(at.cover, cloud);
+    gl.uniform3f(at.tint, ...cloudTint);
+    drawCorners(gl, program, corners);
+  };
   const drawSky = (rect: WorldRect, light: number) => {
     if (!scene) return;
     const { gl, sky, star: starProgram, corners, starBuffer, skyAt: at, starAt } = scene;
@@ -324,6 +452,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     gl.uniform1f(at.bryn, brynX(time, sunPath));
     gl.uniform1f(at.brynPath, sunPath);
     gl.uniform1f(at.light, light);
+    gl.uniform1f(at.measured, 1);
     gl.uniform1f(at.reflection, reflection);
     gl.uniform1f(at.border, frameWidth(rect.size));
     gl.uniform2fv(at.orbits, [...paths, lostOrbit()].flatMap(({ rx, ry }) => [rx * rect.size, ry * rect.size]));
@@ -394,7 +523,8 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   const drawLines = (rect: WorldRect) => {
     lines.setTransform(ratio, 0, 0, ratio, 0, 0);
     lines.clearRect(0, 0, size.x, size.y);
-    drawFrame(lines, rect, size, fontFamily, !scene);
+    drawFrame(lines, rect, size, fontFamily, !scene, plane === 'celestia' ? 'mirrored' : plane === 'material' || moonOf() >= 0 ? 'seas' : 'plain');
+    if (plane !== 'material') return;
 
     if (lit === 'forge') {
       const points = forgeOn(rect);
@@ -459,7 +589,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     const rect = worldRect();
     const light = lightAt(rect);
     const covered = rect.x <= 0 && rect.y <= 0 && rect.x + rect.size >= size.x && rect.y + rect.size >= size.y;
-    const show = light > 0 || !covered;
+    const show = light > 0 || !covered || plane !== 'material' || cloud > 0;
     if (show !== shown) {
       shown = show;
       pane.style.visibility = show ? '' : 'hidden';
@@ -471,7 +601,11 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       L.DomUtil.setTransform(probe, map.latLngToLayerPoint(world.getNorthWest()), 2 ** map.getZoom());
     }
     if (!show) return;
-    drawSky(rect, light);
+    if (plane === 'material') drawSky(rect, light);
+    else drawPlane(rect);
+    if (cloud > 0) drawCloud();
+    // The frame's ornaments sit above the sky, so they fade while the cloud covers it.
+    lineCanvas.style.opacity = cloud > 0 && cloud < 2 ? String(Math.max(0, Math.abs(1 - cloud) * 2 - 1)) : '';
     if (withLines) drawLines(rect);
     lastDraw = performance.now();
   };
@@ -496,8 +630,17 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       const step = still.matches ? 1 : passed / (goal ? RIM_IN_MS : RIM_OUT_MS);
       rim = goal ? Math.min(rim + step, 1) : Math.max(rim - step, 0);
     }
+    const rolling = cloud !== cloudGoal;
+    if (rolling) {
+      cloud = Math.min(cloud + passed / (cloudGoal === 1 ? CLOUD_IN_MS : CLOUD_OUT_MS), cloudGoal);
+      if (cloud === cloudGoal) {
+        if (cloud === 2) cloud = cloudGoal = 0;
+        onCloud?.();
+        onCloud = null;
+      }
+    }
     if (zooming) draw();
-    else if (spreading) draw(false);
+    else if (rolling || spreading) draw(false);
     else if (!still.matches && shown && performance.now() - lastDraw >= IDLE_FRAME_MS) {
       draw(false);
       followCard();
@@ -514,7 +657,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     element.style.maxWidth = `${Math.min(360, size.x - 16)}px`;
     const w = element.offsetWidth, h = element.offsetHeight;
     const top = 52;
-    const bottom = size.y - (at.x < 250 + w / 2 ? 100 : 8);
+    const bottom = size.y - (at.x < 290 + w / 2 ? 100 : 8);
     const space = gap + 6; // Leaflet's arrow
     // Prefer the side away from the map so the card doesn't cover the line to a place.
     const left = at.x - space - w >= 8, right = at.x + space + w <= size.x - 8;
@@ -569,6 +712,29 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     }
     return none;
   };
+  /** What is under the pointer in another plane's sky. */
+  const nameInPlane = (rect: WorldRect, p: Point) => {
+    const none = { found: '' as Lit, where: null as Point | null, gap: 14, html: '', path: '', moon: -1 };
+    const sun = planeSun(rect);
+    if (hasSun() && Math.hypot(sun.x - p.x, sun.y - p.y) < sun.r + 5) {
+      const aurus = plane === 'astral';
+      return { ...none, found: 'sun' as Lit, where: sun, gap: sun.r + 8,
+        path: `/codex/plane-stars-suns-and-moons#${aurus ? 'aurus-the-white-sun' : 'nydus-the-black-sun'}`,
+        html: aurus
+          ? cardHtml('Aurus', 'The White Sun', 'It never rises or sets. Every soul is drawn from its light.')
+          : cardHtml('Nydus', 'The Black Sun', 'It never sets. Every shadow is drawn from its darkness.') };
+    }
+    const i = moonOf();
+    if (i < 0) return none;
+    const moon = moonsOn(rect)[i];
+    if (Math.hypot(moon.x - p.x, moon.y - p.y) > moon.r + 4) return none;
+    const { day, face } = moonDay(i ? NYXARA_DAYS : AURIS_DAYS);
+    return { ...none, moon: i, where: moon, gap: moon.r + 6,
+      path: `/codex/plane-stars-suns-and-moons#${i ? 'nyxara-the-dark-moon' : 'auris-the-bright-moon'}`,
+      html: i
+        ? cardHtml('Nyxara', 'The Dark Moon', `It rides the Nethereal Plane. ${face}, day ${day} of ${NYXARA_DAYS}.`)
+        : cardHtml('Auris', 'The Bright Moon', `It rides the Ethereal Plane. ${face}, day ${day} of ${AURIS_DAYS}.`) };
+  };
   const point = (e: L.LeafletMouseEvent) => {
     const rect = worldRect();
     const p = e.containerPoint;
@@ -582,7 +748,9 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     let moon = -1;
     let sun = false;
     let found: Lit = '';
-    if (!inside && shown) {
+    if (plane !== 'material') {
+      if (!inside && scene && !cloud) ({ found, where, gap, html, path, moon } = nameInPlane(rect, p));
+    } else if (!inside && shown) {
       const reach = click && finger ? HOVER_PX * 1.7 : HOVER_PX;
       const moons = scene ? moonsOn(rect) : [];
       const bryn = scene && brynOn(rect);
@@ -668,6 +836,45 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   const onResize = () => { layOut(); draw(); };
   const onStill = () => draw();
 
+  // --- Passing between planes ---
+  const rollTo = (goal: 1 | 2) => new Promise<void>((resolve) => {
+    if (still.matches || !planeScene() || document.hidden) {
+      cloud = cloudGoal = goal === 1 ? 1 : 0;
+      if (still.matches || !scene) cloud = cloudGoal = 0;
+      resolve();
+      return;
+    }
+    cloudGoal = goal;
+    onCloud = resolve;
+  });
+  type Flip = { to: PlaneId; ready: () => Promise<unknown>; swap: () => Promise<unknown> };
+  let next: Flip | null = null;
+  let flipping = false;
+  const flip = async () => {
+    flipping = true;
+    while (next && !disposed) {
+      leave();
+      cloudWay = wayTo(plane, next.to);
+      cloudTint = CLOUD_TINT[next.to];
+      await rollTo(1);
+      while (next && !disposed) {
+        const { to, ready, swap }: Flip = next;
+        await ready();
+        if (disposed) return;
+        if (next.to !== to) continue; // another plane was chosen meanwhile
+        next = null;
+        plane = to;
+        const seen = swap();
+        draw();
+        await seen;
+      }
+      if (disposed) return;
+      await rollTo(2);
+      draw();
+    }
+    flipping = false;
+  };
+
   layOut();
   draw();
   frame = requestAnimationFrame(tick);
@@ -677,7 +884,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
   container.addEventListener('pointerdown', onPress, true);
   still.addEventListener('change', onStill);
 
-  return () => {
+  const remove = () => {
     disposed = true;
     cancelAnimationFrame(frame);
     map.off('move', onMove).off('zoomanim', onZoomAnim).off('zoomend', onZoomEnd).off('resize', onResize);
@@ -688,5 +895,16 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
     skyCanvas.removeEventListener('webglcontextrestored', onRestored);
     gl?.getExtension('WEBGL_lose_context')?.loseContext();
     pane.remove();
+  };
+  return {
+    remove,
+    flipTo(to, ready, swap) {
+      next = { to, ready, swap };
+      if (!flipping) void flip();
+    },
+    setThreads(places) {
+      threads = new Float32Array(places.flatMap(([x, y, strength]) => [x, y, vary(`${x},${y}`), strength]));
+      if (moonOf() >= 0) draw();
+    },
   };
 }

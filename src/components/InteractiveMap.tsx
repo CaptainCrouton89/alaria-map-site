@@ -13,7 +13,10 @@ import { readyForInvite } from '@/lib/discord';
 import { BACKDROP_ZOOM, createBackdropTiles } from '@/lib/backdropTiles';
 import { enableSmoothWheelZoom } from '@/lib/smoothWheelZoom';
 import { clipTilesToWorld } from '@/lib/clipTilesToWorld';
-import { createSurround } from '@/lib/surround/createSurround';
+import { createSurround, type Surround } from '@/lib/surround/createSurround';
+import { createPlaneLayers, type PlaneLayers } from '@/lib/planeLayers';
+import type { PlaneId } from '@/lib/planes';
+import { PlaneEntryLink, PlanePicker, PlaneTitle, type PlaneTitleState } from '@/components/PlanePicker';
 
 // Marker key entries, in the order a reader meets them (settlements, then land, then the rest).
 const LEGEND: { type: LocationType; label: string }[] = [
@@ -29,7 +32,6 @@ const LEGEND: { type: LocationType; label: string }[] = [
 ];
 
 function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) => void }) {
-  const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -39,14 +41,11 @@ function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) 
     return () => window.removeEventListener('keydown', onKey);
   }, [open, setOpen]);
   return (
-    <div
-      ref={ref}
-      className="absolute left-4 bottom-4 pointer-fine:bottom-14 z-[900] text-ink"
-    >
+    <div className="text-ink">
       {open && (
         <div
           id="map-legend-list"
-          className="mb-2 w-52 max-h-[calc(100dvh-11.5rem)] pointer-fine:max-h-[calc(100dvh-14rem)] overflow-y-auto rounded-lg border border-border/60 bg-sidebar/95 backdrop-blur-sm p-3 shadow-[0_6px_22px_rgba(0,0,0,0.5)]"
+          className="absolute bottom-full left-0 mb-2 w-52 max-h-[calc(100dvh-11.5rem)] pointer-fine:max-h-[calc(100dvh-14rem)] overflow-y-auto rounded-lg border border-border/60 bg-sidebar/95 backdrop-blur-sm p-3 shadow-[0_6px_22px_rgba(0,0,0,0.5)]"
         >
           <h2 className="mb-2 font-display text-[11px] uppercase tracking-[0.14em] text-ink-muted">Marker key</h2>
           <ul className="space-y-1.5">
@@ -69,7 +68,7 @@ function MapLegend({ open, setOpen }: { open: boolean; setOpen: (open: boolean) 
         aria-expanded={open}
         aria-controls="map-legend-list"
         onClick={() => setOpen(!open)}
-        className="flex cursor-pointer items-center gap-2 rounded border border-border/40 bg-sidebar/80 px-3 py-1.5 text-xs text-ink-muted backdrop-blur-sm transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-gold"
+        className="flex h-9 pointer-coarse:h-11 cursor-pointer items-center gap-2 rounded border border-border/40 bg-sidebar/85 px-3 text-xs text-ink-muted backdrop-blur-sm transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-gold"
       >
         <span aria-hidden className="inline-block h-2 w-2 rotate-45 bg-gold" />
         Key
@@ -85,6 +84,9 @@ const escapeHtml = (s: string) =>
 const VIEW_MARGIN = 0.25;
 
 const PIN_SIZE = 28;
+
+// How strongly a city's thread shows in the Ethereal and Nethereal Planes, by its pin's zoom level
+const threadStrength = (zoomLevel: number) => (zoomLevel <= 3 ? 1 : zoomLevel === 4 ? 0.6 : 0.3);
 
 // Which pins show, by how far the zoom level is past the pin's own (matches /pin):
 //   0 → at the pin's main zoom, full brightness
@@ -133,6 +135,8 @@ interface InteractiveMapProps {
   inviteBlocked: boolean;
   pinsVisible?: boolean;
   flyTo?: { coordinates: [number, number]; zoomLevel: number } | null;
+  plane: PlaneId;
+  onPlaneChange: (plane: PlaneId) => void;
 }
 
 export function InteractiveMap({
@@ -145,6 +149,8 @@ export function InteractiveMap({
   inviteBlocked,
   pinsVisible = true,
   flyTo,
+  plane,
+  onPlaneChange,
 }: InteractiveMapProps) {
   const router = useRouter();
   const mapRef = useRef<HTMLDivElement>(null);
@@ -152,7 +158,15 @@ export function InteractiveMap({
   const markersRef = useRef<Map<string, L.Marker>>(new Map());
   const selectedIdRef = useRef<string | undefined>(undefined);
   const hasNotifiedReady = useRef(false);
-  const [legendOpen, setLegendOpen] = useState(false);
+  const surroundRef = useRef<Surround | null>(null);
+  const planeLayersRef = useRef<PlaneLayers | null>(null);
+  // The plane on screen, which is behind `plane` while the cloud between them closes
+  const shownPlaneRef = useRef<PlaneId>('material');
+  const [shownPlane, setShownPlane] = useState<PlaneId>('material');
+  const [planeTitle, setPlaneTitle] = useState<PlaneTitleState | null>(null);
+  // A place chosen from another plane, opened as soon as the Material Plane is back
+  const landingRef = useRef<InteractiveMapProps['flyTo']>(null);
+  const [openPanel, setOpenPanel] = useState<'key' | 'planes' | null>(null);
   const [inviteReady, setInviteReady] = useState(() => readyForInvite());
 
   useEffect(() => {
@@ -247,15 +261,17 @@ export function InteractiveMap({
 
     tileLayer.on('load', notifyReady);
     // After the first sharp tiles, so the backdrop does not slow the opening view.
+    let backdrop: L.TileLayer | undefined;
     tileLayer.once('load', () => {
-      const backdrop = createBackdropTiles(tilesPath, config, world).addTo(map);
+      const added = createBackdropTiles(tilesPath, config, world).addTo(map);
+      backdrop = added;
       // Zoomed out, the backdrop is the more detailed of the two, so it goes on top.
       const order = () => {
         const zIndex = map.getZoom() < BACKDROP_ZOOM - 0.5 ? 2 : 0;
-        if (backdrop.options.zIndex !== zIndex) backdrop.setZIndex(zIndex);
+        if (added.options.zIndex !== zIndex) added.setZIndex(zIndex);
       };
       map.on('zoomend', order);
-      if (backdrop.isLoading()) backdrop.once('load', order);
+      if (added.isLoading()) added.once('load', order);
       else order();
     });
 
@@ -265,7 +281,7 @@ export function InteractiveMap({
     map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
     // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
-    const removeSurround = createSurround(map, world, fitZoom, (FIT_PAD_TL.y - FIT_PAD_BR.y) / 2, (path, newTab) => {
+    const surround = createSurround(map, world, fitZoom, (FIT_PAD_TL.y - FIT_PAD_BR.y) / 2, (path, newTab) => {
       if (newTab) window.open(path, '_blank', 'noopener');
       else router.push(path);
     });
@@ -276,21 +292,75 @@ export function InteractiveMap({
     });
 
     leafletMapRef.current = map;
+    surroundRef.current = surround;
+    planeLayersRef.current = createPlaneLayers(map, () => (backdrop ? [tileLayer, backdrop] : [tileLayer]), tilesPath, config, world);
 
     return () => {
       clearTimeout(timeoutId);
       disableSmoothWheelZoom();
-      removeSurround();
+      surround.remove();
       map.remove();
       leafletMapRef.current = null;
+      surroundRef.current = null;
+      planeLayersRef.current = null;
     };
   }, [config, tilesPath, onMapReady, router]);
+
+  useEffect(() => {
+    // Coordinates are in map units at zoom 0, the same as the world's width.
+    const width = config.imageWidth / 2 ** config.maxZoom;
+    const height = config.imageHeight / 2 ** config.maxZoom;
+    surroundRef.current?.setThreads(
+      locations
+        .filter(({ type }) => type === 'city')
+        .map(({ coordinates: [x, y], zoomLevel }) => [x / width, y / height, threadStrength(zoomLevel)]),
+    );
+  }, [locations, config, tilesPath, onMapReady]);
+
+  const requestedPlaneRef = useRef<PlaneId>('material');
+  useEffect(() => {
+    const surround = surroundRef.current;
+    const layers = planeLayersRef.current;
+    if (!surround || !layers || requestedPlaneRef.current === plane) return;
+    requestedPlaneRef.current = plane;
+    let failed = false;
+    surround.flipTo(
+      plane,
+      async () => {
+        setPlaneTitle((title) => (title?.failed ? title : { plane, arrived: false }));
+        await layers.load(plane).catch(async () => {
+          if (requestedPlaneRef.current !== plane) return;
+          failed = true;
+          setPlaneTitle({ plane, arrived: false, failed });
+          onPlaneChange(shownPlaneRef.current);
+          // The change above replaces this flip once the page has rendered.
+          while (requestedPlaneRef.current === plane) await new Promise((resolve) => setTimeout(resolve, 16));
+        });
+      },
+      async () => {
+        shownPlaneRef.current = plane;
+        const seen = layers.show(plane);
+        const map = leafletMapRef.current;
+        const landing = landingRef.current;
+        landingRef.current = null;
+        if (map && landing && plane === 'material') {
+          const [x, y] = landing.coordinates;
+          map.setView([-y, x], Math.min(Math.max(landing.zoomLevel, config.minZoom), config.maxZoom), { animate: false });
+        }
+        await seen;
+        setShownPlane(plane);
+        setPlaneTitle((title) => title && { ...title, arrived: true });
+      },
+    );
+  }, [plane, onPlaneChange, config]);
+
+  const showsPins = pinsVisible && plane === 'material' && shownPlane === 'material';
 
   // Keep a marker in the page only for pins near the view. Every pin at the closest zoom is
   // thousands of elements, and the browser repaints all of them on each frame of a drag.
   useEffect(() => {
     const map = leafletMapRef.current;
-    if (!map || !pinsVisible) return;
+    if (!map || !showsPins) return;
 
     const markers = new Map<string, L.Marker>();
     let level = NaN;
@@ -363,7 +433,7 @@ export function InteractiveMap({
       markers.forEach((marker) => marker.remove());
       markers.clear();
     };
-  }, [locations, onLocationSelect, pinsVisible, config, tilesPath, onMapReady]);
+  }, [locations, onLocationSelect, showsPins, config, tilesPath, onMapReady]);
 
   // Restyle only the pins whose selection changed.
   useEffect(() => {
@@ -380,6 +450,10 @@ export function InteractiveMap({
   useEffect(() => {
     const map = leafletMapRef.current;
     if (!map || !flyTo) return;
+    if (shownPlaneRef.current !== 'material') {
+      landingRef.current = flyTo;
+      return;
+    }
     const [x, y] = flyTo.coordinates;
     // Target the pin's own zoom level so it renders at full brightness (delta 0)
     const targetZoom = Math.min(Math.max(flyTo.zoomLevel, config.minZoom), config.maxZoom);
@@ -585,6 +659,37 @@ export function InteractiveMap({
           font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
         }
 
+        /* The planes drawn from the map of Alaria */
+        .leaflet-container[data-plane='celestia'] .leaflet-plane-pane {
+          filter: saturate(0.42) brightness(1.18) contrast(0.8);
+        }
+        .leaflet-container[data-plane='ethereal'] .leaflet-tile-pane {
+          filter: saturate(0.3) brightness(0.46) contrast(1.05);
+        }
+        .leaflet-container[data-plane='nethereal'] .leaflet-tile-pane {
+          filter: saturate(0.22) brightness(0.42) contrast(1.1);
+        }
+
+        .plane-title {
+          color: #f4ecda;
+          text-shadow: 0 1px 18px rgba(12, 9, 6, 0.6);
+          animation: plane-title-in 500ms 250ms ease-out backwards;
+        }
+        .plane-title-pale {
+          color: #2b2a35;
+          text-shadow: 0 0 22px rgba(255, 255, 255, 0.75);
+        }
+        .plane-title-arrived {
+          opacity: 0;
+          animation: plane-title-out 900ms 900ms ease-in backwards;
+        }
+        @keyframes plane-title-in {
+          from { opacity: 0; }
+        }
+        @keyframes plane-title-out {
+          from { opacity: 1; }
+        }
+
         /* Tile rendering optimizations */
         /* Leaflet adds overlapping tile edges together, which draws bright lines over the tiles below. */
         .leaflet-container .backdrop-tiles img.leaflet-tile {
@@ -674,8 +779,22 @@ export function InteractiveMap({
       `}</style>
       <div className="relative h-full w-full">
         <div ref={mapRef} className="h-full w-full" />
-        <MapLegend open={legendOpen} setOpen={setLegendOpen} />
-        {inviteReady && !inviteBlocked && !selectedLocationId && !legendOpen && <DiscordInvite />}
+        <PlaneTitle title={planeTitle} />
+        <div className="absolute left-4 bottom-4 pointer-fine:bottom-14 z-[900] flex items-end gap-2">
+          <PlanePicker
+            plane={plane}
+            open={openPanel === 'planes'}
+            setOpen={(open) => setOpenPanel(open ? 'planes' : null)}
+            onChoose={onPlaneChange}
+            onConsider={(id) => planeLayersRef.current?.load(id).catch(() => {})}
+          />
+          {plane === 'material' ? (
+            <MapLegend open={openPanel === 'key'} setOpen={(open) => setOpenPanel(open ? 'key' : null)} />
+          ) : (
+            <PlaneEntryLink plane={plane} />
+          )}
+        </div>
+        {inviteReady && !inviteBlocked && !selectedLocationId && !openPanel && plane === 'material' && <DiscordInvite />}
       </div>
     </>
   );

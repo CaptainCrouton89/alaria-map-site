@@ -34,8 +34,17 @@ export const frameWidth = (worldPx: number) => Math.max(worldPx / BORDER_PARTS, 
 const INK = '38, 22, 12';
 const clamp = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi);
 
+/** Which lettering a plane's border gets. Celestia's seas are the Material Plane's, reversed from east to west. */
+export type Lettering = 'seas' | 'mirrored' | 'plain';
+
+const MIRRORED = SEAS.map(({ side, at, name }) => ({
+  name,
+  side: side === 'e' ? 'w' as const : side === 'w' ? 'e' as const : side,
+  at: side === 'n' || side === 's' ? 1 - at : at,
+}));
+
 /** Letters the border. `paper` also fills in plain parchment, for browsers without WebGL. */
-export function drawFrame(ctx: CanvasRenderingContext2D, rect: WorldRect, view: { x: number; y: number }, fontFamily: string, paper: boolean) {
+export function drawFrame(ctx: CanvasRenderingContext2D, rect: WorldRect, view: { x: number; y: number }, fontFamily: string, paper: boolean, lettering: Lettering = 'seas') {
   const { x, y, size } = rect;
   const band = frameWidth(size);
   const mile = size / WORLD_MILES;
@@ -96,6 +105,7 @@ export function drawFrame(ctx: CanvasRenderingContext2D, rect: WorldRect, view: 
       taken.push([a - half, a + half]);
       if (seen(a, half)) text(side, words, a, alpha);
     };
+    if (lettering === 'plain') return;
     // The key brackets one check and gives its length.
     const key = (a: number, alpha: number) => {
       const half = (CHECK_MILES / 2) * mile;
@@ -120,7 +130,7 @@ export function drawFrame(ctx: CanvasRenderingContext2D, rect: WorldRect, view: 
     key(centre + keyAt * mile, ink);
     ctx.font = `italic 600 ${band * 0.42}px ${fontFamily}`;
     ctx.letterSpacing = `${band * 0.05}px`;
-    for (const { side: on, at, name } of SEAS) if (on === side) put(name, (side === 's' || side === 'w' ? 1 - at : at) * size, 0.3, 0.9 * ink);
+    for (const { side: on, at, name } of lettering === 'mirrored' ? MIRRORED : SEAS) if (on === side) put(name, (side === 's' || side === 'w' ? 1 - at : at) * size, 0.3, 0.9 * ink);
     for (let miles = 500; miles < WORLD_MILES / 2 - CHECK_MILES; miles += 500) {
       for (const way of [-1, 1]) if (way * miles !== keyAt) key(centre + way * miles * mile, moreKeys * ink);
     }

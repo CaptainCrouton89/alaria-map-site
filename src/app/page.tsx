@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useState, useEffect, useCallback, useRef, type ReactNode } from 'react';
 import { BookOpen, ArrowRight, X } from 'lucide-react';
 import type { Location, MapConfig } from '@/types/location';
+import type { PlaneId } from '@/lib/planes';
 import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { Button } from '@/components/ui/button';
@@ -74,6 +75,7 @@ export default function Home() {
   const [pinsVisible, setPinsVisible] = useState(true);
   const [searchOpen, setSearchOpen] = useState(false);
   const [flyTo, setFlyTo] = useState<{ coordinates: [number, number]; zoomLevel: number } | null>(null);
+  const [plane, setPlane] = useState<PlaneId>('material');
   // Set of codex entry ids, lazily loaded the first time a location sidebar opens.
   // A location maps to its codex entry by shared id (location.id === codex entry id),
   // so this set tells us whether to surface the "full codex entry" link.
@@ -153,14 +155,22 @@ export default function Home() {
       if (e.code === 'Space' || e.key === ' ') {
         if (target?.closest('button, a, [role="button"]')) return;
         e.preventDefault();
+        if (plane !== 'material') return;
         setPinsVisible((v) => !v);
       }
     };
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
+  }, [plane]);
+
+  const handlePlaneChange = useCallback((next: PlaneId) => {
+    setPlane(next);
+    if (next !== 'material') setSelectedLocation(null);
   }, []);
 
+  // Places lie on the Material Plane, so choosing one returns there.
   const handleSearchSelect = useCallback((location: Location) => {
+    setPlane('material');
     setSelectedLocation(location);
     setFlyTo({ coordinates: location.coordinates, zoomLevel: location.zoomLevel });
     setSearchOpen(false);
@@ -178,6 +188,7 @@ export default function Home() {
     if (!loc) return;
     // Defer to the next tick so the map has painted before we fly/select.
     const t = setTimeout(() => {
+      setPlane('material');
       setSelectedLocation(loc);
       setFlyTo({ coordinates: loc.coordinates, zoomLevel: loc.zoomLevel });
       setOverlayVisible(false); // skip the intro veil when arriving at a target
@@ -201,6 +212,8 @@ export default function Home() {
           inviteBlocked={searchOpen || overlayVisible}
           pinsVisible={pinsVisible}
           flyTo={flyTo}
+          plane={plane}
+          onPlaneChange={handlePlaneChange}
         />
       )}
 
@@ -400,11 +413,15 @@ export default function Home() {
 
       {/* Keyboard hints — only where there is a keyboard to use them */}
       <div className="absolute bottom-4 left-4 hidden pointer-fine:flex items-center gap-3 text-xs text-ink-muted bg-sidebar/80 backdrop-blur-sm px-3 py-1.5 rounded border border-border/40 z-[900]">
-        <span>
-          <kbd className="font-mono text-[10px] px-1.5 py-0.5 bg-ink/10 rounded border border-border/40">space</kbd>
-          <span className="ml-2">{pinsVisible ? 'pins on' : 'pins off'}</span>
-        </span>
-        <span className="opacity-40">·</span>
+        {plane === 'material' && (
+          <>
+            <span>
+              <kbd className="font-mono text-[10px] px-1.5 py-0.5 bg-ink/10 rounded border border-border/40">space</kbd>
+              <span className="ml-2">{pinsVisible ? 'pins on' : 'pins off'}</span>
+            </span>
+            <span className="opacity-40">·</span>
+          </>
+        )}
         <span>
           <kbd className="font-mono text-[10px] px-1.5 py-0.5 bg-ink/10 rounded border border-border/40">f</kbd>
           <span className="ml-2">search</span>
