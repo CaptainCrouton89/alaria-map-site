@@ -31,7 +31,7 @@ Lenora lies between the Ocean of Elorinia on the west and the Kelder Mountains o
 
 Elorshin Grera, the coastal forest, runs north to south along the western shore. Elves live and work in it, unlike Illron's forest of Iyaklomori Grera, where the fae allow no settlement. River towns stand along the banks of the Kilgre Kevi and the Kilgre Apnuk.
 
-The Starluck Hills in the south separate Lenora's farmland from Amholia Greras. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendl mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
+The Starluck Hills stand in the southern farmland, between the Kilgre Apnuk and the Kilgre Thovrys, with towns on both sides of them. They are named for the phosphorescent fungi that bloom there on autumn nights. In the north, the Vokas Pendl mountains divide Lenora from the plains of Rakite. The Drakwald Forest lies beyond them in Rakite's southwestern corner, at the edge of the empty wilderness.
 
 Three rivers cross the kingdom. The Kilgre Kevi, in the north, rises in the Vokas Pendl and flows through Elorshin Grera to the coast. The Kilgre Apnuk, in the center, gathers many tributaries and supplies the capital. The Kilgre Thovrys, in the south, reaches the sea at Imyena Edhil.
 
@@ -76,3 +76,4 @@ Changes made in the prose pass:
 - Per laeroth-esori.md, the stones preserve a record of promises. The enchantment does not enforce compliance. The usual split on tradition does not settle the outcome of the next session.
 - Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.
 - Only Imsegroth is on the coast, as painted. The page used to call Ufa Caelora and Galaena Ancalen coastal too.
+- The Starluck Hills are painted between the Kilgre Apnuk and the Kilgre Thovrys, with seven towns south of them. The page used to have them divide the farmland from Amholia Greras.

@@ -1,7 +1,7 @@
 ---
 id: "3146"
 name: "Garum"
-entityType: town
+entityType: city
 blurb: "The primary port on Vystrilik's eastern coast."
 coordinates: [315.05, 271.32]
 zoomLevel: 5

@@ -27,7 +27,7 @@ actions:
   - name: "Multiattack"
     text: "The Coldwane makes two Chill Maul attacks."
   - name: "Chill Maul"
-    text: "*Melee Weapon Attack:* +10 to hit, reach 10 ft., one target. *Hit:* 20 (3d10 + 6) bludgeoning damage plus 7 (2d6) cold damage, and the target's speed is reduced by 10 feet until the end of its next turn."
+    text: "*Melee Weapon Attack:* +9 to hit, reach 10 ft., one target. *Hit:* 21 (3d10 + 5) bludgeoning damage plus 7 (2d6) cold damage, and the target's speed is reduced by 10 feet until the end of its next turn."
   - name: "Absence Sweep (Recharge 5-6)"
     text: "The Coldwane sends out a front of ordered absence in a 30-foot cone. Each creature in the area must succeed on a DC 17 Constitution saving throw or take 23 (5d8 + 1) cold damage and be deafened until the start of its next turn. The front extinguishes all nonmagical flames, and any warm-light in the area is dimmed to darkness until it leaves." 
 traits:

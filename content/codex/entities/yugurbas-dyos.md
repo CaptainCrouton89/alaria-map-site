@@ -40,7 +40,7 @@ In spring and fall both sides keep patrols in the marsh. Skirmishes are frequent
 
 The water level changes constantly, and the solid paths are hard to see. Travelers steer by the drowned trees, most of which look alike. Even travelers who know the paths should expect to get wet and cold. It is easy to lose the way.
 
-The Glivornaxi have mapped the paths and memorized how the water moves, and they train to fight in waist-deep muck. On this ground they are nearly unbeatable. The Gatherers make up for it with speed. They wear lighter armor than other Hedroscobbi troops, strike at specific beds, and try to be gone before a patrol arrives.
+The Glivornaxi have learned the paths and memorized how the water moves, and they train to fight in waist-deep muck. On this ground they are nearly unbeatable. The Gatherers make up for it with speed. They wear lighter armor than other Hedroscobbi troops, strike at specific beds, and try to be gone before a patrol arrives.
 
 ### Landmarks
 
@@ -87,3 +87,4 @@ Vogenfeld's Kaisa scouts, who also break the truces (see the notes on `glivornax
 The beds are cut too hard. The Gatherers expect to be driven off, so they strip everything they reach down to the mud and the algae cannot reseed. Leaving some beds alone would bring it back, but neither side will believe that until it sees an uncut bed recover.
 
 A greywither has settled in a backwater that drains into the marsh, and the water it fouls is killing the algae. Gatherers who cut the grey beds are starting to sicken.
+- The Glivornaxi know the paths by heart and draw no maps of them, as on `tundrixil`. The page used to say they had mapped them.

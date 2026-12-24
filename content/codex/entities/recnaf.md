@@ -1,7 +1,7 @@
 ---
 id: "4439"
 name: "Recnaf"
-entityType: town
+entityType: city
 blurb: "A sheltered fishing port on the southern shore of the eastern peninsula, Recnaf is the quietest city in Roule and takes little interest in politics."
 coordinates: [110.35, 385.7]
 zoomLevel: 5

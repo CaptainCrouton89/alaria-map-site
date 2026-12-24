@@ -16,7 +16,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Trimmed: removed 7 invented river towns (Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux, Kisava, Lukshax); replaced with summary of 3 confirmed pins (Tirexonos, Vosx, Svintiste); fixed Sviniste→Svintiste spelling; moved Sylthik Dolno Jelovce reference to Vosx"
+  notes: "Trimmed: removed 7 invented river towns (Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux, Kisava, Lukshax); replaced with summary of 3 confirmed pins (Tirexonos, Vosx, Sviniste); moved Sylthik Dolno Jelovce reference to Vosx"
 ---
 Nashua is a country of toxic marsh and tangled jungle, two hundred miles across, ruled by the black-scaled lizardfolk called the Ix'Vasyla. They have held it for generations against the Gorathi legions on one side and the Strømgodden dwarves of Trømgar on the other. They do it with poison and ambush, and by letting an invading army sicken until it has to turn back.
 
@@ -44,7 +44,7 @@ Landing an army from the sea is no easier. The shore is rocky, the currents are 
 
 The river corridor is the safest part of Nashua for an outsider, though it is still dangerous. Its towns control river traffic and block an invasion. Smaller fortified posts watch the approaches. No sizable civilian towns have grown up in the contested interior. Foreign merchants may trade in designated areas of certain towns, under close watch. Those who wander past the permitted areas are usually not seen again.
 
-Tirexonos is the capital, built where the Jiji splits into several channels. Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux and Lukshax follow it downriver to Vosx, the second city. Vosx handles most of the foreign trade and is home to the Arcane Consortium, whose scholars study toxins. Kisava and Svintiste stand on Torin Creek. Svintiste is the westernmost outpost, at the edge of the deep marsh, and it is the last place to rest and resupply before going in.
+Tirexonos is the capital, built where the Jiji splits into several channels. Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux and Lukshax follow it downriver to Vosx, the second city. Vosx handles most of the foreign trade and is home to the Arcane Consortium, whose scholars study toxins. Kisava and Sviniste stand on Torin Creek. Sviniste is the westernmost outpost, at the edge of the deep marsh, and it is the last place to rest and resupply before going in.
 
 ### The peoples of Nashua
 
@@ -97,8 +97,9 @@ Nashua could offer a refuge to slaves fleeing Gorath. Getting them across the bo
 <!-- author-notes -->
 Prose pass: facts changed from the previous version, with the evidence.
 
-- Towns. The old text named only Tirexonos, Vosx and Svintiste as confirmed settlements along the Jiji corridor. It ruled out sizable civilian towns only in the contested interior. The map draws Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux, Lukshax and Kisava as well, and all but Hyobinii have their own pages within Nashua. The `review` note above that calls them invented is out of date.
-- Svintiste and Kisava are on Torin Creek on the map, so Svintiste is no longer described as a Jiji town.
+- Towns. The old text named only Tirexonos, Vosx and Sviniste as confirmed settlements along the Jiji corridor. It ruled out sizable civilian towns only in the contested interior. The map draws Hyobinii, Sipokno, Dolno Jelovce, Nikolici, Poyux, Lukshax and Kisava as well, and all but Hyobinii have their own pages within Nashua. The `review` note above that calls them invented is out of date.
+- The map letters the town Sviniste. The page used to have Svintiste.
+- Sviniste and Kisava are on Torin Creek on the map, so Sviniste is no longer described as a Jiji town.
 - The river corridor was placed in eastern Nashua. The map draws the Jiji and its towns down the middle of the country, well inland of the coast, so the text now places it where the marshes give way to cleaner water.
 - The old text said the Ix'Vasyla worship an entity connected to serpents. Their patron is Ix'Vashlu (`daemon-ixvashlu`), whose domains are poison and oysters. The shared trait is now venom, which both race pages support.
 - The river-human town names were described as Slavic-influenced. That is still the naming family for them; the body now gives examples.

@@ -31,7 +31,7 @@ The land here transitions from the deep forests of the north through savanna and
 
 **Southern Boundary**: The Bloodlands, a scarred buffer zone where Atriik's settled lands give way to Naruaghin raiding territory. Beyond lies the Ishnit Jungles.
 
-**Western Boundary**: Shark Bay and the coastal forests (Sprenwood). The bay is Atriik's only sheltered harbor for seagoing ships, though the Kendor sea-people of Watalina control the deeper waters. South of the bay, about 170 miles of open coast face the Agreben Sea.
+**Western Boundary**: Shark Bay and the coastal forests (Sprenwood). The bay is Atriik's only sheltered harbor for seagoing ships, though the Kendor sea-people of Watalina, a city on the seabed about 195 miles to the south, control its deeper waters from an outpost of floating platforms. South of the bay, about 170 miles of open coast face the Agreben Sea.
 
 **Central Terrain**: Savanna-woodland mosaic, with scattered trees and tall grasses between the major forests. Good hunting territory; the source of Atriik's fur trade.
 
@@ -75,7 +75,7 @@ Atriik's five rivers all bear the prefix "Sha" (meaning "river" or "waters" in t
 
 East of the settled lands, where the Kunagi Hills meet the desert proper, stand the ruins of Sandskull—a fortress or temple of unknown origin, half-buried in drifting sand. The skull-shaped rock formation that gives it its name is visible for miles across the flat terrain.
 
-Sandskull predates Atriik's founding. Local legends connect it to the wyrm-keepers who once controlled the giant sand wurms of the Kunagi, though the ruins show no obvious connection to Urk Noulgas in the Wyrm Teeth. Treasure hunters occasionally make the journey; fewer return than set out.
+Sandskull predates Atriik's founding. Local legends connect it to the wyrm-keepers who once controlled the giant sand wurms of the Kunagi, though the ruins show no obvious connection to Urk Nouigas in the Wyrm Teeth. Treasure hunters occasionally make the journey; fewer return than set out.
 
 #### Culture
 
@@ -93,3 +93,5 @@ Outsiders find this exhausting. Atriik nobles consider directness barbaric.
 - Lupuno is on an unlettered seasonal stream. The painted Sha Puniki comes no nearer than about 40 miles. The page used to put the city on it.
 - The hills between Atriik and the desert are lettered Shyalaviin. The page used to call them the Kunagi Hills, which are lettered about 150 miles southeast of Shinii.
 - Atriik has an open coast south of Shark Bay, measured in a straight line from the base of the peninsula at [118.5, 268] to the mouth of the Sha Sonissi. The page used to call the bay its only access to the sea.
+- Watalina is a city on the seabed in Flurin, about 195 miles south of Shark Bay. Its outpost is in the bay (watalina, shark-bay). The page did not say where the city was.
+- The map letters the ruin Urk Nouigas. The page used to have Urk Noulgas.

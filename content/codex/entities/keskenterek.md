@@ -1,7 +1,7 @@
 ---
 id: "manual-mph6e3nr-m5sqs"
 name: "Keskenterek"
-entityType: town
+entityType: city
 blurb: "The town at the mouth of Oyster Bay, where wardens search every boat leaving and set the year's harvest limit."
 coordinates: [232.22, 229.23]
 zoomLevel: 5

@@ -1,7 +1,7 @@
 ---
 id: "3191"
 name: "Carvalhais"
-entityType: town
+entityType: city
 blurb: "The timber capital."
 coordinates: [288.05, 312.38]
 zoomLevel: 5

@@ -12,11 +12,11 @@ review:
   action: keep
 ---
 ### Nature
-Celestia is the home of daemons and the place where the spirits of the dead go. It is a reflection of the Material Plane, but it lacks the typical life that exists there. The plane is shaped by the thoughts and beliefs of the living, so it shows the world as mortals understand it, which can differ from how the world physically is. Where there is thought on the Material Plane, there is a counterpart in Celestia.
+Celestia is the home of daemons and the place where the spirits of the dead go. It is a reflection of the world but lacking any of the typical life that exists in the material realm. The plane is shaped by the thoughts and beliefs of the living, so it shows the world as mortals understand it, which can differ from how the world physically is. Where there is thought on the Material Plane, there is a counterpart in Celestia.
 
 You reach it by crossing the world's outer edge. Walk far enough in any cardinal direction and you wrap around the edge into Celestia, arriving at the mirrored counterpart of the place you left. A city on the western rim of the Material Plane has its reflection on the eastern rim of Celestia. Digging down through the stone leads somewhere else entirely: to Phlethageros, the physical underside of the world, and the hells.
 
-Because belief shapes the plane, nobody inside it can alter it directly. Daemons who want opulent palaces must encourage their followers to build them in the material realm, so that the reflections can be enjoyed in Celestia.
+Because belief shapes the plane, nobody inside it can alter it directly. Daemons who seek opulent palaces must encourage their followers to build them in the material realm so their reflections can be enjoyed within Celestia.
 
 ### Origin
 Celestia was made in two stages, 11.5 million years apart. The titan-god Celest made an empty vessel, and the Ezz released by Melera's music later filled it.
@@ -77,3 +77,4 @@ An ordinary spirit lasts while a living person remembers its true name (Life and
 The Golden Age and the God War were dated here in "years before the Seventh Dawn." They are now given in "years ago," with the same figures, to match era-golden-age-of-man, era-god-war-and-long-winter and the rule that deep prehistory is dated in approximate years ago.
 
 Changed: only a living person's memory of the true name keeps a spirit, and prayers for the dead use ordinary names. A true name that is only written down, sung or stored in a shard keeps nobody until a living person learns it. Also added the spirit held in the living world and the return within about an hour of death, both from the locked canon (first-death, celestia-return); daemon-vessels are named as a separate craft.
+- Two sentences under Nature are Silas's own and stay as written: "It is a reflection of the world but lacking any..." and "Daemons who seek opulent palaces..."

@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihd5cm-1f5fw"
 name: "Eyslon"
-entityType: town
+entityType: city
 blurb: "A large bone-harvesting town whose seams are nearly exhausted, and the center of the campaign to reopen the closed south."
 coordinates: [69.69, 435.57]
 zoomLevel: 5

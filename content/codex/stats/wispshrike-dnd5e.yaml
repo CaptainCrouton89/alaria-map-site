@@ -6,8 +6,8 @@ subtitle: "Small fey (beast), unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 58
-  hitDice: "9d8 + 18"
+  hp: 60
+  hitDice: "11d6 + 22"
   speed: { walk: 10, fly: 60 }
 abilities: { str: 10, dex: 17, con: 14, int: 6, wis: 15, cha: 16 }
 saves: { dex: 5 }

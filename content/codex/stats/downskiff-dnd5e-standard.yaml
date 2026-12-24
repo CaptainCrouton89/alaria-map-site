@@ -6,7 +6,7 @@ subtitle: "Small aberration, unaligned"
 defense:
   ac: 13
   hp: 22
-  hitDice: "4d8 + 4"
+  hitDice: "5d6 + 5"
   speed: { walk: 0, fly: 60, hover: true }
 abilities: { str: 6, dex: 16, con: 12, int: 3, wis: 14, cha: 7 }
 skills: { perception: 4, stealth: 5 }

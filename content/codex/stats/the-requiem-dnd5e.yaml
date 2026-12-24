@@ -6,8 +6,8 @@ subtitle: "Gargantuan aberration, unaligned"
 defense:
   ac: 18
   acSource: "the press of grief"
-  hp: 275
-  hitDice: "22d12 + 132"
+  hp: 280
+  hitDice: "17d20 + 102"
   speed: { walk: 0, fly: 40, hover: true }
 abilities: { str: 20, dex: 8, con: 22, int: 1, wis: 18, cha: 24 }
 saves: { con: 11, wis: 9, cha: 12 }

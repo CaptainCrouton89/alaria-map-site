@@ -5,8 +5,8 @@ label: "Emberwick"
 subtitle: "Small construct, unaligned"
 defense:
   ac: 14
-  hp: 26
-  hitDice: "4d8 + 8"
+  hp: 27
+  hitDice: "5d6 + 10"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 8, dex: 16, con: 14, int: 5, wis: 14, cha: 5 }
 saves: { dex: 5, con: 4 }

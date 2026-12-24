@@ -6,8 +6,8 @@ subtitle: "Large aberration, lawful evil"
 defense:
   ac: 18
   acSource: "unnatural carriage"
-  hp: 238
-  hitDice: "25d8 + 125"
+  hp: 241
+  hitDice: "23d10 + 115"
   speed: { walk: 30 }
 abilities: { str: 14, dex: 16, con: 20, int: 22, wis: 20, cha: 24 }
 saves: { con: 10, int: 11, wis: 10, cha: 12 }

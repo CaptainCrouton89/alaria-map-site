@@ -6,8 +6,8 @@ subtitle: "Medium monstrosity, unaligned"
 defense:
   ac: 15
   acSource: "natural armor"
-  hp: 98
-  hitDice: "13d10 + 26"
+  hp: 97
+  hitDice: "15d8 + 30"
   speed: { walk: 40, climb: 40 }
 abilities: { str: 13, dex: 18, con: 14, int: 3, wis: 14, cha: 6 }
 saves: { dex: 7 }

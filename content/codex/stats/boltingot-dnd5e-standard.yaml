@@ -6,8 +6,8 @@ subtitle: "Medium construct, unaligned"
 defense:
   ac: 16
   acSource: "reinforced caster alloy"
-  hp: 48
-  hitDice: "5d10 + 20"
+  hp: 51
+  hitDice: "6d8 + 24"
   speed: { walk: 25 }
 abilities: { str: 18, dex: 10, con: 18, int: 3, wis: 10, cha: 9 }
 saves: { str: 6, con: 6 }

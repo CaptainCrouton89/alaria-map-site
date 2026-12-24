@@ -2,12 +2,12 @@ id: brinegrub-dnd5e-standard
 system: dnd5e
 variant: standard
 label: "Brinegrub"
-subtitle: "Small aberration, unaligned"
+subtitle: "Tiny aberration, unaligned"
 defense:
   ac: 13
   acSource: "salt-crust carapace"
-  hp: 27
-  hitDice: "6d6 + 6"
+  hp: 21
+  hitDice: "6d4 + 6"
   speed: { walk: 10, climb: 10, swim: 20 }
 abilities: { str: 7, dex: 14, con: 13, int: 3, wis: 11, cha: 5 }
 skills: { stealth: 4 }

@@ -7,7 +7,7 @@ defense:
   ac: 16
   acSource: "hardened clay bark"
   hp: 136
-  hitDice: "16d8 + 64"
+  hitDice: "13d12 + 52"
   speed: { walk: 20, swim: 20 }
 abilities: { str: 20, dex: 10, con: 18, int: 7, wis: 16, cha: 14 }
 saves:

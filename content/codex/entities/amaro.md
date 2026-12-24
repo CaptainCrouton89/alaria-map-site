@@ -1,7 +1,7 @@
 ---
 id: "1594"
 name: "Amaro"
-entityType: town
+entityType: city
 blurb: "A mining town near Qintas and the main market for giant wool and hides, which arrive by wagon without the giants."
 coordinates: [289.72, 414.73]
 zoomLevel: 5

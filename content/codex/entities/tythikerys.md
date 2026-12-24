@@ -34,11 +34,11 @@ The terrain transitions from the savanna of Kadroka into increasingly dry, rocky
 
 *Fury Hills.* Eastern hills on the border with Kadroka.
 
-*Redreed Lake.* Brackish lake in the south, fed by the Dutunimako River.
+*Redreed Lake.* Brackish lake in the south, fed by the Dutunimaka River.
 
 #### The Royko River
 
-The Royko River is the region's main water artery, flowing southwest from the Bloodswamp, where the Sikuri joins it, through Tytheri territory and the Mumbling Forest to the sea. The Royko, and the Dutunimako farther south, provide most of the reliable year-round water in the region.
+The Royko River is the region's main water artery, flowing southwest from the Bloodswamp, where the Sikuri joins it, through Tytheri territory and the Mumbling Forest to the sea. The Royko, and the Dutunimaka farther south, provide most of the reliable year-round water in the region.
 
 Tytheri camps cluster near the river, moving seasonally to follow water and prey. The orcs have no permanent settlements on the Royko, or anywhere else, but certain traditional camping grounds are used generation after generation.
 
@@ -94,9 +94,9 @@ Whatever lives in the Mumbling Forest, it does not bother the orcs and the orcs 
 
 #### Redreed Lake
 
-In the southern reaches of Tythikerys, the Dutunimako River feeds into Redreed Lake. A smaller river leaves the southern end of the lake and reaches the sea through the Mumbling Forest. The water is mildly brackish, and the reeds that ring it grow with a distinctive reddish tinge (possibly from mineral content, possibly from something else).
+In the southern reaches of Tythikerys, the Dutunimaka River feeds into Redreed Lake. A smaller river leaves the southern end of the lake and reaches the sea through the Mumbling Forest. The water is mildly brackish, and the reeds that ring it grow with a distinctive reddish tinge (possibly from mineral content, possibly from something else).
 
-The lake is one of the few permanent water sources in southern Tythikerys, and orc camps gather there during the driest months. The Agony Stones lie about fifty miles to the north, well beyond the ten miles or so at which their pain is felt.
+The lake is one of the few permanent water sources in southern Tythikerys, and orc camps gather there during the driest months. The Agony Stones lie about fifty miles to the north. Their pain is usually felt only within about ten miles of them, but on bad days a fainter form of it reaches the lake.
 
 #### Entering Tythikerys
 
@@ -115,4 +115,8 @@ Changed: Tytheri are born pale (race-orc-tytheri). The page had each drinker ble
 
 Changed: the elders teach against striking others, and the raiders break that teaching (daemon-tytheraxi).
 
-From the painted map: the Royko reaches the open sea through the Mumbling Forest, not Bluesong Bay; the Dutunimako is not its tributary but runs into Redreed Lake; and the lake's outlet, its distance from the Agony Stones and the place of the Fury Hills.
+From the painted map: the Royko reaches the open sea through the Mumbling Forest, not Bluesong Bay; the Dutunimaka is not its tributary but runs into Redreed Lake; and the lake's outlet, its distance from the Agony Stones and the place of the Fury Hills.
+
+The river is spelled Dutunimaka, as painted. The page used to say Dutunimako.
+
+Changed: on bad days the sympathy pain reaches Redreed Lake (redreed-lake, agony-stones). The page put the lake beyond its reach.

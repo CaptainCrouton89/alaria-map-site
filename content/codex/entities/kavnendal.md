@@ -1,7 +1,7 @@
 ---
 id: "2979"
 name: "Kavnendal"
-entityType: town
+entityType: city
 blurb: "The southernmost major settlement, positioned where the mountains give way to foothills."
 coordinates: [320.69, 304.15]
 zoomLevel: 5

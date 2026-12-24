@@ -46,6 +46,6 @@ EDGE: culture/originatedIn → 3677 (Shtaneres, verified). One direction. Distin
 
 NAMING-HEAD: "Crustgear" — head -gear (assigned D1), prefix crust- (corrosion crust). Grep-0 on disk. -gear unused in corpus.
 
-STATBLOCK: crustgear-dnd5e-standard.yaml, CR 1/4, PB +2. Grasping Arm +3 (1d8+1 bludgeoning), Grind the Arc reaction (punish a cross), Seized Post + Immutable Form + Lost Clearance traits. hp 16 = 3d8+3 avg 16.5; flat 3 = conMod(+1)×3. passivePerception 9 = 10 + wisMod(−1). Statlint --strict clean.
+STATBLOCK: crustgear-dnd5e-standard.yaml, CR 1/4, PB +2. Grasping Arm +3 (1d8+1 bludgeoning), Grind the Arc reaction (punish a cross), Seized Post + Immutable Form + Lost Clearance traits. hp 13 = 3d6+3 avg 13.5; flat 3 = conMod(+1)×3. passivePerception 9 = 10 + wisMod(−1). Statlint --strict clean.
 
 CHANGED FACT. A Crustgear infested by a Verdigrime comes free of the floor, because the rot eats through the crust fusing its legs. This is made up here, so that the walking Crustgear on `creature-verdigrime` works. In the statblock a fused Crustgear has speed 0. Seized Post stops applying to an infested one, which has a speed of 5 feet.

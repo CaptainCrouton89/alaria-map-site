@@ -1,7 +1,7 @@
 ---
 id: "1596"
 name: "Tacuarembo"
-entityType: town
+entityType: city
 blurb: "A city in the agricultural heartland, surrounded by the farms that feed Grustos."
 coordinates: [283.18, 420.71]
 zoomLevel: 5

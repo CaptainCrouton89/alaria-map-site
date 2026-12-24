@@ -1,7 +1,7 @@
 ---
 id: "1677"
 name: "Mataojo"
-entityType: town
+entityType: city
 blurb: "A Riptear Sea port on the open north coast of Qintas, and the state's primary maritime trade hub."
 coordinates: [297.93, 406.32]
 zoomLevel: 5

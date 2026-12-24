@@ -5,8 +5,8 @@ label: "Drovetide"
 subtitle: "Gargantuan swarm of Tiny beasts, unaligned"
 defense:
   ac: 13
-  hp: 102
-  hitDice: "12d10 + 36"
+  hp: 108
+  hitDice: "8d20 + 24"
   speed: { walk: 40, burrow: 10 }
 abilities: { str: 6, dex: 16, con: 16, int: 4, wis: 12, cha: 8 }
 skills: { perception: 3 }

@@ -6,8 +6,8 @@ subtitle: "Medium aberration (flyer), unaligned"
 defense:
   ac: 15
   acSource: "natural armor"
-  hp: 82
-  hitDice: "11d10 + 22"
+  hp: 84
+  hitDice: "13d8 + 26"
   speed: { walk: 10, fly: 60 }
 abilities: { str: 14, dex: 18, con: 15, int: 6, wis: 16, cha: 10 }
 saves: { dex: 7, wis: 6 }

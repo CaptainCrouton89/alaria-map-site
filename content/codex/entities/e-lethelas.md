@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihbrht-312f0"
 name: "E'lethelas"
-entityType: town
+entityType: city
 blurb: "The town at the eastern end of the Diagonal Trail, where travelers buy firewood for the forest and exhausted arrivals sleep through the day."
 coordinates: [55.49, 459.63]
 zoomLevel: 5

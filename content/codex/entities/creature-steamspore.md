@@ -45,4 +45,4 @@ EDGE — one relation only. `cosmology/inhabits -> plane-phlethageros` is target
 
 NAMING/STATBLOCK — descriptive name with no reserved head, statblock id `creature-steamspore-dnd5e-standard`, role `artillery`, CR2.
 
-STATBLOCK consistency: CR2 gives PB +2; hit dice `5d8+10` yields hp 33 with flat bonus +2, matching `con` +2; `+5` to hit from `dex` +3 and PB +2; `perception` 3 gives `passivePerception 13`.
+STATBLOCK consistency: CR2 gives PB +2; hit dice `6d6+12` yields hp 33 with flat bonus +2, matching `con` +2; `+5` to hit from `dex` +3 and PB +2; `perception` 3 gives `passivePerception 13`.

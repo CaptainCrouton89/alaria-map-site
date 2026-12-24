@@ -6,7 +6,7 @@ subtitle: "Small aberration (void), unaligned"
 defense:
   ac: 13
   hp: 22
-  hitDice: "4d8 + 4"
+  hitDice: "5d6 + 5"
   speed: { walk: 20 }
 abilities: { str: 8, dex: 18, con: 12, int: 6, wis: 11, cha: 4 }
 saves: { dex: 6, wis: 2 }

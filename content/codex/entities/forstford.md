@@ -1,7 +1,7 @@
 ---
 id: "manual-mphcc12z-4q1mq"
 name: "Forstford"
-entityType: town
+entityType: city
 blurb: "A market town on both banks of a river ford. Floods divide it so often that each half has its own mayor and market."
 coordinates: [258, 196]
 zoomLevel: 5

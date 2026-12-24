@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihe8q3-e866b"
 name: "Tuskagröm"
-entityType: town
+entityType: city
 blurb: "A port where the force leyline crosses the beach and a dozen people can haul a ship ashore. Roule has long wanted to buy it."
 coordinates: [89.71, 413.48]
 zoomLevel: 5

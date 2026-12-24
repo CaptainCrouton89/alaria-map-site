@@ -6,8 +6,8 @@ subtitle: "Small aberration, lawful neutral"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 39
-  hitDice: "7d8 + 7"
+  hp: 40
+  hitDice: "9d6 + 9"
   speed: { walk: 40, climb: 30 }
 abilities: { str: 12, dex: 18, con: 12, int: 8, wis: 14, cha: 10 }
 saves: { dex: 6 }

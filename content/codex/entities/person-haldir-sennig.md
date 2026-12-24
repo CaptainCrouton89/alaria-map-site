@@ -2,7 +2,7 @@
 id: "person-haldir-sennig"
 name: "Haldir Sennig"
 entityType: person
-blurb: "The Moon Road's best guide through the Moon Wilds. He reads the Vexling broods the way other men read weather, and knows the one brood that lets his columns pass."
+blurb: "The Moon Road's best guide through the Moon Wilds. He knows the one Vexling brood that escorts his columns."
 tags: ["npc", "drasnian", "moon-road"]
 review:
   aiWritten: false
@@ -24,3 +24,4 @@ The Road has tried to make him train others, and he tries, but a season of appre
 - Coined name follows onomastics-dwarf.md Latin-smoothed branch (Sennig: Senn-/Sennos/Sennites civic-Latin stem). Collision grep clean. Provisional per plan §6.
 - Edge authored via CLI: memberOf → faction-the-moon-road. No within/originatedIn. No deferred edges (Olivar is prose-only here; no edge required per §4).
 - The columns land on the southwestern shore and walk north and east, so the safe stretch is four days in from the landing. The page used to put it four days west.
+- Most Vexling broods let quiet refugees pass. Olivar's brood escorts them across its own ground (creature-vexlings, person-haldir-sennig).

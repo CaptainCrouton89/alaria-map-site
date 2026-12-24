@@ -22,4 +22,7 @@ A brownish dragon that claims territory across the central passes. See Scar for 
 
 ##### Vykus
 
-The elven city-state perched at a mountain peak. See Vykus for details.
+The elven city-state on high terraces just below a mountain summit. See Vykus for details.
+
+<!-- author-notes -->
+- Vykus is below the summit, as on `vykus`. The page used to put it at a peak.

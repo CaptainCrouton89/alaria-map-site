@@ -78,6 +78,6 @@ Melekas has perhaps four or five centuries before the head goes still. The drago
 <!-- author-notes -->
 Central Aboyinzu gives the size of each eye more precisely and identifies the Agony Stones as the cause of the petrification. The comparison with mobile dragons concerns paid access to Melekas.
 
-Changed: the northern route is local. Long-distance trade uses the eastern passes, as in Ramakemizi Mountains.
+Changed: the northern route is local. Long-distance trade uses the eastern passes, as in Remakemizi Mountains.
 
 Changed: the elite guard was called the Stillwatch, which is also the name of a creature (creature-stillwatch). It is now the Stoneguard.

@@ -45,7 +45,7 @@ Instead, it sits empty. The Tytheri have no naval tradition and no interest in d
 
 Every generation, some Kadrokan leader proposes seizing a foothold on the bay. Every generation, the plan fails. The problems are straightforward:
 
-*No Navy.* Kadroka has no maritime tradition and would need to build a fleet from scratch, using materials hauled over the Ramakemizi Mountains.
+*No Navy.* Kadroka has no maritime tradition and would need to build a fleet from scratch, using materials hauled over the Remakemizi Mountains.
 
 *Supply Lines.* Any coastal settlement would need to be supplied through Tytheri territory, or by sea, requiring the fleet that doesn't exist.
 
@@ -74,6 +74,8 @@ The Mumbling Forest shore is technically safer from orcs but presents its own un
 
 <!-- author-notes -->
 Measured on the painted map: the width at the mouth, the place of the island, and the rivers. The Royko does not reach this bay. It is painted crossing the Mumbling Forest to the open sea, about ninety miles east-southeast of the bay's southern cape.
+
+The mountains are spelled Remakemizi, as painted. The page used to say Ramakemizi.
 
 Possible answer: What causes the singing, the shapes, the lights and the buildings on the island?
 

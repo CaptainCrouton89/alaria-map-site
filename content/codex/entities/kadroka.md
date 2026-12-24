@@ -35,9 +35,9 @@ The rivers of Kadroka drain southwest into the Royko, which crosses Tytheri terr
 
 - **Moiatai River**: Feeds into the Royko from the Lonesome Lake region
 - **Hurikono**: Stream system in the north, joining the Moiatai
-- **Sikuri River**: Southern tributary joining the Royko at the Bloodswamp
-- **Royko River**: The main river, flowing south through the settled heartland, collecting the others, and running southwest through Tythikerys to the sea
-- **Lagasuki River**: Eastern river draining the Remakemizi foothills
+- **Sikuri River**: Comes down from the Remakemizi Mountains past Ponoigari, Toan, Skara, Arigaska, Eshesei and Dranabaru, and joins the Royko in the Bloodswamp
+- **Royko River**: The main river. It comes down from the Remakemizi Mountains, flows southwest past Noka, Gomato, Seyezka and Ibasaka, collects the others, and crosses Tythikerys to the sea
+- **Lagasuki River**: Drains the mountains around Sukinada and runs west to join the Sikuri at Arigaska
 
 #### Settlements
 
@@ -47,12 +47,11 @@ Kadroka is relatively densely settled for Central Aboyinzu, with a road network 
 - Ponoigari (capital) — Built around the paralyzed dragon Melekas
 - Sukinada — Eastern gateway to mountain passes
 - Ibasaka — Northern river city
-- Dranabaru — Southern city near the Bloodswamp
 - Arigaska — Frontier city facing Tytheri raids
 
-**Towns:** Seyezka, Gaku, Eshesei, Skara, Toan
+**Towns:** Dranabaru (garrison town beside the Bloodswamp), Seyezka, Gaku, Eshesei, Skara, Toan, Gomato, Noka, Tonigichi, Kandaki, Apuku, Ika, Ichikita
 
-**Villages:** Gomato, Noka, Tonigichi, Kandaki, Apuku, Ika, Ichikita, and others
+Herders bring their cattle up from the plains to the pasture at Tonigichi, in the northern hills, for the dry season.
 
 Settlement density decreases sharply toward the south and southwest, where Tytheri raids make permanent habitation dangerous.
 
@@ -77,3 +76,6 @@ For detailed political information, see the state entry for Kadroka in Nations &
 - The Royko reaches the open sea south of Bluesong Bay, as painted. The page used to send Kadroka's rivers to the bay.
 - The map letters the river through Seyezka and Ibasaka Royko River. The page used to call it the Noara. The Moiatai was spelled Molotai.
 - Bwaruta and Sira are gone from the village list. They are Bwarutana and Siraza, painted east of the border.
+- Ibasaka, Sukinada and Arigaska are painted with the city square, and Dranabaru with the triangle of a smaller town. The page used to call Dranabaru a city.
+- The places listed as villages are towns on their own pages. The pasture at Tonigichi is described on its page.
+- The courses of the Royko, Sikuri and Lagasuki follow the painted map. The page used to call the Sikuri only a southern tributary.

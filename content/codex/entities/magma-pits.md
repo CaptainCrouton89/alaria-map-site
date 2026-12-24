@@ -2,7 +2,7 @@
 id: "1095"
 name: "Magma Pits"
 entityType: poi
-blurb: "The Magma Pits mark the convergence of Alaria's fire and earth ley lines at the eastern edge of Zlyverth Korn, where the Twaan Forests meet…"
+blurb: "The Magma Pits mark the convergence of Alaria's fire and earth ley lines at the eastern edge of Ziverth Korn, where the Twaan Forests meet…"
 coordinates: [213, 97]
 zoomLevel: 4
 tags: ["ley lines", "fire", "earth", "volcanic", "geography", "dangerous"]
@@ -10,7 +10,7 @@ sources: ["all_sections_formatted/Clueanda.md#L4447"]
 relations:
   - { rel: spatial, kind: within, target: "1174" }
 ---
-The Magma Pits mark the convergence of Alaria's fire and earth ley lines at the eastern edge of Zlyverth Korn, where the Twaan Forests meet the foothills of the Kharvorn Mountains. This is one of the most powerful elemental convergences on the continent, a place where raw magical force has reshaped the land itself.
+The Magma Pits mark the convergence of Alaria's fire and earth ley lines at the eastern edge of Ziverth Korn, where the Twaan Forests meet the foothills of the Kharvorn Mountains. This is one of the most powerful elemental convergences on the continent, a place where raw magical force has reshaped the land itself.
 
 #### The Convergence
 
@@ -66,8 +66,12 @@ What lies at the bottom of the Throat? The theories range from mundane (just mor
 
 There are three approaches:
 
-Through Twaan Territory: The most common route, requiring negotiation with the Twaan of Zlyverth Korn. They'll assign guides, set strict limits on where you can go, and charge accordingly. Safest, if you can afford it.
+Through Twaan Territory: The most common route, requiring negotiation with the Twaan of Ziverth Korn. They'll assign guides, set strict limits on where you can go, and charge accordingly. Safest, if you can afford it.
 
 From Gymlstik: Theoretically possible to approach from the east through goblin territory, but this means dealing with goblins, Cirthikin, and the treacherous mountain paths before reaching the Pits themselves. No one recommends this.
 
 From the South: A longer route through the southern Westwilds, avoiding both Twaan and goblin territory. Requires crossing significant open ground and approaching the Pits from an angle the Twaan don't monitor as closely. Occasionally used by those who don't want the Twaan knowing what they're doing. Usually ends badly.
+
+<!-- author-notes -->
+- Ziverth Korn is spelled as painted. The page used to say Zlyverth Korn.
+- The Burning Corridor reaches the Pits from the southwest, along the painted fire ley line. The page used to say northwest.

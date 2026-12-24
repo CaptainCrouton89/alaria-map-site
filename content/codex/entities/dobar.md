@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5ytc0-fs3u6"
 name: "Dobar"
-entityType: town
+entityType: city
 blurb: "The last sizable Nikpato town before the western border, where an innkeeper keeps reporting the same four guests."
 coordinates: [289.44, 511.53]
 zoomLevel: 5

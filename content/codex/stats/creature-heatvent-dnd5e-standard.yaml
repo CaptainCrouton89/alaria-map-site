@@ -5,8 +5,8 @@ label: "Heatvent"
 subtitle: "Tiny elemental (fire), unaligned"
 defense:
   ac: 14
-  hp: 18
-  hitDice: "4d6 + 4"
+  hp: 17
+  hitDice: "5d4 + 5"
   speed: { walk: 0 }
 abilities: { str: 10, dex: 16, con: 12, int: 3, wis: 10, cha: 6 }
 saves: { con: 3, dex: 5 }

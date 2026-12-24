@@ -6,8 +6,8 @@ subtitle: "Small construct, unaligned"
 defense:
   ac: 14
   acSource: "corroded plate, fused to the floor"
-  hp: 16
-  hitDice: "3d8 + 3"
+  hp: 13
+  hitDice: "3d6 + 3"
   speed: { walk: 0 }
 abilities: { str: 13, dex: 8, con: 13, int: 3, wis: 8, cha: 1 }
 damageImmunities:

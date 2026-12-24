@@ -53,7 +53,7 @@ legendary:
     text: "If the dragon is in water, it dives and swims up to its swimming speed without provoking opportunity attacks. If it ends this movement under a vessel of Huge size or smaller, the vessel takes 27 (6d8) bludgeoning damage, and each creature on its deck must succeed on a DC 23 Dexterity saving throw or fall prone; a creature that fails by 5 or more goes overboard."
   - name: "Wing Attack (Costs 2 Actions)"
     text: "The dragon beats its wings. Each creature within 15 feet of the dragon must succeed on a DC 23 Dexterity saving throw or take 15 (2d6 + 8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed."
-lairIntro: "On initiative count 20 (losing initiative ties), the dragon takes a lair action to cause one of the following effects in its Shinori sea caves; the dragon can't use the same effect two rounds in a row:"
+lairIntro: "On initiative count 20 (losing initiative ties), the dragon takes a lair action to cause one of the following effects in its Shanori sea caves; the dragon can't use the same effect two rounds in a row:"
 lair:
   - name: "Flood Tide"
     text: "Seawater surges through the flooded tunnels. Each creature on the floor within 60 feet of a point the dragon can see must succeed on a DC 15 Strength saving throw or be knocked prone and pushed 15 feet toward the nearest submerged passage."
@@ -63,8 +63,8 @@ lair:
     text: "The arranged bones of the dragon's victims shift and clatter. Each creature of the dragon's choice within 30 feet of a wall the dragon can see must succeed on a DC 15 Wisdom saving throw or be frightened of the dragon until the end of its next turn."
 regionalEffects:
   - name: "The Skinning Grounds"
-    text: "Thick fog lies on the water within 6 miles of Shinori in the hour before dawn, and the region counts as lightly obscured during that hour. The dragon knows when any vessel flying Gorathi colors enters these waters."
+    text: "Thick fog lies on the water within 6 miles of Shanori in the hour before dawn, and the region counts as lightly obscured during that hour. The dragon knows when any vessel flying Gorathi colors enters these waters."
   - name: "Brine and Chemical"
-    text: "Plants on Shinori and the nearest shores grow thin and yellowed, and the air within 1 mile of the lair smells of salt and something choking. Fish are scarce there."
+    text: "Plants on Shanori and the nearest shores grow thin and yellowed, and the air within 1 mile of the lair smells of salt and something choking. Fish are scarce there."
   - name: "Messages on Driftwood"
     text: "Wreckage and worse drift on currents toward Azantir. A sailor who has seen one of the dragon's messages has disadvantage on saving throws against being frightened while within the Skinning Grounds. Should the dragon die, these regional effects fade over the course of 1d10 days."

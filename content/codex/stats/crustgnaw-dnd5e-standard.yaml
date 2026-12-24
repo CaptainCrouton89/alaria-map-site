@@ -6,8 +6,8 @@ subtitle: "Tiny beast, unaligned"
 defense:
   ac: 13
   acSource: "mineral carapace"
-  hp: 13
-  hitDice: "3d6 + 3"
+  hp: 14
+  hitDice: "4d4 + 4"
   speed: { walk: 20, climb: 20 }
 abilities: { str: 8, dex: 14, con: 12, int: 2, wis: 11, cha: 4 }
 skills: { stealth: 4 }

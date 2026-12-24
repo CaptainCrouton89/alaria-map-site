@@ -38,4 +38,4 @@ RESIDUE / BEAT. NO residue section (forbidden on footnote; a dead downskiff just
 
 NAME. "Downskiff" = down (seed-down/thistledown, what it eats) + -skiff (a light glider; how it rides the air). Naming-head -skiff: grep-clean, 0 prior slug uses, ledger-checked across both waves. Full name + slug grep-clean; not a retired/at-2 head or reserved pattern.
 
-STATBLOCK. downskiff-dnd5e-standard, CR1, PB+2. A light aberration flyer (fly 60, hover) with Astral Drift (hover + Stealth-in-fluff = the lurker bit), Fair-Weather Sign (the omen, flavor), and Static Lash (a feeble 1d4+3 lightning escape attack). All mods/skills(perception 4=wis2+PB2, stealth 5=dex3+PB2)/HP(4d8+4=22, flat4=con1*4)/passive(14) hand-computed; statlint --strict clean.
+STATBLOCK. downskiff-dnd5e-standard, CR1, PB+2. A light aberration flyer (fly 60, hover) with Astral Drift (hover + Stealth-in-fluff = the lurker bit), Fair-Weather Sign (the omen, flavor), and Static Lash (a feeble 1d4+3 lightning escape attack). All mods/skills(perception 4=wis2+PB2, stealth 5=dex3+PB2)/HP(5d6+5=22, flat5=con1*5)/passive(14) hand-computed; statlint --strict clean.

@@ -2,7 +2,7 @@
 id: "833"
 name: "Highwater"
 aliases: ["Highwater & Lowwater"]
-entityType: town
+entityType: city
 blurb: "A lakeside town in the hills of northern Tornia, joined by river and road to its rival, the port of Lowwater."
 coordinates: [264.1, 176.9]
 zoomLevel: 5

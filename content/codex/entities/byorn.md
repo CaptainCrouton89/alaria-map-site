@@ -1,7 +1,7 @@
 ---
 id: "byorn"
 name: "Byorn"
-entityType: town
+entityType: city
 blurb: "The largest town in eastern Stipen, where Ezuri who left the forest and came back old live in houses on the ground."
 coordinates: [217.73, 165.61]
 zoomLevel: 5

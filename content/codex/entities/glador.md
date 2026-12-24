@@ -33,9 +33,9 @@ Glador sprawls across roughly 80 miles of the Agreben's eastern waters, from the
 ### Major Settlements
 
 - **Delphran** (capital): The Abyssal Throne's seat, largest Kendrel city anywhere. Vertical complex descending through five depth-layers. Population ~25,000.
-- **Aquicada**: Northern gateway, handling traffic with Flurin.
+- **Aquicada**: Western gateway, handling traffic with Pelaria.
 - **Telune**: Northern village with the famous Oracle Pools.
-- **Licuivia**: Eastern settlement, quietly handles surface trade.
+- **Licuivia**: Eastern gateway, handling traffic with Flurin and, quietly, surface trade.
 - **Thautias**: Central town, famous for memory coral artisans.
 - **Neptusia**: Deep-water Cendoriln village.
 
@@ -49,3 +49,4 @@ See Glador (State) for governance, culture, and political details.
 - Caecadis is painted on Pelaria's side of the border, so it is on that page's list.
 - Licuivia is the painted spelling.
 - The painted borders with Flurin and Pelaria are about 80 miles apart at most, from north to south. The page used to say 200.
+- The painted sea lane runs from Flurin through Licuivia to Delphran, and on through Aquicada to Pelaria. The page used to make Aquicada the gateway to Flurin.

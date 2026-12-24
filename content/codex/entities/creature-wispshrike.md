@@ -65,6 +65,6 @@ EDGES (one direction; reverse computes). (1) cosmology/attunedTo → magic-faeso
 
 NAME. "Wispshrike" — wisp (a will-o'-the-wisp / drifting false light, the lure) + shrike (the butcher-bird, a real raptor that impales prey; the predatory register). Grep-clean across content/codex/entities/; head "-shrike" first corpus use (≤2 gate); not a retired/at-2 head. Slug creature-wispshrike collision-checked clean.
 
-ROLE/STATBLOCK. wispshrike-dnd5e.yaml CR4 artillery, Small fey (beast), unaligned. PB+2. SRD analog: a blood-hawk/giant-owl-scale raptor chassis given a ranged radiant Glamour-Lance + a fae-light charm lure. DC 13 = 8+PB2+CHA3 (Borrowed Glamour, CHA-keyed glamour). Glamour-Lance +5 = PB2+CHA3 (ranged spell attack). Talons +5 = DEX3+PB2. HP 58 = 9d8+18. passivePerception 14 = 10+4. statlint clean, 0 warnings.
+ROLE/STATBLOCK. wispshrike-dnd5e.yaml CR4 artillery, Small fey (beast), unaligned. PB+2. SRD analog: a blood-hawk/giant-owl-scale raptor chassis given a ranged radiant Glamour-Lance + a fae-light charm lure. DC 13 = 8+PB2+CHA3 (Borrowed Glamour, CHA-keyed glamour). Glamour-Lance +5 = PB2+CHA3 (ranged spell attack). Talons +5 = DEX3+PB2. HP 60 = 11d6+22. passivePerception 14 = 10+4. statlint clean, 0 warnings.
 
 FACT CHANGED: its prey at wetter pools is water-fae. The page used to say Faeja, but each Faeja is bound to one stretch of the Lethos jungle.

@@ -1,7 +1,7 @@
 ---
 id: "3084"
 name: "Daphnia"
-entityType: town
+entityType: city
 blurb: "A southern town near the Smokestack volcano."
 coordinates: [306, 266]
 zoomLevel: 5

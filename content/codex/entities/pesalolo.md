@@ -36,7 +36,7 @@ The same spine that splits the island into slaver south and free-ish north is wh
 
 The first starts overland. Rivers draining from the central peaks cut the only passable routes through the highland jungle, and they funnel toward a handful of mountain passes, the chief ones watched by Slavewatch. Clear the passes and the country opens onto Tamadrez. From its northern harbors a smuggler's boat can cross the Sea of Selagos to the mainland and the Moon Wilds, where the Vexlings make the jungle lethal to any force large enough to give chase. Gorathi legions will not follow there. That refusal is exactly why the Drasnian escape network, the Moon Road, runs its people along that route: the deadliest ground on the continent is the one the empire has given up trying to hold. Runaways from the Gorathi mainland reach the same jungle on foot from the east, and some of the people who have come through it now live on its west coast.
 
-The second is by sea, and it belongs to a dragon. Small boats slipping off the northwestern coast can reach the islands north of Tamadrez through waters no imperial captain will enter, because Agtakkeri sinks Gorathi ships on sight in the channels around Shinori. The dragon does not spare the enslaved; it drowns cargo and crew alike and ignores only those who jump and swim. But its grudge has sealed the northern sea against the slavers, and a freed dwarf in a fishing skiff can cross water that would kill the captain who shipped him. The slavers curse the dragon. The freed bless it. It is indifferent to both.
+The second is by sea, and it belongs to a dragon. Small boats slipping off the northwestern coast can reach the islands north of Tamadrez through waters no imperial captain will enter, because Agtakkeri sinks Gorathi ships on sight in the channels around Shanori. The dragon does not spare the enslaved; it drowns cargo and crew alike and ignores only those who jump and swim. But its grudge has sealed the northern sea against the slavers, and a freed dwarf in a fishing skiff can cross water that would kill the captain who shipped him. The slavers curse the dragon. The freed bless it. It is indifferent to both.
 
 #### Scream Strait
 
@@ -46,7 +46,7 @@ Local pilots make good money guiding vessels through. Captains who try to save t
 
 #### Torgan Passage
 
-The strait between Pesalolo and Agorf Island to the south. Slave ships use this passage to reach the eastern Slave Coast ports, though the route is longer than sailing around Agorf. The passage is relatively calm and well-charted, making it preferred by captains who value predictability over speed.
+The strait between Pesalolo and Agorf Island to the south. Slave ships use this passage to reach the eastern Slave Coast ports. It is the shorter way east, and it is calm and well charted. Captains who do not trust such narrow water sail around the south of Agorf, which takes longer.
 
 #### Divinity Passage
 
@@ -57,3 +57,5 @@ See Divinity Passage for full details.
 <!-- author-notes -->
 - The Moon Wilds are on the mainland, across the Sea of Selagos from Tamadrez. The page put them on the island.
 - Runaways from the mainland enter the Wilds from the east, and some of the freed live on the west coast. Do not name the village or give its position on this page (tovekum).
+- The Torgan Passage is the shorter way east. Sailing around the south of Agorf takes longer (slaver-s-coast, agorf-island).
+- The island is Shanori, as painted. The page used to say Shinori.

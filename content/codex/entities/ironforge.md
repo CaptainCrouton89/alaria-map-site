@@ -1,7 +1,7 @@
 ---
 id: "3917"
 name: "Ironforge"
-entityType: town
+entityType: city
 blurb: "The industrial heart of the kingdom, positioned in the central valley where ore deposits are richest."
 coordinates: [113.4, 523.21]
 zoomLevel: 5

@@ -49,6 +49,9 @@ Minotaur culture values martial prowess, clan loyalty, and practical results. Ph
 
 Most nations maintain complicated relationships with Tykos. They condemn slavery publicly while purchasing slaves privately. They refuse diplomatic recognition while sending merchants to Pyndar. They threaten intervention while calculating that the cost isn't worth it.
 
-Lier trades with Tykos despite moral discomfort—the minotaurs have gold, and gold spends regardless of source. The United Free Nations officially boycotts Tykos but can't prevent all commerce. Ofrenia's ongoing civil war has disrupted trade routes, creating both problems and opportunities for Tykos's raiders.
+Lier trades with Tykos despite moral discomfort—the minotaurs have gold, and gold spends regardless of source. The United Free Nations officially boycotts Tykos but can't prevent all commerce. Salt raked by slaves on Tykos's shores is shipped through Lier and sold in Diskaya's market as Lier salt. Ofrenia's ongoing civil war has disrupted trade routes, creating both problems and opportunities for Tykos's raiders.
 
 The minotaurs understand their position perfectly. They're too useful to destroy, too profitable to ignore, too strong to conquer cheaply. As long as that calculation holds, Tykos will continue exactly as it always has.
+
+<!-- author-notes -->
+- The salt sold as Lier salt comes from the page of Diskaya.

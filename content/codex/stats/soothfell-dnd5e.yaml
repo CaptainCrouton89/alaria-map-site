@@ -6,8 +6,8 @@ subtitle: "Gargantuan plant, neutral evil"
 defense:
   ac: 17
   acSource: "natural armor"
-  hp: 250
-  hitDice: "20d12 + 120"
+  hp: 247
+  hitDice: "15d20 + 90"
   speed: { walk: 0 }
 abilities: { str: 23, dex: 8, con: 22, int: 16, wis: 20, cha: 22 }
 saves: { con: 11, int: 8, wis: 10, cha: 11 }

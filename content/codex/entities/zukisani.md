@@ -1,7 +1,7 @@
 ---
 id: "3396"
 name: "Zukisani"
-entityType: town
+entityType: city
 blurb: "The northern city of Iqes, a shipbuilding port at the mouth of the Myusha River on the west coast of Gyosha. It controls the river trade from the northern forests."
 coordinates: [47.33, 280.95]
 zoomLevel: 5

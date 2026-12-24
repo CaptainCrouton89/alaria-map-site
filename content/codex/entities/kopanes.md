@@ -1,7 +1,7 @@
 ---
 id: "3802"
 name: "Kopanes"
-entityType: town
+entityType: city
 blurb: "A mining settlement in the western valleys, where Breian prospectors extract copper and tin from the mountain rock."
 coordinates: [126.79, 443.23]
 zoomLevel: 5

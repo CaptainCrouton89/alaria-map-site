@@ -20,7 +20,7 @@ The water is warm, clear, and productive. Fishing villages dot the eastern shore
 
 #### Watalina
 
-Watalina is a Kendor town of Flurin, in the open sea about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. The Kendor meet traders from the mainland at this outpost.
+Watalina is a Kendor city of Flurin, on the seabed about 195 miles south of the bay. Its people also keep a cluster of partially-submerged structures and floating platforms in the bay's southern reaches. The Kendor are a sea-dwelling people, not fully aquatic but more comfortable in water than on land. The Kendor meet traders from the mainland at this outpost.
 
 Watalina controls:
 - **Pilotage**: No ship enters or leaves the bay without a Kendor pilot, by longstanding agreement
@@ -43,3 +43,4 @@ The Kendor remain neutral in Atriik's internal politics. They trade with all fou
 <!-- author-notes -->
 - The map paints Watalina in Flurin, about 195 miles south of the bay. The page used to put the town itself in the bay; the platforms are now its outpost.
 - Atriik also has about 170 miles of open coast south of the bay. The page used to call the bay its only access to the sea.
+- Watalina is a city on the seabed (watalina). The page used to call it a town.

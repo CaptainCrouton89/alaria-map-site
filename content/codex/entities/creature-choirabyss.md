@@ -16,7 +16,7 @@ review:
   aiWritten: false
   action: keep
 ---
-A choirabyss is an enormous, soft-bodied creature that lies folded around the rock of the Slumber Deep, far below the depths where salvage crews can work. Its thoughts are more dangerous than its body. They spread through the cold water as a kind of song, which no ear can hear but every mind in range receives. Most minds misunderstand it. They feel it as hunger, or as a certainty that the right course is down.
+A choirabyss is an enormous, soft-bodied creature that lies folded around the rock of the Slumber Deep, in parts of the trench that salvage crews seldom reach. Its thoughts are more dangerous than its body. They spread through the cold water as a kind of song, which no ear can hear but every mind in range receives. Most minds misunderstand it. They feel it as hunger, or as a certainty that the right course is down.
 
 Lesser creatures are drawn to the broadcast and gather around it in the dark. Some are siltgleaners too old to rise, and some are hollowbrine warmed into movement by the kills nearby. For as long as the song holds them, they act together as the choirabyss's court.
 
@@ -63,13 +63,13 @@ Captains who understand this mark the affected water in black on their charts an
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
 
-WHAT IT IS — colossal abyssal psychic/mind aberration, role leader, CR 11, weight major. It is the marine mind-psychic niche (seed explicitly says existing mind-psychic creatures are astral-side passenger/hailcourser; this is the ocean one). Leader expression: not a solo ambusher, but a broadcast mind that gathers/coordinates a court of lesser trench creatures, making ordinary hazards act in concert. Live GM lever: crews wreck themselves under a thought-pressure hymn; lesser monsters become a court; the practical victory may be evacuation/route closure rather than slaying an unreachable mind.
+WHAT IT IS — colossal abyssal psychic/mind aberration, role leader, CR 11, weight major. It is the marine mind-psychic niche (seed explicitly says existing mind-psychic creatures are astral-side passenger/hailcourser; this is the ocean one). Leader expression: not a solo ambusher, but a broadcast mind that gathers/coordinates a court of lesser trench creatures, making ordinary hazards act in concert. Live GM lever: crews wreck themselves under a thought-pressure hymn; lesser monsters become a court; the practical victory may be evacuation/route closure rather than hunting down a choirabyss.
 
 GM ANSWER TO "WHAT THE SONG WANTS" — the choirabyss is hungry, but hunger is not the hidden core. It is lonely. It keeps lesser creatures because a mind that old and isolated has learned to make company out of anything that can answer its pressure-song. The court is partly a feeding engine and partly a social organ. This is why killing/clearing one court only buys a season: the deep has other old minds that will fill the silence when one singer is gone.
 
 RESOLUTION BEAT — seed-required beat (i) and the batch's ONLY beat-i: killing is not the real solution; you cannot kill the deep, you can only leave/mark its water, starve the court of bodies, and buy a season if one singer is driven quiet. Body states this clearly in "Why killing it is the wrong plan." No other batch creature uses beat i.
 
-REASON IT EXISTS HERE — Slumber Deep (id 3126) is the abyssal trench deep enough to hold old minds below workable soundings. Its cold, pressure, and wreck/salvage ecology make a thought-broadcast court plausible and dangerous. I kept it Material/oceanic, not Astral, so it does not collide with existing astral psychic fauna.
+REASON IT EXISTS HERE — Slumber Deep (id 3126) is an abyssal trench where old minds can hide in gullies that salvage crews seldom reach. Its cold, pressure, and wreck/salvage ecology make a thought-broadcast court plausible and dangerous. I kept it Material/oceanic, not Astral, so it does not collide with existing astral psychic fauna.
 
 DEDUP / CROSS-LINKS:
 - creature-gravewell: Slumber Deep apex but a SILENT force-attuned ambusher where light/weight bend; it closes invisibly and leaves press-stones. Choirabyss is the opposite apex: LOUD in the mind, social/leader, broadcast/court, causes crews to wreck themselves before contact. Stated explicitly in body as "opposite apexes." Required by seed C5.

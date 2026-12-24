@@ -45,7 +45,7 @@ Gondowe is built around an ancient stone structure that was there before the Mud
 
 Chriunda is known for its raptor breeders, whose utahraptors are the most aggressive and intelligent on the peninsula. Warriors come from across Lyoki Ingi Ingi to get a Chriunda-bred mount.
 
-Mpakati, on the eastern side of the peninsula about halfway down, controls access to one of the groves where the life-extending plants grow. The king of Mpakati may be over 400 years old. He sets strict rules about who may harvest the grove and how much they may take.
+Mpakati, on the eastern side of the peninsula about halfway down, controls access to one of the groves where the life-extending plants grow. The king of Mpakati is more than 400 years old. He used to set strict rules about who could harvest the grove and how much they could take, but he has begun selling leaves to the king of Chriunda in exchange for raptors, and the grove is dying.
 
 Kadivivire stands on high ground above the flood line and has never been submerged in the seasonal floods. Its people take this as a sign of divine favor. Their religious practice is unusually elaborate for the Mudzwiti and centers on height and ascension.
 
@@ -64,6 +64,8 @@ The Mudzwiti have little contact with the rest of the Shacklands. They take no p
 Other visitors are deeply unwelcome, because the Mudzwiti want nothing from the outside world. Explorers, treasure hunters, and would-be colonizers still enter the jungle from time to time. The jungle usually kills them before the Mudzwiti have to act. When it does not, the rival tribes set their competition aside and cooperate against the intruders with unusual efficiency.
 
 <!-- author-notes -->
+- The king of Mpakati sells leaves to the king of Chriunda and the grove is dying, as the page of Mpakati says. The page used to have him still enforcing strict rules.
+
 The map shows forest between Baswi and the east coast. Matsikiti is the southernmost of the eight villages but stands inland, not at the tip of the peninsula.
 
 Facts changed to agree with the map: the peninsula joins southwestern Kyagos in the northeast; it is about 300 by 130 miles, where the page gave 150 by 40-50; Chikowe is about 50 miles from the neck; Mpakati is on the eastern side, and Kadivivire is the village nearest the center.

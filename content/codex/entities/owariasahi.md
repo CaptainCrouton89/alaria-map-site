@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5c2y5-i67o3"
 name: "Owariasahi"
-entityType: town
+entityType: city
 blurb: "The only large port on Shyona's east coast, where every foreign ship has a local family that answers for its crew."
 coordinates: [597.51, 189.38]
 zoomLevel: 5

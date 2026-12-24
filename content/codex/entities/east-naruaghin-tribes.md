@@ -64,7 +64,7 @@ The East Naruaghin increasingly believe that all Naruaghin will have to become a
 
 #### Ishtar Ford
 
-The ford is the main crossing on the Ishtar River and the de facto border between Naruaghin and Dwelyn territory. Both sides keep camps here during truces, and each has burned the other's camp during offensives.
+The ford is the main crossing on the Mote, the river that the Dwelyn call the Ishtar, and the de facto border between Naruaghin and Dwelyn territory. Both sides keep camps here during truces, and each has burned the other's camp during offensives.
 
 #### The raid camps
 
@@ -73,3 +73,6 @@ Eastern warriors gather in these semi-permanent camps before striking into Dwely
 #### Bone Hill
 
 The East Naruaghin display the skulls of slain Dwelyn warriors on this prominent hill, both as trophies and to mark the edge of their territory. The Dwelyn have burned the display twice. The East Naruaghin have rebuilt it three times.
+
+<!-- author-notes -->
+- The map letters the river Mote. Ishtar is its Dwelyn name, and the page used to give only that.

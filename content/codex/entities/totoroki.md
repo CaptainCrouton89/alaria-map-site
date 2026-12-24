@@ -1,7 +1,7 @@
 ---
 id: "manual-mph5co6i-6hswk"
 name: "Totoroki"
-entityType: town
+entityType: city
 blurb: "A port at the head of Starlight Sound, where barges ride a wave upriver at every full and new moon."
 coordinates: [568.13, 192.99]
 zoomLevel: 5

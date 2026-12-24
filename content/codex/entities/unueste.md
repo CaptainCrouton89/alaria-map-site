@@ -1,7 +1,7 @@
 ---
 id: "unueste"
 name: "Unúeste"
-entityType: town
+entityType: city
 blurb: "A harbor on Tarlassi Cove where Ta Minn's horses learn to stand on a moving deck before they are shipped across the Middle Sea."
 coordinates: [217.27, 149.37]
 zoomLevel: 5

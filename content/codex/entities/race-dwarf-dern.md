@@ -20,7 +20,7 @@ The Dernish are the dwarves of Dern, in the central Widebarrow Mountains. They s
 
 Service in the deep-facing tunnels is called "deep-debt," and every Dernish family is expected to contribute fighters to the watch rotation. Those who complete their debt are permitted to retire to places like Lush, a village in the sunniest valley in Dern. The name is hopeful, since Lush is only a little less bleak than the valleys around it. The Dernish describe the bargain bluntly: you fight when called, and you get to grow old when it's done.
 
-The Dernish distrust surface powers almost as much as they distrust the Lyzine. Their War of Bone against Chimea, the empire to the south, ended about three centuries ago with both sides exhausted and neither victorious. The dead of both armies still rise and fight in the Boneswamps, a cursed swamp off Dern's southeastern border. The alliance with Avalon is older and warmer. Marriage pacts sealed it three centuries ago, and Dern still depends on Avalon for Promisewood timber, which it uses for shaft supports and barricades.
+The Dernish distrust surface powers almost as much as they distrust the Lyzine. The War of Bone against Chimea, the empire to the south, ended around 3,070 SD with both sides exhausted and neither victorious. The dead of both armies still rise and fight in the Boneswamps, a cursed swamp off Dern's southeastern border. Relations with Avalon are warmer. Marriage pacts sealed an alliance three centuries ago, and Dern still depends on Avalon for Promisewood timber, which it uses for shaft supports and barricades.
 
 The Dernish have no interest in conquering their neighbors. They fight to keep what they already hold, and they are extremely hard to beat at it.
 

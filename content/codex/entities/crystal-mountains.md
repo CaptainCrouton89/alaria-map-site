@@ -39,7 +39,7 @@ They are losing. Slowly, year by year, pass by pass. The undead do not tire, do 
 
 #### The Northern Threat
 
-The Crystal Mountains are all that stands between Chaal Nazzerox and the living south. Xynoth's undead legions mass at the edge of the Prowling Hills and along the mountain's northern approaches, and every assault is an attempt to take ground and keep it. The terrain favors the defenders—narrow passes, steep approaches, positions that can be held by few against many—but terrain only delays the inevitable when your enemy never stops coming.
+The Crystal Mountains are all that stands between Chaal Nazzerox and the living south. Xynoth's undead legions mass on either side of the Prowling Hills and along the mountains' northern approaches, and every assault is an attempt to take ground and keep it. The terrain favors the defenders—narrow passes, steep approaches, positions that can be held by few against many—but terrain only delays the inevitable when your enemy never stops coming.
 
 When a dead soldier is cut down in the high passes, it does not get up again. In the lowlands it would, because Xynoth has built obsidian monuments there, and for miles around a monument everyone who dies gets up. No monument reaches the high passes yet. Every soldier Xynoth loses there has to be replaced, and that is the main reason the defenders are still alive.
 
@@ -63,3 +63,5 @@ Xynoth is winning and does not hold back. Do not call him patient or give him re
 Suggested, not Silas's: a handful of Servants of Anubis holding one monastery.
 
 Changed: the range is about 200 miles long, as painted. The page said fifty. Chaal Nazzerox is on its northwestern side and M'Svyla on its southeastern.
+
+The legions stay out of the Prowling Hills themselves, as on chaal-nazzerox.

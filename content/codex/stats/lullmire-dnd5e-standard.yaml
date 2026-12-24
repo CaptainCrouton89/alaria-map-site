@@ -6,8 +6,8 @@ subtitle: "Large plant (fey-touched), neutral evil"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 78
-  hitDice: "12d8 + 24"
+  hp: 75
+  hitDice: "10d10 + 20"
   speed: { walk: 20, swim: 40 }
 abilities: { str: 17, dex: 14, con: 15, int: 7, wis: 13, cha: 14 }
 saves: { con: 4, wis: 3 }

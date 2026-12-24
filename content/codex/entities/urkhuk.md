@@ -1,7 +1,7 @@
 ---
 id: "712"
 name: "Urkhuk"
-entityType: town
+entityType: city
 blurb: "The second major city, positioned closer to the Erasnun border."
 coordinates: [293, 137]
 zoomLevel: 5

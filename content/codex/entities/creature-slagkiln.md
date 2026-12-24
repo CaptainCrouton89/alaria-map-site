@@ -48,4 +48,4 @@ FOOD-WEB + LEVERS: It reduces the work speed around it by heating loose matter a
 EDGE:
 - cosmology/attunedTo -> magic-fire (single, one-direction edge). Reverse computes.
 
-STAT BLOCK CHECKS: `creature-slagkiln-dnd5e-standard` set for CR4 with `conMod 4`, `9d12 + 36`, PB+2-derived action math, and passive perception derived from listed perception skill.
+STAT BLOCK CHECKS: `creature-slagkiln-dnd5e-standard` set for CR4 with `conMod 4`, `11d8 + 44`, PB+2-derived action math, and passive perception derived from listed perception skill.

@@ -55,7 +55,7 @@ Petras is a hill town on a smaller river north of the Dipindre. Petras once supp
 
 #### Rhodanos
 
-Rhodanos is a farming community on Phylos Bay, at the mouth of the river that runs down from Petras. Its land is among the most productive in Ios. Dolls worked these fields within living memory. People do the work now, and there are too few of them, so less land is farmed each year.
+Rhodanos is a farming community on Phylos Bay, at the mouth of the river that runs down from Petras. Its land is among the most productive in Ios. Dolls worked these fields within living memory. People do the work now, and there are too few of them, so less land was farmed each year until this spring, when sixteen families who had run from their debts in Moigos were given some of the abandoned fields.
 
 #### Tolosa
 
@@ -66,6 +66,7 @@ Tolosa is a market town where the Dipindre valley widens, and the surrounding se
 Capsa stands on the Dipindre between Todakres and Tolosa, where it can control traffic on the river and on the road to the coast. It has been a strongpoint in several conflicts and still maintains its walls. Most settlements in Ios have none.
 
 <!-- author-notes -->
+- Sixteen families from Moigos farm at Rhodanos, as its own page says. The page used to say that less land is farmed every year.
 - River geography corrected to the painted map. This page used to make the Nioplenese a tributary of the Dipindre, with Capsa at the confluence, Petras in the upper Dipindre valley and Rhodanos in the central valley. The map draws the Nioplenese running to the east coast, and draws Petras and Rhodanos on a separate, unnamed river that reaches Phylos Bay at Rhodanos. Capsa's control of "both waterways" became control of the Dipindre and the road drawn from Capsa through Tolosa to Methons.
 - The map labels read "Methons" and "Nioplenese". The files `methous` and `naplonese` keep an older spelling, and those pages now display Methons and Nioplenese.
 

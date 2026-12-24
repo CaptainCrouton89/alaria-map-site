@@ -7,7 +7,7 @@ defense:
   ac: 16
   acSource: "fused glass plating"
   hp: 45
-  hitDice: "6d10 + 12"
+  hitDice: "7d8 + 14"
   speed: { walk: 20 }
 abilities: { str: 14, dex: 12, con: 14, int: 7, wis: 12, cha: 1 }
 saves: { con: 4 }

@@ -1,6 +1,7 @@
 ---
 id: "2819"
 name: "The Silwyn River"
+aliases: ["Gwyrdyr River"]
 entityType: water
 blurb: "The lifeblood of the region."
 coordinates: [192, 236]
@@ -14,8 +15,11 @@ review:
   action: keep
   notes: "Silwyn River. On-theme (Mammoth Covenant, Gyv water-dependence, war), coords 192,236 inside Silwyn plains. Keep."
 ---
-The lifeblood of the region. It rises from springs in the southern highlands, flows north through the heart of the plains, and crosses into Iylovia—where it becomes the water the Gyv depend on to survive.
+The lifeblood of the region. It rises from springs in the southern highlands, flows north through the heart of the plains, and crosses into Iylovia—where it becomes the water the Gyv depend on to survive. In Iylovia it is called the Gwyrdyr.
 
 The Silzar could dam it. They could end the war in a season.
 
 They haven't. Not yet. The Mammoth Covenant holds water sacred, and the elders refuse to cross that line. But the younger generation is asking harder questions every year.
+
+<!-- author-notes -->
+- The map letters this river Gwyrdyr along its whole course, in Silwyn as well as in Iylovia. The page `gwyrdyr` is the same river.

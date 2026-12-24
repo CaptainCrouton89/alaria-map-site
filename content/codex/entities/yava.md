@@ -1,7 +1,7 @@
 ---
 id: "3278"
 name: "Yava"
-entityType: town
+entityType: city
 blurb: "The largest city on Pesalolo, at the island's southwestern tip where the Ryujiin Hills meet the sea."
 coordinates: [152.02, 386.95]
 zoomLevel: 5

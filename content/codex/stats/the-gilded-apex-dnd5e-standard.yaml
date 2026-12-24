@@ -6,8 +6,8 @@ subtitle: "Gargantuan beast, unaligned"
 defense:
   ac: 20
   acSource: "massive hide"
-  hp: 270
-  hitDice: "20d12 + 140"
+  hp: 262
+  hitDice: "15d20 + 105"
   speed: { walk: 40 }
 abilities: { str: 29, dex: 12, con: 24, int: 4, wis: 18, cha: 16 }
 saves: { str: 14, con: 12, wis: 9 }

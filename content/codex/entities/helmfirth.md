@@ -1,7 +1,7 @@
 ---
 id: "helmfirth"
 name: "Helmfirth"
-entityType: town
+entityType: city
 blurb: "Sylke's northwestern port, near the Tornian border. A damaged Tornian warship needs a mast, and the woman who owns the only one refuses to sell."
 coordinates: [257.45, 186.77]
 zoomLevel: 5

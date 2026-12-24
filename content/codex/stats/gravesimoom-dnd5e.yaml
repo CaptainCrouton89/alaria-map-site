@@ -7,7 +7,7 @@ defense:
   ac: 18
   acSource: "deflection (the storm-wall turns the blow)"
   hp: 310
-  hitDice: "27d12 + 135"
+  hitDice: "20d20 + 100"
   speed: { walk: 40, fly: 90, hover: true }
 abilities: { str: 24, dex: 16, con: 20, int: 12, wis: 18, cha: 20 }
 saves: { dex: 8, con: 10, wis: 9, cha: 10 }

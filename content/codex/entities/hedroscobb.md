@@ -25,11 +25,11 @@ The largest orc state in the Wildwood, controlling the southern forest from Voge
 
 #### Geography
 
-Hedroscobb occupies the southern third of the Wildwood—roughly 150 miles north to south and 100 miles east to west of dense temperate forest. The terrain is rugged: steep ravines, hidden valleys, ironwood groves, and rocky outcroppings where the Hedroscobbi have established their forge-complexes.
+Hedroscobb occupies the southern third of the Wildwood—roughly 260 miles east to west and 130 miles north to south of dense temperate forest. The [[skelrog-river|Skelrog River]] runs through the west, the [[stillwater-2|Stillwater]] through the center, and the [[manual-mpha8kxx-m6hs9|Mazbrik]] through the east. The terrain is rugged: steep ravines, hidden valleys, ironwood groves, and rocky outcroppings where the Hedroscobbi have established their forge-complexes.
 
 **The Ironwood Groves:** Ancient stands of iron-hard trees that provide fuel for the forges and material for weapon handles. The groves are considered sacred to the Hedroscobbi—their wood burns hot enough to work algae-iron properly.
 
-**The Slag Halls:** Underground forge complexes beneath the central forest. The great forges never cool. Smoke rises through hidden vents throughout the territory.
+**The Slag Halls:** Underground forge complexes beneath the central forest. The town of Derkroshnu stands above them, and stairs lead down from it. The great forges never cool. Smoke rises through hidden vents throughout the territory.
 
 **The Acid Gate:** The fortified southern approach, overlooking the passes to Vogenfeld. The dwarves watch from one side; the Hedroscobbi watch from the other.
 
@@ -61,3 +61,7 @@ The contempt does not rise to hatred. Hatred would mean taking Tarkhon seriously
 > — a smith-captain of the Acid Gate
 
 The loathing runs both ways, and both sides are at peace with it. Tarkhon names the orcs vermin, a thing to be walled out rather than spoken with, and counts the killing of them no crime worth the name. The Hedroscobbi return the verdict exactly and feel wholly justified in it. A people who fight with bribes and clerks, who hire dwarves to die in their place, are not people at all by any reckoning that holds weight in the Wildwood. Neither side has ever found a reason to revise the judgment.
+
+<!-- author-notes -->
+- The size is measured between the painted towns, which span 262 miles by 127. The page used to say 150 miles north to south and 100 east to west.
+- Derkroshnu above the Slag Halls comes from `derkroshnu`.

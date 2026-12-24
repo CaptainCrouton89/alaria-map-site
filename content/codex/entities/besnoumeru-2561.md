@@ -1,7 +1,7 @@
 ---
 id: "2561"
 name: "Besnoumeru"
-entityType: town
+entityType: city
 blurb: "Nektuna's second city, built where the Izzus time leyline surfaces. Its Oracle Merchants buy a stretched moment and out-trade any rival on the floor."
 coordinates: [119.26, 203.44]
 zoomLevel: 5

@@ -51,6 +51,6 @@ FOOD-WEB + LEVERS: It binds Emberwicks and Slagkilns into the same ring and puni
 EDGE (single, one direction):
 - cosmology/attunedTo -> magic-fire.
 
-STAT NOTES: CR9, `hitDice: 12d12 + 60`, `conMod 5`, and `pb +4`.
+STAT NOTES: CR9, `hitDice: 13d10 + 65`, `conMod 5`, and `pb +4`.
 
 CURE/RESOLUTION: It has no single restorative ending. A room-level intervention that clears the active ring buys seasonal access, then the seam reclaims the room.

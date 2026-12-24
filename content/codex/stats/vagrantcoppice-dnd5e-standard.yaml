@@ -6,8 +6,8 @@ subtitle: "Gargantuan plant, unaligned"
 defense:
   ac: 17
   acSource: "natural armor"
-  hp: 207
-  hitDice: "18d12 + 90"
+  hp: 201
+  hitDice: "13d20 + 65"
   speed: { walk: 30 }
 abilities: { str: 23, dex: 8, con: 21, int: 8, wis: 14, cha: 12 }
 saves: { str: 10, con: 9, wis: 6 }

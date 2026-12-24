@@ -12,7 +12,7 @@ relations:
 ---
 A ruined fortress or temple at the northern end of the Kunagi Hills, where the ridges flatten into the desert plain. The distinctive skull-shaped rock formation that gives it its name is visible for miles across the flat terrain.
 
-Sandskull predates Atriik's founding by unknown centuries. The architecture shares some features with Urk Noulgas in the Wyrm Teeth—suggesting a connection to the ancient wyrm-keepers who once controlled the giant sand wurms of the Kunagi. However, no direct link has been established, and the ruins' true purpose remains unknown.
+Sandskull predates Atriik's founding by unknown centuries. The architecture shares some features with Urk Nouigas in the Wyrm Teeth—suggesting a connection to the ancient wyrm-keepers who once controlled the giant sand wurms of the Kunagi. However, no direct link has been established, and the ruins' true purpose remains unknown.
 
 #### The Skull
 
@@ -40,3 +40,4 @@ Something watches from the deeper chambers. The treasure hunters who return know
 
 <!-- author-notes -->
 - Sandskull is painted at the northern end of the Kunagi Hills (kunagi-hills, husakas). The page used to put it on their southern part.
+- The map letters the ruin Urk Nouigas. The page used to have Urk Noulgas.

@@ -6,8 +6,8 @@ subtitle: "Tiny monstrosity, unaligned"
 defense:
   ac: 14
   acSource: "natural armor"
-  hp: 18
-  hitDice: "4d6 + 4"
+  hp: 17
+  hitDice: "5d4 + 5"
   speed: { walk: 25, climb: 20 }
 abilities: { str: 8, dex: 16, con: 12, int: 4, wis: 12, cha: 4 }
 saves: { dex: 5 }

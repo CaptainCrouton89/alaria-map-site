@@ -5,8 +5,8 @@ label: "Stonescoria"
 subtitle: "Medium elemental (earth-bound), unaligned"
 defense:
   ac: 16
-  hp: 110
-  hitDice: "13d10 + 39"
+  hp: 112
+  hitDice: "15d8 + 45"
   speed: { walk: 30, climb: 20, burrow: 20 }
 abilities: { str: 18, dex: 12, con: 16, int: 6, wis: 11, cha: 9 }
 saves: { str: 7, con: 6 }

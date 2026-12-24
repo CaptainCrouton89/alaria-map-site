@@ -5,8 +5,8 @@ label: "Hushknap"
 subtitle: "Small aberration, unaligned"
 defense:
   ac: 13
-  hp: 15
-  hitDice: "2d10 + 3"
+  hp: 13
+  hitDice: "3d6 + 3"
   speed: { walk: 20, fly: 20, hover: true }
 abilities: { str: 8, dex: 17, con: 13, int: 4, wis: 14, cha: 10 }
 skills: { perception: 4, stealth: 5 }

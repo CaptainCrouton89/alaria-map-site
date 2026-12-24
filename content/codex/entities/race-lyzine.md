@@ -15,7 +15,7 @@ The Lyzine are fallen nobility whose pride remains unbroken despite their exile 
 
 Every year, the Lyzine attempt to reclaim their "rightful" place on the surface, sending expeditions to establish new footholds in the world above. They view themselves as inherently superior beings temporarily displaced by the jealousy and ignorance of lesser races. Their underground cities are marvels of web-architecture and dark elegance, maintained by strict hierarchies that mirror their lost surface kingdoms.
 
-Despite their exile, the Lyzine have retained their sophisticated culture, complete with elaborate courts, intricate political maneuvering, and a refined aesthetic sense. They are skilled in both diplomacy and warfare, though their overwhelming pride often makes peaceful coexistence difficult.
+Despite their exile, the Lyzine have retained their sophisticated culture, complete with elaborate courts, intricate political maneuvering, and a refined aesthetic sense. They are skilled in both diplomacy and warfare, though their overwhelming pride often makes peaceful coexistence difficult. They shed their shells as spiders do, and an old one's shell has to be cut away by slaves, because no Lyzine will let another hold the knife.
 
 ### The making
 
@@ -39,3 +39,6 @@ You have a climb speed equal to your walking speed and can move across webs and 
 ### Web Weaver
 **Passive ability.**
 As an action, you can creating 50 feet of silken rope, up to 1000 feet per day. The rope is strong enough to support 5000 pounds. You can also choose to create sticky rope, which can ensnare those who get caught in it. If it is touched, it requires a CN 10 might check to break free. If a creature has full or majority body contact with it (if they ran into a web of it, for example), the CN becomes 16. If a creature is fully wrapped in it, it is CN 24.
+
+<!-- author-notes -->
+- The shedding follows glik and tsuicht.

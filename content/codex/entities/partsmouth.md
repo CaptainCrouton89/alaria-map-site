@@ -2,7 +2,7 @@
 id: "705"
 name: "Portsmouth"
 aliases: ["Partsmouth"]
-entityType: town
+entityType: city
 blurb: "A port on Joswik's northeast coast whose loggers used to cross to Myastor to cut the edge of the Singing Trees, where the strange sounds from the forest kept them perpetually uneasy."
 coordinates: [267.38, 204.2]
 zoomLevel: 5

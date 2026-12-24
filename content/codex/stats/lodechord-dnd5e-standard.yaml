@@ -6,8 +6,8 @@ subtitle: "Huge plant, unaligned"
 defense:
   ac: 16
   acSource: "bark-and-stone"
-  hp: 142
-  hitDice: "15d10 + 60"
+  hp: 147
+  hitDice: "14d12 + 56"
   speed: { walk: 5, burrow: 10 }
 abilities: { str: 18, dex: 10, con: 19, int: 8, wis: 15, cha: 16 }
 saves: { con: 8, wis: 6 }

@@ -17,7 +17,7 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Corrected: 'Southern towns near the border with wilder lands' changed to 'Eastern towns' (Akhzubdet pin is E dist 5.1 from Kerwin center); Da Sharma communities relabeled 'western border' (Da Sharma wilderness is W dist 4.1). Region body otherwise coherent; Fireknife NW, Copper Hills N, Tarkha SE confirmed by map."
+  notes: "Region body coherent; Fireknife NW, Copper Hills N, Tarkha SE confirmed by map."
 ---
 The northeastern territory of the Tarkhon Empire—though "territory" implies more control than Tarkhon actually exercises. Kerwin is a land of rolling farmland and quiet villages, ruled by an immortal halfling king who predates the empire by centuries.
 
@@ -26,7 +26,9 @@ The northeastern territory of the Tarkhon Empire—though "territory" implies mo
 Kerwin occupies the northeastern corner of Tarkhon's claimed territory, bounded by:
 - **West**: Enymu and the broader Tarkhon heartland
 - **Northwest**: The Fireknife Mountains (volcanic, dangerous)
-- **East and South**: Sparsely populated frontier lands
+- **Northeast**: The Lightning Gorges, beyond the Copper Hills
+- **East**: The Wastes of Dezolos
+- **South and Southeast**: The sea, with Tarkha and Akhzuhdet on the coast
 
 The region sits at the edge of imperial attention—far enough from the strait to be strategically unimportant, close enough to be claimed.
 
@@ -46,7 +48,7 @@ King Ulyas travels into the Fireknife once a year. He takes prisoners and crimin
 
 #### The Copper Hills
 
-Low hills west of Tarkha, their ruddy soil rich with copper ore. The mining town of **Chykum** extracts enough copper to supply Kerwin's modest needs and trade surplus to Tarkhon merchants.
+Low hills about a hundred miles north of Tarkha, their ruddy soil rich with copper ore. The city-state of [[2472|Chykum]] makes its own laws and pays its share of Kerwin's tribute in copper. It extracts enough copper to supply Kerwin's modest needs and trade surplus to Tarkhon merchants.
 
 The hills are older than the halflings—older than Tarkhon. Ancient mine shafts riddle the deeper hills, their origins unknown. Halfling miners occasionally break through into these old workings. They find strange tools, stranger carvings, and sometimes things best left undisturbed. A sensible miner seals such discoveries and moves on.
 
@@ -54,12 +56,14 @@ The hills are older than the halflings—older than Tarkhon. Ancient mine shafts
 
 Kerwin's towns are modest affairs—farming communities, market villages, waypoints on roads that once carried imperial traffic. Notable settlements include:
 
-- **Sharmatenu**: The largest town after Tarkha, a market center for the central farmlands
-- **Chykum**: Mining town in the Copper Hills
-- **Hebbythus**, **Nehemiter**, **Hebmu**: Agricultural villages along the main road
-- **Clynisi**, **Ankbalen**: Eastern frontier settlements
-- **Dlesy**, **Cuntzam**: Western border communities near Da Sharma
-- **Kastorbekt**, **Akhzubdet**: Eastern towns near the border with wilder lands
+- **Sharmaremu**: The largest town after Tarkha, with the largest market outside the capital, between the wheat fields and the sheep pastures
+- **Chykum**: City-state and mining center in the Copper Hills
+- **Hebbythus**, **Hebmu**: Towns on the Nazaruhdum River, which runs down from the Copper Hills
+- **Nedjenutjer**: A town on the road between Hebmu and Sharmaremu
+- **Clyrisai**: A river crossing below Hebmu
+- **Akhzuhdet**: A harbor at the mouth of the Nazaruhdum, about 30 miles northeast of Tarkha
+- **Kusebesheh**, **Djesy**, **Ankhakhen**: Towns on the southern road, which runs from Tarkha into the forest of Da Sharmas and ends at Ankhakhen
+- **Cunezum**: A town on a southern branch of that road
 
 #### Relationship to Tarkhon
 
@@ -84,3 +88,8 @@ Kerwin's bargain with the empire is older than the empire's present shape, and U
 When the founding line finally gave way and the throne passed to human hands, Kerwin did nothing, which is part of why it is still here. There was no war for it to stay out of; the change came quietly, the way the empire still prefers to tell it. Ulyas recognized the new dynasty, kept paying the tribute he had always paid, and said nothing about how the old line had really ended. The dynasty that emerged had forgotten most of what the old king remembers about its own beginning. He has not offered to remind it.
 
 There is an older bargain beneath the imperial one. Once a year Ulyas rides into the Fireknife Mountains with a string of prisoners and comes back without them, as he has every year for far longer than Tarkhon has existed. The halflings do not ask. Tarkhetan, which never understood Kerwin's king, has never thought to. Whatever the empire imagines it holds here, it holds on terms Ulyas set long before any Neferati saw the strait.
+
+<!-- author-notes -->
+- The town names now follow the painted labels. They were Sharmatenu, Nehemiter, Clynisi, Ankbalen, Dlesy, Cuntzam, Kastorbekt and Akhzubdet. The towns are also placed as painted: Ankhakhen was listed as eastern.
+- The Copper Hills are north of Tarkha (the page had west), and the south and southeast are coast (the page had frontier lands).
+- Chykum is a city-state, as on its own page. This page used to call it a mining town.

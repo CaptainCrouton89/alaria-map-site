@@ -1,7 +1,7 @@
 ---
 id: "manual-mphc11n8-mwei5"
 name: "Hoan"
-entityType: town
+entityType: city
 blurb: "The largest town of Ámas Kiori, a wool market where two rivers meet. An injured young dragon has taken over its market hall."
 coordinates: [321, 167]
 zoomLevel: 5

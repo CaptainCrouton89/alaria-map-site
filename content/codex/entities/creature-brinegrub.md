@@ -29,6 +29,6 @@ WHY HERE — anchored to the Salt Flats (id 3700, verified; within Luquihn withi
 
 EDGES (two, one direction each; reverses compute): origin/createdBy → daemon-kuzvarakt (verified). culture/originatedIn → "3700" Salt Flats (verified). Reverses NOT authored. No worships edge authored (that belongs downstream on the worshipper). No scholar attribution.
 
-STATBLOCK — brinegrub-dnd5e-standard, CR 1, minion. SRD analog: a small attaching parasite (stirge/giant-leech register) reflavored. Tithe-Siphon is the lore mechanic stated as a GM-facing trait (the offering is diverted into the grub; divination shows only that the offering was made and never arrived). Hand-checked: dex14→+2, con13→+1, F=+1·6=6 ✓, hp avg 6·3.5+6=27 ✓, stealth +4 (dex2+PB2), pp 10=10+wis0, attack +4 (dex2+PB2). statlint --strict clean.
+STATBLOCK — brinegrub-dnd5e-standard, CR 1, minion. SRD analog: a small attaching parasite (stirge/giant-leech register) reflavored. Tithe-Siphon is the lore mechanic stated as a GM-facing trait (the offering is diverted into the grub; divination shows only that the offering was made and never arrived). Hand-checked: dex14→+2, con13→+1, F=+1·6=6 ✓, hp avg 6·2.5+6=21 ✓, stealth +4 (dex2+PB2), pp 10=10+wis0, attack +4 (dex2+PB2). statlint --strict clean.
 
 NAME — "Brinegrub" = brine (the salt-and-blood sump it breeds in) + grub, a plain English compound in house register (cf. Cinderbound, Glasswake). grep-collision-checked clean; no reserved naming head.

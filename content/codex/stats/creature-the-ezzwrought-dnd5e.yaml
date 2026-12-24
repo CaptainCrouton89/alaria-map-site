@@ -6,8 +6,8 @@ subtitle: "Gargantuan monstrosity (malstaric), unaligned"
 defense:
   ac: 19
   acSource: "natural armor"
-  hp: 253
-  hitDice: "22d12 + 110"
+  hp: 248
+  hitDice: "16d20 + 80"
   speed: { walk: 40, climb: 30 }
 abilities: { str: 24, dex: 12, con: 20, int: 6, wis: 14, cha: 12 }
 saves: { str: 12, con: 10, wis: 7 }

@@ -10,7 +10,7 @@ relations:
 ---
 Olivar went into the Moon Wilds as an instrument of the Iron of the Eternal March and never came out as one. He was a legion war-chaplain attached to General Drauso's campaign, one of the men whose job was to walk the line before a fight and remind the legionaries that the empire's advance was the hammer-stroke made flesh and that the enemy in front of them existed to be broken. He blessed the march into the Wilds the way he had blessed a dozen marches before it. Somewhere west of the Myublin, the Vexlings took him.
 
-By every rule of the place he should be dead, or worse, led off silver-eyed into the dark and never seen again. He was not. The brood that tranced him kept him, and around him it changed. Where another brood runs down the lost and the fleeing, Olivar's brood watches them, escorts them, and lets them go. Refugees who have crossed that stretch of jungle on the Moon Road describe a man at the center of a ring of the things, half-present, slow to speak, and the creatures arranged around him not as a guard exactly but the way iron filings arrange around a lodestone.
+By every rule of the place he should be dead, or worse, led off silver-eyed into the dark and never seen again. He was not. The brood that tranced him kept him, and around him it changed. Most broods leave refugees alone if they pass quietly. Olivar's brood shelters them and escorts them across its own ground. Refugees who have crossed that stretch of jungle on the Moon Road describe a man at the center of a ring of the things, half-present, slow to speak, and the creatures arranged around him not as a guard exactly but the way iron filings arrange around a lodestone.
 
 What he is now is hard to fix. He is not the hive's prisoner and not its master. He is some third thing the Vexlings have no other example of and Gorath has no word for. He remembers his name and the litany he used to recite and very little else he can put in order. Pressed on what happened to him, he says only that he stopped being afraid, and that the fear has not come back, and that this is not the comfort it sounds like.
 
@@ -36,3 +36,4 @@ person entities take NO within and NO originatedIn (authoring-plan §2 navigabil
 
 - The Moon Road campaign (adv-the-moon-road): his ground is centered on [231.5, 319.8], 60 miles from Cold Landing and 46 from Tovekum. He gets no pin, because he is a person page. The brood has 31 Vexlings on evening 5 and 19 on evening 11.
 - The other man is Bastiao Cabral, brother of Idalina Cabral. Keep his name and the possibility of bringing him back out of the public text.
+- Most Vexling broods let quiet refugees pass. Olivar's brood escorts them across its own ground (creature-vexlings, person-haldir-sennig).

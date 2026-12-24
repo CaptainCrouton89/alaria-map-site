@@ -1,7 +1,7 @@
 ---
 id: "manual-mphaje8b-doe0h"
 name: "Incarceri"
-entityType: town
+entityType: city
 blurb: "A grove of the ghostly Nemo in northern Eros, where the river is bringing down the trees they live in."
 coordinates: [169.29, 206.33]
 zoomLevel: 5

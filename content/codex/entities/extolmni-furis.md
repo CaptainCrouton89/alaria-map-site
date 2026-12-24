@@ -39,6 +39,5 @@ Hunting parties enter at dawn and leave before dusk. They keep to the river vall
 
 <!-- author-notes -->
 - River course corrected in the prose pass. The page had the Ver Pes flowing through a narrow valley that cut the hills in half. The painted map draws it rising in the Vokas Pendl, running west and then north around the western side of the hills, and reaching Kro Shiik north of them. The reliable route is now the river valley along the western edge.
-- ver-pes.md still describes the river as running through the hills.
 - What sleeps at the furis-keth has no recorded answer on any page.
 - Vokas Pendl is the painted spelling. The page used to have Vokas Pendi.

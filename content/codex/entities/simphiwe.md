@@ -1,7 +1,7 @@
 ---
 id: "3395"
 name: "Simphiwe"
-entityType: town
+entityType: city
 blurb: "The western city of Iqes, where foreign merchants come to buy goods from the forests of Ntando."
 coordinates: [42, 287]
 zoomLevel: 5

@@ -1,7 +1,7 @@
 ---
 id: "3192"
 name: "Ageito"
-entityType: town
+entityType: city
 blurb: "The eastern anchor."
 coordinates: [291.53, 352.65]
 zoomLevel: 5

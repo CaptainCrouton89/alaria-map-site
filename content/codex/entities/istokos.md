@@ -63,11 +63,11 @@ Nobles are forbidden to go there. Commoners sometimes dive in the ruins to look 
 
 ### Navigation and approach
 
-A foreign ship must stop at a designated anchorage and request a pilot. The commoner pilots guide it through the reef channels and charge a substantial fee.
+A foreign ship must request a pilot before entering the reef channels. The commoner pilots guide it through the reef channels and charge a substantial fee.
 
 The Chargon deliberately leave their waters unmapped, and the available charts show only the approved approach routes. A captain who tries another way in risks the reefs and the currents. There is also a rumor that House Spark has altered some sea creatures to attack intruders.
 
-The Welcome Reef is the official anchorage for trading vessels. Commoner pilots are available for hire there. At the Dry Dock, ships are inspected before any noble will come near them. Wet decks are dried and standing water is removed. The main port is Kargak Harbor, at the capital, but nobles never set foot on its docks.
+The Welcome Reef is the official anchorage for trading vessels. Commoner pilots are available for hire there. Ships arriving from the northwest can pick up a pilot off Kamchaban instead, 68 miles from Kargak Harbor. At the Dry Dock, ships are inspected before any noble will come near them. Wet decks are dried and standing water is removed. The main port is Kargak Harbor, at the capital, but nobles never set foot on its docks.
 
 ### Trade across the Sea of Sharks
 
@@ -82,6 +82,7 @@ Many visitors come to hire someone with bloodline magic. House Murk seers, House
 Scholars and mages come to learn why the noble houses gave up the sea and what that cost them. Collectors pay well for pre-Ascension Chargon relics from the abandoned reefs. People who need to disappear go to the commoner islands, where few questions are asked and there are excellent places to hide.
 
 <!-- author-notes -->
+- Kamchaban has pilots for ships from the northwest, as its own page says. The page used to name only the Welcome Reef.
 - The original placed Mueras to the east. The map shows it to the southeast, with other parts of the Rimihuica coast due east, so the position section now says that.
 - The Sea of Merchants lies northeast and the Islands of Gold southwest on the map. Most traffic goes around the Sea of Sharks (sea-of-sharks.md). The confidence about staying dry belongs to the nobles, who negotiate from covered platforms in kargak.md, while Drachma captain the long voyages. Sharks can break through wood, as described in teku.md.
 - The painted map shows scattered small islands and no large main island. Kargak is on a small island in the northeast.

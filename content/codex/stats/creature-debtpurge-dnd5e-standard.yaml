@@ -6,8 +6,8 @@ subtitle: "Medium aberration (construct), unaligned"
 defense:
   ac: 17
   acSource: "natural armor"
-  hp: 124
-  hitDice: "13d10 + 52"
+  hp: 127
+  hitDice: "15d8 + 60"
   speed: { walk: 35 }
 abilities: { str: 18, dex: 12, con: 18, int: 9, wis: 14, cha: 6 }
 saves: { str: 7, dex: 4, con: 7, wis: 5 }

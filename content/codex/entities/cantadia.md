@@ -1,7 +1,7 @@
 ---
 id: "cantadia"
 name: "Cantadia"
-entityType: town
+entityType: city
 blurb: "The largest town in the Gnomestone Mountains, a smelting center on a lake. The charter that defines what its lords owe Prince Edric lies underwater."
 coordinates: [262.86, 207.93]
 zoomLevel: 5

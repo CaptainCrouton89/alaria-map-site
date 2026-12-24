@@ -25,7 +25,7 @@ Family homes house nearly a dozen Twaan across three or four generations. Privac
 Despite the internal chaos, they present a unified front to outsiders. Whatever their disagreements, they agree on one thing: the forest is theirs, and everyone else can leave.
 
 ### The Fire-Wood Trade
-The Twaan control access to the Burning Corridor—a strip of fire-touched forest along the fire ley line in Zlyverth Korn where the trees have become living flame. This fire-wood is immune to burning and extraordinarily valuable for shipbuilding, enchantment, and alchemy.
+The Twaan control access to the Burning Corridor—a strip of fire-touched forest along the fire ley line in Ziverth Korn where the trees have become living flame. This fire-wood is immune to burning and extraordinarily valuable for shipbuilding, enchantment, and alchemy.
 
 The Twaan harvest carefully, never taking too much, and sell small quantities at enormous markup. They've repelled dozens of attempts to take the corridor by force, and they've become expert at using the burning forest itself as a weapon. The monopoly makes them wealthy by Westwilds standards, but it also makes them targets.
 
@@ -46,4 +46,7 @@ With Goblins: Hostile. The Gymlstik goblins raid Twaan territory regularly, and 
 With Everyone Else: Suspicion at best. The Twaan trade at the forest's edge, briefly, with weapons visible. They don't invite guests. They don't accept invitations. They watch, they wait, and they remember.
 
 ### Homeland
-The Twaan Forests—comprising Turxis Golathi, Sorix Melar, and Zlyverth Korn—occupy the northeastern Westwilds. See the Twaan Forests atlas entry for details on the region.
+The Twaan Forests—comprising Turxis Golathi, Sorix Melar, and Ziverth Korn—occupy the northeastern Westwilds. See the Twaan Forests atlas entry for details on the region.
+
+<!-- author-notes -->
+- Ziverth Korn is spelled as painted. The page used to say Zlyverth Korn.

@@ -6,8 +6,8 @@ subtitle: "Gargantuan plant, unaligned"
 defense:
   ac: 13
   acSource: "matted dead reed"
-  hp: 250
-  hitDice: "20d12 + 120"
+  hp: 247
+  hitDice: "15d20 + 90"
   speed: { walk: 0 }
 abilities: { str: 14, dex: 6, con: 22, int: 7, wis: 18, cha: 20 }
 saves: { con: 11, wis: 9, cha: 10 }

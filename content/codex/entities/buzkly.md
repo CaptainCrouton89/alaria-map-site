@@ -2,7 +2,7 @@
 id: "manual-mph6d3ai-dtrjn"
 name: "Buzukly"
 aliases: ["Buzkly"]
-entityType: town
+entityType: city
 blurb: "A carters' town on the northeast coast, where cargo is moved between ships and the road to Kair."
 coordinates: [240.36, 223.19]
 zoomLevel: 5

@@ -6,8 +6,8 @@ subtitle: "Large aberration, unaligned"
 defense:
   ac: 16
   acSource: "the song turns the blade"
-  hp: 178
-  hitDice: "21d8 + 84"
+  hp: 180
+  hitDice: "19d10 + 76"
   speed: { walk: 0 }
 abilities: { str: 6, dex: 16, con: 18, int: 1, wis: 20, cha: 22 }
 saves: { con: 8, wis: 9, cha: 10 }

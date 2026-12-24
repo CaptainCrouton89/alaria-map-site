@@ -108,7 +108,7 @@ Trade happens at designated markets on the surface. The Cogheads bring the goods
 Don't mention Echea or ask about the genocides, and don't suggest that the Cogheads should "move on" or "forgive." The Cogheads have long memories, and the last genocide was only fifty years ago.
 
 <!-- author-notes -->
-- Borders corrected against the painted map in the prose pass. The page had "more Wurmspine territory" to the east and "the Westwilds and Twaan Forest territory" to the west. The map shows the Desert of One Million Shards (486) to the east, the Steppe of Aziirn to the west, and the Twaan forest of Zlyverth Korn to the north, beyond the Guiles (1164). The Wurmspine continues south from Kobuk, toward Tarkhon's frontier.
+- Borders corrected against the painted map in the prose pass. The page had "more Wurmspine territory" to the east and "the Westwilds and Twaan Forest territory" to the west. The map shows the Desert of One Million Shards (486) to the east, the Steppe of Aziirn to the west, and the Twaan forest of Ziverth Korn to the north, beyond the Guiles (1164). The Wurmspine continues south from Kobuk, toward Tarkhon's frontier.
 - Size from the painted map: about 120 miles north to south and 70 across (was 30 miles long). The Warrens take up only the middle.
 - Unsettled: `race-goblin-coghead` says the Cogheads moved into a vast hollowed-out work left from the older age. This page says they expanded natural caves and old mining tunnels.
 

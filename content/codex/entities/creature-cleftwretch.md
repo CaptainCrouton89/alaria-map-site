@@ -42,4 +42,4 @@ EDGE — one relation only. `culture/originatedIn` to `"918"` is target-verified
 
 NAMING/STATBLOCK — head `-wretch` (`Cleftwretch`) is unique in current corpus and compliant with the slot rule. Statblock: `creature-cleftwretch-dnd5e-standard`, role `minion`, CR1.
 
-STATBLOCK consistency (by hand): CR1 gives PB +2, AC 14/HP 11 from 2d8+2, dex-based attacks +5, skills/senses keep `passivePerception 13`.
+STATBLOCK consistency (by hand): CR1 gives PB +2, AC 14/HP 10 from 3d4+3, dex-based attacks +5, skills/senses keep `passivePerception 13`.

@@ -1,7 +1,7 @@
 ---
 id: "manual-mphcbl0d-z29ut"
 name: "Seameet"
-entityType: town
+entityType: city
 blurb: "Padena's seaport, at the mouth of the river below the capital. Its ships sail under Sylke's flag to avoid the insurance charged to Joswik."
 coordinates: [251.38, 200.5]
 zoomLevel: 5

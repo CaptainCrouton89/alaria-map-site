@@ -1,7 +1,7 @@
 ---
 id: "1597"
 name: "Belén"
-entityType: town
+entityType: city
 blurb: "Host to the giants' winter fair and to Skyloft Castle's treasure-hunters, now eating less bread because one giant clan will not leave."
 coordinates: [277.18, 427.86]
 zoomLevel: 5

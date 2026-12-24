@@ -2,7 +2,7 @@
 id: "2473"
 name: "Copper Hills"
 entityType: wilderness
-blurb: "Low, scrubby hills in western Kerwin, rich with copper ore."
+blurb: "Low, scrubby hills in northern Kerwin, rich with copper ore."
 coordinates: [177, 175]
 zoomLevel: 4
 tags: ["hills", "geography"]
@@ -15,21 +15,21 @@ review:
   aiWritten: true
   archetype: ai-ok
   action: keep
-  notes: "Copper Hills within Kerwin; rich body, hosts Chykum mining town. Minor: body says 'western Kerwin' but coords [177,175] place it N of center—still inside. Keep."
+  notes: "Copper Hills within Kerwin; rich body, hosts Chykum mining town. Keep."
 ---
-Low, scrubby hills in western Kerwin, rich with copper ore. The hills provide Kerwin's modest mining industry and contain mysteries older than the halflings who work them.
+Low, scrubby hills in northern Kerwin, rich with copper ore. The hills provide Kerwin's modest mining industry and contain mysteries older than the halflings who work them.
 
 #### Geography
 
-The Copper Hills rise gently from the farmland surrounding Tarkha, their ruddy soil giving them their name. They're not dramatic—more rumpled than mountainous—but they extend for miles, dotted with mine shafts, quarries, and the occasional hardy farm.
+The Copper Hills rise gently from Kerwin's northern farmland, about a hundred miles north of Tarkha, their ruddy soil giving them their name. They're not dramatic—more rumpled than mountainous—but they extend for miles, dotted with mine shafts, quarries, and the occasional hardy farm.
 
-The hills mark the transition between Kerwin's agricultural heartland and the wilder territories to the west. Beyond the Copper Hills, the land grows rougher and less settled.
+The hills mark the transition between Kerwin's agricultural heartland and the wilder territories to the north. Beyond the Copper Hills, the land grows rougher and less settled, with the Fireknife Mountains to the northwest and the Lightning Gorges to the northeast.
 
 #### Mining
 
-The town of **Chykum** serves as the center of Kerwin's mining industry. Halflings and a smattering of dwarven advisors extract copper from the earth, producing enough to meet Kerwin's needs and trade surplus to Tarkhon merchants.
+The city-state of [[2472|Chykum]] is the center of Kerwin's mining industry. Halflings and a smattering of dwarven advisors extract copper from the earth, producing enough to meet Kerwin's needs and trade surplus to Tarkhon merchants.
 
-The mining is modest by Tarkhon standards—no great industrial operations, no slave labor, no environmental devastation. The halflings dig what they need, trade what they don't, and leave the rest in the ground for future generations.
+The mining is modest by Tarkhon standards, and there is no slave labor. For generations the halflings dug what they needed, traded what they didn't, and left the rest in the ground. Two years ago Chykum's seven furnace families doubled the number of furnaces, to sell more copper to the empire's merchants. The smoke has killed the lichen on the hills downwind, and three of the desert mammoths that the Ruddings ride have starved there. The Ruddings are demanding copper in payment.
 
 #### The Old Workings
 
@@ -48,3 +48,7 @@ A sensible miner seals such discoveries and moves on. The old workings are bad l
 The largest settlement in the Copper Hills, serving as both mining center and market town for the surrounding area. Chykum has a population of perhaps two thousand—large by Kerwin standards—and maintains the only real metalworking facilities in the kingdom.
 
 Dwarven advisors from the First Brotherhood maintain a small presence here, ostensibly to help with technical mining questions. Whether they're also keeping an eye on Kerwin for the Brotherhood is a matter of speculation.
+
+<!-- author-notes -->
+- The hills are in northern Kerwin, as painted. The page used to say western, and put the wilder land to the west.
+- Chykum is a city-state, and its new furnaces have done harm, as on `chykum`. The page used to say that the mining does no environmental damage.

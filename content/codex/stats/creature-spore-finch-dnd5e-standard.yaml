@@ -6,8 +6,8 @@ subtitle: "Tiny beast, unaligned"
 defense:
   ac: 13
   acSource: "natural armor"
-  hp: 5
-  hitDice: "1d6 + 1"
+  hp: 3
+  hitDice: "1d4 + 1"
   speed: { walk: 20, fly: 40 }
 abilities: { str: 8, dex: 14, con: 12, int: 4, wis: 12, cha: 5 }
 skills: { perception: 3 }

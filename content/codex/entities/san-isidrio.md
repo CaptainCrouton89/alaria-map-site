@@ -1,7 +1,7 @@
 ---
 id: "1595"
 name: "San Isidrio"
-entityType: town
+entityType: city
 blurb: "A central city along the main road between Cañas and Qintas."
 coordinates: [286, 418]
 zoomLevel: 5

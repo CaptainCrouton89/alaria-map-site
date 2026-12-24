@@ -6,8 +6,8 @@ subtitle: "Medium beast, unaligned"
 defense:
   ac: 15
   acSource: "thick hide"
-  hp: 52
-  hitDice: "8d10 + 8"
+  hp: 49
+  hitDice: "9d8 + 9"
   speed: { walk: 35 }
 abilities: { str: 17, dex: 14, con: 12, int: 4, wis: 12, cha: 8 }
 skills:

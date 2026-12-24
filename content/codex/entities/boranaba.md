@@ -1,7 +1,7 @@
 ---
 id: "manual-mphb6x7v-8typt"
 name: "Boranaba"
-entityType: town
+entityType: city
 blurb: ""
 coordinates: [349.56, 513.85]
 zoomLevel: 5

@@ -1,7 +1,7 @@
 ---
 id: "2789"
 name: "Sha'ra"
-entityType: town
+entityType: city
 blurb: "A port town specializing in overland caravan trade—the route across the Dustwind Plateau to the Taflex Forest and beyond passes through here."
 coordinates: [105.25, 248.39]
 zoomLevel: 5
