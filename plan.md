@@ -1,0 +1,15 @@
+# Plan for ofrenia
+- trader-s-alley (55 words): 90 miles of open sea between Echea and Tornia; ships keep to the Tornian shore for water and mail at Tenomeir
+- azwood-forest (45): farmers of the Riverton plain clear its western edge for fields the queen's grain buyers have not recorded
+- blue-run (50): after heavy rain blue clay from the banks colors the lower river, and Blue Gulch stops washing linen until it clears
+- gem-crest-bay (100): towns on its shores; one mouth, about seven miles wide, with Milthras beside it; colored stones under the cliffs
+- pendleton-river (60): boats anchor in midstream at night because jaguars come to the banks; the town of Pendleton is on another river
+- gilded-coast (50): no harbor for a ship in the 70 miles between Port Edcott and Helmfirth
+- gilded-peaks (100): range in both Tornia and Sylke; gorse gives the name and feeds the mules on the Helmfirth-Luton trail
+- shadewood-forest (50): royal hunting ground; Oakheart's pigs are let in for acorns for six weeks each autumn
+- blue-lake (45): char netted in late autumn when they come into the shallows
+- thornwood-forest (45): soldiers cut the blackthorn back from both sides of the road to the Sylke border
+- ti-creek (45): in a dry summer it sinks into the shingle, and Seawatch digs for its water
+- attlethon-run (50): spring floods on the marsh below Luton pick up the black silt that Anghorson sells
+- northwood (45): birch bark peeled for roofs; road from Luton to Silverwood
+- moorwoods (60): wet alder wood; Mapleburn's syrup comes out by sledge when the ground freezes
