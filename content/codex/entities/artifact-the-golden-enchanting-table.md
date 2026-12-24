@@ -2,7 +2,7 @@
 id: "artifact-the-golden-enchanting-table"
 name: "The Golden Enchanting Table"
 entityType: artifact
-blurb: "A titan-wrought engine of Deoric rune-combination — a room of ever-turning golden gears that present working Deoric inscriptions to whoever stands at its center."
+blurb: "A table made by the titans, set in a room of turning golden gears. Where the runes on the gears meet, they form Deoric workings that anyone in the room can use without paying a life."
 tags: ["magic"]
 sources:
   - "history_and_lore/artifacts/The Golden Enchanting Table.md"
@@ -10,12 +10,15 @@ review:
   aiWritten: false
   action: keep
 ---
-The Golden Enchanting Table is a titan-wrought artifact, constructed from knowledge and materials no mortal tradition could provide. It was later acquired by the golden beard dwarf smith also famous for erecting the legendary 9-ringed city, who restored and housed it — but the table itself is older than his line, and the knowledge that made it is not his.
+The Golden Enchanting Table lets a person use Deoric, the titans' command-language, without paying the life it normally costs. The titans made it, with knowledge and materials that no mortal tradition could provide. Long afterward it came to a golden beard dwarf smith, the same one who erected the legendary 9-ringed city. He restored the table and housed it, but it is older than his family line, and the knowledge that made it was never his.
 
-The table sits at the center of a chamber of ceaselessly turning gold gears. The gold is structure: frame, teeth, housing. The charge lives elsewhere. Every gear-tooth is inscribed along both faces with Deoric runes written in titan blood — the only medium that holds Deoric charge without decay. As the gears rotate, rune-faces from different gears come into contact, and the combined inscription briefly forms a complete Deoric working, drawing its power from the soul-reservoir sealed in the table's core. That core holds a legendary soul, bound there as the life-price Deoric demands — the language always costs life, and here that cost was paid once, in full, at the moment of the table's forging.
+The table sits at the center of a chamber of gold gears that never stop turning. The gold forms the frame, the teeth and the housing, and holds no magic itself. The magic is in the Deoric runes written along both faces of every gear-tooth in titan blood, which holds a Deoric charge without decaying. As the gears rotate, runes on different gears touch, and for a moment the combined inscription makes a complete Deoric working.
 
-When a completed working forms at the gear-junctions, it presents itself to whoever stands within the chamber. The recipient may then direct that working without having to pay the life-price themselves; it has already been spent. The gears are set to migrate over the course of a decade so that every tooth meets every other — cycling through as many Deoric combinations as the inscription set allows.
+Each working appears to whoever is standing in the chamber, and that person may direct it as they choose. Its power comes from a legendary soul sealed in the table's core. Deoric always costs life, and the titans paid for all of the table's workings at once by binding that soul when they forged it. Lesser souls bound into the gears keep them turning. The motion costs them small fragments of their life-force, and they add nothing to the workings.
 
-The lesser souls bound into the gear-mechanism keep the gears turning, paying in fragments of life-force the small ongoing cost of motion. They do not supply the power for the workings themselves; that is the core's burden.
+The gears also shift position around the chamber. Over a decade, every tooth meets every other, so the table runs through as many Deoric combinations as its runes allow.
 
-Renowned enchanters seek the table not because it is free magic — no Deoric is free — but because it makes accessible workings whose life-price has already been settled, and because studying the titan-inscribed rune-faces teaches the shape of Deoric combinations that the mortal reconstruction tradition has only partially recovered.
+Famous enchanters go looking for the table because it offers them workings that are already paid for. They also come to study the runes. Mortals have only partly reconstructed Deoric, and the gear-teeth show combinations, written by the titans themselves, that mortal enchanters have not recovered.
+
+<!-- author-notes -->
+- The page used to call titan blood the only medium that holds Deoric charge without decay. Titan bone does too (`magic-deoric`, `magic-titan-blood-bones`), so the page now makes the claim for blood without "only".
