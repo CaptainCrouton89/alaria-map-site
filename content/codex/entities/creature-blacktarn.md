@@ -15,25 +15,35 @@ review:
   aiWritten: false
   action: keep
 ---
-A blacktarn is a grazing animal the size of a fen-house that feeds on the gaeic song-gardens and ruins the marsh in the eating. Picture a low broad body slung between short pillar legs, a back matted with bog-moss and its own filth, and a blunt head that works close to the water on a thick neck. It is a herbivore. It has no interest in a person beyond the person's bad luck in being underfoot, and that distinction matters less than it sounds, because a thing this heavy does not need to mean you harm to leave you dead in the mud.
+A blacktarn is a grazing animal the size of a fen-house. It feeds on the reed-gardens of the Plenjorn fens and wrecks the marsh around them as it eats. It has a low, broad body on short pillar legs, and a thick neck that carries its blunt head close to the water. Bog-moss and its own filth mat its back. It eats only plants and takes no interest in people, but it is heavy enough to kill anyone who is underfoot when it moves.
 
 ### How it feeds
 
-The blacktarn grazes the reed-gardens the gaeic singers grow — the dense green stands working the old creation-melody, which are the richest forage in the fen precisely because the song keeps them growing through every season. It drives its head down past the green tops and tears whole reeds up by the root-mat, and it eats the root, which is the part that holds the bank and works the water, so that one feeding animal undoes in an afternoon what a stand took years to grow. Where it has fed, the held water lets go. The bank slumps, the channel spreads, and the cropped ground fills with black still water that does not drain.
+The reed-gardens are dense green stands grown by gaeic singers, who work surviving echoes of the song Gaea used to create living things. The song keeps the reeds growing through every season, which makes them the richest forage in the fen. A blacktarn pushes its head down past the green tops and tears up whole reeds by the root-mat, because the root is the part it eats.
+
+Those roots hold the bank together and control the water. One feeding animal can destroy in an afternoon what a stand took years to grow. Once the roots are gone the bank slumps and the channel spreads. The cropped ground then fills with still, black water that does not drain.
 
 ### What the wallow leaves
 
-This is where the animal gets its name and where its mark outlasts it. A blacktarn beds down in the lowest wet ground it can find and wallows there for days, churning the peat to soup, and when it moves on the hollow it leaves fills and holds as a black tarn — a stagnant pool, deeper than the marsh around it, ringed by the torn ground where it grazed out. The river-folk of Plenjorn know these pools by name and steer wide of them, because a fresh blacktarn wallow is a soft-bottomed sink that will take a punt-pole to the grip and find no floor, and because the still black water breeds the biting clouds and the rot the moving channels would have flushed. A range of these pools is how you read where the animal has been, and a new one near a settled track is the warning that it is working that way now.
+A blacktarn beds down in the lowest wet ground it can find and wallows there for days, churning the peat to soup. When it moves on, the hollow fills and stays full. The result is a black tarn, the stagnant pool that gives the animal its name. It is deeper than the marsh around it and ringed by the torn ground where the animal grazed.
+
+The river-folk of Plenjorn know these pools by name and steer their punts wide of them. The bottom of a fresh wallow is so soft that a punt-pole will sink to the grip without finding a floor. The still water also breeds clouds of biting insects, and rot builds up in it that a moving channel would have flushed away.
+
+A string of these pools shows where a blacktarn has been. A new one near a settled track means the animal is now working in that direction.
 
 ### When it is roused
 
-Left alone the blacktarn ignores everything that cannot stop it eating. Crowd it, corner it against deep water, or come between it and a wallow it has claimed, and it turns the bulk it grazes with into a weapon. It does not charge cleverly. It drops its head and drives forward in a straight ponderous rush that flattens reed and fence and wall and whatever stood against them, and it plants itself over ground it means to hold and gores anything that closes. A spear-line can turn it. A spear-line that breaks under the first rush does not get a second chance to form, because the animal simply keeps going through the gap it made. The Glivornaxi who share the Plenjorn fens hunt them only in numbers and only from punts, and count the loss of a hunter against the gain of a carcass that feeds a war-band for a season.
+A blacktarn ignores anything that cannot stop it eating. It attacks when it is crowded, when it is cornered against deep water, or when something comes between it and a wallow it has claimed. It drops its head and drives forward in a slow, heavy rush, always in a straight line, flattening reeds, fences, walls and whoever is standing behind them. If it means to hold a piece of ground, it plants itself there and gores anything that comes close.
+
+A line of spears can turn the rush. If the line breaks, the animal keeps going through the gap, and the spear-carriers get no second chance to form up.
+
+The Glivornaxi, the orcs who guard the Plenjorn fens, hunt blacktarns only in large groups and only from punts. They expect that a hunt may cost them a hunter. They accept the risk because one carcass feeds a war-band for a season.
 
 ### Hooks
 
-*The track it found.* A blacktarn has discovered the reed-gardens a river-village cultivates for its own gaeic singers, and it is grazing them out one stand a night and bedding in a new black wallow each dawn, working steadily toward the village's own ford. The people cannot drive it and cannot kill it alone, and every night it feeds the marsh they depend on shrinks. They will hire a hunt, and the hunt will have to take a thing the size of a house in water too soft to stand a charge.
+*The track it found.* A river-village cultivates reed-gardens for its own gaeic singers, and a blacktarn has discovered them. It strips one stand a night and beds down in a new black wallow each dawn, and it is working steadily toward the village's ford. The villagers cannot drive it off or kill it by themselves, and the marsh they depend on shrinks every night it feeds. They will pay for a hunt. The hunters will have to face an animal the size of a house in water where the footing is too soft to stand against a charge.
 
-*The poisoned tarn.* A blacktarn wallow gone bad has fouled the only sweet water a stretch of the fen had, and the pool is breeding sickness down the channels below it. The animal that made it has long since moved on, but the tarn it left is doing the harm now, and draining or sweetening a bottomless black sink in a live marsh is a problem with no clean answer and a clock running on the settlements downstream.
+*The poisoned tarn.* A blacktarn wallow has gone bad and fouled the only sweet water in one stretch of the fen. The animal that made it moved on long ago, but the pool is still breeding sickness down the channels below it, and the settlements downstream are running out of time. Someone has to drain or sweeten a pool with no solid bottom in the middle of a live marsh, and nobody has a clean way to do it.
 
 <!-- author-notes -->
 GM answers (mysteries-must-have-answers):
