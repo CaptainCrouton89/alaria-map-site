@@ -1,0 +1,12 @@
+# Plan for iylovia
+- porizzon-island (45 words): low grass island south of Cyklos; Cyklos fishermen camp there because the catch at home is poor
+- gray-isles (45): under the Gray Sea fog, too damp for driftwood to burn; crews bring their own charcoal
+- river-of-smiles (85): course and towns; named because strangers in passing boats smile, since speech is suspect among the Gyv
+- skleidyon (85): course and towns; grain and salt go up to the capital, boats come back half empty, so refugees get cheap passage to the coast
+- nuod-tetish (50): carters stand their wagons in the shallows so dried-out wheels swell tight
+- odrigi-river (50): sheep are washed in the shallows before shearing; cloth goes down in flat boats
+- hagwood (50): a "hag" is a stand marked for one season's felling; cut hags are resown and fenced against deer
+- savarin-river (85): course and towns; low bridge at Kato Kora, so upper boats have no masts; closed three weeks by leaves
+- gwyrdyr-lake (45): Silzar draw water at the upstream end and water mammoths at the lower end
+- torpastros-river (85): begins and ends in Old Tolaria; most cargo leaves it at Andigonos and goes on by road
+- graymist-forest (50): exiles sell smoke-dried mushrooms at Gylki, without giving names
