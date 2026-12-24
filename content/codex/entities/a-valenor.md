@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihbdvh-xue3f"
 name: "A'valenor"
-entityType: town
+entityType: city
 blurb: "The port at the mouth of the Kilgre Venora, where sweepers follow the grain wagons into the forest to pick up what they spill."
 coordinates: [35.79, 458.57]
 zoomLevel: 5

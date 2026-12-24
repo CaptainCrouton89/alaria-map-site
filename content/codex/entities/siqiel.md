@@ -1,7 +1,7 @@
 ---
 id: "siqiel"
 name: "Siqiel"
-entityType: town
+entityType: city
 blurb: "Seaport of the Kazüli capital, where good cargo is splashed with seawater so that it can be written off as ruined."
 coordinates: [203.27, 178.43]
 zoomLevel: 5

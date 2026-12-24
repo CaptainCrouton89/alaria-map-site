@@ -1,7 +1,7 @@
 ---
 id: "manual-mpihbb0n-ijttw"
 name: "Olymethemar"
-entityType: town
+entityType: city
 blurb: "A coast town where treasure hunters must pay for their own future care before they go up the river to Kilren's Palace."
 coordinates: [37.65, 464.98]
 zoomLevel: 5
