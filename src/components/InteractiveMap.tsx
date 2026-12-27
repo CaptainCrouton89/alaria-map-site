@@ -132,8 +132,7 @@ interface InteractiveMapProps {
   tilesPath: string;
   onLocationSelect?: (location: Location) => void;
   selectedLocationId?: string;
-  /** `returning` is true when the map opened where this visitor last left it. */
-  onMapReady?: (returning: boolean) => void;
+  onMapReady?: () => void;
   inviteBlocked: boolean;
   pinsVisible?: boolean;
   flyTo?: { coordinates: [number, number]; zoomLevel: number } | null;
@@ -258,7 +257,7 @@ export function InteractiveMap({
     const notifyReady = () => {
       if (!hasNotifiedReady.current) {
         hasNotifiedReady.current = true;
-        onMapReady?.(savedView !== null);
+        onMapReady?.();
       }
     };
 
