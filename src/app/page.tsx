@@ -15,6 +15,7 @@ import { EntitySeal } from '@/components/codex/EntitySeal';
 import { MapSearch } from '@/components/MapSearch';
 import { AdminPanel } from '@/components/AdminPanel';
 import { DISCORD_INVITE } from '@/lib/discord';
+import { introDue, markIntroShown } from '@/lib/intro';
 import { PrimaryNav } from '@/components/PrimaryNav';
 import { BuyMapButton } from '@/components/BuyMapButton';
 import { useAuth } from '@/hooks/useAuth';
@@ -110,9 +111,14 @@ export default function Home() {
       .catch(console.error);
   }, [selectedLocation, codexIds]);
 
-  const handleMapReady = useCallback((returning: boolean) => {
+  const handleMapReady = useCallback(() => {
     setMapReady(true);
-    if (returning) setOverlayVisible(false); // the title card is for first visits
+    if (!introDue()) setOverlayVisible(false);
+  }, []);
+
+  const handleIntroFaded = useCallback(() => {
+    markIntroShown();
+    setOverlayVisible(false);
   }, []);
 
   // Keyboard shortcuts (ignore when typing in an input)
@@ -197,7 +203,7 @@ export default function Home() {
       <link rel="preload" as="fetch" href="/locations.json" crossOrigin="anonymous" fetchPriority="low" />
 
       {/* Cinematic loading overlay */}
-      {overlayVisible && <CinematicOverlay isFading={mapReady} onFaded={() => setOverlayVisible(false)} />}
+      {overlayVisible && <CinematicOverlay isFading={mapReady} onFaded={handleIntroFaded} />}
 
       <InteractiveMap
         locations={locations}

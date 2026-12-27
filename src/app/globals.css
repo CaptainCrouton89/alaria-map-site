@@ -350,8 +350,17 @@
 
   /* Cinematic map loading overlay */
   @keyframes cinematic-reveal {
-    to {
+    0% {
+      opacity: 1;
+      backdrop-filter: blur(8px);
+    }
+    30% {
+      opacity: 0.85;
+      backdrop-filter: blur(4px);
+    }
+    100% {
       opacity: 0;
+      backdrop-filter: blur(0px);
     }
   }
 
@@ -365,6 +374,17 @@
       opacity: 1;
       transform: scale(1) translateY(0);
       letter-spacing: 0.15em;
+    }
+  }
+
+  @keyframes title-fade-out {
+    from {
+      opacity: 1;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(1.08);
     }
   }
 
@@ -455,8 +475,13 @@
   }
 
   .cinematic-fade {
-    animation: cinematic-reveal 0.8s ease-out forwards;
+    animation: cinematic-reveal 3.5s cubic-bezier(0.4, 0, 0.1, 1) forwards;
     pointer-events: none;
+  }
+
+  .cinematic-fade .cinematic-title,
+  .cinematic-fade .cinematic-subtitle {
+    animation: title-fade-out 2s ease-in forwards;
   }
 
   .cinematic-title-container {
