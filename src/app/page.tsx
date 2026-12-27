@@ -230,6 +230,7 @@ export default function Home() {
         />
       )}
 
+      {/* Codex entries open in a new tab from here: the map is slow to load, so it stays open. */}
       {/* Sidebar for selected location (right side) — a summary "preview" of the
           codex entry: atmosphere hero, blurb, the full-entry CTA, and quick facts. */}
       {selectedLocation && (() => {
@@ -298,7 +299,7 @@ export default function Home() {
                   variant="accent"
                   className="w-full justify-between font-medium tracking-wide text-[var(--parchment-dark)] hover:text-[var(--parchment-dark)]"
                 >
-                  <Link href={`/codex/${loc.id}`} aria-label={`Open the full codex entry for ${loc.name}`}>
+                  <Link href={`/codex/${loc.id}`} target="_blank" rel="noopener noreferrer" aria-label={`Open the full codex entry for ${loc.name} (opens in a new tab)`}>
                     <BookOpen className="w-4 h-4" />
                     <span className="flex-1 text-center">Open full codex entry</span>
                     <ArrowRight className="w-4 h-4" />
@@ -311,6 +312,8 @@ export default function Home() {
                   <Fact label="Within">
                     <Link
                       href={`/codex/${loc.parentId}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-gold hover:text-[#f3dd8a] underline underline-offset-2 decoration-gold-muted"
                     >
                       {loc.parentName}
@@ -346,8 +349,10 @@ export default function Home() {
                           </button>
                           <Link
                             href={`/codex/${c.id}`}
-                            aria-label={`Open the codex entry for ${c.name}`}
-                            title="Open codex entry"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Open the codex entry for ${c.name} (opens in a new tab)`}
+                            title="Open codex entry in a new tab"
                             className="shrink-0 rounded p-2 text-ink-muted hover:text-gold hover:bg-ink/10 transition-colors"
                           >
                             <BookOpen className="w-4 h-4" />
@@ -369,6 +374,8 @@ export default function Home() {
                       <Link
                         key={b.id}
                         href={`/codex/${b.id}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-block px-2 py-0.5 text-[13px] bg-parchment border border-border text-ink rounded-sm hover:border-gold-muted transition-colors"
                       >
                         {b.name}
@@ -408,7 +415,7 @@ export default function Home() {
           z-index, so an open location panel cleanly covers it. */}
       {/* Below 1024px the open panel covers the nav, so it leaves the tab order. */}
       <div inert={!!selectedLocation && !wideScreen}>
-        <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} />
+        <PrimaryNav active="map" onSearch={() => setSearchOpen(true)} searchKbd="f" offsetRight={selectedLocation ? 420 : 0} codexInNewTab />
       </div>
 
       {/* Keyboard hints — only where there is a keyboard to use them */}
