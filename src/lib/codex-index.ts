@@ -4,14 +4,14 @@ import { WEIGHT_RANK } from '@/lib/codex-search';
 
 /** The whole search index as the server sees it (D1 in production, the built file locally). */
 export async function getSearchIndex(): Promise<SearchEntry[]> {
-  const text = await getCodexOutput('search');
+  const output = await getCodexOutput('search');
   // Every codex listing is built from this index. Without it the pages would render empty yet
   // indexable, so fail the request as a server error instead.
-  if (!text) {
+  if (!output) {
     console.error('[codex] search index missing: codex_output has no "search" row');
     throw new Error('Codex search index is missing');
   }
-  return (JSON.parse(text) as SearchEntry[]).filter((e) => e.id && e.id !== 'undefined' && e.name);
+  return (JSON.parse(output.json) as SearchEntry[]).filter((e) => e.id && e.id !== 'undefined' && e.name);
 }
 
 /** Most prominent first, then A–Z: the order search and tag pages use. */

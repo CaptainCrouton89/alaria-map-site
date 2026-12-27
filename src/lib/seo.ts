@@ -14,9 +14,9 @@ export interface SearchRow {
 
 /** Every real codex entry, from the search index; drops blank rows the build emits. */
 export async function getIndexRows(): Promise<SearchRow[]> {
-  const text = await getCodexOutput('search');
-  if (!text) return [];
-  return (JSON.parse(text) as SearchRow[]).filter((r) => r.id && r.id !== 'undefined' && r.name);
+  const output = await getCodexOutput('search');
+  if (!output) return [];
+  return (JSON.parse(output.json) as SearchRow[]).filter((r) => r.id && r.id !== 'undefined' && r.name);
 }
 
 /** Plain text from codex Markdown, for meta descriptions. */

@@ -5,7 +5,7 @@ import { PrimaryNav } from '@/components/PrimaryNav';
 import { BuyCheckoutButton } from './BuyCheckoutButton';
 import { getStripe } from '@/lib/stripe';
 import { getPriceId } from '@/lib/purchase';
-import { fetchTileConfig } from '@/lib/tiles';
+import { MAP_CONFIG } from '@/lib/tiles';
 import { DISCORD_INVITE } from '@/lib/discord';
 
 // Price comes live from Stripe; never serve a cached amount.
@@ -48,19 +48,11 @@ async function loadOffer(): Promise<Offer | null> {
   }
 }
 
-async function loadDimensions(): Promise<string | null> {
-  try {
-    const c = await fetchTileConfig();
-    return `${c.imageWidth.toLocaleString('en-US')} × ${c.imageHeight.toLocaleString('en-US')} px`;
-  } catch {
-    return null;
-  }
-}
-
 export default async function BuyPage() {
-  const [offer, dimensions] = await Promise.all([loadOffer(), loadDimensions()]);
+  const offer = await loadOffer();
 
-  const details = ['PNG', ...(dimensions ? [dimensions] : []), 'about 650 MB'].join(' · ');
+  const dimensions = `${MAP_CONFIG.imageWidth.toLocaleString('en-US')} × ${MAP_CONFIG.imageHeight.toLocaleString('en-US')} px`;
+  const details = ['PNG', dimensions, 'about 650 MB'].join(' · ');
 
   return (
     <div className="min-h-screen w-full bg-parchment text-ink">
@@ -109,7 +101,7 @@ export default async function BuyPage() {
           <section>
             <h2 className="font-display text-base font-semibold text-ink">What you get</h2>
             <ul className="mt-2 list-disc space-y-1 pl-4 text-pretty">
-              <li>The whole world of Alaria as one PNG{dimensions ? `, ${dimensions}` : ''}.</li>
+              <li>The whole world of Alaria as one PNG, {dimensions}.</li>
               <li>The same artwork as the interactive map, at its full detail, with every label and the legend.</li>
               <li>No watermark.</li>
               <li>The file is about 650 MB. Use a desktop computer and a fast connection; many image viewers and phones can&apos;t open an image this large. Photoshop, GIMP, Affinity Photo and most virtual tabletops handle it.</li>

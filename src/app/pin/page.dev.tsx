@@ -3,10 +3,10 @@
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
-import type { MapConfig, LocationType } from '@/types/location';
+import type { LocationType } from '@/types/location';
 import { LOCATION_COLORS } from '@/types/location';
 import { LocationIcon } from '@/lib/icons';
-import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
+import { MAP_CONFIG, TILES_BASE_URL } from '@/lib/tiles';
 import type { LoreEntry, PinnedData, EntryContext, ManualPin } from '@/types/pinning';
 import { Button } from '@/components/ui/button';
 
@@ -251,7 +251,6 @@ function QuickLabelPanel({
 }
 
 export default function PinPage() {
-  const [config, setConfig] = useState<MapConfig | null>(null);
   const [currentEntry, setCurrentEntry] = useState<LoreEntry | null>(null);
   const [currentContext, setCurrentContext] = useState<EntryContext | null>(null);
   const [currentIndex, setCurrentIndex] = useState<number>(-1);
@@ -275,13 +274,6 @@ export default function PinPage() {
   // would re-center on the spot you just clicked).
   const [panTarget, setPanTarget] = useState<[number, number] | null>(null);
   const quickInputRef = useRef<HTMLInputElement>(null);
-
-  // Load map config from R2
-  useEffect(() => {
-    fetchTileConfig()
-      .then(setConfig)
-      .catch(console.error);
-  }, []);
 
   // Fetch current state
   const fetchState = useCallback(async () => {
@@ -606,7 +598,6 @@ export default function PinPage() {
     [manualPins]
   );
 
-  if (!config) return <MapLoading />;
 
   const progress = stats ? ((stats.pinned + stats.skipped) / stats.total * 100).toFixed(1) : 0;
 
@@ -962,7 +953,7 @@ export default function PinPage() {
       {/* Right - Map */}
       <div className="flex-1 relative">
         <PinningMap
-          config={config}
+          config={MAP_CONFIG}
           tilesPath={TILES_BASE_URL}
           onMapClick={handleMapClick}
           pendingCoords={pendingCoords}
