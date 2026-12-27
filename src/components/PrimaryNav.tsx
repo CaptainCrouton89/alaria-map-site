@@ -21,6 +21,8 @@ interface PrimaryNavProps {
   below?: ReactNode;
   /** Right offset in px on wide screens, so the cluster slides clear of an open side panel. */
   offsetRight?: number;
+  /** Open the Codex in a new tab, for the interactive map, which is slow to load again. */
+  codexInNewTab?: boolean;
 }
 
 /**
@@ -36,7 +38,7 @@ interface PrimaryNavProps {
  * Its z-index sits below the map's location sidebar (z-1000), so when a place is
  * open the sidebar cleanly covers it.
  */
-export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRight = 0 }: PrimaryNavProps) {
+export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRight = 0, codexInNewTab = false }: PrimaryNavProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const moreRef = useRef<HTMLButtonElement>(null);
@@ -97,7 +99,12 @@ export function PrimaryNav({ active, onSearch, searchKbd = 'f', below, offsetRig
       </Button>
 
       <Button asChild variant={active === 'codex' ? 'nav-active' : 'nav'} size="sm">
-        <Link href="/codex" aria-label="Codex" aria-current={active === 'codex' ? 'page' : undefined}>
+        <Link
+          href="/codex"
+          {...(codexInNewTab && { target: '_blank', rel: 'noopener noreferrer' })}
+          aria-label={codexInNewTab ? 'Codex (opens in a new tab)' : 'Codex'}
+          aria-current={active === 'codex' ? 'page' : undefined}
+        >
           Codex
         </Link>
       </Button>

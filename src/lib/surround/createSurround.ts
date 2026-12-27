@@ -71,7 +71,7 @@ function compile(gl: WebGL2RenderingContext, vertex: string, fragment: string): 
  * drawing once the map fills the window. Whatever can be named opens its codex entry through `openEntry`.
  * `fitDrop` is how far below the window's middle the world sits when it is fitted. The other planes have skies of their own.
  */
-export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () => number, fitDrop: number, openEntry: (path: string, newTab: boolean) => void): Surround {
+export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () => number, fitDrop: number, openEntry: (path: string) => void): Surround {
   const still = window.matchMedia('(prefers-reduced-motion: reduce)');
   const container = map.getContainer();
   const pane = map.createPane('surround');
@@ -794,7 +794,7 @@ export function createSurround(map: L.Map, world: L.LatLngBounds, fitZoom: () =>
       }
     }
     if (click && html && html === pressed) {
-      openEntry(path, e.originalEvent.metaKey || e.originalEvent.ctrlKey);
+      openEntry(path);
       return;
     }
     // Leaflet closes the card on every click, so a tap has to open it again.

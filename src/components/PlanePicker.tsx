@@ -107,7 +107,7 @@ export function PlanePicker({ plane, open, setOpen, onChoose, onConsider }: Plan
 export function PlaneEntryLink({ plane }: { plane: PlaneId }) {
   const { name, entry } = planeOf(plane);
   return (
-    <Link href={entry} aria-label={`Open the codex entry for ${name}`} className={`${BAR_BUTTON} text-gold hover:text-[#f3dd8a]`}>
+    <Link href={entry} target="_blank" rel="noopener noreferrer" aria-label={`Open the codex entry for ${name} (opens in a new tab)`} className={`${BAR_BUTTON} text-gold hover:text-[#f3dd8a]`}>
       Open entry
       <ArrowRight aria-hidden className="size-3.5" />
     </Link>

@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { useRouter } from 'next/navigation';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Location, MapConfig } from '@/types/location';
@@ -152,7 +151,6 @@ export function InteractiveMap({
   plane,
   onPlaneChange,
 }: InteractiveMapProps) {
-  const router = useRouter();
   const mapRef = useRef<HTMLDivElement>(null);
   const leafletMapRef = useRef<L.Map | null>(null);
   const markersRef = useRef<Map<string, L.Marker>>(new Map());
@@ -281,9 +279,9 @@ export function InteractiveMap({
     map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
     // Start at zoom level 2 for the cinematic reveal, centred on the world
     map.setZoom(2);
-    const surround = createSurround(map, world, fitZoom, (FIT_PAD_TL.y - FIT_PAD_BR.y) / 2, (path, newTab) => {
-      if (newTab) window.open(path, '_blank', 'noopener');
-      else router.push(path);
+    const surround = createSurround(map, world, fitZoom, (FIT_PAD_TL.y - FIT_PAD_BR.y) / 2, (path) => {
+      // A new tab, so the slow-loading map stays open behind the entry.
+      window.open(path, '_blank', 'noopener');
     });
 
     // Zoom, fit and flyTo also move the map, but only manual drags fire dragend.
@@ -304,7 +302,7 @@ export function InteractiveMap({
       surroundRef.current = null;
       planeLayersRef.current = null;
     };
-  }, [config, tilesPath, onMapReady, router]);
+  }, [config, tilesPath, onMapReady]);
 
   useEffect(() => {
     // Coordinates are in map units at zoom 0, the same as the world's width.
