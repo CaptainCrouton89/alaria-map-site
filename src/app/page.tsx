@@ -4,9 +4,9 @@ import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { useState, useEffect, useCallback, useRef, type ReactNode } from 'react';
 import { BookOpen, ArrowRight, X } from 'lucide-react';
-import type { Location, MapConfig } from '@/types/location';
+import type { Location } from '@/types/location';
 import type { PlaneId } from '@/lib/planes';
-import { TILES_BASE_URL, fetchTileConfig } from '@/lib/tiles';
+import { MAP_CONFIG, OPENING_TILES, OPENING_TILES_WIDE, TILES_BASE_URL } from '@/lib/tiles';
 import { determineAtmosphere, getAtmosphereVisual, atmosRgba } from '@/lib/atmosphere';
 import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
@@ -30,14 +30,19 @@ function Fact({ label, children }: { label: string; children: ReactNode }) {
 }
 
 // Dynamically import the map component to avoid SSR issues with Leaflet
-const InteractiveMap = dynamic(
-  () => import('@/components/InteractiveMap').then((mod) => mod.InteractiveMap),
-  { ssr: false }
-);
+const loadMap = () => import('@/components/InteractiveMap').then((mod) => mod.InteractiveMap);
+const InteractiveMap = dynamic(loadMap, { ssr: false });
+// Start the download now instead of when React first renders the map.
+if (typeof window !== 'undefined') void loadMap();
 
-function CinematicOverlay({ isFading }: { isFading: boolean }) {
+function CinematicOverlay({ isFading, onFaded }: { isFading: boolean; onFaded: () => void }) {
   return (
-    <div className={`cinematic-overlay ${isFading ? 'cinematic-fade' : ''}`}>
+    <div
+      className={`cinematic-overlay ${isFading ? 'cinematic-fade' : ''}`}
+      onAnimationEnd={(e) => {
+        if (e.target === e.currentTarget) onFaded();
+      }}
+    >
       {/* Expanding ripple rings */}
       <div className="cinematic-ripples">
         <div className="cinematic-ripple cinematic-ripple-1" />
@@ -67,7 +72,6 @@ function CinematicOverlay({ isFading }: { isFading: boolean }) {
 }
 
 export default function Home() {
-  const [config, setConfig] = useState<MapConfig | null>(null);
   const [locations, setLocations] = useState<Location[]>([]);
   const [selectedLocation, setSelectedLocation] = useState<Location | null>(null);
   const [mapReady, setMapReady] = useState(false);
@@ -81,12 +85,6 @@ export default function Home() {
   // so this set tells us whether to surface the "full codex entry" link.
   const [codexIds, setCodexIds] = useState<Set<string> | null>(null);
   const { canEdit: isAdmin } = useAuth();
-
-  useEffect(() => {
-    fetchTileConfig()
-      .then(setConfig)
-      .catch(console.error);
-  }, []);
 
   useEffect(() => {
     fetch('/locations.json')
@@ -112,19 +110,10 @@ export default function Home() {
       .catch(console.error);
   }, [selectedLocation, codexIds]);
 
-  const handleMapReady = useCallback(() => {
+  const handleMapReady = useCallback((returning: boolean) => {
     setMapReady(true);
+    if (returning) setOverlayVisible(false); // the title card is for first visits
   }, []);
-
-  // Remove overlay from DOM after fade animation completes
-  useEffect(() => {
-    if (mapReady) {
-      const timer = setTimeout(() => {
-        setOverlayVisible(false);
-      }, 3500); // Match cinematic-reveal animation duration
-      return () => clearTimeout(timer);
-    }
-  }, [mapReady]);
 
   // Keyboard shortcuts (ignore when typing in an input)
   const [wideScreen, setWideScreen] = useState(true);
@@ -198,24 +187,31 @@ export default function Home() {
 
   return (
     <div className="relative h-screen w-screen overflow-hidden">
-      {/* Cinematic loading overlay */}
-      {overlayVisible && <CinematicOverlay isFading={mapReady} />}
+      {/* The browser requests these while the scripts are still loading. */}
+      {OPENING_TILES.map((href) => (
+        <link key={href} rel="preload" as="image" href={href} fetchPriority="high" />
+      ))}
+      {OPENING_TILES_WIDE.map((href) => (
+        <link key={href} rel="preload" as="image" href={href} fetchPriority="high" media="(min-width: 600px)" />
+      ))}
+      <link rel="preload" as="fetch" href="/locations.json" crossOrigin="anonymous" fetchPriority="low" />
 
-      {config && (
-        <InteractiveMap
-          locations={locations}
-          config={config}
-          tilesPath={TILES_BASE_URL}
-          onLocationSelect={setSelectedLocation}
-          selectedLocationId={selectedLocation?.id}
-          onMapReady={handleMapReady}
-          inviteBlocked={searchOpen || overlayVisible}
-          pinsVisible={pinsVisible}
-          flyTo={flyTo}
-          plane={plane}
-          onPlaneChange={handlePlaneChange}
-        />
-      )}
+      {/* Cinematic loading overlay */}
+      {overlayVisible && <CinematicOverlay isFading={mapReady} onFaded={() => setOverlayVisible(false)} />}
+
+      <InteractiveMap
+        locations={locations}
+        config={MAP_CONFIG}
+        tilesPath={TILES_BASE_URL}
+        onLocationSelect={setSelectedLocation}
+        selectedLocationId={selectedLocation?.id}
+        onMapReady={handleMapReady}
+        inviteBlocked={searchOpen || overlayVisible}
+        pinsVisible={pinsVisible}
+        flyTo={flyTo}
+        plane={plane}
+        onPlaneChange={handlePlaneChange}
+      />
 
       {isAdmin && (
         <AdminPanel />

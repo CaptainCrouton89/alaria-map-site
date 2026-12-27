@@ -13,6 +13,8 @@ import { BACKDROP_ZOOM, createBackdropTiles } from '@/lib/backdropTiles';
 import { enableSmoothWheelZoom } from '@/lib/smoothWheelZoom';
 import { clipTilesToWorld } from '@/lib/clipTilesToWorld';
 import { createSurround, type Surround } from '@/lib/surround/createSurround';
+import { OPENING_ZOOM } from '@/lib/tiles';
+import { readSavedView, saveView } from '@/lib/savedView';
 import { createPlaneLayers, type PlaneLayers } from '@/lib/planeLayers';
 import type { PlaneId } from '@/lib/planes';
 import { PlaneEntryLink, PlanePicker, PlaneTitle, type PlaneTitleState } from '@/components/PlanePicker';
@@ -130,7 +132,8 @@ interface InteractiveMapProps {
   tilesPath: string;
   onLocationSelect?: (location: Location) => void;
   selectedLocationId?: string;
-  onMapReady?: () => void;
+  /** `returning` is true when the map opened where this visitor last left it. */
+  onMapReady?: (returning: boolean) => void;
   inviteBlocked: boolean;
   pinsVisible?: boolean;
   flyTo?: { coordinates: [number, number]; zoomLevel: number } | null;
@@ -156,6 +159,8 @@ export function InteractiveMap({
   const markersRef = useRef<Map<string, L.Marker>>(new Map());
   const selectedIdRef = useRef<string | undefined>(undefined);
   const hasNotifiedReady = useRef(false);
+  // Read once, before the map starts saving its own view
+  const [savedView] = useState(readSavedView);
   const surroundRef = useRef<Surround | null>(null);
   const planeLayersRef = useRef<PlaneLayers | null>(null);
   // The plane on screen, which is behind `plane` while the cloud between them closes
@@ -253,7 +258,7 @@ export function InteractiveMap({
     const notifyReady = () => {
       if (!hasNotifiedReady.current) {
         hasNotifiedReady.current = true;
-        onMapReady?.();
+        onMapReady?.(savedView !== null);
       }
     };
 
@@ -276,9 +281,9 @@ export function InteractiveMap({
     // Fallback timeout in case tiles fail to load
     const timeoutId = setTimeout(notifyReady, 3000);
 
-    map.fitBounds(world, { paddingTopLeft: FIT_PAD_TL, paddingBottomRight: FIT_PAD_BR });
-    // Start at zoom level 2 for the cinematic reveal, centred on the world
-    map.setZoom(2);
+    map.on('moveend', () => saveView(map));
+    if (savedView) map.setView(savedView.center, savedView.zoom, { animate: false });
+    else map.setView(world.getCenter(), OPENING_ZOOM, { animate: false });
     const surround = createSurround(map, world, fitZoom, (FIT_PAD_TL.y - FIT_PAD_BR.y) / 2, (path) => {
       // A new tab, so the slow-loading map stays open behind the entry.
       window.open(path, '_blank', 'noopener');
@@ -302,7 +307,7 @@ export function InteractiveMap({
       surroundRef.current = null;
       planeLayersRef.current = null;
     };
-  }, [config, tilesPath, onMapReady]);
+  }, [config, tilesPath, onMapReady, savedView]);
 
   useEffect(() => {
     // Coordinates are in map units at zoom 0, the same as the world's width.

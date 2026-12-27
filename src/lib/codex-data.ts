@@ -111,13 +111,21 @@ const OUTPUT_FILES: Record<CodexOutputName, string> = {
   edges: 'public/codex-edges.json',
 };
 
-/** One whole-codex output (search index, map locations, map edges) as JSON text. */
-export async function getCodexOutput(name: CodexOutputName): Promise<string | null> {
+/** Identifies the current version of a whole-codex output. Null without a database, where nothing is cached. */
+export async function getCodexOutputHash(name: CodexOutputName): Promise<string | null> {
+  const db = codexDb();
+  if (!db) return null;
+  const rows = await d1Query<{ hash: string }>(db, 'SELECT hash FROM codex_output WHERE name = ?', [name]);
+  return rows[0]?.hash ?? null;
+}
+
+/** One whole-codex output (search index, map locations, map edges) as JSON text, with its hash. */
+export async function getCodexOutput(name: CodexOutputName): Promise<{ json: string; hash: string | null } | null> {
   const db = codexDb();
   if (db) {
-    const rows = await d1Query<{ json: string }>(db, 'SELECT json FROM codex_output WHERE name = ?', [name]);
-    return rows[0]?.json ?? null;
+    const rows = await d1Query<{ json: string; hash: string }>(db, 'SELECT json, hash FROM codex_output WHERE name = ?', [name]);
+    return rows[0] ?? null;
   }
   const file = path.join(process.cwd(), OUTPUT_FILES[name]);
-  return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
+  return fs.existsSync(file) ? { json: fs.readFileSync(file, 'utf8'), hash: null } : null;
 }
